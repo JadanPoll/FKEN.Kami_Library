@@ -77,20 +77,7 @@
       "status": "open",
       "why": "Unifies purposes without assuming today's kernel structures are logically necessary",
       "certificate": {
-        "status": "pending_investigation",
-        "references": [
-          {
-            "source_id": "OSTEP",
-            "section": "Ch. 2 — Introduction to Operating Systems",
-            "pages": {
-              "kind": "printed",
-              "start": 3,
-              "end": 20
-            },
-            "role": "Source's motivating OS abstractions",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          }
-        ]
+        "status": "pending_investigation"
       },
       "term_ids": [
         "os-t-0001",
@@ -98,6 +85,20 @@
         "os-t-0005",
         "os-t-0007",
         "os-t-0199"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "section": "Ch. 2 — Introduction to Operating Systems",
+          "pages": {
+            "kind": "printed",
+            "start": 3,
+            "end": 20
+          },
+          "role": "Source's motivating OS abstractions",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -111,31 +112,7 @@
         "The meaningful boundary of an OS may depend on the computing environment"
       ],
       "certificate": {
-        "status": "pending_investigation",
-        "references": [
-          {
-            "source_id": "OSTEP",
-            "section": "Ch. 2 — Introduction to Operating Systems",
-            "pages": {
-              "kind": "printed",
-              "start": 3,
-              "end": 20
-            },
-            "role": "Starting statement of OS purposes",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "LKD",
-            "section": "Ch. 1 — Introduction to the Linux Kernel",
-            "pages": {
-              "kind": "printed",
-              "start": 1,
-              "end": 10
-            },
-            "role": "Concrete kernel's perspective",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          }
-        ]
+        "status": "pending_investigation"
       },
       "technical_distinctions": [
         {
@@ -156,6 +133,32 @@
         "os-t-0042",
         "os-t-0043",
         "os-t-0039"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "section": "Ch. 2 — Introduction to Operating Systems",
+          "pages": {
+            "kind": "printed",
+            "start": 3,
+            "end": 20
+          },
+          "role": "Starting statement of OS purposes",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "LKD",
+          "section": "Ch. 1 — Introduction to the Linux Kernel",
+          "pages": {
+            "kind": "printed",
+            "start": 1,
+            "end": 10
+          },
+          "role": "Concrete kernel's perspective",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -175,64 +178,7 @@
         }
       ],
       "certificate": {
-        "status": "pending_investigation",
-        "references": [
-          {
-            "source_id": "OSTEP",
-            "section": "Ch. 4 — The Abstraction: The Process",
-            "pages": {
-              "kind": "printed",
-              "start": 25,
-              "end": 36
-            },
-            "role": "Process model",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "OSTEP",
-            "section": "Ch. 6 — Mechanism: Limited Direct Execution",
-            "pages": {
-              "kind": "printed",
-              "start": 49,
-              "end": 64
-            },
-            "role": "Mechanism, privilege transitions and control",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "OSTEP",
-            "section": "Chs. 7–10 — Scheduling, MLFQ, proportional share, multiprocessor scheduling",
-            "pages": {
-              "kind": "printed",
-              "start": 65,
-              "end": 116
-            },
-            "role": "Competing scheduling policies and their costs",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "LKD",
-            "section": "Ch. 3 — Process Management",
-            "pages": {
-              "kind": "printed",
-              "start": 23,
-              "end": 40
-            },
-            "role": "Linux implementation perspective",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "LKD",
-            "section": "Ch. 4 — Process Scheduling",
-            "pages": {
-              "kind": "printed",
-              "start": 41,
-              "end": 68
-            },
-            "role": "Linux scheduling example",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          }
-        ]
+        "status": "pending_investigation"
       },
       "technical_distinctions": [
         {
@@ -260,6 +206,68 @@
         "os-t-0022",
         "os-t-0019",
         "os-t-0199"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "section": "Ch. 4 — The Abstraction: The Process",
+          "pages": {
+            "kind": "printed",
+            "start": 25,
+            "end": 36
+          },
+          "role": "Process model",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Ch. 6 — Mechanism: Limited Direct Execution",
+          "pages": {
+            "kind": "printed",
+            "start": 49,
+            "end": 64
+          },
+          "role": "Mechanism, privilege transitions and control",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 7–10 — Scheduling, MLFQ, proportional share, multiprocessor scheduling",
+          "pages": {
+            "kind": "printed",
+            "start": 65,
+            "end": 116
+          },
+          "role": "Competing scheduling policies and their costs",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "LKD",
+          "section": "Ch. 3 — Process Management",
+          "pages": {
+            "kind": "printed",
+            "start": 23,
+            "end": 40
+          },
+          "role": "Linux implementation perspective",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "LKD",
+          "section": "Ch. 4 — Process Scheduling",
+          "pages": {
+            "kind": "printed",
+            "start": 41,
+            "end": 68
+          },
+          "role": "Linux scheduling example",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -279,53 +287,7 @@
         }
       ],
       "certificate": {
-        "status": "pending_investigation",
-        "references": [
-          {
-            "source_id": "OSTEP",
-            "section": "Chs. 13–15 — Address spaces, memory API, address translation",
-            "pages": {
-              "kind": "printed",
-              "start": 121,
-              "end": 154
-            },
-            "role": "Model and mechanism",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "OSTEP",
-            "section": "Chs. 18–23 — Paging, TLBs, multi-level tables, swapping and VM policy",
-            "pages": {
-              "kind": "printed",
-              "start": 185,
-              "end": 278
-            },
-            "role": "Alternative mechanisms and boundary cases",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "TLPI",
-            "section": "Chs. 49–50 — Memory Mappings and Virtual Memory Operations",
-            "pages": {
-              "kind": "printed",
-              "start": 1017,
-              "end": 1056
-            },
-            "role": "Program-facing interfaces",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "LKD",
-            "section": "Ch. 15 — The Process Address Space",
-            "pages": {
-              "kind": "printed",
-              "start": 305,
-              "end": 322
-            },
-            "role": "Kernel-level representation",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          }
-        ]
+        "status": "pending_investigation"
       },
       "technical_distinctions": [
         {
@@ -353,6 +315,56 @@
         "os-t-0089",
         "os-t-0095",
         "os-t-0199"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 13–15 — Address spaces, memory API, address translation",
+          "pages": {
+            "kind": "printed",
+            "start": 121,
+            "end": 154
+          },
+          "role": "Model and mechanism",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 18–23 — Paging, TLBs, multi-level tables, swapping and VM policy",
+          "pages": {
+            "kind": "printed",
+            "start": 185,
+            "end": 278
+          },
+          "role": "Alternative mechanisms and boundary cases",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "TLPI",
+          "section": "Chs. 49–50 — Memory Mappings and Virtual Memory Operations",
+          "pages": {
+            "kind": "printed",
+            "start": 1017,
+            "end": 1056
+          },
+          "role": "Program-facing interfaces",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "LKD",
+          "section": "Ch. 15 — The Process Address Space",
+          "pages": {
+            "kind": "printed",
+            "start": 305,
+            "end": 322
+          },
+          "role": "Kernel-level representation",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -372,53 +384,7 @@
         }
       ],
       "certificate": {
-        "status": "pending_investigation",
-        "references": [
-          {
-            "source_id": "OSTEP",
-            "section": "Chs. 26–28 — Concurrency, thread API, locks",
-            "pages": {
-              "kind": "printed",
-              "start": 287,
-              "end": 336
-            },
-            "role": "Shared-state and exclusion mechanism",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "OSTEP",
-            "section": "Chs. 29–33 — Concurrent structures, condition variables, semaphores, bugs, events",
-            "pages": {
-              "kind": "printed",
-              "start": 337,
-              "end": 412
-            },
-            "role": "Different synchronization mechanisms and failure patterns",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "TLPI",
-            "section": "Chs. 29–31 — Threads, thread synchronization and thread safety",
-            "pages": {
-              "kind": "printed",
-              "start": 617,
-              "end": 670
-            },
-            "role": "Program-facing threads",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "LKD",
-            "section": "Chs. 9–10 — Kernel Synchronization and Methods",
-            "pages": {
-              "kind": "printed",
-              "start": 161,
-              "end": 206
-            },
-            "role": "Kernel synchronization tradeoffs",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          }
-        ]
+        "status": "pending_investigation"
       },
       "technical_distinctions": [
         {
@@ -449,6 +415,56 @@
         "os-t-0026",
         "os-t-0049",
         "os-t-0199"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 26–28 — Concurrency, thread API, locks",
+          "pages": {
+            "kind": "printed",
+            "start": 287,
+            "end": 336
+          },
+          "role": "Shared-state and exclusion mechanism",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 29–33 — Concurrent structures, condition variables, semaphores, bugs, events",
+          "pages": {
+            "kind": "printed",
+            "start": 337,
+            "end": 412
+          },
+          "role": "Different synchronization mechanisms and failure patterns",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "TLPI",
+          "section": "Chs. 29–31 — Threads, thread synchronization and thread safety",
+          "pages": {
+            "kind": "printed",
+            "start": 617,
+            "end": 670
+          },
+          "role": "Program-facing threads",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "LKD",
+          "section": "Chs. 9–10 — Kernel Synchronization and Methods",
+          "pages": {
+            "kind": "printed",
+            "start": 161,
+            "end": 206
+          },
+          "role": "Kernel synchronization tradeoffs",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -468,53 +484,7 @@
         }
       ],
       "certificate": {
-        "status": "pending_investigation",
-        "references": [
-          {
-            "source_id": "OSTEP",
-            "section": "Chs. 39–40 — Files, directories and filesystem implementation",
-            "pages": {
-              "kind": "printed",
-              "start": 467,
-              "end": 510
-            },
-            "role": "Public interface and storage structure",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "OSTEP",
-            "section": "Chs. 41–43 — FFS, crash consistency and journaling, log-structured filesystems",
-            "pages": {
-              "kind": "printed",
-              "start": 511,
-              "end": 562
-            },
-            "role": "Locality, crash and design tradeoffs",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "TLPI",
-            "section": "Chs. 4–5 — File I/O",
-            "pages": {
-              "kind": "printed",
-              "start": 69,
-              "end": 112
-            },
-            "role": "Interface contract",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "LKD",
-            "section": "Chs. 13–14 — Virtual Filesystem and Block I/O Layer",
-            "pages": {
-              "kind": "printed",
-              "start": 261,
-              "end": 304
-            },
-            "role": "Kernel interfaces and requests",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          }
-        ]
+        "status": "pending_investigation"
       },
       "technical_distinctions": [
         {
@@ -542,6 +512,56 @@
         "os-t-0113",
         "os-t-0121",
         "os-t-0199"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 39–40 — Files, directories and filesystem implementation",
+          "pages": {
+            "kind": "printed",
+            "start": 467,
+            "end": 510
+          },
+          "role": "Public interface and storage structure",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 41–43 — FFS, crash consistency and journaling, log-structured filesystems",
+          "pages": {
+            "kind": "printed",
+            "start": 511,
+            "end": 562
+          },
+          "role": "Locality, crash and design tradeoffs",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "TLPI",
+          "section": "Chs. 4–5 — File I/O",
+          "pages": {
+            "kind": "printed",
+            "start": 69,
+            "end": 112
+          },
+          "role": "Interface contract",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "LKD",
+          "section": "Chs. 13–14 — Virtual Filesystem and Block I/O Layer",
+          "pages": {
+            "kind": "printed",
+            "start": 261,
+            "end": 304
+          },
+          "role": "Kernel interfaces and requests",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -561,53 +581,7 @@
         }
       ],
       "certificate": {
-        "status": "pending_investigation",
-        "references": [
-          {
-            "source_id": "OSTEP",
-            "section": "Ch. 36 — I/O Devices",
-            "pages": {
-              "kind": "printed",
-              "start": 419,
-              "end": 432
-            },
-            "role": "Device interaction model",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "OSTEP",
-            "section": "Chs. 37–38 — Hard disks and RAID",
-            "pages": {
-              "kind": "printed",
-              "start": 433,
-              "end": 466
-            },
-            "role": "Consequences of actual devices",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "LKD",
-            "section": "Chs. 7–8 — Interrupts and Deferred Work",
-            "pages": {
-              "kind": "printed",
-              "start": 113,
-              "end": 160
-            },
-            "role": "Interrupt processing mechanisms",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "LKD",
-            "section": "Ch. 17 — Devices and Modules",
-            "pages": {
-              "kind": "printed",
-              "start": 337,
-              "end": 362
-            },
-            "role": "Device model and modularity",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          }
-        ]
+        "status": "pending_investigation"
       },
       "technical_distinctions": [
         {
@@ -633,6 +607,56 @@
         "os-t-0077",
         "os-t-0126",
         "os-t-0128"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "section": "Ch. 36 — I/O Devices",
+          "pages": {
+            "kind": "printed",
+            "start": 419,
+            "end": 432
+          },
+          "role": "Device interaction model",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 37–38 — Hard disks and RAID",
+          "pages": {
+            "kind": "printed",
+            "start": 433,
+            "end": 466
+          },
+          "role": "Consequences of actual devices",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "LKD",
+          "section": "Chs. 7–8 — Interrupts and Deferred Work",
+          "pages": {
+            "kind": "printed",
+            "start": 113,
+            "end": 160
+          },
+          "role": "Interrupt processing mechanisms",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "LKD",
+          "section": "Ch. 17 — Devices and Modules",
+          "pages": {
+            "kind": "printed",
+            "start": 337,
+            "end": 362
+          },
+          "role": "Device model and modularity",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -652,53 +676,7 @@
         }
       ],
       "certificate": {
-        "status": "pending_investigation",
-        "references": [
-          {
-            "source_id": "OSTEP",
-            "section": "Ch. 6 — Limited Direct Execution",
-            "pages": {
-              "kind": "printed",
-              "start": 49,
-              "end": 64
-            },
-            "role": "Isolation and privilege transitions",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "TLPI",
-            "section": "Ch. 3 — System Programming Concepts",
-            "pages": {
-              "kind": "printed",
-              "start": 43,
-              "end": 68
-            },
-            "role": "Program-to-system concepts",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "LKD",
-            "section": "Ch. 5 — System Calls",
-            "pages": {
-              "kind": "printed",
-              "start": 69,
-              "end": 84
-            },
-            "role": "Kernel system call implementation",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "TLPI",
-            "section": "Ch. 38 — Writing Secure Privileged Programs",
-            "pages": {
-              "kind": "printed",
-              "start": 783,
-              "end": 796
-            },
-            "role": "Security implications",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          }
-        ]
+        "status": "pending_investigation"
       },
       "technical_distinctions": [
         {
@@ -724,6 +702,56 @@
         "os-t-0139",
         "os-t-0140",
         "os-t-0137"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "section": "Ch. 6 — Limited Direct Execution",
+          "pages": {
+            "kind": "printed",
+            "start": 49,
+            "end": 64
+          },
+          "role": "Isolation and privilege transitions",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "TLPI",
+          "section": "Ch. 3 — System Programming Concepts",
+          "pages": {
+            "kind": "printed",
+            "start": 43,
+            "end": 68
+          },
+          "role": "Program-to-system concepts",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "LKD",
+          "section": "Ch. 5 — System Calls",
+          "pages": {
+            "kind": "printed",
+            "start": 69,
+            "end": 84
+          },
+          "role": "Kernel system call implementation",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "TLPI",
+          "section": "Ch. 38 — Writing Secure Privileged Programs",
+          "pages": {
+            "kind": "printed",
+            "start": 783,
+            "end": 796
+          },
+          "role": "Security implications",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -743,53 +771,7 @@
         }
       ],
       "certificate": {
-        "status": "pending_investigation",
-        "references": [
-          {
-            "source_id": "TLPI",
-            "section": "Chs. 43–44 — IPC Overview, Pipes and FIFOs",
-            "pages": {
-              "kind": "printed",
-              "start": 877,
-              "end": 920
-            },
-            "role": "Basic local IPC",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "TLPI",
-            "section": "Chs. 56–57 — Sockets Introduction and UNIX Domain",
-            "pages": {
-              "kind": "printed",
-              "start": 1149,
-              "end": 1178
-            },
-            "role": "Local socket communication",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "TLPI",
-            "section": "Chs. 58–60 — TCP/IP, Internet sockets, Server Design",
-            "pages": {
-              "kind": "printed",
-              "start": 1179,
-              "end": 1252
-            },
-            "role": "Network-facing programming contracts",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          },
-          {
-            "source_id": "OSTEP",
-            "section": "Chs. 48–50 — Distributed systems, NFS, AFS",
-            "pages": {
-              "kind": "printed",
-              "start": 605,
-              "end": 652
-            },
-            "role": "Distributed OS problems",
-            "verification": "chapter/title and boundary checked against this PDF's contents"
-          }
-        ]
+        "status": "pending_investigation"
       },
       "technical_distinctions": [
         {
@@ -816,7 +798,942 @@
         "os-t-0159",
         "os-t-0167",
         "os-t-0063"
+      ],
+      "references": [
+        {
+          "source_id": "TLPI",
+          "section": "Chs. 43–44 — IPC Overview, Pipes and FIFOs",
+          "pages": {
+            "kind": "printed",
+            "start": 877,
+            "end": 920
+          },
+          "role": "Basic local IPC",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "TLPI",
+          "section": "Chs. 56–57 — Sockets Introduction and UNIX Domain",
+          "pages": {
+            "kind": "printed",
+            "start": 1149,
+            "end": 1178
+          },
+          "role": "Local socket communication",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "TLPI",
+          "section": "Chs. 58–60 — TCP/IP, Internet sockets, Server Design",
+          "pages": {
+            "kind": "printed",
+            "start": 1179,
+            "end": 1252
+          },
+          "role": "Network-facing programming contracts",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 48–50 — Distributed systems, NFS, AFS",
+          "pages": {
+            "kind": "printed",
+            "start": 605,
+            "end": 652
+          },
+          "role": "Distributed OS problems",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        }
       ]
+    },
+    {
+      "id": "OS-CURI-freeze",
+      "family_id": "unexpected-behavior",
+      "question": "Why does one frozen app not always freeze the whole computer?",
+      "aliases": [
+        "program not responding",
+        "unresponsive app",
+        "computer hangs"
+      ],
+      "context": "Distinguish a blocked process from global liveness loss.",
+      "bridge_ids": [
+        "OS-BRG-runtime",
+        "OS-BRG-coordination"
+      ],
+      "related_question_ids": [
+        "OS-Q17",
+        "OS-Q06a"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0010",
+        "os-t-0025",
+        "os-t-0026",
+        "os-t-0002",
+        "os-t-0009",
+        "os-t-0018",
+        "os-t-0199",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0028",
+        "os-t-0082",
+        "os-t-0078"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A frozen app can be a thread waiting for an event that never arrives, or a thread consuming all the CPU it can get. Neither need stop the processor from running other threads. Timer interrupts give the kernel a chance to preempt a running thread, and page tables normally prevent it from overwriting other processes' memory.",
+        "But isolation is not absolute. If the frozen task holds a shared lock, consumes all available memory, or gets stuck in a kernel path needed by other programs, the failure can spread. A responsive mouse alongside a frozen window tells you something different from a system in which interrupts or storage requests no longer progress."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-busy",
+      "family_id": "unexpected-behavior",
+      "question": "Why is the computer busy even when nothing useful gets done?",
+      "aliases": [
+        "100 percent CPU",
+        "high utilization low progress"
+      ],
+      "context": "CPU utilization is not a correctness or progress metric.",
+      "bridge_ids": [
+        "OS-BRG-runtime",
+        "OS-BRG-coordination"
+      ],
+      "related_question_ids": [
+        "OS-Q17"
+      ],
+      "term_ids": [
+        "os-t-0022",
+        "os-t-0026",
+        "os-t-0002",
+        "os-t-0009",
+        "os-t-0010",
+        "os-t-0018",
+        "os-t-0199",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0028",
+        "os-t-0082",
+        "os-t-0078",
+        "os-t-0115"
+      ],
+      "question_type": "diagnosis",
+      "task_scope": "conceptual",
+      "answer": [
+        "Imagine two threads repeatedly polling for each other's work. They can spend every available CPU cycle checking a flag without producing a result. A lock convoy can similarly wake many threads only for most to block again. CPU utilization measures scheduled activity, not useful progress.",
+        "Distinguish runnable time, blocked time and completed work. A profile showing spinning in a lock suggests contention; many blocked threads with low CPU utilization suggest a different bottleneck. Replacing a poll with a blocking wait can free the core for real work, but an incorrect wakeup protocol can lose the event entirely."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-memory",
+      "family_id": "memory-and-protection",
+      "question": "Why does running out of memory slow everything down or kill one app?",
+      "aliases": [
+        "out of memory",
+        "swap",
+        "ram full"
+      ],
+      "context": "Differentiate address-space mappings, reclaim and process quotas.",
+      "bridge_ids": [
+        "OS-BRG-memory",
+        "OS-BRG-runtime"
+      ],
+      "related_question_ids": [
+        "OS-Q18",
+        "OS-Q07"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0012",
+        "os-t-0090",
+        "os-t-0093",
+        "os-t-0080",
+        "os-t-0082",
+        "os-t-0078",
+        "os-t-0083",
+        "os-t-0086",
+        "os-t-0085",
+        "os-t-0089",
+        "os-t-0095",
+        "os-t-0199",
+        "os-t-0092",
+        "os-t-0008",
+        "os-t-0026"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A computer can promise each process a large virtual address space without immediately supplying physical RAM for every page. When active pages exceed available memory, the system may reclaim file-cache pages or move anonymous pages to swap. If it repeatedly evicts pages that are needed again immediately, useful execution is replaced by page faults and storage traffic.",
+        "This is why adding another small process can suddenly make the whole machine slow: the combined working sets cross a capacity boundary. If reclaim cannot satisfy allocations, the kernel may reject them or select a process to terminate. Free memory alone is a poor indicator; look at fault rates, reclaim activity and actual application latency."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-same-address",
+      "family_id": "memory-and-protection",
+      "question": "How can two programs use the same memory address without colliding?",
+      "aliases": [
+        "virtual memory",
+        "address translation"
+      ],
+      "context": "Numeric addresses acquire meaning through their process mapping.",
+      "bridge_ids": [
+        "OS-BRG-memory"
+      ],
+      "related_question_ids": [
+        "OS-Q07a"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0078",
+        "os-t-0199",
+        "os-t-0012",
+        "os-t-0080",
+        "os-t-0082",
+        "os-t-0083",
+        "os-t-0086",
+        "os-t-0085",
+        "os-t-0089",
+        "os-t-0095",
+        "os-t-0092",
+        "os-t-0008"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Two programs can both load virtual address 0x1000 because the number is interpreted through the current address space. Page tables map virtual pages to physical frames; the offset is preserved. Different processes can map the same virtual page to different frames or intentionally share a frame.",
+        "The memory-management unit translates and enforces access permissions; the OS chooses mappings and keeps cached translations consistent. A valid-looking address can fault because it is unmapped, disallowed or not resident."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-permission",
+      "family_id": "memory-and-protection",
+      "question": "Why can an app read one thing but not a camera, another app or a remote service?",
+      "aliases": [
+        "app sandbox",
+        "camera permission",
+        "file permissions"
+      ],
+      "context": "Find the responsible authorization mechanism rather than treating permission as universal.",
+      "bridge_ids": [
+        "OS-BRG-boundary"
+      ],
+      "related_question_ids": [
+        "OS-Q21",
+        "OS-Q10"
+      ],
+      "term_ids": [
+        "os-t-0140",
+        "os-t-0143",
+        "os-t-0199",
+        "os-t-0007",
+        "os-t-0082",
+        "os-t-0124",
+        "os-t-0232",
+        "os-t-0078",
+        "os-t-0012",
+        "os-t-0083",
+        "os-t-0086",
+        "os-t-0085",
+        "os-t-0089",
+        "os-t-0139",
+        "os-t-0141",
+        "os-t-0142"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "An address, pathname or device name identifies a resource; it does not grant the right to use it. Opening a file can require filesystem permissions, opening a camera can require a sandbox or user-consent decision, and accessing a remote service can require a credential recognized by another machine.",
+        "A process can possess a file descriptor that grants a particular operation without being allowed to open arbitrary files. This makes delegation possible: give a helper access to one opened file rather than the entire directory. To diagnose a failure, identify the boundary that rejected the request instead of treating all denials as one generic permission problem."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-device",
+      "family_id": "devices-and-interfaces",
+      "question": "Why does plugging in a device sometimes need a driver or cause a freeze?",
+      "aliases": [
+        "USB driver",
+        "device interrupt",
+        "hardware"
+      ],
+      "context": "Hardware events, driver code and scheduling interact.",
+      "bridge_ids": [
+        "OS-BRG-runtime",
+        "OS-BRG-boundary"
+      ],
+      "related_question_ids": [
+        "OS-Q08",
+        "OS-Q08a"
+      ],
+      "term_ids": [
+        "os-t-0028",
+        "os-t-0131",
+        "os-t-0232",
+        "os-t-0026",
+        "os-t-0002",
+        "os-t-0009",
+        "os-t-0010",
+        "os-t-0018",
+        "os-t-0199",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0082"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A USB device advertises identifiers and interfaces, but the host still needs software that knows how to configure it, submit transfers and interpret completions. A driver translates a generic OS operation into a device-specific protocol, often involving interrupts, DMA buffers and asynchronous requests.",
+        "A driver bug can be more consequential than an ordinary app bug because it may execute with kernel authority or hold resources other devices need. A timeout, missing interrupt and incorrect DMA address can all look like a frozen device. Log submission and completion separately; do not assume successful enumeration proves data transfer works."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-save",
+      "family_id": "what-survives",
+      "question": "Why can a file be lost even though I pressed Save?",
+      "aliases": [
+        "power loss",
+        "write cache",
+        "data durability"
+      ],
+      "context": "A successful write may not be a durable commit.",
+      "bridge_ids": [
+        "OS-BRG-durability"
+      ],
+      "related_question_ids": [
+        "OS-Q09a"
+      ],
+      "term_ids": [
+        "os-t-0101",
+        "os-t-0118",
+        "os-t-0119",
+        "os-t-0199",
+        "os-t-0277",
+        "os-t-0105",
+        "os-t-0114",
+        "os-t-0116",
+        "os-t-0113",
+        "os-t-0121",
+        "os-t-0142",
+        "os-t-0143"
+      ],
+      "question_type": "diagnosis",
+      "task_scope": "conceptual",
+      "answer": [
+        "A successful write may mean bytes reached the OS page cache rather than durable storage. File bytes and the directory entry naming them have distinct persistence obligations. Atomic visibility and durability are different properties; killing a process and cutting power test different failures."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-recovery",
+      "family_id": "what-survives",
+      "question": "What must a computer do to recover safely after a crash?",
+      "aliases": [
+        "journaling",
+        "crash consistency",
+        "restart supervision"
+      ],
+      "context": "Correct recovery preserves invariants and progress, not merely rebootability.",
+      "bridge_ids": [
+        "OS-BRG-durability",
+        "OS-BRG-lifetime"
+      ],
+      "related_question_ids": [
+        "OS-Q20",
+        "OS-Q12"
+      ],
+      "term_ids": [
+        "os-t-0026",
+        "os-t-0114",
+        "os-t-0101",
+        "os-t-0105",
+        "os-t-0119",
+        "os-t-0118",
+        "os-t-0116",
+        "os-t-0113",
+        "os-t-0121",
+        "os-t-0199",
+        "os-t-0277",
+        "os-t-0142",
+        "os-t-0143",
+        "os-t-0007",
+        "os-t-0157",
+        "os-t-0174"
+      ],
+      "question_type": "design",
+      "task_scope": "open_goal",
+      "answer": [
+        "Suppose a filesystem changes the directory entry and allocation bitmap for a new file, then loses power halfway through. Each individual write may be valid while the combination is inconsistent. Recovery needs a rule for deciding which sets of changes count as committed.",
+        "A journal can record intended updates and a commit marker before applying them to their final locations; replay completed transactions and discard incomplete ones. Copy-on-write takes a different route: construct new metadata without overwriting old state, then publish a new root. Both require assumptions about write ordering and durability; neither guarantees that arbitrary application data was synchronized."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-remote",
+      "family_id": "what-survives",
+      "question": "Why can I disconnect from a computer and find my programs still running?",
+      "aliases": [
+        "remote desktop",
+        "disconnect versus sign out",
+        "session"
+      ],
+      "context": "A client connection can disappear without ending the server-side process.",
+      "bridge_ids": [
+        "OS-BRG-lifetime",
+        "OS-BRG-distribution"
+      ],
+      "related_question_ids": [
+        "OS-Q16"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0154",
+        "os-t-0199",
+        "os-t-0157",
+        "os-t-0174",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0019",
+        "os-t-0153",
+        "os-t-0105",
+        "os-t-0119",
+        "os-t-0118",
+        "os-t-0141"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "The program is executing on the remote machine, while your local device is receiving its display and transmitting input. Disconnecting the viewer may only remove that transport. The server can retain the session, processes, memory and open files, so a new connection attaches to the same state.",
+        "Do not confuse a reconnecting viewer with a new login or a surviving machine. A server may log off idle users, restart the host, or attach the same profile to a different machine. To tell them apart, compare a running process identity, boot identity and a deliberately unsaved in-memory value before and after reconnecting."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-restart",
+      "family_id": "what-survives",
+      "question": "What is the difference between closing a window, logging out and restarting?",
+      "aliases": [
+        "process lifecycle",
+        "login session",
+        "volatile state"
+      ],
+      "context": "Identify which state owner each action destroys.",
+      "bridge_ids": [
+        "OS-BRG-lifetime",
+        "OS-BRG-durability"
+      ],
+      "related_question_ids": [
+        "OS-Q16",
+        "OS-Q09"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0157",
+        "os-t-0214",
+        "os-t-0174",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0019",
+        "os-t-0199",
+        "os-t-0153",
+        "os-t-0105",
+        "os-t-0119",
+        "os-t-0118",
+        "os-t-0101"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Closing a window is usually a request to an application; it may leave its process or background service running. Logging out ends a user session and normally terminates its session processes. Restarting ends the running kernel and clears volatile machine state. The exact lifecycle depends on the OS and session manager.",
+        "A file stored durably can survive all three, while an unsaved editor buffer may survive only a disconnected viewer. A process that appears again after reboot might have been started by a service manager, not preserved in RAM. Distinguish reconstruction from continuity."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-boot",
+      "family_id": "create-a-system",
+      "question": "How does a computer get from turning on to running my own code?",
+      "aliases": [
+        "bootloader",
+        "firmware",
+        "bare metal"
+      ],
+      "context": "Identify firmware, loader, privileged runtime and their handoff contracts.",
+      "bridge_ids": [
+        "OS-BRG-platform",
+        "OS-BRG-boundary"
+      ],
+      "related_question_ids": [
+        "OS-Q04",
+        "OS-Q04a"
+      ],
+      "term_ids": [
+        "os-t-0037",
+        "os-t-0039",
+        "os-t-0040",
+        "os-t-0002",
+        "os-t-0199",
+        "os-t-0001",
+        "os-t-0005",
+        "os-t-0042",
+        "os-t-0043",
+        "os-t-0142",
+        "os-t-0143",
+        "os-t-0144",
+        "os-t-0139",
+        "os-t-0024",
+        "os-t-0007",
+        "os-t-0008"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "At reset the processor begins executing at a defined address or firmware entry point, not inside the program you eventually want to run. Firmware establishes enough hardware state to locate a bootloader or kernel. The kernel configures memory, interrupts and devices, creates its first execution contexts, then starts user programs.",
+        "A small board can bypass much of the desktop boot chain and run code directly from ROM or flash. Each stage exists because the next assumes services the previous stage establishes. To find a boot failure, put observable milestones before and after each transition; a black screen alone tells you little."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-browser-os",
+      "family_id": "create-a-system",
+      "question": "Could I make a browser, console or robot into the computer's entire interface?",
+      "aliases": [
+        "browser OS",
+        "robot operating environment",
+        "game console"
+      ],
+      "context": "Separate what users experience from what trusted system services supply.",
+      "bridge_ids": [
+        "OS-BRG-platform"
+      ],
+      "related_question_ids": [
+        "OS-Q19",
+        "OS-Q13c"
+      ],
+      "term_ids": [
+        "os-t-0002",
+        "os-t-0199",
+        "os-t-0001",
+        "os-t-0005",
+        "os-t-0042",
+        "os-t-0043",
+        "os-t-0039",
+        "os-t-0142",
+        "os-t-0143",
+        "os-t-0144",
+        "os-t-0139",
+        "os-t-0024",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014"
+      ],
+      "question_type": "design",
+      "task_scope": "open_goal",
+      "answer": [
+        "If a browser is the only interface people see, it can act like an application shell: launch tools, manage documents and dispatch work to local or remote services. The browser still relies on another system for scheduling, storage, networking and devices. The interesting choice is which of those capabilities belong in your own layer.",
+        "For a kiosk or robot, start with the workflows you actually want: select an application, resume its state, access a device, recover from a failure. A web interface plus a small privileged service can be enough. Building a new kernel is warranted only when the existing platform cannot meet a consequential requirement."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-small-os",
+      "family_id": "create-a-system",
+      "question": "What is the smallest useful OS I could build without reinventing everything?",
+      "aliases": [
+        "minimal operating system",
+        "build a kernel",
+        "borrow bootloader"
+      ],
+      "context": "Choose the minimal capability set and identify reusable infrastructure.",
+      "bridge_ids": [
+        "OS-BRG-platform",
+        "OS-BRG-coordination"
+      ],
+      "related_question_ids": [
+        "OS-Q02",
+        "OS-Q15"
+      ],
+      "term_ids": [
+        "os-t-0001",
+        "os-t-0002",
+        "os-t-0037",
+        "os-t-0199",
+        "os-t-0005",
+        "os-t-0042",
+        "os-t-0043",
+        "os-t-0039",
+        "os-t-0142",
+        "os-t-0143",
+        "os-t-0144",
+        "os-t-0139",
+        "os-t-0024",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014"
+      ],
+      "question_type": "decomposition",
+      "task_scope": "open_goal",
+      "answer": [
+        "A useful minimal OS is defined by a workload, not by a checklist of textbook subsystems. A sensor logger might need a timer, serial I/O, storage and reliable recovery, but no graphical interface or separate address spaces. A machine that runs untrusted programs has much stronger isolation requirements.",
+        "On a teaching board, start with a single known execution path, add interrupts and a driver, then give two tasks a scheduling and memory contract. Once you can run a meaningful workload, you can identify what must be added rather than copying every feature of Linux."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-distributed",
+      "family_id": "distributed-systems",
+      "question": "Can several computers behave like one coherent system?",
+      "aliases": [
+        "distributed operating system",
+        "remote applications",
+        "shared storage"
+      ],
+      "context": "Shared experience does not imply shared failure, identity or consistency guarantees.",
+      "bridge_ids": [
+        "OS-BRG-distribution"
+      ],
+      "related_question_ids": [
+        "OS-Q11a",
+        "OS-Q14b"
+      ],
+      "term_ids": [
+        "os-t-0001",
+        "os-t-0141",
+        "os-t-0199",
+        "os-t-0155",
+        "os-t-0153",
+        "os-t-0156",
+        "os-t-0160",
+        "os-t-0162",
+        "os-t-0159",
+        "os-t-0167",
+        "os-t-0063",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0170",
+        "os-t-0046",
+        "os-t-0054"
+      ],
+      "question_type": "decomposition",
+      "task_scope": "open_goal",
+      "answer": [
+        "Several computers can present one namespace or service, but their independent memories and clocks do not magically become shared. A network request can be delayed, lost, duplicated, or completed just before its reply disappears. The caller cannot always tell whether the remote operation happened.",
+        "For example, retrying an increment after a timeout can increment twice. Give operations identities and preserve their outcomes at the server if retries must be idempotent. Replication adds another question: which replicas may accept a write during a partition? A seamless interface must specify what it sacrifices when communication fails."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-robot",
+      "family_id": "devices-and-interfaces",
+      "question": "What should happen when software controlling a real device gets stuck?",
+      "aliases": [
+        "real time system",
+        "robot control",
+        "watchdog"
+      ],
+      "context": "Physical deadlines and safe failure states can matter more than general-purpose throughput.",
+      "bridge_ids": [
+        "OS-BRG-runtime",
+        "OS-BRG-platform"
+      ],
+      "related_question_ids": [
+        "OS-Q14a",
+        "OS-Q12"
+      ],
+      "term_ids": [
+        "os-t-0023",
+        "os-t-0045",
+        "os-t-0199",
+        "os-t-0215",
+        "os-t-0026",
+        "os-t-0002",
+        "os-t-0009",
+        "os-t-0010",
+        "os-t-0018",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0028"
+      ],
+      "question_type": "design",
+      "task_scope": "open_goal",
+      "answer": [
+        "When a robot controller freezes, continuing its last motor command can be dangerous. Treat the absence of timely updates as a detectable event: a separate watchdog or motor controller can withdraw authority when valid commands stop arriving.",
+        "But stopping is not always physically safe; an aircraft, suspended load or moving vehicle may require a controlled degraded mode. Design the safety behavior from the plant's actual dynamics. Test loss of communication and stalled computation in a bounded setup, before letting an unverified controller operate freely."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CAP-page-translation",
+      "family_id": "memory-and-protection",
+      "question": "Can you translate a virtual address through page-table entries and determine access permissions?",
+      "aliases": [],
+      "question_type": "execution",
+      "task_scope": "capability_family",
+      "bridge_ids": [
+        "OS-BRG-page-walk"
+      ],
+      "target_ids": [
+        "OS-03"
+      ],
+      "success_criterion": "Given a page-table layout and access type, compute the physical address or appropriate fault; verify index and permission checks.",
+      "term_ids": [
+        "os-t-0078",
+        "os-t-0012",
+        "os-t-0083"
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CAP-round-robin-scheduling",
+      "family_id": "unexpected-behavior",
+      "question": "Can you trace a round-robin scheduler and calculate waiting and response times?",
+      "aliases": [],
+      "question_type": "execution",
+      "task_scope": "capability_family",
+      "bridge_ids": [
+        "OS-BRG-scheduler-trace"
+      ],
+      "target_ids": [
+        "OS-02"
+      ],
+      "success_criterion": "Given arrival times, time quantum and process bursts, derive the execution timeline and verify waiting and response metrics.",
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014"
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-CURI-concurrency-correctness",
+      "family_id": "unexpected-behavior",
+      "question": "How can concurrent programs coordinate shared state without races or deadlock?",
+      "aliases": [
+        "Two threads update the same variable",
+        "How do I prevent a race condition?",
+        "locks semaphores condition variables"
+      ],
+      "context": "Distinguish exclusion and ordering from progress; compare locks, messages and event loops using the invariant each must preserve.",
+      "bridge_ids": [
+        "OS-BRG-coordination"
+      ],
+      "target_ids": [
+        "OS-04"
+      ],
+      "related_question_ids": [
+        "OS-Q06b"
+      ],
+      "term_ids": [
+        "os-t-0046",
+        "os-t-0054",
+        "os-t-0050",
+        "os-t-0057",
+        "os-t-0058",
+        "os-t-0019",
+        "os-t-0060",
+        "os-t-0025",
+        "os-t-0026",
+        "os-t-0049",
+        "os-t-0199"
+      ],
+      "question_type": "design",
+      "task_scope": "open_goal",
+      "answer": [
+        "Consider two threads incrementing the same variable. Each can load 5, compute 6, and store 6; two requests produce one increment because the read-modify-write sequence was not atomic. A mutex or atomic operation can protect this particular invariant.",
+        "But locking two resources can create a new problem: thread A holds one and waits for the other while B holds the second and waits for the first. Consistent lock ordering eliminates that cycle; ownership or message passing can avoid shared mutation altogether. The right abstraction depends on which state must change together and how long competing tasks can wait."
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-TACIT-crash-safe-save",
+      "family_id": "what-survives",
+      "question": "Can I make an editor save a document so a crash leaves either the old or new version?",
+      "aliases": [],
+      "bridge_ids": [
+        "OS-BRG-durability"
+      ],
+      "term_ids": [
+        "os-t-0101",
+        "os-t-0118",
+        "os-t-0119",
+        "os-t-0199",
+        "os-t-0277",
+        "os-t-0105",
+        "os-t-0114",
+        "os-t-0116"
+      ],
+      "question_type": "design",
+      "task_scope": "specified_instance",
+      "applied_challenge": true,
+      "answer": [
+        "A local editor writes documents. A crash may occur during any write; sudden power loss is a stronger failure model. Design a replacement protocol and a test that distinguishes atomic visibility from durable recovery."
+      ],
+      "worked_solution": [
+        "Create a temporary file in the same directory, write all bytes while checking short writes and errors, synchronize the file, then atomically rename over the original. On an appropriate local POSIX filesystem, synchronize the containing directory when durability of rename is required. Atomic rename does not alone guarantee power-loss recovery.",
+        "Inject failures at each stage while writing distinctive complete versions; after recovery require a complete old or new version. Distinguish process-kill tests from storage fault injection or controlled power loss. Check actual filesystem and device guarantees; this protocol is not a universal certificate."
+      ],
+      "target_ids": [
+        "OS-05",
+        "OS-07"
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-TACIT-session-continuity",
+      "family_id": "what-survives",
+      "question": "Can I tell whether a remote desktop reconnected to my running machine or silently started a new one?",
+      "aliases": [],
+      "bridge_ids": [
+        "OS-BRG-lifetime",
+        "OS-BRG-distribution"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0154",
+        "os-t-0199",
+        "os-t-0157",
+        "os-t-0174",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0019",
+        "os-t-0153",
+        "os-t-0105",
+        "os-t-0119",
+        "os-t-0118",
+        "os-t-0141"
+      ],
+      "question_type": "design",
+      "task_scope": "specified_instance",
+      "applied_challenge": true,
+      "answer": [
+        "A remote desktop loses its network connection. After reconnecting, the same files and desktop appear. Design a test distinguishing viewer reconnection, session reconstruction on the same host, and attachment to a different machine."
+      ],
+      "worked_solution": [
+        "Before disconnecting, record a boot identifier, host identifier, process ID plus process start time, and a random token held only in the process's memory. Save a different token to durable storage. Record time and connection state. A process ID alone is not sufficient because IDs can be reused.",
+        "After reconnecting, compare these independent observations. Same boot and in-memory token indicate continuity of that process; same durable file but missing process token is consistent with profile persistence or reconstruction. A different boot identifier does not by itself prove a different physical host. Compare explicit viewer disconnect, session logoff and reboot as distinct operations.",
+        "Use a disposable process, not unsaved important work. If access to boot or host identity is restricted, narrow the conclusion to what you can observe. A reappearing desktop screenshot is weak evidence because a profile manager can reconstruct it."
+      ],
+      "target_ids": [
+        "OS-02",
+        "OS-08",
+        "OS-05"
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-TACIT-buffer-shutdown",
+      "family_id": "unexpected-behavior",
+      "question": "Can I build a producer–consumer pipeline that does not lose accepted jobs when the user closes it?",
+      "aliases": [],
+      "bridge_ids": [
+        "OS-BRG-coordination"
+      ],
+      "term_ids": [
+        "os-t-0046",
+        "os-t-0054",
+        "os-t-0050",
+        "os-t-0057",
+        "os-t-0058",
+        "os-t-0019",
+        "os-t-0060",
+        "os-t-0025",
+        "os-t-0026",
+        "os-t-0049",
+        "os-t-0199"
+      ],
+      "question_type": "design",
+      "task_scope": "specified_instance",
+      "applied_challenge": true,
+      "answer": [
+        "A logger accepts records from two worker threads and writes them from one background thread. The queue is bounded. When shutdown begins, every accepted record must either be written or explicitly reported failed. How do you avoid lost wakeups, duplicate records and shutdown deadlocks?"
+      ],
+      "worked_solution": [
+        "Define the contract before selecting locks: accepting a record transfers ownership to the queue, and shutdown closes admission atomically with respect to enqueue. Under one mutex, producers wait while the queue is full and admission is open; the writer waits while empty and admission is open. Condition-variable waits must recheck predicates.",
+        "On shutdown set closed under the mutex and wake all waiters. Producers reject new records; the writer drains queued records before returning. Do not hold the queue mutex across slow I/O. If storage fails, preserve a failure result for accepted records rather than silently claiming completion. Durable persistence requires additional synchronization beyond successful writes.",
+        "Test with a small queue, delayed writer, simultaneous producers and shutdown at each boundary. Tag jobs uniquely and compare accepted IDs against written and failed IDs; require no duplication and a bounded termination time. This tests the real ownership and lifecycle contract, not merely whether threads can be started."
+      ],
+      "target_ids": [
+        "OS-04",
+        "OS-02"
+      ],
+      "entry": true
+    },
+    {
+      "id": "OS-TACIT-device-liveness",
+      "family_id": "devices-and-interfaces",
+      "question": "Can I keep a motor-control device responsive when its host program becomes stuck?",
+      "aliases": [],
+      "bridge_ids": [
+        "OS-BRG-runtime",
+        "OS-BRG-platform"
+      ],
+      "term_ids": [
+        "os-t-0023",
+        "os-t-0045",
+        "os-t-0199",
+        "os-t-0215",
+        "os-t-0026",
+        "os-t-0002",
+        "os-t-0009",
+        "os-t-0010",
+        "os-t-0018",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0028"
+      ],
+      "question_type": "design",
+      "task_scope": "specified_instance",
+      "applied_challenge": true,
+      "answer": [
+        "A low-voltage bench motor controller receives commands every 20 ms over a serial connection. A desktop process can hang, disconnect or resume with stale commands. Design a safe timeout protocol and a bounded test without using a free-moving robot."
+      ],
+      "worked_solution": [
+        "Place the freshness check on the controller, independent of the host event loop. Give each command a sequence number, define an expiration interval from the physical hazard and communication jitter, and invalidate stale commands after reconnect. A watchdog that merely checks whether the host process exists cannot establish useful control progress.",
+        "For a restrained bench rig, define the timeout action and measure command-to-output latency; confirm that the independent controller reaches the specified safe state when updates stop. The safe action is plant-dependent: disabling a motor may be unsafe for suspended loads. Separate the actuator safety mechanism from ordinary application recovery.",
+        "Inject dropped messages, a frozen host, repeated old packets and restart. Record the output and timeout timing. A successful test on an unloaded rig is not certification for a mobile vehicle, but establishes whether the protocol's failure response matches its intended contract."
+      ],
+      "target_ids": [
+        "OS-02",
+        "OS-04",
+        "OS-06",
+        "OS-08"
+      ],
+      "entry": true
     }
   ],
   "relations": [
@@ -868,12 +1785,6 @@
         "OS-07",
         "OS-08"
       ],
-      "parent_overrides": {
-        "OS-01": "OS-00",
-        "OS-06": "OS-00",
-        "OS-07": "OS-00",
-        "OS-08": "OS-00"
-      },
       "entry_ids": [
         "OS-CURI-browser-os",
         "OS-CURI-small-os",
@@ -912,12 +1823,6 @@
         "OS-04",
         "OS-07"
       ],
-      "parent_overrides": {
-        "OS-02": "OS-00",
-        "OS-03": "OS-00",
-        "OS-04": "OS-00",
-        "OS-07": "OS-00"
-      },
       "entry_ids": [
         "OS-CURI-freeze",
         "OS-CURI-memory",
@@ -958,14 +1863,6 @@
         "OS-07",
         "OS-08"
       ],
-      "parent_overrides": {
-        "OS-02": "OS-00",
-        "OS-04": "OS-00",
-        "OS-05": "OS-00",
-        "OS-06": "OS-00",
-        "OS-07": "OS-00",
-        "OS-08": "OS-00"
-      },
       "entry_ids": [
         "OS-CURI-save",
         "OS-CURI-recovery",
@@ -1004,12 +1901,6 @@
         "OS-07",
         "OS-08"
       ],
-      "parent_overrides": {
-        "OS-02": "OS-00",
-        "OS-05": "OS-00",
-        "OS-07": "OS-00",
-        "OS-08": "OS-00"
-      },
       "entry_ids": [
         "OS-CURI-remote",
         "OS-CURI-distributed",
@@ -1077,871 +1968,6 @@
         "id": "distributed-systems",
         "label": "Can several computers behave like one?",
         "description": "Remote execution, resource ownership and the limits of a single system abstraction."
-      }
-    ],
-    "entries": [
-      {
-        "id": "OS-CURI-freeze",
-        "family_id": "unexpected-behavior",
-        "question": "Why does one frozen app not always freeze the whole computer?",
-        "aliases": [
-          "program not responding",
-          "unresponsive app",
-          "computer hangs"
-        ],
-        "context": "Distinguish a blocked process from global liveness loss.",
-        "bridge_ids": [
-          "OS-BRG-runtime",
-          "OS-BRG-coordination"
-        ],
-        "related_question_ids": [
-          "OS-Q17",
-          "OS-Q06a"
-        ],
-        "term_ids": [
-          "os-t-0007",
-          "os-t-0010",
-          "os-t-0025",
-          "os-t-0026",
-          "os-t-0002",
-          "os-t-0009",
-          "os-t-0018",
-          "os-t-0199",
-          "os-t-0008",
-          "os-t-0014",
-          "os-t-0013",
-          "os-t-0017",
-          "os-t-0022",
-          "os-t-0028",
-          "os-t-0082",
-          "os-t-0078"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A frozen app can be a thread waiting for an event that never arrives, or a thread consuming all the CPU it can get. Neither need stop the processor from running other threads. Timer interrupts give the kernel a chance to preempt a running thread, and page tables normally prevent it from overwriting other processes' memory.",
-          "But isolation is not absolute. If the frozen task holds a shared lock, consumes all available memory, or gets stuck in a kernel path needed by other programs, the failure can spread. A responsive mouse alongside a frozen window tells you something different from a system in which interrupts or storage requests no longer progress."
-        ]
-      },
-      {
-        "id": "OS-CURI-busy",
-        "family_id": "unexpected-behavior",
-        "question": "Why is the computer busy even when nothing useful gets done?",
-        "aliases": [
-          "100 percent CPU",
-          "high utilization low progress"
-        ],
-        "context": "CPU utilization is not a correctness or progress metric.",
-        "bridge_ids": [
-          "OS-BRG-runtime",
-          "OS-BRG-coordination"
-        ],
-        "related_question_ids": [
-          "OS-Q17"
-        ],
-        "term_ids": [
-          "os-t-0022",
-          "os-t-0026",
-          "os-t-0002",
-          "os-t-0009",
-          "os-t-0010",
-          "os-t-0018",
-          "os-t-0199",
-          "os-t-0007",
-          "os-t-0008",
-          "os-t-0014",
-          "os-t-0013",
-          "os-t-0017",
-          "os-t-0028",
-          "os-t-0082",
-          "os-t-0078",
-          "os-t-0115"
-        ],
-        "question_type": "diagnosis",
-        "task_scope": "conceptual",
-        "answer": [
-          "Imagine two threads repeatedly polling for each other's work. They can spend every available CPU cycle checking a flag without producing a result. A lock convoy can similarly wake many threads only for most to block again. CPU utilization measures scheduled activity, not useful progress.",
-          "Distinguish runnable time, blocked time and completed work. A profile showing spinning in a lock suggests contention; many blocked threads with low CPU utilization suggest a different bottleneck. Replacing a poll with a blocking wait can free the core for real work, but an incorrect wakeup protocol can lose the event entirely."
-        ]
-      },
-      {
-        "id": "OS-CURI-memory",
-        "family_id": "memory-and-protection",
-        "question": "Why does running out of memory slow everything down or kill one app?",
-        "aliases": [
-          "out of memory",
-          "swap",
-          "ram full"
-        ],
-        "context": "Differentiate address-space mappings, reclaim and process quotas.",
-        "bridge_ids": [
-          "OS-BRG-memory",
-          "OS-BRG-runtime"
-        ],
-        "related_question_ids": [
-          "OS-Q18",
-          "OS-Q07"
-        ],
-        "term_ids": [
-          "os-t-0007",
-          "os-t-0012",
-          "os-t-0090",
-          "os-t-0093",
-          "os-t-0080",
-          "os-t-0082",
-          "os-t-0078",
-          "os-t-0083",
-          "os-t-0086",
-          "os-t-0085",
-          "os-t-0089",
-          "os-t-0095",
-          "os-t-0199",
-          "os-t-0092",
-          "os-t-0008",
-          "os-t-0026"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A computer can promise each process a large virtual address space without immediately supplying physical RAM for every page. When active pages exceed available memory, the system may reclaim file-cache pages or move anonymous pages to swap. If it repeatedly evicts pages that are needed again immediately, useful execution is replaced by page faults and storage traffic.",
-          "This is why adding another small process can suddenly make the whole machine slow: the combined working sets cross a capacity boundary. If reclaim cannot satisfy allocations, the kernel may reject them or select a process to terminate. Free memory alone is a poor indicator; look at fault rates, reclaim activity and actual application latency."
-        ]
-      },
-      {
-        "id": "OS-CURI-same-address",
-        "family_id": "memory-and-protection",
-        "question": "How can two programs use the same memory address without colliding?",
-        "aliases": [
-          "virtual memory",
-          "address translation"
-        ],
-        "context": "Numeric addresses acquire meaning through their process mapping.",
-        "bridge_ids": [
-          "OS-BRG-memory"
-        ],
-        "related_question_ids": [
-          "OS-Q07a"
-        ],
-        "term_ids": [
-          "os-t-0007",
-          "os-t-0078",
-          "os-t-0199",
-          "os-t-0012",
-          "os-t-0080",
-          "os-t-0082",
-          "os-t-0083",
-          "os-t-0086",
-          "os-t-0085",
-          "os-t-0089",
-          "os-t-0095",
-          "os-t-0092",
-          "os-t-0008"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "Two programs can both load virtual address 0x1000 because the number is interpreted through the current address space. Page tables map virtual pages to physical frames; the offset is preserved. Different processes can map the same virtual page to different frames or intentionally share a frame.",
-          "The memory-management unit translates and enforces access permissions; the OS chooses mappings and keeps cached translations consistent. A valid-looking address can fault because it is unmapped, disallowed or not resident."
-        ]
-      },
-      {
-        "id": "OS-CURI-permission",
-        "family_id": "memory-and-protection",
-        "question": "Why can an app read one thing but not a camera, another app or a remote service?",
-        "aliases": [
-          "app sandbox",
-          "camera permission",
-          "file permissions"
-        ],
-        "context": "Find the responsible authorization mechanism rather than treating permission as universal.",
-        "bridge_ids": [
-          "OS-BRG-boundary"
-        ],
-        "related_question_ids": [
-          "OS-Q21",
-          "OS-Q10"
-        ],
-        "term_ids": [
-          "os-t-0140",
-          "os-t-0143",
-          "os-t-0199",
-          "os-t-0007",
-          "os-t-0082",
-          "os-t-0124",
-          "os-t-0232",
-          "os-t-0078",
-          "os-t-0012",
-          "os-t-0083",
-          "os-t-0086",
-          "os-t-0085",
-          "os-t-0089",
-          "os-t-0139",
-          "os-t-0141",
-          "os-t-0142"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "An address, pathname or device name identifies a resource; it does not grant the right to use it. Opening a file can require filesystem permissions, opening a camera can require a sandbox or user-consent decision, and accessing a remote service can require a credential recognized by another machine.",
-          "A process can possess a file descriptor that grants a particular operation without being allowed to open arbitrary files. This makes delegation possible: give a helper access to one opened file rather than the entire directory. To diagnose a failure, identify the boundary that rejected the request instead of treating all denials as one generic permission problem."
-        ]
-      },
-      {
-        "id": "OS-CURI-device",
-        "family_id": "devices-and-interfaces",
-        "question": "Why does plugging in a device sometimes need a driver or cause a freeze?",
-        "aliases": [
-          "USB driver",
-          "device interrupt",
-          "hardware"
-        ],
-        "context": "Hardware events, driver code and scheduling interact.",
-        "bridge_ids": [
-          "OS-BRG-runtime",
-          "OS-BRG-boundary"
-        ],
-        "related_question_ids": [
-          "OS-Q08",
-          "OS-Q08a"
-        ],
-        "term_ids": [
-          "os-t-0028",
-          "os-t-0131",
-          "os-t-0232",
-          "os-t-0026",
-          "os-t-0002",
-          "os-t-0009",
-          "os-t-0010",
-          "os-t-0018",
-          "os-t-0199",
-          "os-t-0007",
-          "os-t-0008",
-          "os-t-0014",
-          "os-t-0013",
-          "os-t-0017",
-          "os-t-0022",
-          "os-t-0082"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A USB device advertises identifiers and interfaces, but the host still needs software that knows how to configure it, submit transfers and interpret completions. A driver translates a generic OS operation into a device-specific protocol, often involving interrupts, DMA buffers and asynchronous requests.",
-          "A driver bug can be more consequential than an ordinary app bug because it may execute with kernel authority or hold resources other devices need. A timeout, missing interrupt and incorrect DMA address can all look like a frozen device. Log submission and completion separately; do not assume successful enumeration proves data transfer works."
-        ]
-      },
-      {
-        "id": "OS-CURI-save",
-        "family_id": "what-survives",
-        "question": "Why can a file be lost even though I pressed Save?",
-        "aliases": [
-          "power loss",
-          "write cache",
-          "data durability"
-        ],
-        "context": "A successful write may not be a durable commit.",
-        "bridge_ids": [
-          "OS-BRG-durability"
-        ],
-        "related_question_ids": [
-          "OS-Q09a"
-        ],
-        "term_ids": [
-          "os-t-0101",
-          "os-t-0118",
-          "os-t-0119",
-          "os-t-0199",
-          "os-t-0277",
-          "os-t-0105",
-          "os-t-0114",
-          "os-t-0116",
-          "os-t-0113",
-          "os-t-0121",
-          "os-t-0142",
-          "os-t-0143"
-        ],
-        "question_type": "diagnosis",
-        "task_scope": "conceptual",
-        "answer": [
-          "A successful write may mean bytes reached the OS page cache rather than durable storage. File bytes and the directory entry naming them have distinct persistence obligations. Atomic visibility and durability are different properties; killing a process and cutting power test different failures."
-        ]
-      },
-      {
-        "id": "OS-CURI-recovery",
-        "family_id": "what-survives",
-        "question": "What must a computer do to recover safely after a crash?",
-        "aliases": [
-          "journaling",
-          "crash consistency",
-          "restart supervision"
-        ],
-        "context": "Correct recovery preserves invariants and progress, not merely rebootability.",
-        "bridge_ids": [
-          "OS-BRG-durability",
-          "OS-BRG-lifetime"
-        ],
-        "related_question_ids": [
-          "OS-Q20",
-          "OS-Q12"
-        ],
-        "term_ids": [
-          "os-t-0026",
-          "os-t-0114",
-          "os-t-0101",
-          "os-t-0105",
-          "os-t-0119",
-          "os-t-0118",
-          "os-t-0116",
-          "os-t-0113",
-          "os-t-0121",
-          "os-t-0199",
-          "os-t-0277",
-          "os-t-0142",
-          "os-t-0143",
-          "os-t-0007",
-          "os-t-0157",
-          "os-t-0174"
-        ],
-        "question_type": "design",
-        "task_scope": "open_goal",
-        "answer": [
-          "Suppose a filesystem changes the directory entry and allocation bitmap for a new file, then loses power halfway through. Each individual write may be valid while the combination is inconsistent. Recovery needs a rule for deciding which sets of changes count as committed.",
-          "A journal can record intended updates and a commit marker before applying them to their final locations; replay completed transactions and discard incomplete ones. Copy-on-write takes a different route: construct new metadata without overwriting old state, then publish a new root. Both require assumptions about write ordering and durability; neither guarantees that arbitrary application data was synchronized."
-        ]
-      },
-      {
-        "id": "OS-CURI-remote",
-        "family_id": "what-survives",
-        "question": "Why can I disconnect from a computer and find my programs still running?",
-        "aliases": [
-          "remote desktop",
-          "disconnect versus sign out",
-          "session"
-        ],
-        "context": "A client connection can disappear without ending the server-side process.",
-        "bridge_ids": [
-          "OS-BRG-lifetime",
-          "OS-BRG-distribution"
-        ],
-        "related_question_ids": [
-          "OS-Q16"
-        ],
-        "term_ids": [
-          "os-t-0007",
-          "os-t-0154",
-          "os-t-0199",
-          "os-t-0157",
-          "os-t-0174",
-          "os-t-0008",
-          "os-t-0014",
-          "os-t-0013",
-          "os-t-0017",
-          "os-t-0022",
-          "os-t-0019",
-          "os-t-0153",
-          "os-t-0105",
-          "os-t-0119",
-          "os-t-0118",
-          "os-t-0141"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "The program is executing on the remote machine, while your local device is receiving its display and transmitting input. Disconnecting the viewer may only remove that transport. The server can retain the session, processes, memory and open files, so a new connection attaches to the same state.",
-          "Do not confuse a reconnecting viewer with a new login or a surviving machine. A server may log off idle users, restart the host, or attach the same profile to a different machine. To tell them apart, compare a running process identity, boot identity and a deliberately unsaved in-memory value before and after reconnecting."
-        ]
-      },
-      {
-        "id": "OS-CURI-restart",
-        "family_id": "what-survives",
-        "question": "What is the difference between closing a window, logging out and restarting?",
-        "aliases": [
-          "process lifecycle",
-          "login session",
-          "volatile state"
-        ],
-        "context": "Identify which state owner each action destroys.",
-        "bridge_ids": [
-          "OS-BRG-lifetime",
-          "OS-BRG-durability"
-        ],
-        "related_question_ids": [
-          "OS-Q16",
-          "OS-Q09"
-        ],
-        "term_ids": [
-          "os-t-0007",
-          "os-t-0157",
-          "os-t-0214",
-          "os-t-0174",
-          "os-t-0008",
-          "os-t-0014",
-          "os-t-0013",
-          "os-t-0017",
-          "os-t-0022",
-          "os-t-0019",
-          "os-t-0199",
-          "os-t-0153",
-          "os-t-0105",
-          "os-t-0119",
-          "os-t-0118",
-          "os-t-0101"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "Closing a window is usually a request to an application; it may leave its process or background service running. Logging out ends a user session and normally terminates its session processes. Restarting ends the running kernel and clears volatile machine state. The exact lifecycle depends on the OS and session manager.",
-          "A file stored durably can survive all three, while an unsaved editor buffer may survive only a disconnected viewer. A process that appears again after reboot might have been started by a service manager, not preserved in RAM. Distinguish reconstruction from continuity."
-        ]
-      },
-      {
-        "id": "OS-CURI-boot",
-        "family_id": "create-a-system",
-        "question": "How does a computer get from turning on to running my own code?",
-        "aliases": [
-          "bootloader",
-          "firmware",
-          "bare metal"
-        ],
-        "context": "Identify firmware, loader, privileged runtime and their handoff contracts.",
-        "bridge_ids": [
-          "OS-BRG-platform",
-          "OS-BRG-boundary"
-        ],
-        "related_question_ids": [
-          "OS-Q04",
-          "OS-Q04a"
-        ],
-        "term_ids": [
-          "os-t-0037",
-          "os-t-0039",
-          "os-t-0040",
-          "os-t-0002",
-          "os-t-0199",
-          "os-t-0001",
-          "os-t-0005",
-          "os-t-0042",
-          "os-t-0043",
-          "os-t-0142",
-          "os-t-0143",
-          "os-t-0144",
-          "os-t-0139",
-          "os-t-0024",
-          "os-t-0007",
-          "os-t-0008"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "At reset the processor begins executing at a defined address or firmware entry point, not inside the program you eventually want to run. Firmware establishes enough hardware state to locate a bootloader or kernel. The kernel configures memory, interrupts and devices, creates its first execution contexts, then starts user programs.",
-          "A small board can bypass much of the desktop boot chain and run code directly from ROM or flash. Each stage exists because the next assumes services the previous stage establishes. To find a boot failure, put observable milestones before and after each transition; a black screen alone tells you little."
-        ]
-      },
-      {
-        "id": "OS-CURI-browser-os",
-        "family_id": "create-a-system",
-        "question": "Could I make a browser, console or robot into the computer's entire interface?",
-        "aliases": [
-          "browser OS",
-          "robot operating environment",
-          "game console"
-        ],
-        "context": "Separate what users experience from what trusted system services supply.",
-        "bridge_ids": [
-          "OS-BRG-platform"
-        ],
-        "related_question_ids": [
-          "OS-Q19",
-          "OS-Q13c"
-        ],
-        "term_ids": [
-          "os-t-0002",
-          "os-t-0199",
-          "os-t-0001",
-          "os-t-0005",
-          "os-t-0042",
-          "os-t-0043",
-          "os-t-0039",
-          "os-t-0142",
-          "os-t-0143",
-          "os-t-0144",
-          "os-t-0139",
-          "os-t-0024",
-          "os-t-0007",
-          "os-t-0008",
-          "os-t-0014"
-        ],
-        "question_type": "design",
-        "task_scope": "open_goal",
-        "answer": [
-          "If a browser is the only interface people see, it can act like an application shell: launch tools, manage documents and dispatch work to local or remote services. The browser still relies on another system for scheduling, storage, networking and devices. The interesting choice is which of those capabilities belong in your own layer.",
-          "For a kiosk or robot, start with the workflows you actually want: select an application, resume its state, access a device, recover from a failure. A web interface plus a small privileged service can be enough. Building a new kernel is warranted only when the existing platform cannot meet a consequential requirement."
-        ]
-      },
-      {
-        "id": "OS-CURI-small-os",
-        "family_id": "create-a-system",
-        "question": "What is the smallest useful OS I could build without reinventing everything?",
-        "aliases": [
-          "minimal operating system",
-          "build a kernel",
-          "borrow bootloader"
-        ],
-        "context": "Choose the minimal capability set and identify reusable infrastructure.",
-        "bridge_ids": [
-          "OS-BRG-platform",
-          "OS-BRG-coordination"
-        ],
-        "related_question_ids": [
-          "OS-Q02",
-          "OS-Q15"
-        ],
-        "term_ids": [
-          "os-t-0001",
-          "os-t-0002",
-          "os-t-0037",
-          "os-t-0199",
-          "os-t-0005",
-          "os-t-0042",
-          "os-t-0043",
-          "os-t-0039",
-          "os-t-0142",
-          "os-t-0143",
-          "os-t-0144",
-          "os-t-0139",
-          "os-t-0024",
-          "os-t-0007",
-          "os-t-0008",
-          "os-t-0014"
-        ],
-        "question_type": "decomposition",
-        "task_scope": "open_goal",
-        "answer": [
-          "A useful minimal OS is defined by a workload, not by a checklist of textbook subsystems. A sensor logger might need a timer, serial I/O, storage and reliable recovery, but no graphical interface or separate address spaces. A machine that runs untrusted programs has much stronger isolation requirements.",
-          "On a teaching board, start with a single known execution path, add interrupts and a driver, then give two tasks a scheduling and memory contract. Once you can run a meaningful workload, you can identify what must be added rather than copying every feature of Linux."
-        ]
-      },
-      {
-        "id": "OS-CURI-distributed",
-        "family_id": "distributed-systems",
-        "question": "Can several computers behave like one coherent system?",
-        "aliases": [
-          "distributed operating system",
-          "remote applications",
-          "shared storage"
-        ],
-        "context": "Shared experience does not imply shared failure, identity or consistency guarantees.",
-        "bridge_ids": [
-          "OS-BRG-distribution"
-        ],
-        "related_question_ids": [
-          "OS-Q11a",
-          "OS-Q14b"
-        ],
-        "term_ids": [
-          "os-t-0001",
-          "os-t-0141",
-          "os-t-0199",
-          "os-t-0155",
-          "os-t-0153",
-          "os-t-0156",
-          "os-t-0160",
-          "os-t-0162",
-          "os-t-0159",
-          "os-t-0167",
-          "os-t-0063",
-          "os-t-0007",
-          "os-t-0008",
-          "os-t-0170",
-          "os-t-0046",
-          "os-t-0054"
-        ],
-        "question_type": "decomposition",
-        "task_scope": "open_goal",
-        "answer": [
-          "Several computers can present one namespace or service, but their independent memories and clocks do not magically become shared. A network request can be delayed, lost, duplicated, or completed just before its reply disappears. The caller cannot always tell whether the remote operation happened.",
-          "For example, retrying an increment after a timeout can increment twice. Give operations identities and preserve their outcomes at the server if retries must be idempotent. Replication adds another question: which replicas may accept a write during a partition? A seamless interface must specify what it sacrifices when communication fails."
-        ]
-      },
-      {
-        "id": "OS-CURI-robot",
-        "family_id": "devices-and-interfaces",
-        "question": "What should happen when software controlling a real device gets stuck?",
-        "aliases": [
-          "real time system",
-          "robot control",
-          "watchdog"
-        ],
-        "context": "Physical deadlines and safe failure states can matter more than general-purpose throughput.",
-        "bridge_ids": [
-          "OS-BRG-runtime",
-          "OS-BRG-platform"
-        ],
-        "related_question_ids": [
-          "OS-Q14a",
-          "OS-Q12"
-        ],
-        "term_ids": [
-          "os-t-0023",
-          "os-t-0045",
-          "os-t-0199",
-          "os-t-0215",
-          "os-t-0026",
-          "os-t-0002",
-          "os-t-0009",
-          "os-t-0010",
-          "os-t-0018",
-          "os-t-0007",
-          "os-t-0008",
-          "os-t-0014",
-          "os-t-0013",
-          "os-t-0017",
-          "os-t-0022",
-          "os-t-0028"
-        ],
-        "question_type": "design",
-        "task_scope": "open_goal",
-        "answer": [
-          "When a robot controller freezes, continuing its last motor command can be dangerous. Treat the absence of timely updates as a detectable event: a separate watchdog or motor controller can withdraw authority when valid commands stop arriving.",
-          "But stopping is not always physically safe; an aircraft, suspended load or moving vehicle may require a controlled degraded mode. Design the safety behavior from the plant's actual dynamics. Test loss of communication and stalled computation in a bounded setup, before letting an unverified controller operate freely."
-        ]
-      },
-      {
-        "id": "OS-CAP-page-translation",
-        "family_id": "memory-and-protection",
-        "question": "Can you translate a virtual address through page-table entries and determine access permissions?",
-        "aliases": [],
-        "question_type": "execution",
-        "task_scope": "capability_family",
-        "bridge_ids": [
-          "OS-BRG-page-walk"
-        ],
-        "target_ids": [
-          "OS-03"
-        ],
-        "success_criterion": "Given a page-table layout and access type, compute the physical address or appropriate fault; verify index and permission checks.",
-        "term_ids": [
-          "os-t-0078",
-          "os-t-0012",
-          "os-t-0083"
-        ]
-      },
-      {
-        "id": "OS-CAP-round-robin-scheduling",
-        "family_id": "unexpected-behavior",
-        "question": "Can you trace a round-robin scheduler and calculate waiting and response times?",
-        "aliases": [],
-        "question_type": "execution",
-        "task_scope": "capability_family",
-        "bridge_ids": [
-          "OS-BRG-scheduler-trace"
-        ],
-        "target_ids": [
-          "OS-02"
-        ],
-        "success_criterion": "Given arrival times, time quantum and process bursts, derive the execution timeline and verify waiting and response metrics.",
-        "term_ids": [
-          "os-t-0007",
-          "os-t-0008",
-          "os-t-0014"
-        ]
-      },
-      {
-        "id": "OS-CURI-concurrency-correctness",
-        "family_id": "unexpected-behavior",
-        "question": "How can concurrent programs coordinate shared state without races or deadlock?",
-        "aliases": [
-          "Two threads update the same variable",
-          "How do I prevent a race condition?",
-          "locks semaphores condition variables"
-        ],
-        "context": "Distinguish exclusion and ordering from progress; compare locks, messages and event loops using the invariant each must preserve.",
-        "bridge_ids": [
-          "OS-BRG-coordination"
-        ],
-        "target_ids": [
-          "OS-04"
-        ],
-        "related_question_ids": [
-          "OS-Q06b"
-        ],
-        "term_ids": [
-          "os-t-0046",
-          "os-t-0054",
-          "os-t-0050",
-          "os-t-0057",
-          "os-t-0058",
-          "os-t-0019",
-          "os-t-0060",
-          "os-t-0025",
-          "os-t-0026",
-          "os-t-0049",
-          "os-t-0199"
-        ],
-        "question_type": "design",
-        "task_scope": "open_goal",
-        "answer": [
-          "Consider two threads incrementing the same variable. Each can load 5, compute 6, and store 6; two requests produce one increment because the read-modify-write sequence was not atomic. A mutex or atomic operation can protect this particular invariant.",
-          "But locking two resources can create a new problem: thread A holds one and waits for the other while B holds the second and waits for the first. Consistent lock ordering eliminates that cycle; ownership or message passing can avoid shared mutation altogether. The right abstraction depends on which state must change together and how long competing tasks can wait."
-        ]
-      },
-      {
-        "id": "OS-TACIT-crash-safe-save",
-        "family_id": "what-survives",
-        "question": "Can I make an editor save a document so a crash leaves either the old or new version?",
-        "aliases": [],
-        "bridge_ids": [
-          "OS-BRG-durability"
-        ],
-        "term_ids": [
-          "os-t-0101",
-          "os-t-0118",
-          "os-t-0119",
-          "os-t-0199",
-          "os-t-0277",
-          "os-t-0105",
-          "os-t-0114",
-          "os-t-0116"
-        ],
-        "question_type": "design",
-        "task_scope": "specified_instance",
-        "applied_challenge": true,
-        "answer": [
-          "A local editor writes documents. A crash may occur during any write; sudden power loss is a stronger failure model. Design a replacement protocol and a test that distinguishes atomic visibility from durable recovery."
-        ],
-        "worked_solution": [
-          "Create a temporary file in the same directory, write all bytes while checking short writes and errors, synchronize the file, then atomically rename over the original. On an appropriate local POSIX filesystem, synchronize the containing directory when durability of rename is required. Atomic rename does not alone guarantee power-loss recovery.",
-          "Inject failures at each stage while writing distinctive complete versions; after recovery require a complete old or new version. Distinguish process-kill tests from storage fault injection or controlled power loss. Check actual filesystem and device guarantees; this protocol is not a universal certificate."
-        ],
-        "target_ids": [
-          "OS-05",
-          "OS-07"
-        ]
-      },
-      {
-        "id": "OS-TACIT-session-continuity",
-        "family_id": "what-survives",
-        "question": "Can I tell whether a remote desktop reconnected to my running machine or silently started a new one?",
-        "aliases": [],
-        "bridge_ids": [
-          "OS-BRG-lifetime",
-          "OS-BRG-distribution"
-        ],
-        "term_ids": [
-          "os-t-0007",
-          "os-t-0154",
-          "os-t-0199",
-          "os-t-0157",
-          "os-t-0174",
-          "os-t-0008",
-          "os-t-0014",
-          "os-t-0013",
-          "os-t-0017",
-          "os-t-0022",
-          "os-t-0019",
-          "os-t-0153",
-          "os-t-0105",
-          "os-t-0119",
-          "os-t-0118",
-          "os-t-0141"
-        ],
-        "question_type": "design",
-        "task_scope": "specified_instance",
-        "applied_challenge": true,
-        "answer": [
-          "A remote desktop loses its network connection. After reconnecting, the same files and desktop appear. Design a test distinguishing viewer reconnection, session reconstruction on the same host, and attachment to a different machine."
-        ],
-        "worked_solution": [
-          "Before disconnecting, record a boot identifier, host identifier, process ID plus process start time, and a random token held only in the process's memory. Save a different token to durable storage. Record time and connection state. A process ID alone is not sufficient because IDs can be reused.",
-          "After reconnecting, compare these independent observations. Same boot and in-memory token indicate continuity of that process; same durable file but missing process token is consistent with profile persistence or reconstruction. A different boot identifier does not by itself prove a different physical host. Compare explicit viewer disconnect, session logoff and reboot as distinct operations.",
-          "Use a disposable process, not unsaved important work. If access to boot or host identity is restricted, narrow the conclusion to what you can observe. A reappearing desktop screenshot is weak evidence because a profile manager can reconstruct it."
-        ],
-        "target_ids": [
-          "OS-02",
-          "OS-08",
-          "OS-05"
-        ]
-      },
-      {
-        "id": "OS-TACIT-buffer-shutdown",
-        "family_id": "unexpected-behavior",
-        "question": "Can I build a producer–consumer pipeline that does not lose accepted jobs when the user closes it?",
-        "aliases": [],
-        "bridge_ids": [
-          "OS-BRG-coordination"
-        ],
-        "term_ids": [
-          "os-t-0046",
-          "os-t-0054",
-          "os-t-0050",
-          "os-t-0057",
-          "os-t-0058",
-          "os-t-0019",
-          "os-t-0060",
-          "os-t-0025",
-          "os-t-0026",
-          "os-t-0049",
-          "os-t-0199"
-        ],
-        "question_type": "design",
-        "task_scope": "specified_instance",
-        "applied_challenge": true,
-        "answer": [
-          "A logger accepts records from two worker threads and writes them from one background thread. The queue is bounded. When shutdown begins, every accepted record must either be written or explicitly reported failed. How do you avoid lost wakeups, duplicate records and shutdown deadlocks?"
-        ],
-        "worked_solution": [
-          "Define the contract before selecting locks: accepting a record transfers ownership to the queue, and shutdown closes admission atomically with respect to enqueue. Under one mutex, producers wait while the queue is full and admission is open; the writer waits while empty and admission is open. Condition-variable waits must recheck predicates.",
-          "On shutdown set closed under the mutex and wake all waiters. Producers reject new records; the writer drains queued records before returning. Do not hold the queue mutex across slow I/O. If storage fails, preserve a failure result for accepted records rather than silently claiming completion. Durable persistence requires additional synchronization beyond successful writes.",
-          "Test with a small queue, delayed writer, simultaneous producers and shutdown at each boundary. Tag jobs uniquely and compare accepted IDs against written and failed IDs; require no duplication and a bounded termination time. This tests the real ownership and lifecycle contract, not merely whether threads can be started."
-        ],
-        "target_ids": [
-          "OS-04",
-          "OS-02"
-        ]
-      },
-      {
-        "id": "OS-TACIT-device-liveness",
-        "family_id": "devices-and-interfaces",
-        "question": "Can I keep a motor-control device responsive when its host program becomes stuck?",
-        "aliases": [],
-        "bridge_ids": [
-          "OS-BRG-runtime",
-          "OS-BRG-platform"
-        ],
-        "term_ids": [
-          "os-t-0023",
-          "os-t-0045",
-          "os-t-0199",
-          "os-t-0215",
-          "os-t-0026",
-          "os-t-0002",
-          "os-t-0009",
-          "os-t-0010",
-          "os-t-0018",
-          "os-t-0007",
-          "os-t-0008",
-          "os-t-0014",
-          "os-t-0013",
-          "os-t-0017",
-          "os-t-0022",
-          "os-t-0028"
-        ],
-        "question_type": "design",
-        "task_scope": "specified_instance",
-        "applied_challenge": true,
-        "answer": [
-          "A low-voltage bench motor controller receives commands every 20 ms over a serial connection. A desktop process can hang, disconnect or resume with stale commands. Design a safe timeout protocol and a bounded test without using a free-moving robot."
-        ],
-        "worked_solution": [
-          "Place the freshness check on the controller, independent of the host event loop. Give each command a sequence number, define an expiration interval from the physical hazard and communication jitter, and invalidate stale commands after reconnect. A watchdog that merely checks whether the host process exists cannot establish useful control progress.",
-          "For a restrained bench rig, define the timeout action and measure command-to-output latency; confirm that the independent controller reaches the specified safe state when updates stop. The safe action is plant-dependent: disabling a motor may be unsafe for suspended loads. Separate the actuator safety mechanism from ordinary application recovery.",
-          "Inject dropped messages, a frozen host, repeated old packets and restart. Record the output and timeout timing. A successful test on an unloaded rig is not certification for a mobile vehicle, but establishes whether the protocol's failure response matches its intended contract."
-        ],
-        "target_ids": [
-          "OS-02",
-          "OS-04",
-          "OS-06",
-          "OS-08"
-        ]
       }
     ]
   },
@@ -2434,7 +2460,7 @@
             "os-t-0026",
             "os-t-0049"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "OSTEP",
               "ref": "28",
@@ -2475,7 +2501,7 @@
             "os-t-0025",
             "os-t-0026"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "OSTEP",
               "ref": "30",
@@ -2598,7 +2624,12 @@
           "targets": [
             "OS-03"
           ],
-          "section_targets": [
+          "term_ids": [
+            "os-t-0078",
+            "os-t-0012",
+            "os-t-0083"
+          ],
+          "references": [
             {
               "source_id": "OSTEP",
               "ref": "18",
@@ -2611,11 +2642,6 @@
               "level": "toc_only",
               "why": "Paging: Smaller Tables · printed pp. 215–230"
             }
-          ],
-          "term_ids": [
-            "os-t-0078",
-            "os-t-0012",
-            "os-t-0083"
           ]
         }
       ],
@@ -2637,18 +2663,18 @@
           "targets": [
             "OS-02"
           ],
-          "section_targets": [
+          "term_ids": [
+            "os-t-0007",
+            "os-t-0008",
+            "os-t-0014"
+          ],
+          "references": [
             {
               "source_id": "OSTEP",
               "ref": "7",
               "level": "toc_only",
               "why": "Scheduling: Introduction · printed pp. 65–76"
             }
-          ],
-          "term_ids": [
-            "os-t-0007",
-            "os-t-0008",
-            "os-t-0014"
           ]
         }
       ],
@@ -2666,7 +2692,6 @@
       "question": "I want to build an OS!",
       "why_ask": "What do I actually want to make, and what would count as an OS?",
       "status": "candidate",
-      "candidate_references": [],
       "investigation_id": null,
       "established_certificate_id": null,
       "term_ids": []
@@ -2677,7 +2702,12 @@
       "question": "What even is an OS?",
       "why_ask": "Do I need to write a kernel, or would something else satisfy the reason I want to build one?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0002"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -2687,7 +2717,8 @@
             "end": 20
           },
           "role": "Starting statement of OS purposes",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -2698,13 +2729,9 @@
             "end": 10
           },
           "role": "Concrete kernel's perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0002"
       ]
     },
     {
@@ -2713,7 +2740,12 @@
       "question": "Can I really make one myself?",
       "why_ask": "What can one person realistically build, and what would I have to borrow from existing work?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -2723,7 +2755,8 @@
             "end": 20
           },
           "role": "Starting statement of OS purposes",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -2734,13 +2767,9 @@
             "end": 10
           },
           "role": "Concrete kernel's perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0199"
       ]
     },
     {
@@ -2749,7 +2778,12 @@
       "question": "What should it actually do?",
       "why_ask": "Would it be enough to run a program, or do I want several programs, files, devices, a screen, or a usable computer?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -2759,13 +2793,9 @@
             "end": 20
           },
           "role": "Source's motivating OS abstractions",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010"
       ]
     },
     {
@@ -2774,7 +2804,12 @@
       "question": "How does a computer start running my OS?",
       "why_ask": "What runs first, who loads my code, and when does my program become the thing in control?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 6 — Limited Direct Execution",
@@ -2784,7 +2819,8 @@
             "end": 64
           },
           "role": "Isolation and privilege transitions",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -2795,7 +2831,8 @@
             "end": 68
           },
           "role": "Program-to-system concepts",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -2806,7 +2843,8 @@
             "end": 84
           },
           "role": "Kernel system call implementation",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -2817,13 +2855,9 @@
             "end": 796
           },
           "role": "Security implications",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010"
       ]
     },
     {
@@ -2832,7 +2866,12 @@
       "question": "How do I get it to run programs?",
       "why_ask": "What counts as a program, and what must the OS do to start, pause, resume, and stop one?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 4 — The Abstraction: The Process",
@@ -2842,7 +2881,8 @@
             "end": 36
           },
           "role": "Process model",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -2853,7 +2893,8 @@
             "end": 64
           },
           "role": "Mechanism, privilege transitions and control",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -2864,7 +2905,8 @@
             "end": 116
           },
           "role": "Competing scheduling policies and their costs",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -2875,7 +2917,8 @@
             "end": 40
           },
           "role": "Linux implementation perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -2886,13 +2929,9 @@
             "end": 68
           },
           "role": "Linux scheduling example",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010"
       ]
     },
     {
@@ -2901,7 +2940,12 @@
       "question": "What if two programs want to run at once?",
       "why_ask": "Can they take turns without corrupting one another, and who decides?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 4 — The Abstraction: The Process",
@@ -2911,7 +2955,8 @@
             "end": 36
           },
           "role": "Process model",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -2922,7 +2967,8 @@
             "end": 64
           },
           "role": "Mechanism, privilege transitions and control",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -2933,7 +2979,8 @@
             "end": 116
           },
           "role": "Competing scheduling policies and their costs",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -2944,7 +2991,8 @@
             "end": 40
           },
           "role": "Linux implementation perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -2955,13 +3003,9 @@
             "end": 68
           },
           "role": "Linux scheduling example",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0199"
       ]
     },
     {
@@ -2970,7 +3014,13 @@
       "question": "How does a program get memory?",
       "why_ask": "Why can't programs simply use whatever memory addresses they like?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010",
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Chs. 13–15 — Address spaces, memory API, address translation",
@@ -2980,7 +3030,8 @@
             "end": 154
           },
           "role": "Model and mechanism",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -2991,7 +3042,8 @@
             "end": 278
           },
           "role": "Alternative mechanisms and boundary cases",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3002,7 +3054,8 @@
             "end": 1056
           },
           "role": "Program-facing interfaces",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3013,14 +3066,9 @@
             "end": 322
           },
           "role": "Kernel-level representation",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010",
-        "os-t-0199"
       ]
     },
     {
@@ -3029,7 +3077,12 @@
       "question": "How does my OS talk to a keyboard, screen, or disk?",
       "why_ask": "What makes hardware events visible to software, and what does a driver actually do?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0232"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 36 — I/O Devices",
@@ -3039,7 +3092,8 @@
             "end": 432
           },
           "role": "Device interaction model",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3050,7 +3104,8 @@
             "end": 466
           },
           "role": "Consequences of actual devices",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3061,7 +3116,8 @@
             "end": 160
           },
           "role": "Interrupt processing mechanisms",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3072,13 +3128,9 @@
             "end": 362
           },
           "role": "Device model and modularity",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0232"
       ]
     },
     {
@@ -3087,7 +3139,10 @@
       "question": "How do I keep a file after turning the computer off?",
       "why_ask": "What has to happen between writing bytes and those bytes surviving a restart?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Chs. 39–40 — Files, directories and filesystem implementation",
@@ -3097,7 +3152,8 @@
             "end": 510
           },
           "role": "Public interface and storage structure",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3108,7 +3164,8 @@
             "end": 562
           },
           "role": "Locality, crash and design tradeoffs",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3119,7 +3176,8 @@
             "end": 112
           },
           "role": "Interface contract",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3130,12 +3188,10 @@
             "end": 304
           },
           "role": "Kernel interfaces and requests",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": []
+      ]
     },
     {
       "id": "OS-Q10",
@@ -3143,7 +3199,13 @@
       "question": "How do I stop a bad program from breaking everything?",
       "why_ask": "What can hardware enforce, and what must my OS check?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010",
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 6 — Limited Direct Execution",
@@ -3153,7 +3215,8 @@
             "end": 64
           },
           "role": "Isolation and privilege transitions",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3164,7 +3227,8 @@
             "end": 68
           },
           "role": "Program-to-system concepts",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3175,7 +3239,8 @@
             "end": 84
           },
           "role": "Kernel system call implementation",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3186,14 +3251,9 @@
             "end": 796
           },
           "role": "Security implications",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010",
-        "os-t-0199"
       ]
     },
     {
@@ -3202,7 +3262,12 @@
       "question": "Could I build the OS differently?",
       "why_ask": "What could be removed, reused, pushed into a program, or handled by another machine?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010"
+      ],
+      "references": [
         {
           "source_id": "TLPI",
           "section": "Chs. 43–44 — IPC Overview, Pipes and FIFOs",
@@ -3212,7 +3277,8 @@
             "end": 920
           },
           "role": "Basic local IPC",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3223,7 +3289,8 @@
             "end": 1178
           },
           "role": "Local socket communication",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3234,7 +3301,8 @@
             "end": 1252
           },
           "role": "Network-facing programming contracts",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3245,13 +3313,9 @@
             "end": 652
           },
           "role": "Distributed OS problems",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010"
       ]
     },
     {
@@ -3260,7 +3324,12 @@
       "question": "How would I know it really works?",
       "why_ask": "Can it survive a representative session, failure and restart—not just print hello once?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 36 — I/O Devices",
@@ -3270,7 +3339,8 @@
             "end": 432
           },
           "role": "Device interaction model",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3281,13 +3351,9 @@
             "end": 510
           },
           "role": "Public interface and storage structure",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0199"
       ]
     },
     {
@@ -3296,7 +3362,13 @@
       "question": "Why do computers need an OS at all?",
       "why_ask": "What can a program do on bare hardware, and where does that approach become awkward?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010",
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -3306,7 +3378,8 @@
             "end": 20
           },
           "role": "Starting statement of OS purposes",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3317,14 +3390,9 @@
             "end": 10
           },
           "role": "Concrete kernel's perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010",
-        "os-t-0199"
       ]
     },
     {
@@ -3333,7 +3401,12 @@
       "question": "What makes my OS different from an ordinary program?",
       "why_ask": "Is the difference privilege, controlling resources, supplying useful services, or something else?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 6 — Limited Direct Execution",
@@ -3343,7 +3416,8 @@
             "end": 64
           },
           "role": "Isolation and privilege transitions",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3354,7 +3428,8 @@
             "end": 68
           },
           "role": "Program-to-system concepts",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3365,7 +3440,8 @@
             "end": 84
           },
           "role": "Kernel system call implementation",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3376,13 +3452,9 @@
             "end": 796
           },
           "role": "Security implications",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010"
       ]
     },
     {
@@ -3391,7 +3463,13 @@
       "question": "Do I have to make everything from scratch?",
       "why_ask": "What would I learn from using an existing bootloader, libraries, or kernel?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0002",
+        "os-t-0037"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -3401,7 +3479,8 @@
             "end": 20
           },
           "role": "Starting statement of OS purposes",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3412,14 +3491,9 @@
             "end": 10
           },
           "role": "Concrete kernel's perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0002",
-        "os-t-0037"
       ]
     },
     {
@@ -3428,7 +3502,12 @@
       "question": "What is the smallest OS I would be happy to call mine?",
       "why_ask": "Does it only need to run a program or does the experience matter more?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -3438,13 +3517,9 @@
             "end": 20
           },
           "role": "Source's motivating OS abstractions",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010"
       ]
     },
     {
@@ -3453,7 +3528,12 @@
       "question": "What is running before my OS starts?",
       "why_ask": "How does control pass from firmware and boot code to my own code?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0039"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 6 — Limited Direct Execution",
@@ -3463,7 +3543,8 @@
             "end": 64
           },
           "role": "Isolation and privilege transitions",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3474,7 +3555,8 @@
             "end": 68
           },
           "role": "Program-to-system concepts",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3485,7 +3567,8 @@
             "end": 84
           },
           "role": "Kernel system call implementation",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3496,13 +3579,9 @@
             "end": 796
           },
           "role": "Security implications",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0039"
       ]
     },
     {
@@ -3511,7 +3590,12 @@
       "question": "What happens when a program asks the OS to do something?",
       "why_ask": "Why doesn't the program just access the hardware directly?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 6 — Limited Direct Execution",
@@ -3521,7 +3605,8 @@
             "end": 64
           },
           "role": "Isolation and privilege transitions",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3532,7 +3617,8 @@
             "end": 68
           },
           "role": "Program-to-system concepts",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3543,7 +3629,8 @@
             "end": 84
           },
           "role": "Kernel system call implementation",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3554,13 +3641,9 @@
             "end": 796
           },
           "role": "Security implications",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010"
       ]
     },
     {
@@ -3569,7 +3652,12 @@
       "question": "What if one program never gives the CPU back?",
       "why_ask": "How would the OS regain control without trusting the program?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 4 — The Abstraction: The Process",
@@ -3579,7 +3667,8 @@
             "end": 36
           },
           "role": "Process model",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3590,7 +3679,8 @@
             "end": 64
           },
           "role": "Mechanism, privilege transitions and control",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3601,7 +3691,8 @@
             "end": 116
           },
           "role": "Competing scheduling policies and their costs",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3612,7 +3703,8 @@
             "end": 40
           },
           "role": "Linux implementation perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3623,13 +3715,9 @@
             "end": 68
           },
           "role": "Linux scheduling example",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010"
       ]
     },
     {
@@ -3638,7 +3726,13 @@
       "question": "Can two programs change the same thing safely?",
       "why_ask": "When do shared data and timing turn into bugs?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0199",
+        "os-t-0277"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Chs. 26–28 — Concurrency, thread API, locks",
@@ -3648,7 +3742,8 @@
             "end": 336
           },
           "role": "Shared-state and exclusion mechanism",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3659,7 +3754,8 @@
             "end": 412
           },
           "role": "Different synchronization mechanisms and failure patterns",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3670,7 +3766,8 @@
             "end": 670
           },
           "role": "Program-facing threads",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3681,14 +3778,9 @@
             "end": 206
           },
           "role": "Kernel synchronization tradeoffs",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0199",
-        "os-t-0277"
       ]
     },
     {
@@ -3697,7 +3789,12 @@
       "question": "Can two programs use the same address without colliding?",
       "why_ask": "What would have to translate or isolate those addresses?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Chs. 13–15 — Address spaces, memory API, address translation",
@@ -3707,7 +3804,8 @@
             "end": 154
           },
           "role": "Model and mechanism",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3718,7 +3816,8 @@
             "end": 278
           },
           "role": "Alternative mechanisms and boundary cases",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3729,7 +3828,8 @@
             "end": 1056
           },
           "role": "Program-facing interfaces",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3740,13 +3840,9 @@
             "end": 322
           },
           "role": "Kernel-level representation",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0199"
       ]
     },
     {
@@ -3755,7 +3851,12 @@
       "question": "What if a device needs attention while something else is running?",
       "why_ask": "Can the OS notice without constantly checking?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 36 — I/O Devices",
@@ -3765,7 +3866,8 @@
             "end": 432
           },
           "role": "Device interaction model",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3776,7 +3878,8 @@
             "end": 466
           },
           "role": "Consequences of actual devices",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3787,7 +3890,8 @@
             "end": 160
           },
           "role": "Interrupt processing mechanisms",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3798,13 +3902,9 @@
             "end": 362
           },
           "role": "Device model and modularity",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0199"
       ]
     },
     {
@@ -3813,7 +3913,10 @@
       "question": "If my write succeeds, is my file safe?",
       "why_ask": "What if the computer loses power the very next moment?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Chs. 39–40 — Files, directories and filesystem implementation",
@@ -3823,7 +3926,8 @@
             "end": 510
           },
           "role": "Public interface and storage structure",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3834,7 +3938,8 @@
             "end": 562
           },
           "role": "Locality, crash and design tradeoffs",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3845,7 +3950,8 @@
             "end": 112
           },
           "role": "Interface contract",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3856,12 +3962,10 @@
             "end": 304
           },
           "role": "Kernel interfaces and requests",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": []
+      ]
     },
     {
       "id": "OS-Q10a",
@@ -3869,7 +3973,12 @@
       "question": "Could I have an OS without a protected kernel?",
       "why_ask": "Would it still satisfy my expectations about safety?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0002"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 6 — Limited Direct Execution",
@@ -3879,7 +3988,8 @@
             "end": 64
           },
           "role": "Isolation and privilege transitions",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3890,7 +4000,8 @@
             "end": 68
           },
           "role": "Program-to-system concepts",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -3901,7 +4012,8 @@
             "end": 84
           },
           "role": "Kernel system call implementation",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3912,13 +4024,9 @@
             "end": 796
           },
           "role": "Security implications",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0002"
       ]
     },
     {
@@ -3927,7 +4035,12 @@
       "question": "Can I use another computer to do part of the work?",
       "why_ask": "Where does the OS end if storage, computation or applications are remote?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "TLPI",
           "section": "Chs. 43–44 — IPC Overview, Pipes and FIFOs",
@@ -3937,7 +4050,8 @@
             "end": 920
           },
           "role": "Basic local IPC",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3948,7 +4062,8 @@
             "end": 1178
           },
           "role": "Local socket communication",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -3959,7 +4074,8 @@
             "end": 1252
           },
           "role": "Network-facing programming contracts",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -3970,13 +4086,9 @@
             "end": 652
           },
           "role": "Distributed OS problems",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0199"
       ]
     },
     {
@@ -3985,7 +4097,10 @@
       "question": "What could fool me into thinking the OS works?",
       "why_ask": "What happens after an hour, a device error, many launches, or an unexpected shutdown?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Chs. 39–40 — Files, directories and filesystem implementation",
@@ -3995,7 +4110,8 @@
             "end": 510
           },
           "role": "Public interface and storage structure",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -4006,12 +4122,10 @@
             "end": 432
           },
           "role": "Device interaction model",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": []
+      ]
     },
     {
       "id": "OS-Q13",
@@ -4019,7 +4133,12 @@
       "question": "Why do I want to build an OS?",
       "why_ask": "Maybe I care about learning how computers work, making something I can use, inventing a different computing experience, or gaining the ability to modify operating systems.",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -4029,7 +4148,8 @@
             "end": 20
           },
           "role": "Starting statement of OS purposes",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -4040,13 +4160,9 @@
             "end": 10
           },
           "role": "Concrete kernel's perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0199"
       ]
     },
     {
@@ -4055,7 +4171,10 @@
       "question": "Do I want to understand computers by building one?",
       "why_ask": "Would building the simplest possible version teach me what I care about, or should I explore a larger working system?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -4065,7 +4184,8 @@
             "end": 20
           },
           "role": "Starting statement of OS purposes",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -4076,12 +4196,10 @@
             "end": 10
           },
           "role": "Concrete kernel's perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": []
+      ]
     },
     {
       "id": "OS-Q13b",
@@ -4089,7 +4207,12 @@
       "question": "Do I want an OS I can actually keep using?",
       "why_ask": "What should I be able to do with it a week or month after the first demo?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0199"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -4099,13 +4222,9 @@
             "end": 20
           },
           "role": "Source's motivating OS abstractions",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0199"
       ]
     },
     {
@@ -4114,7 +4233,12 @@
       "question": "Do I want computers to work differently?",
       "why_ask": "Would I need a new kernel for that, or could I start with a different user interface or application model?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0002"
+      ],
+      "references": [
         {
           "source_id": "TLPI",
           "section": "Chs. 43–44 — IPC Overview, Pipes and FIFOs",
@@ -4124,7 +4248,8 @@
             "end": 920
           },
           "role": "Basic local IPC",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -4135,7 +4260,8 @@
             "end": 1178
           },
           "role": "Local socket communication",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -4146,7 +4272,8 @@
             "end": 1252
           },
           "role": "Network-facing programming contracts",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -4157,13 +4284,9 @@
             "end": 652
           },
           "role": "Distributed OS problems",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0002"
       ]
     },
     {
@@ -4172,7 +4295,12 @@
       "question": "What kinds of OS could I build?",
       "why_ask": "Could something with one program, a console, a robot, or several machines be a useful OS, even if it looks nothing like a desktop PC?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0010"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -4182,7 +4310,8 @@
             "end": 20
           },
           "role": "Starting statement of OS purposes",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -4193,13 +4322,9 @@
             "end": 10
           },
           "role": "Concrete kernel's perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0010"
       ]
     },
     {
@@ -4208,7 +4333,10 @@
       "question": "Could I make an OS just for one particular device?",
       "why_ask": "Which parts of a general-purpose OS would I no longer need, and which would remain essential?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 36 — I/O Devices",
@@ -4218,7 +4346,8 @@
             "end": 432
           },
           "role": "Device interaction model",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -4229,7 +4358,8 @@
             "end": 466
           },
           "role": "Consequences of actual devices",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -4240,7 +4370,8 @@
             "end": 160
           },
           "role": "Interrupt processing mechanisms",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -4251,12 +4382,10 @@
             "end": 362
           },
           "role": "Device model and modularity",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": []
+      ]
     },
     {
       "id": "OS-Q14b",
@@ -4264,7 +4393,10 @@
       "question": "Could my OS run partly on other computers?",
       "why_ask": "Could I treat remote applications, storage or computation as part of the experience, and what happens when a connection fails?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [],
+      "references": [
         {
           "source_id": "TLPI",
           "section": "Chs. 43–44 — IPC Overview, Pipes and FIFOs",
@@ -4274,7 +4406,8 @@
             "end": 920
           },
           "role": "Basic local IPC",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -4285,7 +4418,8 @@
             "end": 1178
           },
           "role": "Local socket communication",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "TLPI",
@@ -4296,7 +4430,8 @@
             "end": 1252
           },
           "role": "Network-facing programming contracts",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -4307,12 +4442,10 @@
             "end": 652
           },
           "role": "Distributed OS problems",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": []
+      ]
     },
     {
       "id": "OS-Q15",
@@ -4320,7 +4453,13 @@
       "question": "Which parts do I have to write myself?",
       "why_ask": "If I borrow a bootloader, drivers, a kernel or even an existing user interface, when does the work still satisfy my original curiosity?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [
+        "os-t-0002",
+        "os-t-0037"
+      ],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -4330,7 +4469,8 @@
             "end": 20
           },
           "role": "Starting statement of OS purposes",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -4341,14 +4481,9 @@
             "end": 10
           },
           "role": "Concrete kernel's perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": [
-        "os-t-0002",
-        "os-t-0037"
       ]
     },
     {
@@ -4357,7 +4492,10 @@
       "question": "Would writing everything from scratch really teach me more?",
       "why_ask": "What would I learn by implementing a piece myself compared with reading, changing or extending a working implementation?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 2 — Introduction to Operating Systems",
@@ -4367,7 +4505,8 @@
             "end": 20
           },
           "role": "Starting statement of OS purposes",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "LKD",
@@ -4378,12 +4517,10 @@
             "end": 10
           },
           "role": "Concrete kernel's perspective",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": []
+      ]
     },
     {
       "id": "OS-Q15b",
@@ -4391,7 +4528,10 @@
       "question": "Which parts should I understand even if I don't write them?",
       "why_ask": "What hidden dependencies might keep me from confidently modifying or debugging the system?",
       "status": "candidate",
-      "candidate_references": [
+      "investigation_id": null,
+      "established_certificate_id": null,
+      "term_ids": [],
+      "references": [
         {
           "source_id": "OSTEP",
           "section": "Ch. 36 — I/O Devices",
@@ -4401,7 +4541,8 @@
             "end": 432
           },
           "role": "Device interaction model",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         },
         {
           "source_id": "OSTEP",
@@ -4412,12 +4553,10 @@
             "end": 510
           },
           "role": "Public interface and storage structure",
-          "verification": "chapter/title and boundary checked against this PDF's contents"
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "candidate"
         }
-      ],
-      "investigation_id": null,
-      "established_certificate_id": null,
-      "term_ids": []
+      ]
     },
     {
       "id": "OS-Q16",
@@ -4425,7 +4564,6 @@
       "question": "What stays alive when I close a window, disconnect, log out, or restart?",
       "why_ask": "An app window, a network connection, a login session, a running process, and saved state have different lifetimes. Which event actually ended the work?",
       "status": "candidate",
-      "candidate_references": [],
       "related_question_ids": [
         "OS-Q05",
         "OS-Q09",
@@ -4450,7 +4588,6 @@
       "question": "Why can my computer be busy but make no useful progress?",
       "why_ask": "High CPU usage can mean productive work, spinning, contention, reclaim, interrupt load or stalled progress. Which measurable resource is limiting the task?",
       "status": "candidate",
-      "candidate_references": [],
       "related_question_ids": [
         "OS-Q06",
         "OS-Q06b",
@@ -4478,7 +4615,6 @@
       "question": "Why can one program run out of memory while another still works?",
       "why_ask": "Virtual addresses, physical pages, allocation limits, swapping and out-of-memory policy are different resources and boundaries.",
       "status": "candidate",
-      "candidate_references": [],
       "related_question_ids": [
         "OS-Q07",
         "OS-Q07a",
@@ -4502,7 +4638,6 @@
       "question": "Could a browser, robot, or game console be my whole operating environment?",
       "why_ask": "The experience someone uses can differ radically even when a familiar kernel, embedded runtime or remote machine supplies most system services.",
       "status": "candidate",
-      "candidate_references": [],
       "related_question_ids": [
         "OS-Q13c",
         "OS-Q14a",
@@ -4527,7 +4662,6 @@
       "question": "Can a broken component recover without restarting the whole computer?",
       "why_ask": "Fault containment, restart supervision, persistent state and safe recovery are distinct contracts; surviving a crash is not the same as resuming correctly.",
       "status": "candidate",
-      "candidate_references": [],
       "related_question_ids": [
         "OS-Q10",
         "OS-Q12",
@@ -4552,7 +4686,6 @@
       "question": "Why can an app access a file but not a camera, another app, or a remote service?",
       "why_ask": "Filesystems, process privileges, device mediation and remote authorization enforce different access boundaries; a single notion of 'permission' hides the mechanism.",
       "status": "candidate",
-      "candidate_references": [],
       "related_question_ids": [
         "OS-Q10",
         "OS-Q05a",
@@ -5314,9 +5447,7 @@
           "start": 3,
           "end": 22,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 2,
@@ -5393,9 +5524,7 @@
           "start": 49,
           "end": 64,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 27,
@@ -5480,9 +5609,7 @@
           "start": 49,
           "end": 64,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 6,
@@ -5623,9 +5750,7 @@
           "start": 103,
           "end": 116,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 23,
@@ -5718,9 +5843,7 @@
           "start": 155,
           "end": 166,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 7,
@@ -5813,9 +5936,7 @@
           "start": 215,
           "end": 230,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 49,
@@ -5899,9 +6020,7 @@
           "start": 261,
           "end": 278,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 7,
@@ -6005,9 +6124,7 @@
           "start": 337,
           "end": 350,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 29,
@@ -6103,9 +6220,7 @@
           "start": 385,
           "end": 400,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 30,
@@ -6222,9 +6337,7 @@
           "start": 401,
           "end": 412,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 20,
@@ -6333,9 +6446,7 @@
           "start": 449,
           "end": 466,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 3,
@@ -6467,9 +6578,7 @@
           "start": 511,
           "end": 524,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 4,
@@ -6587,9 +6696,7 @@
           "start": 587,
           "end": 600,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 4,
@@ -6698,9 +6805,7 @@
           "start": 639,
           "end": 652,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 43,
@@ -6885,9 +6990,7 @@
           "start": 653,
           "end": 652,
           "page_scheme": "printed"
-        }
-      ],
-      "cross_book_references": [
+        },
         {
           "source_id": "TLPI",
           "chapter": 1,

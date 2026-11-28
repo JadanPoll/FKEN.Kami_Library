@@ -973,783 +973,6 @@
         "description": "Hardware, software, control, scaling and operational evidence"
       }
     ],
-    "entries": [
-      {
-        "id": "NMR-CURI-why-analog",
-        "question": "Why might a transistor do a calculation without executing instructions?",
-        "family_id": "physical",
-        "aliases": [
-          "analog computer",
-          "subthreshold transistor"
-        ],
-        "bridge_ids": [
-          "PHYS"
-        ],
-        "term_ids": [
-          "nmr-t-0057",
-          "nmr-t-0102"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A transistor already embodies a mathematical relationship between voltages and currents. In weak inversion a MOS transistor's drain current is approximately exponential in its gate voltage under suitable conditions. Connect devices so their voltages add, and the exponential relationship can turn addition in voltage into multiplication of current ratios.",
-          "Kirchhoff's current law also adds currents at a node without issuing an instruction. The computation happens as the circuit settles. The price is that device mismatch, temperature, noise, finite voltage headroom and settling time become computational errors. An analog computer exploits physics as its representation instead of first translating everything into binary numbers."
-        ]
-      },
-      {
-        "id": "NMR-CURI-why-small-current",
-        "question": "Why do tiny currents matter in brain-inspired chips?",
-        "family_id": "physical",
-        "aliases": [
-          "low power neuromorphic circuits"
-        ],
-        "bridge_ids": [
-          "PHYS"
-        ],
-        "term_ids": [
-          "nmr-t-0057",
-          "nmr-t-0087"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A capacitor changes voltage according to I=C·dV/dt. With a 1 pF capacitor and 1 pA of current, the voltage changes about 1 V per second. Tiny currents can therefore produce behavior on biological time scales using capacitances small enough to integrate on silicon.",
-          "But shrinking current does not make everything better. Leakage, mismatch and noise become more consequential, and a slow signal may take too long to settle. The design choice is a relationship between energy, time scale, dynamic range and reliability rather than a competition to use the fewest electrons."
-        ]
-      },
-      {
-        "id": "NMR-CURI-copy-current",
-        "question": "How does one circuit copy a tiny electrical current into another?",
-        "family_id": "physical",
-        "aliases": [
-          "current mirroring"
-        ],
-        "bridge_ids": [
-          "PHYS"
-        ],
-        "term_ids": [
-          "nmr-t-0067"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A basic MOS current mirror passes a reference current through a diode-connected transistor, establishing a gate voltage. A second transistor shares that gate and source voltage, so under matching device conditions it conducts a related current. Changing the ratio of transistor dimensions can scale the current.",
-          "The copy is approximate: unequal drain voltages, channel-length modulation, threshold mismatch and insufficient voltage headroom change it. A mirror is a useful primitive because it can distribute a bias or duplicate a signal without digitizing it. Cascoding can improve current accuracy but consumes additional voltage headroom."
-        ]
-      },
-      {
-        "id": "NMR-CURI-calculator-circuit",
-        "question": "Can multiplication be done with a circuit instead of a program?",
-        "family_id": "physical",
-        "aliases": [
-          "analog multiply",
-          "physical arithmetic"
-        ],
-        "bridge_ids": [
-          "PHYS"
-        ],
-        "term_ids": [
-          "nmr-t-0105"
-        ],
-        "question_type": "design",
-        "task_scope": "open_goal",
-        "answer": [
-          "Currents can be summed simply by joining branches. Multiplication requires a nonlinear relationship or modulation: a translinear circuit uses exponential device laws so sums of junction voltages around a loop constrain products of currents.",
-          "For example, if matched exponential devices establish V₁+V₂=V₃+V₄, then ideally I₁I₂=I₃I₄. Holding I₄ fixed gives a scaled product of two input currents. Accuracy depends on whether the devices really follow the assumed law. A digital multiplier handles precision differently; an analog product trades exactness and programmability for a directly embodied operation."
-        ]
-      },
-      {
-        "id": "NMR-CURI-analog-memory",
-        "question": "Can a circuit remember a value just by holding charge?",
-        "family_id": "physical",
-        "aliases": [
-          "RC memory",
-          "charge integration"
-        ],
-        "bridge_ids": [
-          "DYNAMICS"
-        ],
-        "term_ids": [
-          "nmr-t-0074",
-          "nmr-t-0077"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A capacitor stores charge Q=CV, so its voltage can represent a value. A switch can sample a signal onto it and then disconnect the input. That value persists for a time without continuously recomputing it.",
-          "Leakage causes drift, and disconnecting the switch can inject charge. Sampling also introduces thermal noise with idealized RMS voltage √(kT/C). A larger capacitor can improve this noise bound but costs area and takes more energy to charge. Unlike a regenerating digital bit, an isolated analog value does not automatically recover from small disturbances."
-        ]
-      },
-      {
-        "id": "NMR-CURI-neurons-fire",
-        "question": "How does a silicon neuron decide when to fire?",
-        "family_id": "spikes",
-        "aliases": [
-          "silicon neuron spike",
-          "integrate and fire"
-        ],
-        "bridge_ids": [
-          "SPIKES"
-        ],
-        "term_ids": [
-          "nmr-t-0146",
-          "nmr-t-0024"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A simple silicon neuron integrates current onto a capacitor. Its voltage increases as input arrives and can decay through a leak path. When it reaches a threshold, a comparator generates a spike and a reset mechanism returns the state toward its baseline.",
-          "The leaky integrate-and-fire model compresses several physical processes into a useful input–state–output relationship. The membrane time constant determines how widely separated inputs can reinforce each other; the threshold and reset determine firing. Two weak pulses close together may trigger a spike even though either alone would not."
-        ]
-      },
-      {
-        "id": "NMR-CURI-not-brain",
-        "question": "Is copying a neuron's shape enough to reproduce its intelligence?",
-        "family_id": "spikes",
-        "aliases": [
-          "bio inspiration versus computation"
-        ],
-        "bridge_ids": [
-          "VALIDATE"
-        ],
-        "term_ids": [
-          "nmr-t-0002",
-          "nmr-t-0103"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A neuron's shape is only one part of its behavior. The dynamics of its membrane, synaptic strengths, connection topology, learning rules and interaction with the environment all affect what a network can do.",
-          "Two networks with identical connectivity can learn or behave differently if their synapses change under different rules. Conversely, a highly simplified digital neuron can reproduce a relevant computation without copying its morphology. Decide which observable capability the biological analogy is supposed to explain before investing in fidelity."
-        ]
-      },
-      {
-        "id": "NMR-CURI-send-spikes",
-        "question": "How can thousands of electronic neurons talk over the same wires?",
-        "family_id": "spikes",
-        "aliases": [
-          "address event communication"
-        ],
-        "bridge_ids": [
-          "COMM"
-        ],
-        "term_ids": [
-          "nmr-t-0187",
-          "nmr-t-0197"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "Instead of dedicating a wire to every neuron, address-event representation sends an identifier when a neuron fires. An arbiter chooses among simultaneous requests and shares a communication channel. A receiver decodes the address to deliver the event to the intended destination.",
-          "This replaces spatial wiring with temporal multiplexing. It is efficient when activity is sparse enough, but contention introduces delay and finite throughput. A dense burst may overwhelm a system designed around average activity; the representation has a communication contract, not an unlimited capacity."
-        ]
-      },
-      {
-        "id": "NMR-CURI-too-many",
-        "question": "What happens if thousands of pixels or neurons fire at once?",
-        "family_id": "spikes",
-        "aliases": [
-          "event bus overload",
-          "neuromorphic traffic"
-        ],
-        "bridge_ids": [
-          "COMM"
-        ],
-        "term_ids": [
-          "nmr-t-0206",
-          "nmr-t-0207"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "Sparse average traffic can be bursty. Arbitration serializes simultaneous events on a shared bus; a finite queue absorbs temporary excess arrivals, but sustained overload causes delay or loss. Source timestamps preserve event timing but cannot remove bandwidth bottlenecks. Compare parallel buses, filtering and backpressure using burst traces rather than only mean rates."
-        ]
-      },
-      {
-        "id": "NMR-CURI-spike-timing",
-        "question": "Why can two spikes carry different information even if they use the same wire?",
-        "family_id": "spikes",
-        "aliases": [
-          "event timing",
-          "spike timestamp"
-        ],
-        "bridge_ids": [
-          "COMM"
-        ],
-        "term_ids": [
-          "nmr-t-0195"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A spike is not necessarily just a binary value. Its time relative to other spikes can carry information, and a receiving circuit can respond differently depending on the order or separation of arrivals. A short-time integration window distinguishes near-simultaneous activity from widely separated events.",
-          "If the transport delays an event, its arrival time may cease to represent its generation time. Source timestamps or timing-aware transport can preserve the distinction. A rate-coded system may tolerate some jitter that a coincidence detector cannot; the code determines which communication errors matter."
-        ]
-      },
-      {
-        "id": "NMR-CURI-no-frames",
-        "question": "Why would a camera report almost nothing when nothing moves?",
-        "family_id": "sensing",
-        "aliases": [
-          "DVS",
-          "event camera static scene"
-        ],
-        "bridge_ids": [
-          "RETINA"
-        ],
-        "term_ids": [
-          "nmr-t-0232",
-          "nmr-t-0246"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "An event camera compares changes in log intensity locally at each pixel. A change exceeding a threshold generates an event with position, time and polarity. A static scene can generate little traffic, while motion produces events around edges.",
-          "This representation exposes change and timing rather than absolute brightness. Flicker, noise and camera motion can generate traffic even when objects stand still. Efficiency depends on the scene and downstream task."
-        ]
-      },
-      {
-        "id": "NMR-CURI-dvs-noise",
-        "question": "Why does an event camera sometimes report motion in a still scene?",
-        "family_id": "sensing",
-        "aliases": [
-          "DVS background events"
-        ],
-        "bridge_ids": [
-          "RETINA"
-        ],
-        "term_ids": [
-          "nmr-t-0256",
-          "nmr-t-0257"
-        ],
-        "question_type": "diagnosis",
-        "task_scope": "conceptual",
-        "answer": [
-          "An event pixel reports a change in brightness, not proof that an object moved. Lighting flicker, camera motion, sensor noise and threshold mismatch can all generate events in a nominally still scene. Even a stationary camera facing a flickering lamp can produce a large event stream.",
-          "Inspect spatial and temporal patterns: synchronized events across the whole image suggest illumination changes, while localized moving boundaries suggest motion. Refractory periods, threshold adjustment and event filters can suppress some noise, but may also remove weak real signals. The sensor reports a measurement, not its cause."
-        ]
-      },
-      {
-        "id": "NMR-CURI-frame-vs-event",
-        "question": "Could event cameras replace ordinary video cameras?",
-        "family_id": "sensing",
-        "aliases": [
-          "frame camera vs DVS"
-        ],
-        "bridge_ids": [
-          "RETINA",
-          "VALIDATE"
-        ],
-        "term_ids": [
-          "nmr-t-0237",
-          "nmr-t-0238"
-        ],
-        "question_type": "transfer",
-        "task_scope": "conceptual",
-        "answer": [
-          "A frame camera periodically captures an intensity image; an event camera reports asynchronous local changes. Fast-moving edges can be represented with fine timing and little redundant static data. But a stationary scene supplies few new events, making absolute intensity, texture and some recognition tasks harder to recover.",
-          "Compare the sensing representation against the task. Tracking a fast moving target may benefit from events, while reading a stationary printed label may favor a frame image. Hybrid sensors and algorithms can exploit complementary information. The relevant comparison includes sensor, transport, reconstruction and compute costs, not only the raw data rate."
-        ]
-      },
-      {
-        "id": "NMR-CURI-cochlea",
-        "question": "How could a chip separate sounds into different frequencies?",
-        "family_id": "sensing",
-        "aliases": [
-          "silicon cochlea filter"
-        ],
-        "bridge_ids": [
-          "COCHLEA"
-        ],
-        "term_ids": [
-          "nmr-t-0274",
-          "nmr-t-0276"
-        ],
-        "question_type": "design",
-        "task_scope": "open_goal",
-        "answer": [
-          "A bank of filters can divide a sound waveform into frequency bands. An analog cochlea can arrange coupled or parallel circuits with different time constants or resonant frequencies; each channel responds most strongly to part of the spectrum.",
-          "Unlike taking a Fourier transform over a fixed time window, a filter bank can continuously update channel activity as sound arrives. Narrower frequency selectivity generally costs temporal response. A later stage might detect envelopes or emit events when channel activity changes, producing a representation useful for sound recognition."
-        ]
-      },
-      {
-        "id": "NMR-CURI-visual-motion",
-        "question": "How could a few connected circuits figure out which way something moves?",
-        "family_id": "sensing",
-        "aliases": [
-          "analog optical flow"
-        ],
-        "bridge_ids": [
-          "VISUAL-MOTION"
-        ],
-        "term_ids": [
-          "nmr-t-0248",
-          "nmr-t-0249",
-          "nmr-t-0250"
-        ],
-        "question_type": "design",
-        "task_scope": "open_goal",
-        "target_ids": [
-          "NMR-MOTION"
-        ],
-        "answer": [
-          "Suppose a bright edge passes pixel A and then pixel B. If a delayed event from A coincides with activity at B, that is evidence of motion from A toward B at a speed matching the delay. A reverse detector responds to the opposite order.",
-          "A bank of delays and neighboring detectors can represent direction and approximate velocity without constructing full images. However, motion parallel to a feature may be ambiguous, and illumination changes can activate many detectors. Local measurements need spatial integration and a representation of confidence."
-        ]
-      },
-      {
-        "id": "NMR-CURI-forget",
-        "question": "Why does learning something new sometimes erase an older memory?",
-        "family_id": "learning",
-        "aliases": [
-          "bounded synapse",
-          "catastrophic forgetting"
-        ],
-        "bridge_ids": [
-          "LEARNING"
-        ],
-        "term_ids": [
-          "nmr-t-0171",
-          "nmr-t-0169"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A shared synaptic weight can contribute to more than one learned pattern. Updating the weights to fit a new task can change the network's response to earlier tasks, even if those earlier examples are never presented again. This is catastrophic interference.",
-          "Replay of older examples, separate parameter subsets, and constraints on important weights attack different causes. A physical analog synapse can also drift without new learning. To distinguish interference from retention failure, test old patterns during new training and during an equally long period without updates."
-        ]
-      },
-      {
-        "id": "NMR-CURI-plasticity",
-        "question": "Can an electronic synapse become stronger because it is used?",
-        "family_id": "learning",
-        "aliases": [
-          "silicon synaptic plasticity"
-        ],
-        "bridge_ids": [
-          "LEARNING"
-        ],
-        "term_ids": [
-          "nmr-t-0158",
-          "nmr-t-0157"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "An electronic synapse can store a weight as charge, conductance or a digital number. An update circuit can alter that state when presynaptic and postsynaptic events occur in a specified temporal relation. In a spike-timing-dependent rule, the order and interval of spikes can determine whether the weight increases or decreases.",
-          "This does not automatically produce useful learning: the local rule may reinforce correlations irrelevant to the task, and limited weight range can saturate. Measure how repeated controlled spike pairs change the stored value, then test whether those local updates compose into a network-level capability."
-        ]
-      },
-      {
-        "id": "NMR-CURI-attractor",
-        "question": "Why can a neural network keep remembering a pattern after the input disappears?",
-        "family_id": "learning",
-        "aliases": [
-          "attractor memory"
-        ],
-        "bridge_ids": [
-          "LEARNING"
-        ],
-        "term_ids": [
-          "nmr-t-0167",
-          "nmr-t-0166"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A network can feed its current activity back into itself. If connections reinforce a particular pattern and suppress competing patterns, that state can remain stable after external input disappears. A brief cue may push the network into the basin of attraction of a stored pattern.",
-          "This is memory in the dynamics, rather than in a separately addressed register. Too much recurrent gain can cause runaway activity or oscillation; too little makes the pattern decay. Noise and overlapping stored patterns can move the system into a different attractor. The useful question is which initial states converge to which persistent states."
-        ]
-      },
-      {
-        "id": "NMR-CURI-program-analog",
-        "question": "Can an analog neural circuit be programmed like digital hardware?",
-        "family_id": "learning",
-        "aliases": [
-          "programmable analog",
-          "floating gate"
-        ],
-        "bridge_ids": [
-          "CONFIG"
-        ],
-        "term_ids": [
-          "nmr-t-0097",
-          "nmr-t-0101"
-        ],
-        "question_type": "transfer",
-        "task_scope": "conceptual",
-        "answer": [
-          "Digital hardware can often reproduce an exact truth table across many chips. An analog neural circuit exposes parameters such as bias currents, thresholds and synaptic gains, and programming means configuring those parameters to obtain a desired dynamical behavior.",
-          "The same setting can produce different time constants or firing rates on different devices because of process variation. Calibration or feedback can map a desired behavior to per-device settings. The software abstraction is then a contract over observable behavior, not a claim that the underlying electrical states are identical."
-        ]
-      },
-      {
-        "id": "NMR-CURI-bias",
-        "question": "Why do analog neural chips need carefully adjusted bias currents?",
-        "family_id": "learning",
-        "aliases": [
-          "analog bias calibration"
-        ],
-        "bridge_ids": [
-          "CONFIG"
-        ],
-        "term_ids": [
-          "nmr-t-0085",
-          "nmr-t-0082"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A bias current can set the operating point of an analog transistor and thereby determine gain, time constant and dynamic range. In a subthreshold circuit a modest voltage or temperature change can cause a large current change, altering how quickly a neuron integrates or a filter responds.",
-          "A global bias is cheap to distribute, but different devices may need individual correction because they do not match perfectly. Measure the spread of firing rates or filter responses under the same command. Calibration should target the consequential behavior, not just an arbitrary current value."
-        ]
-      },
-      {
-        "id": "NMR-CURI-movement",
-        "question": "Could an electronic neural circuit help a robot walk?",
-        "family_id": "systems",
-        "aliases": [
-          "CPG robot"
-        ],
-        "bridge_ids": [
-          "LOCOMOTION"
-        ],
-        "term_ids": [
-          "nmr-t-0048",
-          "nmr-t-0290"
-        ],
-        "question_type": "transfer",
-        "task_scope": "open_goal",
-        "answer": [
-          "A walking robot has a rhythmic task: alternating legs must move in coordinated phases. Coupled oscillating circuits can generate such a pattern without a central program calculating every motor position. Sensory feedback can shift the rhythm when a foot contacts the ground early or late.",
-          "This resembles a central pattern generator. But rhythm generation is not balance, load-bearing mechanics or safe locomotion. A useful architecture combines a pattern generator with actuator control, contact sensing and recovery. Test how the rhythm changes under a disturbance rather than only whether it oscillates."
-        ]
-      },
-      {
-        "id": "NMR-CURI-software",
-        "question": "How does a computer receive and analyze millions of sensor events?",
-        "family_id": "systems",
-        "aliases": [
-          "jAER",
-          "event stream software"
-        ],
-        "bridge_ids": [
-          "INTEGRATION"
-        ],
-        "term_ids": [
-          "nmr-t-0345",
-          "nmr-t-0195"
-        ],
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "answer": [
-          "A host can receive events as tuples such as (x,y,t,polarity), batch them into buffers and dispatch them to algorithms. Instead of iterating over every pixel every frame, it can update only structures affected by arriving events.",
-          "But allocating an object or issuing a system call for every event can dominate the computation. Binary packed records, bounded queues, vectorized batches and streaming processing reduce overhead. Batching changes latency; dropping events changes information. Preserve source timing and explicit overflow information so downstream software can distinguish silence from loss."
-        ]
-      },
-      {
-        "id": "NMR-CURI-fpga",
-        "question": "Where does an FPGA fit between a neuromorphic chip and a computer?",
-        "family_id": "systems",
-        "aliases": [
-          "FPGA event bridge"
-        ],
-        "bridge_ids": [
-          "INTEGRATION",
-          "COMM"
-        ],
-        "term_ids": [
-          "nmr-t-0325",
-          "nmr-t-0187"
-        ],
-        "question_type": "transfer",
-        "task_scope": "conceptual",
-        "answer": [
-          "An FPGA can sit at the communication boundary between an event sensor and a host. It can timestamp arrivals, decode addresses, buffer bursts, filter regions and implement parallel accumulators with predictable cycle timing.",
-          "It is particularly useful when the host cannot service individual events at the required rate. But the FPGA cannot remove a sustained bandwidth mismatch without reducing the data or adding transport capacity. Choose whether preprocessing preserves the information required by the downstream task before discarding events."
-        ]
-      },
-      {
-        "id": "NMR-CURI-scaling",
-        "question": "Can we compose small neuromorphic chips into a larger computing system?",
-        "family_id": "systems",
-        "aliases": [
-          "Neurogrid",
-          "hierarchical AER"
-        ],
-        "bridge_ids": [
-          "SCALE",
-          "COMM"
-        ],
-        "term_ids": [
-          "nmr-t-0224",
-          "nmr-t-0329"
-        ],
-        "question_type": "decomposition",
-        "task_scope": "open_goal",
-        "answer": [
-          "Combining chips requires more than connecting their neuron identifiers. A distributed network must route events to the right destinations, preserve relevant timing and keep traffic within link and queue capacity. A network that communicates heavily across partitions may spend more energy moving events than computing them.",
-          "Partition by connectivity and activity, not just equal neuron counts. A locally dense subnetwork may fit well on one chip while sparse cross-chip connections use a shared fabric. Measure burst distributions, synchronization error and end-to-end latency as the network grows. More silicon does not automatically yield proportional capability."
-        ]
-      },
-      {
-        "id": "NMR-CURI-better",
-        "question": "When is neuromorphic hardware actually better than ordinary computers?",
-        "family_id": "systems",
-        "aliases": [
-          "neuromorphic energy",
-          "efficient event computing"
-        ],
-        "bridge_ids": [
-          "VALIDATE"
-        ],
-        "term_ids": [
-          "nmr-t-0413",
-          "nmr-t-0411"
-        ],
-        "question_type": "empirical_investigation",
-        "task_scope": "conceptual",
-        "success_criterion": "For a defined workload and quality threshold, compare energy, latency, throughput, accuracy and system overhead against an appropriate conventional baseline.",
-        "answer": [
-          "Neuromorphic hardware can be attractive when computation is naturally sparse, temporal and local: a change triggers a small update rather than evaluating a dense array on every clock. Analog implementations may also exploit device physics for integration or filtering.",
-          "The advantage can disappear if converting frames into spikes, routing dense traffic, calibrating devices or decoding results costs more than the saved work. Compare complete systems at comparable task accuracy, latency and energy, including sensor and host. A chip-level energy number alone cannot establish application-level superiority."
-        ]
-      },
-      {
-        "id": "NMR-CURI-real-proof",
-        "question": "What evidence would show a neuromorphic demo works outside its author's lab?",
-        "family_id": "systems",
-        "aliases": [
-          "reproduce a neuromorphic experiment"
-        ],
-        "bridge_ids": [
-          "VALIDATE"
-        ],
-        "term_ids": [
-          "nmr-t-0376",
-          "nmr-t-0375"
-        ],
-        "question_type": "verification",
-        "task_scope": "conceptual",
-        "success_criterion": "Specify and verify an independent end-to-end reproduction under declared hardware, data and performance conditions, rather than accepting a curated demo.",
-        "answer": [
-          "A demonstration establishes a capability only within its conditions. A sensor that tracks motion in one lighting setup may fail under flicker or camera motion; a neural circuit calibrated by its designer may be difficult for another lab to reproduce.",
-          "Preserve input traces, hardware configuration, bias settings, interfaces, outcome metrics and failure cases. Replaying a recorded event stream isolates the processing system, while a live sensor test includes the acquisition boundary. A third party should be able to distinguish which part of the claimed capability has actually been reconstructed."
-        ]
-      },
-      {
-        "id": "NMR-CURI-what-can-build",
-        "question": "What could I build using event cameras, tiny circuits, and a computer?",
-        "family_id": "systems",
-        "aliases": [
-          "neuromorphic projects",
-          "robotics demo"
-        ],
-        "bridge_ids": [
-          "INTEGRATION",
-          "RETINA",
-          "LOCOMOTION"
-        ],
-        "term_ids": [
-          "nmr-t-0237",
-          "nmr-t-0295"
-        ],
-        "question_type": "decomposition",
-        "task_scope": "open_goal",
-        "answer": [
-          "A useful small project is a fast-motion detector that uses a stream of events to estimate a moving edge's direction, or an event-driven counter that updates only when objects cross a selected boundary. These require event acquisition, time-aware representation, filtering and a measurable outcome.",
-          "Begin with recorded event data before buying specialized hardware. Compare an event-based detector with a frame-binned baseline and examine latency, false positives and processing cost. Then investigate whether an FPGA or analog front end removes a real bottleneck. The hardware choice should emerge from the task rather than precede it."
-        ]
-      },
-      {
-        "id": "NMR-CURI-zero-events",
-        "question": "If event-based data is sparse, why can the system still be busy?",
-        "family_id": "systems",
-        "aliases": [
-          "event overhead"
-        ],
-        "bridge_ids": [
-          "COMM",
-          "VALIDATE"
-        ],
-        "term_ids": [
-          "nmr-t-0217",
-          "nmr-t-0212"
-        ],
-        "question_type": "diagnosis",
-        "task_scope": "conceptual",
-        "answer": [
-          "Sparsity concerns the number of reported events, not necessarily the total work performed. A system may constantly poll an empty queue, maintain a time base, run bias circuits or repeatedly scan a dense state array despite receiving almost no data.",
-          "A genuinely event-driven design blocks or idles when no useful work is available and updates affected state only when necessary. Measure idle power and CPU time separately from event-processing energy. Also distinguish zero genuine events from a saturated or disconnected sensor that silently lost them."
-        ]
-      },
-      {
-        "id": "NMR-CAP-current-mirror",
-        "family_id": "physical",
-        "question": "Can you calculate a MOS current mirror's bias currents and scaling under stated device assumptions?",
-        "aliases": [],
-        "question_type": "execution",
-        "task_scope": "capability_family",
-        "bridge_ids": [
-          "PHYS"
-        ],
-        "target_ids": [
-          "NMR-MIRROR"
-        ],
-        "success_criterion": "Compute the mirror relationship and verify transistor operating regions and mismatch limitations for the given conditions.",
-        "term_ids": [
-          "nmr-t-0067",
-          "nmr-t-0084",
-          "nmr-t-0082"
-        ]
-      },
-      {
-        "id": "NMR-CAP-aer-traffic",
-        "family_id": "spikes",
-        "question": "Can you estimate event-bus throughput and detect when event traffic will overflow a queue?",
-        "aliases": [],
-        "question_type": "execution",
-        "task_scope": "capability_family",
-        "bridge_ids": [
-          "COMM"
-        ],
-        "target_ids": [
-          "NMR-QUEUES"
-        ],
-        "success_criterion": "Given event rates, payload size, service rate and buffer capacity, calculate utilization or backlog and identify a capacity violation.",
-        "term_ids": [
-          "nmr-t-0206",
-          "nmr-t-0207",
-          "nmr-t-0209"
-        ]
-      },
-      {
-        "id": "NMR-TACIT-event-burst",
-        "family_id": "spikes",
-        "question": "Can I preserve useful event-camera timing when a sudden light change floods the bus?",
-        "aliases": [],
-        "bridge_ids": [
-          "COMM",
-          "INTEGRATION"
-        ],
-        "term_ids": [
-          "nmr-t-0206",
-          "nmr-t-0207"
-        ],
-        "question_type": "design",
-        "task_scope": "specified_instance",
-        "applied_challenge": true,
-        "answer": [
-          "A sensor delivers 200,000 events/s for 10 ms, then 20,000 events/s for 90 ms. The receiver serves 100,000 events/s. Find the ideal buffer requirement and clearing time; design a test of the real system."
-        ],
-        "worked_solution": [
-          "During the burst the excess is 100,000 events/s, adding 1,000 queued events. Afterward the net drain is 80,000 events/s, clearing in 12.5 ms. Average arrivals are only 38,000 events/s, hiding the peak. At eight bytes/event the ideal payload backlog is 8,000 bytes; real queues require margin for arbitration and burst variation.",
-          "Replay measured illumination-change and moving-edge traces; record queue high-water marks, drops and timestamp lag. Compare spatial filtering and parallel receivers. The deterministic fluid model is not a measured sensor result."
-        ],
-        "target_ids": [
-          "NMR-AER",
-          "NMR-QUEUES",
-          "NMR-INTEGRATION"
-        ]
-      },
-      {
-        "id": "NMR-TACIT-motion-timing",
-        "family_id": "sensing",
-        "question": "Can I estimate the speed and direction of a moving edge without reconstructing a video?",
-        "aliases": [],
-        "bridge_ids": [
-          "VISUAL-MOTION",
-          "RETINA",
-          "INTEGRATION"
-        ],
-        "term_ids": [
-          "nmr-t-0248",
-          "nmr-t-0249",
-          "nmr-t-0250"
-        ],
-        "question_type": "design",
-        "task_scope": "specified_instance",
-        "applied_challenge": true,
-        "answer": [
-          "An event stream reports a vertical bright edge crossing two adjacent columns separated by one pixel. At column A the event occurs at 10.0 ms; at B at 10.5 ms. Design a local motion estimator and explain how you would prevent lighting flicker from being interpreted as movement."
-        ],
-        "worked_solution": [
-          "The time difference is 0.5 ms over one pixel, suggesting +2000 pixels/s along the column direction. The opposite arrival order gives a negative estimate. This measures the projected image motion, not physical speed without camera geometry and depth.",
-          "Maintain recent timestamps per pixel and compare neighboring events of suitable polarity. Accept locally consistent time differences and reject simultaneous broad image changes or isolated noise. A delay-and-coincidence detector can approximate the same operation at a selected speed; a delay bank supports a range.",
-          "Replay synthetic edges at several speeds and recorded sensor traces containing global illumination changes. Compare error, detection delay and false positives against a frame-binned baseline. Preserve event generation timestamps separately from host arrival time."
-        ],
-        "target_ids": [
-          "NMR-MOTION",
-          "NMR-RETINA",
-          "NMR-ALGORITHMS",
-          "NMR-INTEGRATION"
-        ]
-      },
-      {
-        "id": "NMR-TACIT-retention",
-        "family_id": "physical",
-        "question": "Can I store a sensor measurement as charge long enough for a slow analog computation?",
-        "aliases": [],
-        "bridge_ids": [
-          "DYNAMICS",
-          "CONFIG",
-          "PHYS"
-        ],
-        "term_ids": [
-          "nmr-t-0074",
-          "nmr-t-0077"
-        ],
-        "question_type": "design",
-        "task_scope": "specified_instance",
-        "applied_challenge": true,
-        "answer": [
-          "A 2 pF capacitor stores an analog voltage. It must drift by no more than 5 mV over 20 ms before readout. Assume a constant worst-case leakage current. Find the leakage limit, compare thermal sampling noise at 300 K and decide what to test on silicon."
-        ],
-        "worked_solution": [
-          "From ΔV=IΔt/C, I≤CΔV/Δt=0.5 pA. The idealized RMS sampling noise √(kT/C) is approximately 45 µV at 300 K, much smaller than 5 mV. The calculation suggests leakage and switch-induced charge errors may be more consequential than this thermal bound.",
-          "Increasing capacitance tenfold increases allowable leakage tenfold and reduces the sampling-noise voltage by √10, but costs area and acquisition energy. Alternatively refresh the value or store it digitally if long retention is required. Determine whether the analog representation is actually beneficial to the rest of the computation.",
-          "Measure retention versus stored voltage, time and temperature; repeat across devices and separate immediate sampling error from gradual drift. A constant-leakage calculation is an initial bound, not a measured semiconductor property."
-        ],
-        "target_ids": [
-          "NMR-DYNAMICS",
-          "NMR-BIAS",
-          "NMR-CONFIG",
-          "NMR-PHYS"
-        ]
-      },
-      {
-        "id": "NMR-TACIT-event-system",
-        "family_id": "systems",
-        "question": "Can an event camera really make a battery-powered motion detector more efficient?",
-        "aliases": [],
-        "bridge_ids": [
-          "VALIDATE",
-          "RETINA",
-          "COMM"
-        ],
-        "term_ids": [
-          "nmr-t-0413",
-          "nmr-t-0411"
-        ],
-        "question_type": "design",
-        "task_scope": "specified_instance",
-        "applied_challenge": true,
-        "answer": [
-          "Design a detector that reports fast motion but spends most of its life facing an empty corridor. Compare an event-driven processing path with a frame-based baseline. Suppose the event path has 20 mW idle overhead and costs 0.5 µJ per event; the baseline consumes 100 mW continuously. At what event rate does the simplified power advantage disappear?"
-        ],
-        "worked_solution": [
-          "The event path's average power is 20 mW+0.5 µJ·r. Setting it to 100 mW gives r=160,000 events/s. At 10,000 events/s it uses 25 mW in the model, while at 300,000 events/s it uses 170 mW. Sparse scenes can be favorable and busy ones unfavorable even on identical hardware.",
-          "Define comparable task quality first: detection latency, missed targets and false alarms. Global flicker can increase event rate without increasing useful detections. A filter or FPGA preprocessor may reduce downstream work, but its own energy and information loss belong in the total.",
-          "Replay a distribution of quiet, moving and flickering scenes. Measure wall-clock energy across the sensor, processing and communication boundaries and check detection quality. The numbers are illustrative; the experiment would determine whether the hypothesized advantage survives a representative workload."
-        ],
-        "target_ids": [
-          "NMR-VALIDATE",
-          "NMR-INTEGRATION",
-          "NMR-RETINA",
-          "NMR-QUEUES"
-        ]
-      }
-    ],
     "entry_policy": "Search through stable concept IDs and natural questions. The glossary has independent breadth and may contain terms with no mapped question; never force every vocabulary term into technical nodes."
   },
   "navigation_bridges": [
@@ -1770,7 +993,7 @@
             "nmr-t-0057",
             "nmr-t-0067"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "MEAD-1989",
               "ref": "3",
@@ -1791,7 +1014,7 @@
             "nmr-t-0077",
             "nmr-t-0114"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "MEAD-1989",
               "ref": "7",
@@ -1822,7 +1045,7 @@
           "term_ids": [
             "nmr-t-0125"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "MEAD-1989",
               "ref": "9",
@@ -1841,7 +1064,7 @@
           "term_ids": [
             "nmr-t-0114"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "MEAD-1989",
               "ref": "7",
@@ -1871,7 +1094,7 @@
             "nmr-t-0146",
             "nmr-t-0025"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "7",
@@ -1892,7 +1115,7 @@
             "nmr-t-0022",
             "nmr-t-0002"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "MEAD-1989",
               "ref": "4",
@@ -1925,7 +1148,7 @@
             "nmr-t-0187",
             "nmr-t-0197"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "2",
@@ -1946,7 +1169,7 @@
             "nmr-t-0206",
             "nmr-t-0207"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "2",
@@ -1978,7 +1201,7 @@
             "nmr-t-0232",
             "nmr-t-0246"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "3",
@@ -1999,7 +1222,7 @@
             "nmr-t-0256",
             "nmr-t-0346"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "3",
@@ -2032,7 +1255,7 @@
             "nmr-t-0274",
             "nmr-t-0276"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "MEAD-1989",
               "ref": "16",
@@ -2052,7 +1275,7 @@
           "term_ids": [
             "nmr-t-0281"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "4",
@@ -2083,7 +1306,7 @@
             "nmr-t-0171",
             "nmr-t-0169"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "6",
@@ -2103,7 +1326,7 @@
             "nmr-t-0167",
             "nmr-t-0166"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "6",
@@ -2136,7 +1359,7 @@
             "nmr-t-0097",
             "nmr-t-0085"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "10",
@@ -2157,7 +1380,7 @@
             "nmr-t-0082",
             "nmr-t-0069"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "11",
@@ -2190,7 +1413,7 @@
             "nmr-t-0195",
             "nmr-t-0345"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "14",
@@ -2211,7 +1434,7 @@
             "nmr-t-0048",
             "nmr-t-0297"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "5",
@@ -2243,7 +1466,7 @@
             "nmr-t-0048",
             "nmr-t-0290"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "5",
@@ -2264,7 +1487,7 @@
             "nmr-t-0295",
             "nmr-t-0297"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "5",
@@ -2298,7 +1521,7 @@
             "nmr-t-0224",
             "nmr-t-0329"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "16",
@@ -2319,7 +1542,7 @@
             "nmr-t-0411",
             "nmr-t-0376"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "16",
@@ -2352,7 +1575,7 @@
             "nmr-t-0413",
             "nmr-t-0367"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "LIU-2015",
               "ref": "14",
@@ -2372,7 +1595,7 @@
             "nmr-t-0375",
             "nmr-t-0411"
           ],
-          "section_targets": [
+          "references": [
             {
               "source_id": "MEAD-1989",
               "ref": "13",
@@ -2401,18 +1624,18 @@
           "targets": [
             "NMR-MOTION"
           ],
-          "section_targets": [
+          "term_ids": [
+            "nmr-t-0250",
+            "nmr-t-0249",
+            "nmr-t-0248"
+          ],
+          "references": [
             {
               "source_id": "MEAD-1989",
               "ref": "14",
               "level": "toc_only",
               "why": "Optical Motion Sensor · printed p. 229"
             }
-          ],
-          "term_ids": [
-            "nmr-t-0250",
-            "nmr-t-0249",
-            "nmr-t-0248"
           ]
         }
       ],
@@ -2439,14 +1662,6 @@
         "NMR-DYNAMICS",
         "NMR-SPIKE"
       ],
-      "parent_overrides": {
-        "NMR-PHYS": "NMR-ROOT",
-        "NMR-MIRROR": "NMR-ROOT",
-        "NMR-ANALOG": "NMR-ROOT",
-        "NMR-AGGREGATE": "NMR-ROOT",
-        "NMR-DYNAMICS": "NMR-ROOT",
-        "NMR-SPIKE": "NMR-ROOT"
-      },
       "family_ids": [
         "physical",
         "spikes"
@@ -2470,13 +1685,6 @@
         "NMR-DYNAMICS",
         "NMR-ALGORITHMS"
       ],
-      "parent_overrides": {
-        "NMR-RETINA": "NMR-ROOT",
-        "NMR-COCHLEA": "NMR-ROOT",
-        "NMR-MOTION": "NMR-ROOT",
-        "NMR-DYNAMICS": "NMR-ROOT",
-        "NMR-ALGORITHMS": "NMR-ROOT"
-      },
       "family_ids": [
         "sensing"
       ],
@@ -2500,14 +1708,6 @@
         "NMR-CONFIG",
         "NMR-BIAS"
       ],
-      "parent_overrides": {
-        "NMR-SPIKE": "NMR-ROOT",
-        "NMR-AER": "NMR-ROOT",
-        "NMR-QUEUES": "NMR-ROOT",
-        "NMR-LEARNING": "NMR-ROOT",
-        "NMR-CONFIG": "NMR-ROOT",
-        "NMR-BIAS": "NMR-ROOT"
-      },
       "family_ids": [
         "spikes",
         "learning"
@@ -2532,14 +1732,6 @@
         "NMR-AER",
         "NMR-VALIDATE"
       ],
-      "parent_overrides": {
-        "NMR-INTEGRATION": "NMR-ROOT",
-        "NMR-ALGORITHMS": "NMR-ROOT",
-        "NMR-RETINA": "NMR-ROOT",
-        "NMR-LOCOMOTION": "NMR-ROOT",
-        "NMR-AER": "NMR-ROOT",
-        "NMR-VALIDATE": "NMR-ROOT"
-      },
       "family_ids": [
         "systems",
         "sensing"
@@ -2564,14 +1756,6 @@
         "NMR-LEARNING",
         "NMR-BIAS"
       ],
-      "parent_overrides": {
-        "NMR-SCALE": "NMR-ROOT",
-        "NMR-QUEUES": "NMR-ROOT",
-        "NMR-INTEGRATION": "NMR-ROOT",
-        "NMR-VALIDATE": "NMR-ROOT",
-        "NMR-LEARNING": "NMR-ROOT",
-        "NMR-BIAS": "NMR-ROOT"
-      },
       "family_ids": [
         "systems",
         "learning"
@@ -2592,7 +1776,6 @@
       "mechanism_explanation": "Neuromorphic design explores physical time constants, local nonlinearities, sparse events, plastic couplings, and sensory structures; evaluate whole-device usefulness rather than neuron counts.",
       "status": "active_question",
       "evidence_status": "active_question",
-      "source_sections": [],
       "term_ids": [
         "nmr-t-0103",
         "nmr-t-0104",
@@ -2609,15 +1792,6 @@
       "mechanism_explanation": "Mead's Ch. 3 analyzes MOS operation below threshold: low currents and an approximately exponential current-voltage relation can implement tunable analog behavior, at the cost of sensitivity to device conditions and mismatch.",
       "status": "source_section_inspected",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
-        {
-          "source_id": "MEAD-1989",
-          "section": "Ch. 3 · Subthreshold Operation",
-          "pages": "Printed p. 33",
-          "page_scheme": "printed",
-          "locator_level": "inspected"
-        }
-      ],
       "term_ids": [
         "nmr-t-0057",
         "nmr-t-0061",
@@ -2630,6 +1804,15 @@
           "mechanism": "Below-threshold MOS current responds approximately exponentially to gate-control voltage, making nonlinear functions available through device behavior.",
           "discriminating_observation": "Compare current over a voltage sweep and check mismatch, bias and thermal dependence."
         }
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-1989",
+          "section": "Ch. 3 · Subthreshold Operation",
+          "pages": "Printed p. 33",
+          "page_scheme": "printed",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -2641,7 +1824,13 @@
       "mechanism_explanation": "Mead explains diode-connected MOS devices and current mirrors as foundational analog current sources/sinks. Output accuracy is constrained by matching, voltage headroom and operating regime; it is not guaranteed by the symbol alone.",
       "status": "source_section_inspected",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0067",
+        "nmr-t-0084",
+        "nmr-t-0082"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "MEAD-1989",
           "section": "Ch. 3 · Current Mirrors",
@@ -2656,13 +1845,7 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0067",
-        "nmr-t-0084",
-        "nmr-t-0082"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-ANALOG",
@@ -2673,7 +1856,13 @@
       "mechanism_explanation": "Mead Ch. 6 covers elementary current/voltage arithmetic, four-quadrant multiplication and exponentials/logarithms. Its presence in the TOC is a design lead; operating accuracy and modern implementation remain unverified.",
       "status": "candidate",
       "evidence_status": "candidate",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0102",
+        "nmr-t-0108",
+        "nmr-t-0105"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "MEAD-1989",
           "section": "Ch. 6 · Arithmetic functions and nonlinear operations",
@@ -2681,13 +1870,7 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0102",
-        "nmr-t-0108",
-        "nmr-t-0105"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-AGGREGATE",
@@ -2698,7 +1881,13 @@
       "mechanism_explanation": "Mead Ch. 7 discusses locally coupled signal aggregation; its HRes example implements an electronically controlled resistive connection rather than requiring a fixed physical resistor. The network's computation emerges from coupled elements, not a serial pass through pixels.",
       "status": "source_section_inspected",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0114",
+        "nmr-t-0116",
+        "nmr-t-0119"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "MEAD-1989",
           "section": "Ch. 7 · Horizontal Resistor (HRes) Circuit",
@@ -2706,13 +1895,7 @@
           "page_scheme": "printed",
           "locator_level": "inspected"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0114",
-        "nmr-t-0116",
-        "nmr-t-0119"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-DYNAMICS",
@@ -2723,7 +1906,13 @@
       "mechanism_explanation": "Mead Chs. 8–11 develop time-varying circuits, integrator/follower stages, differentiators and second-order sections; transfer functions relate input and output over time. The book's chapter map supplies candidates rather than a tested modern analog design.",
       "status": "candidate",
       "evidence_status": "candidate",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0077",
+        "nmr-t-0125",
+        "nmr-t-0130"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "MEAD-1989",
           "section": "Ch. 8 · RC/time-varying systems",
@@ -2745,13 +1934,7 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0077",
-        "nmr-t-0125",
-        "nmr-t-0130"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-SPIKE",
@@ -2762,7 +1945,20 @@
       "mechanism_explanation": "Mead Ch. 12 describes an axon-hillock circuit that integrates injected current to produce events, including leak-dependent threshold effects. The 2015 Ch. 7 discusses explicit silicon threshold and refractory circuits; both contain actual device mechanisms.",
       "status": "source_section_inspected",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0148",
+        "nmr-t-0146",
+        "nmr-t-0024",
+        "nmr-t-0025"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Threshold-and-reset circuit versus arbitrary pulses",
+          "mechanism": "A silicon neuron integrates input current until a switching threshold and then resets or becomes refractory; pulse recurrence depends on membrane leak and input.",
+          "discriminating_observation": "Sweep injected current and measure firing threshold, rate, reset timing and refractory response."
+        }
+      ],
+      "references": [
         {
           "source_id": "MEAD-1989",
           "section": "Ch. 12 · The Axon-Hillock Circuit",
@@ -2777,19 +1973,6 @@
           "page_scheme": "printed",
           "locator_level": "inspected"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0148",
-        "nmr-t-0146",
-        "nmr-t-0024",
-        "nmr-t-0025"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Threshold-and-reset circuit versus arbitrary pulses",
-          "mechanism": "A silicon neuron integrates input current until a switching threshold and then resets or becomes refractory; pulse recurrence depends on membrane leak and input.",
-          "discriminating_observation": "Sweep injected current and measure firing threshold, rate, reset timing and refractory response."
-        }
       ]
     },
     {
@@ -2801,7 +1984,20 @@
       "mechanism_explanation": "The 2015 book Ch. 2 lays out address-event representations, arbitered access, routing, decoders and scaling concerns. An address representing a firing source is not the same as transferring a full continuous analog waveform.",
       "status": "source_section_inspected",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0187",
+        "nmr-t-0197",
+        "nmr-t-0199",
+        "nmr-t-0202"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Event identity versus full waveform",
+          "mechanism": "Address-event representation transports which source fired and optionally when; it does not automatically encode amplitude or continuous-time state.",
+          "discriminating_observation": "Determine what address, timestamp and protocol bits are actually transmitted and what the receiver can reconstruct."
+        }
+      ],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 2 · Address-Event Representation",
@@ -2816,19 +2012,6 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0187",
-        "nmr-t-0197",
-        "nmr-t-0199",
-        "nmr-t-0202"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Event identity versus full waveform",
-          "mechanism": "Address-event representation transports which source fired and optionally when; it does not automatically encode amplitude or continuous-time state.",
-          "discriminating_observation": "Determine what address, timestamp and protocol bits are actually transmitted and what the receiver can reconstruct."
-        }
       ]
     },
     {
@@ -2840,7 +2023,20 @@
       "mechanism_explanation": "In the 2015 Ch. 2 §2.3.3, queueing events preserves spikes while distorting their delivery times; dropping events preserves newer timing at the cost of fidelity. The throughput/latency tradeoff changes with offered load and service-time distribution.",
       "status": "source_section_inspected",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0206",
+        "nmr-t-0207",
+        "nmr-t-0209",
+        "nmr-t-0211"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Preserving spikes versus preserving time",
+          "mechanism": "Queueing prevents event loss but delays delivery; dropping spikes may keep recent timing responsive while removing evidence.",
+          "discriminating_observation": "Increase offered load and measure dropped-event rate, timestamp fidelity, latency and task outcome."
+        }
+      ],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 2 · Queueing versus Dropping Spikes",
@@ -2855,19 +2051,6 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0206",
-        "nmr-t-0207",
-        "nmr-t-0209",
-        "nmr-t-0211"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Preserving spikes versus preserving time",
-          "mechanism": "Queueing prevents event loss but delays delivery; dropping spikes may keep recent timing responsive while removing evidence.",
-          "discriminating_observation": "Increase offered load and measure dropped-event rate, timestamp fidelity, latency and task outcome."
-        }
       ]
     },
     {
@@ -2879,7 +2062,20 @@
       "mechanism_explanation": "The 2015 Ch. 3 compares asynchronous event-based pixels with frame readouts, discusses DVS implementations, and explicitly notes leakage-generated background events unrelated to the scene. Such a sensor is not noise-free or a universal replacement for intensity frames.",
       "status": "source_section_inspected",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0232",
+        "nmr-t-0246",
+        "nmr-t-0256",
+        "nmr-t-0237"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Sparse change detection versus a complete frame",
+          "mechanism": "A DVS can be quiet in a static scene because it chiefly responds to brightness changes, but sensor leakage and scene noise generate background events.",
+          "discriminating_observation": "Hold a stationary scene, vary brightness, and distinguish leak-generated from scene-generated events."
+        }
+      ],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 3 · Event-Based Pixels Versus Synchronous Frames",
@@ -2901,19 +2097,6 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0232",
-        "nmr-t-0246",
-        "nmr-t-0256",
-        "nmr-t-0237"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Sparse change detection versus a complete frame",
-          "mechanism": "A DVS can be quiet in a static scene because it chiefly responds to brightness changes, but sensor leakage and scene noise generate background events.",
-          "discriminating_observation": "Hold a stationary scene, vary brightness, and distinguish leak-generated from scene-generated events."
-        }
       ]
     },
     {
@@ -2925,7 +2108,13 @@
       "mechanism_explanation": "Mead's Ch. 16 and 2015 Chs. 4/9 organize electronic cochlear designs around traveling waves, delay lines, bandpass sections and gain control. The source map establishes mechanisms to examine, not current auditory sensor fidelity.",
       "status": "candidate",
       "evidence_status": "candidate",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0274",
+        "nmr-t-0276",
+        "nmr-t-0277"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "MEAD-1989",
           "section": "Ch. 16 · Electronic Cochlea",
@@ -2947,13 +2136,7 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0274",
-        "nmr-t-0276",
-        "nmr-t-0277"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-MOTION",
@@ -2964,7 +2147,13 @@
       "mechanism_explanation": "Mead Ch. 14 includes analog optical-motion computation, constraint solving and least-squares/gradient-descent solutions. Exact range, noise robustness and reconstructability require examining the worked circuit and measurements.",
       "status": "candidate",
       "evidence_status": "candidate",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0250",
+        "nmr-t-0249",
+        "nmr-t-0248"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "MEAD-1989",
           "section": "Ch. 14 · Optical Motion Sensor",
@@ -2972,13 +2161,7 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0250",
-        "nmr-t-0249",
-        "nmr-t-0248"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-LEARNING",
@@ -2989,7 +2172,20 @@
       "mechanism_explanation": "The 2015 Ch. 6 §6.2.2 demonstrates the mathematical issue: bounded, bistable weights can lose earlier states on modification. The same chapter presents attractor circuits and on-chip visual learning as distinct memory/retrieval mechanisms, not one universal learning rule.",
       "status": "source_section_inspected",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0171",
+        "nmr-t-0169",
+        "nmr-t-0167",
+        "nmr-t-0176"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Working memory versus lasting synaptic storage",
+          "mechanism": "Finite-state synapses can overwrite earlier information even if attractor dynamics give robust transient recall.",
+          "discriminating_observation": "Compare retrieval after new learning and verify weight retention separately from network activation."
+        }
+      ],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 6 · The Problem of Memory Maintenance: Quantitative Analysis",
@@ -3011,19 +2207,6 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0171",
-        "nmr-t-0169",
-        "nmr-t-0167",
-        "nmr-t-0176"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Working memory versus lasting synaptic storage",
-          "mechanism": "Finite-state synapses can overwrite earlier information even if attractor dynamics give robust transient recall.",
-          "discriminating_observation": "Compare retrieval after new learning and verify weight retention separately from network activation."
-        }
       ]
     },
     {
@@ -3035,7 +2218,13 @@
       "mechanism_explanation": "The 2015 Ch. 10 lists floating-gate charge changes, precision programming, field-programmable analog arrays and analog in-memory computation. Whether a given device holds calibration or supports real learning requires examining its implementation.",
       "status": "candidate",
       "evidence_status": "candidate",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0097",
+        "nmr-t-0101",
+        "nmr-t-0306"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 10 · Floating-Gate Circuit Basics",
@@ -3050,13 +2239,7 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0097",
-        "nmr-t-0101",
-        "nmr-t-0306"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-BIAS",
@@ -3067,7 +2250,13 @@
       "mechanism_explanation": "The 2015 Ch. 11 covers master bias, startup, fine current splitting and monitoring. Since analog functions often depend exponentially on bias, stability and process variation may overwhelm an idealized model.",
       "status": "candidate",
       "evidence_status": "candidate",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0085",
+        "nmr-t-0069",
+        "nmr-t-0086"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 11 · Current Splitters",
@@ -3082,13 +2271,7 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0085",
-        "nmr-t-0069",
-        "nmr-t-0086"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-INTEGRATION",
@@ -3099,7 +2282,19 @@
       "mechanism_explanation": "The 2015 Ch. 14 §14.4.3 distinguishes capture fidelity from online reaction latency: hardware time stamps can preserve event intervals for offline analysis even when later software processing is slow, whereas closed-loop systems still require low end-to-end latency.",
       "status": "source_section_inspected",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0345",
+        "nmr-t-0195",
+        "nmr-t-0212"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Recorded time versus reaction time",
+          "mechanism": "Hardware-timestamped events can preserve relative timing through delayed offline processing, but feedback systems cannot disregard added pipeline latency.",
+          "discriminating_observation": "Compare recorded event timestamps to actual closed-loop sensor-to-actuator latency."
+        }
+      ],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 14 · Bandwidth and Latency",
@@ -3121,18 +2316,6 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0345",
-        "nmr-t-0195",
-        "nmr-t-0212"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Recorded time versus reaction time",
-          "mechanism": "Hardware-timestamped events can preserve relative timing through delayed offline processing, but feedback systems cannot disregard added pipeline latency.",
-          "discriminating_observation": "Compare recorded event timestamps to actual closed-loop sensor-to-actuator latency."
-        }
       ]
     },
     {
@@ -3144,7 +2327,13 @@
       "mechanism_explanation": "The 2015 Ch. 15 maps event noise reduction, timestamp maps, labeling, visual tracking and event-based audio processing; a meaningful implementation must preserve the event timing and errors needed by its task.",
       "status": "candidate",
       "evidence_status": "candidate",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0345",
+        "nmr-t-0346",
+        "nmr-t-0252"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 15 · Noise Reduction Filters",
@@ -3159,13 +2348,7 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0345",
-        "nmr-t-0346",
-        "nmr-t-0252"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-LOCOMOTION",
@@ -3176,7 +2359,13 @@
       "mechanism_explanation": "The 2015 Ch. 5 describes basic CPG construction and robotics/neuroprosthesis examples. Its hardware or biological generality requires explicit sensing, body dynamics and measured stability.",
       "status": "candidate",
       "evidence_status": "candidate",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0048",
+        "nmr-t-0290",
+        "nmr-t-0297"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 5 · Basic CPG Construction",
@@ -3191,13 +2380,7 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0048",
-        "nmr-t-0290",
-        "nmr-t-0297"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-SCALE",
@@ -3208,7 +2391,14 @@
       "mechanism_explanation": "The 2015 Ch. 16 describes hierarchical AER, Neurogrid and large system examples. Evaluate event traffic, bias tuning, routability, sensor integration and actual task utility rather than extrapolating only a neuron count.",
       "status": "candidate",
       "evidence_status": "candidate",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0224",
+        "nmr-t-0330",
+        "nmr-t-0199",
+        "nmr-t-0329"
+      ],
+      "technical_distinctions": [],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 16 · Hierarchical AER",
@@ -3223,14 +2413,7 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "nmr-t-0224",
-        "nmr-t-0330",
-        "nmr-t-0199",
-        "nmr-t-0329"
-      ],
-      "technical_distinctions": []
+      ]
     },
     {
       "id": "NMR-VALIDATE",
@@ -3241,7 +2424,20 @@
       "mechanism_explanation": "Compare representative end-to-end sensor→event transport→algorithm→actuator or output workflows against frame-based/digital baselines. This is an experiment proposal arising from the two books, not a certified comparative result.",
       "status": "active_question",
       "evidence_status": "active_question",
-      "source_sections": [
+      "term_ids": [
+        "nmr-t-0367",
+        "nmr-t-0411",
+        "nmr-t-0413",
+        "nmr-t-0376"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Internal chip efficiency versus whole-system usefulness",
+          "mechanism": "A low-energy neuron circuit can be outweighed by event buses, host processing, conversion and sensing overhead.",
+          "discriminating_observation": "Measure power, response time and task correctness at matched workload boundaries against a conventional baseline."
+        }
+      ],
+      "references": [
         {
           "source_id": "LIU-2015",
           "section": "Ch. 2 · AER Design Trade-offs",
@@ -3263,20 +2459,816 @@
           "page_scheme": "printed",
           "locator_level": "toc_only"
         }
+      ]
+    },
+    {
+      "id": "NMR-CURI-why-analog",
+      "question": "Why might a transistor do a calculation without executing instructions?",
+      "family_id": "physical",
+      "aliases": [
+        "analog computer",
+        "subthreshold transistor"
+      ],
+      "bridge_ids": [
+        "PHYS"
       ],
       "term_ids": [
-        "nmr-t-0367",
-        "nmr-t-0411",
-        "nmr-t-0413",
-        "nmr-t-0376"
+        "nmr-t-0057",
+        "nmr-t-0102"
       ],
-      "technical_distinctions": [
-        {
-          "contrast": "Internal chip efficiency versus whole-system usefulness",
-          "mechanism": "A low-energy neuron circuit can be outweighed by event buses, host processing, conversion and sensing overhead.",
-          "discriminating_observation": "Measure power, response time and task correctness at matched workload boundaries against a conventional baseline."
-        }
-      ]
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A transistor already embodies a mathematical relationship between voltages and currents. In weak inversion a MOS transistor's drain current is approximately exponential in its gate voltage under suitable conditions. Connect devices so their voltages add, and the exponential relationship can turn addition in voltage into multiplication of current ratios.",
+        "Kirchhoff's current law also adds currents at a node without issuing an instruction. The computation happens as the circuit settles. The price is that device mismatch, temperature, noise, finite voltage headroom and settling time become computational errors. An analog computer exploits physics as its representation instead of first translating everything into binary numbers."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-why-small-current",
+      "question": "Why do tiny currents matter in brain-inspired chips?",
+      "family_id": "physical",
+      "aliases": [
+        "low power neuromorphic circuits"
+      ],
+      "bridge_ids": [
+        "PHYS"
+      ],
+      "term_ids": [
+        "nmr-t-0057",
+        "nmr-t-0087"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A capacitor changes voltage according to I=C·dV/dt. With a 1 pF capacitor and 1 pA of current, the voltage changes about 1 V per second. Tiny currents can therefore produce behavior on biological time scales using capacitances small enough to integrate on silicon.",
+        "But shrinking current does not make everything better. Leakage, mismatch and noise become more consequential, and a slow signal may take too long to settle. The design choice is a relationship between energy, time scale, dynamic range and reliability rather than a competition to use the fewest electrons."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-copy-current",
+      "question": "How does one circuit copy a tiny electrical current into another?",
+      "family_id": "physical",
+      "aliases": [
+        "current mirroring"
+      ],
+      "bridge_ids": [
+        "PHYS"
+      ],
+      "term_ids": [
+        "nmr-t-0067"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A basic MOS current mirror passes a reference current through a diode-connected transistor, establishing a gate voltage. A second transistor shares that gate and source voltage, so under matching device conditions it conducts a related current. Changing the ratio of transistor dimensions can scale the current.",
+        "The copy is approximate: unequal drain voltages, channel-length modulation, threshold mismatch and insufficient voltage headroom change it. A mirror is a useful primitive because it can distribute a bias or duplicate a signal without digitizing it. Cascoding can improve current accuracy but consumes additional voltage headroom."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-calculator-circuit",
+      "question": "Can multiplication be done with a circuit instead of a program?",
+      "family_id": "physical",
+      "aliases": [
+        "analog multiply",
+        "physical arithmetic"
+      ],
+      "bridge_ids": [
+        "PHYS"
+      ],
+      "term_ids": [
+        "nmr-t-0105"
+      ],
+      "question_type": "design",
+      "task_scope": "open_goal",
+      "answer": [
+        "Currents can be summed simply by joining branches. Multiplication requires a nonlinear relationship or modulation: a translinear circuit uses exponential device laws so sums of junction voltages around a loop constrain products of currents.",
+        "For example, if matched exponential devices establish V₁+V₂=V₃+V₄, then ideally I₁I₂=I₃I₄. Holding I₄ fixed gives a scaled product of two input currents. Accuracy depends on whether the devices really follow the assumed law. A digital multiplier handles precision differently; an analog product trades exactness and programmability for a directly embodied operation."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-analog-memory",
+      "question": "Can a circuit remember a value just by holding charge?",
+      "family_id": "physical",
+      "aliases": [
+        "RC memory",
+        "charge integration"
+      ],
+      "bridge_ids": [
+        "DYNAMICS"
+      ],
+      "term_ids": [
+        "nmr-t-0074",
+        "nmr-t-0077"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A capacitor stores charge Q=CV, so its voltage can represent a value. A switch can sample a signal onto it and then disconnect the input. That value persists for a time without continuously recomputing it.",
+        "Leakage causes drift, and disconnecting the switch can inject charge. Sampling also introduces thermal noise with idealized RMS voltage √(kT/C). A larger capacitor can improve this noise bound but costs area and takes more energy to charge. Unlike a regenerating digital bit, an isolated analog value does not automatically recover from small disturbances."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-neurons-fire",
+      "question": "How does a silicon neuron decide when to fire?",
+      "family_id": "spikes",
+      "aliases": [
+        "silicon neuron spike",
+        "integrate and fire"
+      ],
+      "bridge_ids": [
+        "SPIKES"
+      ],
+      "term_ids": [
+        "nmr-t-0146",
+        "nmr-t-0024"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A simple silicon neuron integrates current onto a capacitor. Its voltage increases as input arrives and can decay through a leak path. When it reaches a threshold, a comparator generates a spike and a reset mechanism returns the state toward its baseline.",
+        "The leaky integrate-and-fire model compresses several physical processes into a useful input–state–output relationship. The membrane time constant determines how widely separated inputs can reinforce each other; the threshold and reset determine firing. Two weak pulses close together may trigger a spike even though either alone would not."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-not-brain",
+      "question": "Is copying a neuron's shape enough to reproduce its intelligence?",
+      "family_id": "spikes",
+      "aliases": [
+        "bio inspiration versus computation"
+      ],
+      "bridge_ids": [
+        "VALIDATE"
+      ],
+      "term_ids": [
+        "nmr-t-0002",
+        "nmr-t-0103"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A neuron's shape is only one part of its behavior. The dynamics of its membrane, synaptic strengths, connection topology, learning rules and interaction with the environment all affect what a network can do.",
+        "Two networks with identical connectivity can learn or behave differently if their synapses change under different rules. Conversely, a highly simplified digital neuron can reproduce a relevant computation without copying its morphology. Decide which observable capability the biological analogy is supposed to explain before investing in fidelity."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-send-spikes",
+      "question": "How can thousands of electronic neurons talk over the same wires?",
+      "family_id": "spikes",
+      "aliases": [
+        "address event communication"
+      ],
+      "bridge_ids": [
+        "COMM"
+      ],
+      "term_ids": [
+        "nmr-t-0187",
+        "nmr-t-0197"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Instead of dedicating a wire to every neuron, address-event representation sends an identifier when a neuron fires. An arbiter chooses among simultaneous requests and shares a communication channel. A receiver decodes the address to deliver the event to the intended destination.",
+        "This replaces spatial wiring with temporal multiplexing. It is efficient when activity is sparse enough, but contention introduces delay and finite throughput. A dense burst may overwhelm a system designed around average activity; the representation has a communication contract, not an unlimited capacity."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-too-many",
+      "question": "What happens if thousands of pixels or neurons fire at once?",
+      "family_id": "spikes",
+      "aliases": [
+        "event bus overload",
+        "neuromorphic traffic"
+      ],
+      "bridge_ids": [
+        "COMM"
+      ],
+      "term_ids": [
+        "nmr-t-0206",
+        "nmr-t-0207"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Sparse average traffic can be bursty. Arbitration serializes simultaneous events on a shared bus; a finite queue absorbs temporary excess arrivals, but sustained overload causes delay or loss. Source timestamps preserve event timing but cannot remove bandwidth bottlenecks. Compare parallel buses, filtering and backpressure using burst traces rather than only mean rates."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-spike-timing",
+      "question": "Why can two spikes carry different information even if they use the same wire?",
+      "family_id": "spikes",
+      "aliases": [
+        "event timing",
+        "spike timestamp"
+      ],
+      "bridge_ids": [
+        "COMM"
+      ],
+      "term_ids": [
+        "nmr-t-0195"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A spike is not necessarily just a binary value. Its time relative to other spikes can carry information, and a receiving circuit can respond differently depending on the order or separation of arrivals. A short-time integration window distinguishes near-simultaneous activity from widely separated events.",
+        "If the transport delays an event, its arrival time may cease to represent its generation time. Source timestamps or timing-aware transport can preserve the distinction. A rate-coded system may tolerate some jitter that a coincidence detector cannot; the code determines which communication errors matter."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-no-frames",
+      "question": "Why would a camera report almost nothing when nothing moves?",
+      "family_id": "sensing",
+      "aliases": [
+        "DVS",
+        "event camera static scene"
+      ],
+      "bridge_ids": [
+        "RETINA"
+      ],
+      "term_ids": [
+        "nmr-t-0232",
+        "nmr-t-0246"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "An event camera compares changes in log intensity locally at each pixel. A change exceeding a threshold generates an event with position, time and polarity. A static scene can generate little traffic, while motion produces events around edges.",
+        "This representation exposes change and timing rather than absolute brightness. Flicker, noise and camera motion can generate traffic even when objects stand still. Efficiency depends on the scene and downstream task."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-dvs-noise",
+      "question": "Why does an event camera sometimes report motion in a still scene?",
+      "family_id": "sensing",
+      "aliases": [
+        "DVS background events"
+      ],
+      "bridge_ids": [
+        "RETINA"
+      ],
+      "term_ids": [
+        "nmr-t-0256",
+        "nmr-t-0257"
+      ],
+      "question_type": "diagnosis",
+      "task_scope": "conceptual",
+      "answer": [
+        "An event pixel reports a change in brightness, not proof that an object moved. Lighting flicker, camera motion, sensor noise and threshold mismatch can all generate events in a nominally still scene. Even a stationary camera facing a flickering lamp can produce a large event stream.",
+        "Inspect spatial and temporal patterns: synchronized events across the whole image suggest illumination changes, while localized moving boundaries suggest motion. Refractory periods, threshold adjustment and event filters can suppress some noise, but may also remove weak real signals. The sensor reports a measurement, not its cause."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-frame-vs-event",
+      "question": "Could event cameras replace ordinary video cameras?",
+      "family_id": "sensing",
+      "aliases": [
+        "frame camera vs DVS"
+      ],
+      "bridge_ids": [
+        "RETINA",
+        "VALIDATE"
+      ],
+      "term_ids": [
+        "nmr-t-0237",
+        "nmr-t-0238"
+      ],
+      "question_type": "transfer",
+      "task_scope": "conceptual",
+      "answer": [
+        "A frame camera periodically captures an intensity image; an event camera reports asynchronous local changes. Fast-moving edges can be represented with fine timing and little redundant static data. But a stationary scene supplies few new events, making absolute intensity, texture and some recognition tasks harder to recover.",
+        "Compare the sensing representation against the task. Tracking a fast moving target may benefit from events, while reading a stationary printed label may favor a frame image. Hybrid sensors and algorithms can exploit complementary information. The relevant comparison includes sensor, transport, reconstruction and compute costs, not only the raw data rate."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-cochlea",
+      "question": "How could a chip separate sounds into different frequencies?",
+      "family_id": "sensing",
+      "aliases": [
+        "silicon cochlea filter"
+      ],
+      "bridge_ids": [
+        "COCHLEA"
+      ],
+      "term_ids": [
+        "nmr-t-0274",
+        "nmr-t-0276"
+      ],
+      "question_type": "design",
+      "task_scope": "open_goal",
+      "answer": [
+        "A bank of filters can divide a sound waveform into frequency bands. An analog cochlea can arrange coupled or parallel circuits with different time constants or resonant frequencies; each channel responds most strongly to part of the spectrum.",
+        "Unlike taking a Fourier transform over a fixed time window, a filter bank can continuously update channel activity as sound arrives. Narrower frequency selectivity generally costs temporal response. A later stage might detect envelopes or emit events when channel activity changes, producing a representation useful for sound recognition."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-visual-motion",
+      "question": "How could a few connected circuits figure out which way something moves?",
+      "family_id": "sensing",
+      "aliases": [
+        "analog optical flow"
+      ],
+      "bridge_ids": [
+        "VISUAL-MOTION"
+      ],
+      "term_ids": [
+        "nmr-t-0248",
+        "nmr-t-0249",
+        "nmr-t-0250"
+      ],
+      "question_type": "design",
+      "task_scope": "open_goal",
+      "target_ids": [
+        "NMR-MOTION"
+      ],
+      "answer": [
+        "Suppose a bright edge passes pixel A and then pixel B. If a delayed event from A coincides with activity at B, that is evidence of motion from A toward B at a speed matching the delay. A reverse detector responds to the opposite order.",
+        "A bank of delays and neighboring detectors can represent direction and approximate velocity without constructing full images. However, motion parallel to a feature may be ambiguous, and illumination changes can activate many detectors. Local measurements need spatial integration and a representation of confidence."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-forget",
+      "question": "Why does learning something new sometimes erase an older memory?",
+      "family_id": "learning",
+      "aliases": [
+        "bounded synapse",
+        "catastrophic forgetting"
+      ],
+      "bridge_ids": [
+        "LEARNING"
+      ],
+      "term_ids": [
+        "nmr-t-0171",
+        "nmr-t-0169"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A shared synaptic weight can contribute to more than one learned pattern. Updating the weights to fit a new task can change the network's response to earlier tasks, even if those earlier examples are never presented again. This is catastrophic interference.",
+        "Replay of older examples, separate parameter subsets, and constraints on important weights attack different causes. A physical analog synapse can also drift without new learning. To distinguish interference from retention failure, test old patterns during new training and during an equally long period without updates."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-plasticity",
+      "question": "Can an electronic synapse become stronger because it is used?",
+      "family_id": "learning",
+      "aliases": [
+        "silicon synaptic plasticity"
+      ],
+      "bridge_ids": [
+        "LEARNING"
+      ],
+      "term_ids": [
+        "nmr-t-0158",
+        "nmr-t-0157"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "An electronic synapse can store a weight as charge, conductance or a digital number. An update circuit can alter that state when presynaptic and postsynaptic events occur in a specified temporal relation. In a spike-timing-dependent rule, the order and interval of spikes can determine whether the weight increases or decreases.",
+        "This does not automatically produce useful learning: the local rule may reinforce correlations irrelevant to the task, and limited weight range can saturate. Measure how repeated controlled spike pairs change the stored value, then test whether those local updates compose into a network-level capability."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-attractor",
+      "question": "Why can a neural network keep remembering a pattern after the input disappears?",
+      "family_id": "learning",
+      "aliases": [
+        "attractor memory"
+      ],
+      "bridge_ids": [
+        "LEARNING"
+      ],
+      "term_ids": [
+        "nmr-t-0167",
+        "nmr-t-0166"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A network can feed its current activity back into itself. If connections reinforce a particular pattern and suppress competing patterns, that state can remain stable after external input disappears. A brief cue may push the network into the basin of attraction of a stored pattern.",
+        "This is memory in the dynamics, rather than in a separately addressed register. Too much recurrent gain can cause runaway activity or oscillation; too little makes the pattern decay. Noise and overlapping stored patterns can move the system into a different attractor. The useful question is which initial states converge to which persistent states."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-program-analog",
+      "question": "Can an analog neural circuit be programmed like digital hardware?",
+      "family_id": "learning",
+      "aliases": [
+        "programmable analog",
+        "floating gate"
+      ],
+      "bridge_ids": [
+        "CONFIG"
+      ],
+      "term_ids": [
+        "nmr-t-0097",
+        "nmr-t-0101"
+      ],
+      "question_type": "transfer",
+      "task_scope": "conceptual",
+      "answer": [
+        "Digital hardware can often reproduce an exact truth table across many chips. An analog neural circuit exposes parameters such as bias currents, thresholds and synaptic gains, and programming means configuring those parameters to obtain a desired dynamical behavior.",
+        "The same setting can produce different time constants or firing rates on different devices because of process variation. Calibration or feedback can map a desired behavior to per-device settings. The software abstraction is then a contract over observable behavior, not a claim that the underlying electrical states are identical."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-bias",
+      "question": "Why do analog neural chips need carefully adjusted bias currents?",
+      "family_id": "learning",
+      "aliases": [
+        "analog bias calibration"
+      ],
+      "bridge_ids": [
+        "CONFIG"
+      ],
+      "term_ids": [
+        "nmr-t-0085",
+        "nmr-t-0082"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A bias current can set the operating point of an analog transistor and thereby determine gain, time constant and dynamic range. In a subthreshold circuit a modest voltage or temperature change can cause a large current change, altering how quickly a neuron integrates or a filter responds.",
+        "A global bias is cheap to distribute, but different devices may need individual correction because they do not match perfectly. Measure the spread of firing rates or filter responses under the same command. Calibration should target the consequential behavior, not just an arbitrary current value."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-movement",
+      "question": "Could an electronic neural circuit help a robot walk?",
+      "family_id": "systems",
+      "aliases": [
+        "CPG robot"
+      ],
+      "bridge_ids": [
+        "LOCOMOTION"
+      ],
+      "term_ids": [
+        "nmr-t-0048",
+        "nmr-t-0290"
+      ],
+      "question_type": "transfer",
+      "task_scope": "open_goal",
+      "answer": [
+        "A walking robot has a rhythmic task: alternating legs must move in coordinated phases. Coupled oscillating circuits can generate such a pattern without a central program calculating every motor position. Sensory feedback can shift the rhythm when a foot contacts the ground early or late.",
+        "This resembles a central pattern generator. But rhythm generation is not balance, load-bearing mechanics or safe locomotion. A useful architecture combines a pattern generator with actuator control, contact sensing and recovery. Test how the rhythm changes under a disturbance rather than only whether it oscillates."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-software",
+      "question": "How does a computer receive and analyze millions of sensor events?",
+      "family_id": "systems",
+      "aliases": [
+        "jAER",
+        "event stream software"
+      ],
+      "bridge_ids": [
+        "INTEGRATION"
+      ],
+      "term_ids": [
+        "nmr-t-0345",
+        "nmr-t-0195"
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A host can receive events as tuples such as (x,y,t,polarity), batch them into buffers and dispatch them to algorithms. Instead of iterating over every pixel every frame, it can update only structures affected by arriving events.",
+        "But allocating an object or issuing a system call for every event can dominate the computation. Binary packed records, bounded queues, vectorized batches and streaming processing reduce overhead. Batching changes latency; dropping events changes information. Preserve source timing and explicit overflow information so downstream software can distinguish silence from loss."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-fpga",
+      "question": "Where does an FPGA fit between a neuromorphic chip and a computer?",
+      "family_id": "systems",
+      "aliases": [
+        "FPGA event bridge"
+      ],
+      "bridge_ids": [
+        "INTEGRATION",
+        "COMM"
+      ],
+      "term_ids": [
+        "nmr-t-0325",
+        "nmr-t-0187"
+      ],
+      "question_type": "transfer",
+      "task_scope": "conceptual",
+      "answer": [
+        "An FPGA can sit at the communication boundary between an event sensor and a host. It can timestamp arrivals, decode addresses, buffer bursts, filter regions and implement parallel accumulators with predictable cycle timing.",
+        "It is particularly useful when the host cannot service individual events at the required rate. But the FPGA cannot remove a sustained bandwidth mismatch without reducing the data or adding transport capacity. Choose whether preprocessing preserves the information required by the downstream task before discarding events."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-scaling",
+      "question": "Can we compose small neuromorphic chips into a larger computing system?",
+      "family_id": "systems",
+      "aliases": [
+        "Neurogrid",
+        "hierarchical AER"
+      ],
+      "bridge_ids": [
+        "SCALE",
+        "COMM"
+      ],
+      "term_ids": [
+        "nmr-t-0224",
+        "nmr-t-0329"
+      ],
+      "question_type": "decomposition",
+      "task_scope": "open_goal",
+      "answer": [
+        "Combining chips requires more than connecting their neuron identifiers. A distributed network must route events to the right destinations, preserve relevant timing and keep traffic within link and queue capacity. A network that communicates heavily across partitions may spend more energy moving events than computing them.",
+        "Partition by connectivity and activity, not just equal neuron counts. A locally dense subnetwork may fit well on one chip while sparse cross-chip connections use a shared fabric. Measure burst distributions, synchronization error and end-to-end latency as the network grows. More silicon does not automatically yield proportional capability."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-better",
+      "question": "When is neuromorphic hardware actually better than ordinary computers?",
+      "family_id": "systems",
+      "aliases": [
+        "neuromorphic energy",
+        "efficient event computing"
+      ],
+      "bridge_ids": [
+        "VALIDATE"
+      ],
+      "term_ids": [
+        "nmr-t-0413",
+        "nmr-t-0411"
+      ],
+      "question_type": "empirical_investigation",
+      "task_scope": "conceptual",
+      "success_criterion": "For a defined workload and quality threshold, compare energy, latency, throughput, accuracy and system overhead against an appropriate conventional baseline.",
+      "answer": [
+        "Neuromorphic hardware can be attractive when computation is naturally sparse, temporal and local: a change triggers a small update rather than evaluating a dense array on every clock. Analog implementations may also exploit device physics for integration or filtering.",
+        "The advantage can disappear if converting frames into spikes, routing dense traffic, calibrating devices or decoding results costs more than the saved work. Compare complete systems at comparable task accuracy, latency and energy, including sensor and host. A chip-level energy number alone cannot establish application-level superiority."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-real-proof",
+      "question": "What evidence would show a neuromorphic demo works outside its author's lab?",
+      "family_id": "systems",
+      "aliases": [
+        "reproduce a neuromorphic experiment"
+      ],
+      "bridge_ids": [
+        "VALIDATE"
+      ],
+      "term_ids": [
+        "nmr-t-0376",
+        "nmr-t-0375"
+      ],
+      "question_type": "verification",
+      "task_scope": "conceptual",
+      "success_criterion": "Specify and verify an independent end-to-end reproduction under declared hardware, data and performance conditions, rather than accepting a curated demo.",
+      "answer": [
+        "A demonstration establishes a capability only within its conditions. A sensor that tracks motion in one lighting setup may fail under flicker or camera motion; a neural circuit calibrated by its designer may be difficult for another lab to reproduce.",
+        "Preserve input traces, hardware configuration, bias settings, interfaces, outcome metrics and failure cases. Replaying a recorded event stream isolates the processing system, while a live sensor test includes the acquisition boundary. A third party should be able to distinguish which part of the claimed capability has actually been reconstructed."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-what-can-build",
+      "question": "What could I build using event cameras, tiny circuits, and a computer?",
+      "family_id": "systems",
+      "aliases": [
+        "neuromorphic projects",
+        "robotics demo"
+      ],
+      "bridge_ids": [
+        "INTEGRATION",
+        "RETINA",
+        "LOCOMOTION"
+      ],
+      "term_ids": [
+        "nmr-t-0237",
+        "nmr-t-0295"
+      ],
+      "question_type": "decomposition",
+      "task_scope": "open_goal",
+      "answer": [
+        "A useful small project is a fast-motion detector that uses a stream of events to estimate a moving edge's direction, or an event-driven counter that updates only when objects cross a selected boundary. These require event acquisition, time-aware representation, filtering and a measurable outcome.",
+        "Begin with recorded event data before buying specialized hardware. Compare an event-based detector with a frame-binned baseline and examine latency, false positives and processing cost. Then investigate whether an FPGA or analog front end removes a real bottleneck. The hardware choice should emerge from the task rather than precede it."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CURI-zero-events",
+      "question": "If event-based data is sparse, why can the system still be busy?",
+      "family_id": "systems",
+      "aliases": [
+        "event overhead"
+      ],
+      "bridge_ids": [
+        "COMM",
+        "VALIDATE"
+      ],
+      "term_ids": [
+        "nmr-t-0217",
+        "nmr-t-0212"
+      ],
+      "question_type": "diagnosis",
+      "task_scope": "conceptual",
+      "answer": [
+        "Sparsity concerns the number of reported events, not necessarily the total work performed. A system may constantly poll an empty queue, maintain a time base, run bias circuits or repeatedly scan a dense state array despite receiving almost no data.",
+        "A genuinely event-driven design blocks or idles when no useful work is available and updates affected state only when necessary. Measure idle power and CPU time separately from event-processing energy. Also distinguish zero genuine events from a saturated or disconnected sensor that silently lost them."
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CAP-current-mirror",
+      "family_id": "physical",
+      "question": "Can you calculate a MOS current mirror's bias currents and scaling under stated device assumptions?",
+      "aliases": [],
+      "question_type": "execution",
+      "task_scope": "capability_family",
+      "bridge_ids": [
+        "PHYS"
+      ],
+      "target_ids": [
+        "NMR-MIRROR"
+      ],
+      "success_criterion": "Compute the mirror relationship and verify transistor operating regions and mismatch limitations for the given conditions.",
+      "term_ids": [
+        "nmr-t-0067",
+        "nmr-t-0084",
+        "nmr-t-0082"
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-CAP-aer-traffic",
+      "family_id": "spikes",
+      "question": "Can you estimate event-bus throughput and detect when event traffic will overflow a queue?",
+      "aliases": [],
+      "question_type": "execution",
+      "task_scope": "capability_family",
+      "bridge_ids": [
+        "COMM"
+      ],
+      "target_ids": [
+        "NMR-QUEUES"
+      ],
+      "success_criterion": "Given event rates, payload size, service rate and buffer capacity, calculate utilization or backlog and identify a capacity violation.",
+      "term_ids": [
+        "nmr-t-0206",
+        "nmr-t-0207",
+        "nmr-t-0209"
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-TACIT-event-burst",
+      "family_id": "spikes",
+      "question": "Can I preserve useful event-camera timing when a sudden light change floods the bus?",
+      "aliases": [],
+      "bridge_ids": [
+        "COMM",
+        "INTEGRATION"
+      ],
+      "term_ids": [
+        "nmr-t-0206",
+        "nmr-t-0207"
+      ],
+      "question_type": "design",
+      "task_scope": "specified_instance",
+      "applied_challenge": true,
+      "answer": [
+        "A sensor delivers 200,000 events/s for 10 ms, then 20,000 events/s for 90 ms. The receiver serves 100,000 events/s. Find the ideal buffer requirement and clearing time; design a test of the real system."
+      ],
+      "worked_solution": [
+        "During the burst the excess is 100,000 events/s, adding 1,000 queued events. Afterward the net drain is 80,000 events/s, clearing in 12.5 ms. Average arrivals are only 38,000 events/s, hiding the peak. At eight bytes/event the ideal payload backlog is 8,000 bytes; real queues require margin for arbitration and burst variation.",
+        "Replay measured illumination-change and moving-edge traces; record queue high-water marks, drops and timestamp lag. Compare spatial filtering and parallel receivers. The deterministic fluid model is not a measured sensor result."
+      ],
+      "target_ids": [
+        "NMR-AER",
+        "NMR-QUEUES",
+        "NMR-INTEGRATION"
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-TACIT-motion-timing",
+      "family_id": "sensing",
+      "question": "Can I estimate the speed and direction of a moving edge without reconstructing a video?",
+      "aliases": [],
+      "bridge_ids": [
+        "VISUAL-MOTION",
+        "RETINA",
+        "INTEGRATION"
+      ],
+      "term_ids": [
+        "nmr-t-0248",
+        "nmr-t-0249",
+        "nmr-t-0250"
+      ],
+      "question_type": "design",
+      "task_scope": "specified_instance",
+      "applied_challenge": true,
+      "answer": [
+        "An event stream reports a vertical bright edge crossing two adjacent columns separated by one pixel. At column A the event occurs at 10.0 ms; at B at 10.5 ms. Design a local motion estimator and explain how you would prevent lighting flicker from being interpreted as movement."
+      ],
+      "worked_solution": [
+        "The time difference is 0.5 ms over one pixel, suggesting +2000 pixels/s along the column direction. The opposite arrival order gives a negative estimate. This measures the projected image motion, not physical speed without camera geometry and depth.",
+        "Maintain recent timestamps per pixel and compare neighboring events of suitable polarity. Accept locally consistent time differences and reject simultaneous broad image changes or isolated noise. A delay-and-coincidence detector can approximate the same operation at a selected speed; a delay bank supports a range.",
+        "Replay synthetic edges at several speeds and recorded sensor traces containing global illumination changes. Compare error, detection delay and false positives against a frame-binned baseline. Preserve event generation timestamps separately from host arrival time."
+      ],
+      "target_ids": [
+        "NMR-MOTION",
+        "NMR-RETINA",
+        "NMR-ALGORITHMS",
+        "NMR-INTEGRATION"
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-TACIT-retention",
+      "family_id": "physical",
+      "question": "Can I store a sensor measurement as charge long enough for a slow analog computation?",
+      "aliases": [],
+      "bridge_ids": [
+        "DYNAMICS",
+        "CONFIG",
+        "PHYS"
+      ],
+      "term_ids": [
+        "nmr-t-0074",
+        "nmr-t-0077"
+      ],
+      "question_type": "design",
+      "task_scope": "specified_instance",
+      "applied_challenge": true,
+      "answer": [
+        "A 2 pF capacitor stores an analog voltage. It must drift by no more than 5 mV over 20 ms before readout. Assume a constant worst-case leakage current. Find the leakage limit, compare thermal sampling noise at 300 K and decide what to test on silicon."
+      ],
+      "worked_solution": [
+        "From ΔV=IΔt/C, I≤CΔV/Δt=0.5 pA. The idealized RMS sampling noise √(kT/C) is approximately 45 µV at 300 K, much smaller than 5 mV. The calculation suggests leakage and switch-induced charge errors may be more consequential than this thermal bound.",
+        "Increasing capacitance tenfold increases allowable leakage tenfold and reduces the sampling-noise voltage by √10, but costs area and acquisition energy. Alternatively refresh the value or store it digitally if long retention is required. Determine whether the analog representation is actually beneficial to the rest of the computation.",
+        "Measure retention versus stored voltage, time and temperature; repeat across devices and separate immediate sampling error from gradual drift. A constant-leakage calculation is an initial bound, not a measured semiconductor property."
+      ],
+      "target_ids": [
+        "NMR-DYNAMICS",
+        "NMR-BIAS",
+        "NMR-CONFIG",
+        "NMR-PHYS"
+      ],
+      "entry": true
+    },
+    {
+      "id": "NMR-TACIT-event-system",
+      "family_id": "systems",
+      "question": "Can an event camera really make a battery-powered motion detector more efficient?",
+      "aliases": [],
+      "bridge_ids": [
+        "VALIDATE",
+        "RETINA",
+        "COMM"
+      ],
+      "term_ids": [
+        "nmr-t-0413",
+        "nmr-t-0411"
+      ],
+      "question_type": "design",
+      "task_scope": "specified_instance",
+      "applied_challenge": true,
+      "answer": [
+        "Design a detector that reports fast motion but spends most of its life facing an empty corridor. Compare an event-driven processing path with a frame-based baseline. Suppose the event path has 20 mW idle overhead and costs 0.5 µJ per event; the baseline consumes 100 mW continuously. At what event rate does the simplified power advantage disappear?"
+      ],
+      "worked_solution": [
+        "The event path's average power is 20 mW+0.5 µJ·r. Setting it to 100 mW gives r=160,000 events/s. At 10,000 events/s it uses 25 mW in the model, while at 300,000 events/s it uses 170 mW. Sparse scenes can be favorable and busy ones unfavorable even on identical hardware.",
+        "Define comparable task quality first: detection latency, missed targets and false alarms. Global flicker can increase event rate without increasing useful detections. A filter or FPGA preprocessor may reduce downstream work, but its own energy and information loss belong in the total.",
+        "Replay a distribution of quiet, moving and flickering scenes. Measure wall-clock energy across the sensor, processing and communication boundaries and check detection quality. The numbers are illustrative; the experiment would determine whether the hypothesized advantage survives a representative workload."
+      ],
+      "target_ids": [
+        "NMR-VALIDATE",
+        "NMR-INTEGRATION",
+        "NMR-RETINA",
+        "NMR-QUEUES"
+      ],
+      "entry": true
     }
   ],
   "relations": [
