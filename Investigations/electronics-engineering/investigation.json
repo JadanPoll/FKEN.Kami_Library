@@ -7377,140 +7377,177 @@
     ],
     "entry_policy": "Curiosity questions can remain ordinary-language. The independently growing domain glossary is a vocabulary landscape, not a list whose terms must all be stuffed into the questions.",
     "redirects": {
-      "ELEC-CURI-led:PHYS:0": "electronics-engineering:PHYS:0",
+      "ELEC-CURI-led:PHYS:0": "ELEC-CURI-analog-compute",
       "ELEC-CURI-led:PHYS:1": "electronics-engineering:PHYS:1",
-      "ELEC-CURI-amplifier:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-CURI-amplifier:AMPLIFY:0": "ELEC-CURI-noisy",
       "ELEC-CURI-amplifier:AMPLIFY:1": "electronics-engineering:AMPLIFY:1",
-      "ELEC-CURI-regulate:REGULATE:0": "electronics-engineering:REGULATE:0",
-      "ELEC-CURI-regulate:REGULATE:1": "electronics-engineering:REGULATE:1",
-      "ELEC-CURI-regulate:CONTROL:0": "electronics-engineering:CONTROL:0",
-      "ELEC-CURI-regulate:CONTROL:1": "electronics-engineering:CONTROL:1",
-      "ELEC-CURI-convert:CONVERT:0": "electronics-engineering:CONVERT:0",
-      "ELEC-CURI-convert:CONVERT:1": "electronics-engineering:CONVERT:1",
-      "ELEC-CURI-supply:MEASURE:0": "electronics-engineering:MEASURE:0",
-      "ELEC-CURI-supply:MEASURE:1": "electronics-engineering:MEASURE:1",
-      "ELEC-CURI-supply:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-regulate:REGULATE:0": "ELEC-CURI-hot",
+      "ELEC-CURI-regulate:REGULATE:1": "ELEC-CURI-efficiency",
+      "ELEC-CURI-regulate:CONTROL:0": "ELEC-CURI-oscillates",
+      "ELEC-CURI-regulate:CONTROL:1": "ELEC-CURI-digital",
+      "ELEC-CURI-convert:CONVERT:0": "ELEC-CURI-convert",
+      "ELEC-CURI-convert:CONVERT:1": "ELEC-CURI-light-load",
+      "ELEC-CURI-supply:MEASURE:0": "ELEC-CURI-scope",
+      "ELEC-CURI-supply:MEASURE:1": "ELEC-CURI-truth",
+      "ELEC-CURI-supply:BOARD:0": "ELEC-CURI-board",
       "ELEC-CURI-supply:BOARD:1": "electronics-engineering:BOARD:1",
-      "ELEC-CURI-analog-compute:PHYS:0": "electronics-engineering:PHYS:0",
+      "ELEC-CURI-analog-compute:PHYS:0": "ELEC-CURI-analog-compute",
       "ELEC-CURI-analog-compute:PHYS:1": "electronics-engineering:PHYS:1",
-      "ELEC-CURI-analog-compute:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-CURI-analog-compute:AMPLIFY:0": "ELEC-CURI-noisy",
       "ELEC-CURI-analog-compute:AMPLIFY:1": "electronics-engineering:AMPLIFY:1",
-      "ELEC-CURI-hot:REGULATE:0": "electronics-engineering:REGULATE:0",
-      "ELEC-CURI-hot:REGULATE:1": "electronics-engineering:REGULATE:1",
-      "ELEC-CURI-hot:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
-      "ELEC-CURI-hot:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
-      "ELEC-CURI-noisy:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-CURI-hot:REGULATE:0": "ELEC-CURI-hot",
+      "ELEC-CURI-hot:REGULATE:1": "ELEC-CURI-efficiency",
+      "ELEC-CURI-hot:MAGNETICS:0": "ELEC-CURI-transformer",
+      "ELEC-CURI-hot:MAGNETICS:1": "ELEC-CURI-isolate",
+      "ELEC-CURI-noisy:AMPLIFY:0": "ELEC-CURI-noisy",
       "ELEC-CURI-noisy:AMPLIFY:1": "electronics-engineering:AMPLIFY:1",
-      "ELEC-CURI-oscillates:CONTROL:0": "electronics-engineering:CONTROL:0",
-      "ELEC-CURI-oscillates:CONTROL:1": "electronics-engineering:CONTROL:1",
-      "ELEC-CURI-oscillates:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-CURI-oscillates:CONTROL:0": "ELEC-CURI-oscillates",
+      "ELEC-CURI-oscillates:CONTROL:1": "ELEC-CURI-digital",
+      "ELEC-CURI-oscillates:AMPLIFY:0": "ELEC-CURI-noisy",
       "ELEC-CURI-oscillates:AMPLIFY:1": "electronics-engineering:AMPLIFY:1",
-      "ELEC-CURI-droops:MEASURE:0": "electronics-engineering:MEASURE:0",
-      "ELEC-CURI-droops:MEASURE:1": "electronics-engineering:MEASURE:1",
-      "ELEC-CURI-droops:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-droops:MEASURE:0": "ELEC-CURI-scope",
+      "ELEC-CURI-droops:MEASURE:1": "ELEC-CURI-truth",
+      "ELEC-CURI-droops:BOARD:0": "ELEC-CURI-board",
       "ELEC-CURI-droops:BOARD:1": "electronics-engineering:BOARD:1",
-      "ELEC-CURI-droops:REGULATE:0": "electronics-engineering:REGULATE:0",
-      "ELEC-CURI-droops:REGULATE:1": "electronics-engineering:REGULATE:1",
-      "ELEC-CURI-wrong-way:CONTROL:0": "electronics-engineering:CONTROL:0",
-      "ELEC-CURI-wrong-way:CONTROL:1": "electronics-engineering:CONTROL:1",
-      "ELEC-CURI-light-load:CONVERT:0": "electronics-engineering:CONVERT:0",
-      "ELEC-CURI-light-load:CONVERT:1": "electronics-engineering:CONVERT:1",
-      "ELEC-CURI-transformer:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
-      "ELEC-CURI-transformer:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
-      "ELEC-CURI-scope:MEASURE:0": "electronics-engineering:MEASURE:0",
-      "ELEC-CURI-scope:MEASURE:1": "electronics-engineering:MEASURE:1",
-      "ELEC-CURI-truth:MEASURE:0": "electronics-engineering:MEASURE:0",
-      "ELEC-CURI-truth:MEASURE:1": "electronics-engineering:MEASURE:1",
-      "ELEC-CURI-adc:INTERFACE:0": "electronics-engineering:INTERFACE:0",
-      "ELEC-CURI-adc:INTERFACE:1": "electronics-engineering:INTERFACE:1",
-      "ELEC-CURI-model:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-droops:REGULATE:0": "ELEC-CURI-hot",
+      "ELEC-CURI-droops:REGULATE:1": "ELEC-CURI-efficiency",
+      "ELEC-CURI-wrong-way:CONTROL:0": "ELEC-CURI-oscillates",
+      "ELEC-CURI-wrong-way:CONTROL:1": "ELEC-CURI-digital",
+      "ELEC-CURI-light-load:CONVERT:0": "ELEC-CURI-convert",
+      "ELEC-CURI-light-load:CONVERT:1": "ELEC-CURI-light-load",
+      "ELEC-CURI-transformer:MAGNETICS:0": "ELEC-CURI-transformer",
+      "ELEC-CURI-transformer:MAGNETICS:1": "ELEC-CURI-isolate",
+      "ELEC-CURI-scope:MEASURE:0": "ELEC-CURI-scope",
+      "ELEC-CURI-scope:MEASURE:1": "ELEC-CURI-truth",
+      "ELEC-CURI-truth:MEASURE:0": "ELEC-CURI-scope",
+      "ELEC-CURI-truth:MEASURE:1": "ELEC-CURI-truth",
+      "ELEC-CURI-adc:INTERFACE:0": "ELEC-CURI-adc",
+      "ELEC-CURI-adc:INTERFACE:1": "ELEC-CURI-sensor",
+      "ELEC-CURI-model:BOARD:0": "ELEC-CURI-board",
       "ELEC-CURI-model:BOARD:1": "electronics-engineering:BOARD:1",
-      "ELEC-CURI-edge:INTERCONNECT:0": "electronics-engineering:INTERCONNECT:0",
-      "ELEC-CURI-edge:INTERCONNECT:1": "electronics-engineering:INTERCONNECT:1",
-      "ELEC-CURI-ringing:INTERCONNECT:0": "electronics-engineering:INTERCONNECT:0",
-      "ELEC-CURI-ringing:INTERCONNECT:1": "electronics-engineering:INTERCONNECT:1",
-      "ELEC-CURI-ground:RETURN:0": "electronics-engineering:RETURN:0",
-      "ELEC-CURI-ground:RETURN:1": "electronics-engineering:RETURN:1",
-      "ELEC-CURI-crosstalk:RETURN:0": "electronics-engineering:RETURN:0",
-      "ELEC-CURI-crosstalk:RETURN:1": "electronics-engineering:RETURN:1",
-      "ELEC-CURI-crosstalk:CLOCK:0": "electronics-engineering:CLOCK:0",
-      "ELEC-CURI-crosstalk:CLOCK:1": "electronics-engineering:CLOCK:1",
-      "ELEC-CURI-clock:CLOCK:0": "electronics-engineering:CLOCK:0",
-      "ELEC-CURI-clock:CLOCK:1": "electronics-engineering:CLOCK:1",
-      "ELEC-CURI-via:CLOCK:0": "electronics-engineering:CLOCK:0",
-      "ELEC-CURI-via:CLOCK:1": "electronics-engineering:CLOCK:1",
-      "ELEC-CURI-isolate:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
-      "ELEC-CURI-isolate:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
-      "ELEC-CURI-efficiency:CONVERT:0": "electronics-engineering:CONVERT:0",
-      "ELEC-CURI-efficiency:CONVERT:1": "electronics-engineering:CONVERT:1",
-      "ELEC-CURI-efficiency:REGULATE:0": "electronics-engineering:REGULATE:0",
-      "ELEC-CURI-efficiency:REGULATE:1": "electronics-engineering:REGULATE:1",
-      "ELEC-CURI-digital:CONTROL:0": "electronics-engineering:CONTROL:0",
-      "ELEC-CURI-digital:CONTROL:1": "electronics-engineering:CONTROL:1",
-      "ELEC-CURI-magnetic:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
-      "ELEC-CURI-magnetic:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
-      "ELEC-CURI-ac:CONVERT:0": "electronics-engineering:CONVERT:0",
-      "ELEC-CURI-ac:CONVERT:1": "electronics-engineering:CONVERT:1",
-      "ELEC-CURI-ac:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
-      "ELEC-CURI-ac:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
-      "ELEC-CURI-choose:PHYS:0": "electronics-engineering:PHYS:0",
+      "ELEC-CURI-edge:INTERCONNECT:0": "ELEC-CURI-edge",
+      "ELEC-CURI-edge:INTERCONNECT:1": "ELEC-CURI-ringing",
+      "ELEC-CURI-ringing:INTERCONNECT:0": "ELEC-CURI-edge",
+      "ELEC-CURI-ringing:INTERCONNECT:1": "ELEC-CURI-ringing",
+      "ELEC-CURI-ground:RETURN:0": "ELEC-CURI-ground",
+      "ELEC-CURI-ground:RETURN:1": "ELEC-CURI-crosstalk",
+      "ELEC-CURI-crosstalk:RETURN:0": "ELEC-CURI-ground",
+      "ELEC-CURI-crosstalk:RETURN:1": "ELEC-CURI-crosstalk",
+      "ELEC-CURI-crosstalk:CLOCK:0": "ELEC-CURI-clock",
+      "ELEC-CURI-crosstalk:CLOCK:1": "ELEC-CURI-via",
+      "ELEC-CURI-clock:CLOCK:0": "ELEC-CURI-clock",
+      "ELEC-CURI-clock:CLOCK:1": "ELEC-CURI-via",
+      "ELEC-CURI-via:CLOCK:0": "ELEC-CURI-clock",
+      "ELEC-CURI-via:CLOCK:1": "ELEC-CURI-via",
+      "ELEC-CURI-isolate:MAGNETICS:0": "ELEC-CURI-transformer",
+      "ELEC-CURI-isolate:MAGNETICS:1": "ELEC-CURI-isolate",
+      "ELEC-CURI-efficiency:CONVERT:0": "ELEC-CURI-convert",
+      "ELEC-CURI-efficiency:CONVERT:1": "ELEC-CURI-light-load",
+      "ELEC-CURI-efficiency:REGULATE:0": "ELEC-CURI-hot",
+      "ELEC-CURI-efficiency:REGULATE:1": "ELEC-CURI-efficiency",
+      "ELEC-CURI-digital:CONTROL:0": "ELEC-CURI-oscillates",
+      "ELEC-CURI-digital:CONTROL:1": "ELEC-CURI-digital",
+      "ELEC-CURI-magnetic:MAGNETICS:0": "ELEC-CURI-transformer",
+      "ELEC-CURI-magnetic:MAGNETICS:1": "ELEC-CURI-isolate",
+      "ELEC-CURI-ac:CONVERT:0": "ELEC-CURI-convert",
+      "ELEC-CURI-ac:CONVERT:1": "ELEC-CURI-light-load",
+      "ELEC-CURI-ac:MAGNETICS:0": "ELEC-CURI-transformer",
+      "ELEC-CURI-ac:MAGNETICS:1": "ELEC-CURI-isolate",
+      "ELEC-CURI-choose:PHYS:0": "ELEC-CURI-analog-compute",
       "ELEC-CURI-choose:PHYS:1": "electronics-engineering:PHYS:1",
-      "ELEC-CURI-choose:INTERFACE:0": "electronics-engineering:INTERFACE:0",
-      "ELEC-CURI-choose:INTERFACE:1": "electronics-engineering:INTERFACE:1",
-      "ELEC-CURI-sensor:INTERFACE:0": "electronics-engineering:INTERFACE:0",
-      "ELEC-CURI-sensor:INTERFACE:1": "electronics-engineering:INTERFACE:1",
-      "ELEC-CURI-board:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-choose:INTERFACE:0": "ELEC-CURI-adc",
+      "ELEC-CURI-choose:INTERFACE:1": "ELEC-CURI-sensor",
+      "ELEC-CURI-sensor:INTERFACE:0": "ELEC-CURI-adc",
+      "ELEC-CURI-sensor:INTERFACE:1": "ELEC-CURI-sensor",
+      "ELEC-CURI-board:BOARD:0": "ELEC-CURI-board",
       "ELEC-CURI-board:BOARD:1": "electronics-engineering:BOARD:1",
-      "ELEC-CURI-board:RETURN:0": "electronics-engineering:RETURN:0",
-      "ELEC-CURI-board:RETURN:1": "electronics-engineering:RETURN:1",
-      "ELEC-CURI-safe:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-board:RETURN:0": "ELEC-CURI-ground",
+      "ELEC-CURI-board:RETURN:1": "ELEC-CURI-crosstalk",
+      "ELEC-CURI-safe:BOARD:0": "ELEC-CURI-board",
       "ELEC-CURI-safe:BOARD:1": "electronics-engineering:BOARD:1",
-      "ELEC-CURI-safe:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
-      "ELEC-CURI-safe:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
-      "ELEC-CURI-confidence:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-safe:MAGNETICS:0": "ELEC-CURI-transformer",
+      "ELEC-CURI-safe:MAGNETICS:1": "ELEC-CURI-isolate",
+      "ELEC-CURI-confidence:BOARD:0": "ELEC-CURI-board",
       "ELEC-CURI-confidence:BOARD:1": "electronics-engineering:BOARD:1",
-      "ELEC-CURI-confidence:MEASURE:0": "electronics-engineering:MEASURE:0",
-      "ELEC-CURI-confidence:MEASURE:1": "electronics-engineering:MEASURE:1",
-      "ELEC-CURI-compatibility:INTERFACE:0": "electronics-engineering:INTERFACE:0",
-      "ELEC-CURI-compatibility:INTERFACE:1": "electronics-engineering:INTERFACE:1",
-      "ELEC-CURI-compatibility:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-confidence:MEASURE:0": "ELEC-CURI-scope",
+      "ELEC-CURI-confidence:MEASURE:1": "ELEC-CURI-truth",
+      "ELEC-CURI-compatibility:INTERFACE:0": "ELEC-CURI-adc",
+      "ELEC-CURI-compatibility:INTERFACE:1": "ELEC-CURI-sensor",
+      "ELEC-CURI-compatibility:BOARD:0": "ELEC-CURI-board",
       "ELEC-CURI-compatibility:BOARD:1": "electronics-engineering:BOARD:1",
-      "ELEC-CAP-buck-calculation:CONVERT:0": "electronics-engineering:CONVERT:0:2",
-      "ELEC-CAP-buck-calculation:CONVERT:1": "electronics-engineering:CONVERT:1:2",
-      "ELEC-CAP-probe-loading:MEASURE:0": "electronics-engineering:MEASURE:0:2",
-      "ELEC-CAP-probe-loading:MEASURE:1": "electronics-engineering:MEASURE:1:2",
-      "ELEC-TACIT-sensor-filter:PHYS:0": "electronics-engineering:PHYS:0:2",
+      "ELEC-CAP-buck-calculation:CONVERT:0": "ELEC-CONVERTER",
+      "ELEC-CAP-buck-calculation:CONVERT:1": "ELEC-CONVERTER",
+      "ELEC-CAP-probe-loading:MEASURE:0": "ELEC-MEASURE",
+      "ELEC-CAP-probe-loading:MEASURE:1": "ELEC-MEASURE",
+      "ELEC-TACIT-sensor-filter:PHYS:0": "ELEC-PHYS",
       "ELEC-TACIT-sensor-filter:PHYS:1": "electronics-engineering:PHYS:1:2",
-      "ELEC-TACIT-sensor-filter:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-TACIT-sensor-filter:AMPLIFY:0": "ELEC-CURI-noisy",
       "ELEC-TACIT-sensor-filter:AMPLIFY:1": "electronics-engineering:AMPLIFY:1:2",
-      "ELEC-TACIT-sensor-filter:INTERFACE:0": "electronics-engineering:INTERFACE:0:2",
-      "ELEC-TACIT-power-transient:MEASURE:0": "electronics-engineering:MEASURE:0:2",
-      "ELEC-TACIT-power-transient:MEASURE:1": "electronics-engineering:MEASURE:1:3",
-      "ELEC-TACIT-power-transient:BOARD:0": "electronics-engineering:BOARD:0:2",
+      "ELEC-TACIT-sensor-filter:INTERFACE:0": "ELEC-CURI-adc",
+      "ELEC-TACIT-power-transient:MEASURE:0": "ELEC-MEASURE",
+      "ELEC-TACIT-power-transient:MEASURE:1": "ELEC-CURI-truth",
+      "ELEC-TACIT-power-transient:BOARD:0": "ELEC-PDN",
       "ELEC-TACIT-power-transient:BOARD:1": "electronics-engineering:BOARD:1:2",
-      "ELEC-TACIT-power-transient:REGULATE:0": "electronics-engineering:REGULATE:0:2",
-      "ELEC-TACIT-power-transient:REGULATE:1": "electronics-engineering:REGULATE:1:2",
-      "ELEC-TACIT-power-transient:CONTROL:0": "electronics-engineering:CONTROL:0:2",
-      "ELEC-TACIT-power-transient:CONTROL:1": "electronics-engineering:CONTROL:1:2",
-      "ELEC-TACIT-sensor-chain:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-TACIT-power-transient:REGULATE:0": "ELEC-PDN",
+      "ELEC-TACIT-power-transient:REGULATE:1": "ELEC-CONVERTER",
+      "ELEC-TACIT-power-transient:CONTROL:0": "ELEC-CTRL",
+      "ELEC-TACIT-power-transient:CONTROL:1": "ELEC-CTRL",
+      "ELEC-TACIT-sensor-chain:AMPLIFY:0": "ELEC-CURI-noisy",
       "ELEC-TACIT-sensor-chain:AMPLIFY:1": "electronics-engineering:AMPLIFY:1:2",
-      "ELEC-TACIT-sensor-chain:INTERFACE:0": "electronics-engineering:INTERFACE:0",
-      "ELEC-TACIT-sensor-chain:INTERFACE:1": "electronics-engineering:INTERFACE:1:2",
-      "ELEC-TACIT-buck-thermal:CONVERT:0": "electronics-engineering:CONVERT:0:2",
-      "ELEC-TACIT-buck-thermal:CONVERT:1": "electronics-engineering:CONVERT:1:2",
-      "ELEC-TACIT-buck-thermal:REGULATE:0": "electronics-engineering:REGULATE:0:3",
-      "ELEC-TACIT-buck-thermal:REGULATE:1": "electronics-engineering:REGULATE:1",
-      "ELEC-TACIT-buck-thermal:CONTROL:0": "electronics-engineering:CONTROL:0:2",
-      "ELEC-TACIT-buck-thermal:CONTROL:1": "electronics-engineering:CONTROL:1:2",
-      "ELEC-TACIT-buck-thermal:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
-      "ELEC-TACIT-buck-thermal:MAGNETICS:1": "electronics-engineering:MAGNETICS:1:2",
-      "ELEC-TACIT-buck-thermal:BOARD:0": "electronics-engineering:BOARD:0:3",
+      "ELEC-TACIT-sensor-chain:INTERFACE:0": "ELEC-CURI-adc",
+      "ELEC-TACIT-sensor-chain:INTERFACE:1": "ELEC-INTERFACE",
+      "ELEC-TACIT-buck-thermal:CONVERT:0": "ELEC-CONVERTER",
+      "ELEC-TACIT-buck-thermal:CONVERT:1": "ELEC-CONVERTER",
+      "ELEC-TACIT-buck-thermal:REGULATE:0": "ELEC-LINEAR",
+      "ELEC-TACIT-buck-thermal:REGULATE:1": "ELEC-CURI-efficiency",
+      "ELEC-TACIT-buck-thermal:CONTROL:0": "ELEC-CTRL",
+      "ELEC-TACIT-buck-thermal:CONTROL:1": "ELEC-CTRL",
+      "ELEC-TACIT-buck-thermal:MAGNETICS:0": "ELEC-CURI-transformer",
+      "ELEC-TACIT-buck-thermal:MAGNETICS:1": "ELEC-MAGNETICS",
+      "ELEC-TACIT-buck-thermal:BOARD:0": "ELEC-PCB",
       "set:fundamental-circuits": "electronics-engineering:question:fundamental-circuits",
       "set:power-conversion": "electronics-engineering:question:power-conversion",
       "set:fast-signals": "electronics-engineering:question:fast-signals",
       "set:instruments-and-failures": "electronics-engineering:question:instruments-and-failures",
       "set:devices-and-interfaces": "electronics-engineering:question:devices-and-interfaces",
-      "set:reliable-production": "electronics-engineering:question:reliable-production"
+      "set:reliable-production": "electronics-engineering:question:reliable-production",
+      "electronics-engineering:PHYS:0": "ELEC-CURI-analog-compute",
+      "electronics-engineering:AMPLIFY:0": "ELEC-CURI-noisy",
+      "electronics-engineering:REGULATE:0": "ELEC-CURI-hot",
+      "electronics-engineering:REGULATE:1": "ELEC-CURI-efficiency",
+      "electronics-engineering:CONTROL:0": "ELEC-CURI-oscillates",
+      "electronics-engineering:CONTROL:1": "ELEC-CURI-digital",
+      "electronics-engineering:CONVERT:0": "ELEC-CURI-convert",
+      "electronics-engineering:CONVERT:1": "ELEC-CURI-light-load",
+      "electronics-engineering:MEASURE:0": "ELEC-CURI-scope",
+      "electronics-engineering:MEASURE:1": "ELEC-CURI-truth",
+      "electronics-engineering:BOARD:0": "ELEC-CURI-board",
+      "electronics-engineering:MAGNETICS:0": "ELEC-CURI-transformer",
+      "electronics-engineering:MAGNETICS:1": "ELEC-CURI-isolate",
+      "electronics-engineering:INTERFACE:0": "ELEC-CURI-adc",
+      "electronics-engineering:INTERFACE:1": "ELEC-CURI-sensor",
+      "electronics-engineering:INTERCONNECT:0": "ELEC-CURI-edge",
+      "electronics-engineering:INTERCONNECT:1": "ELEC-CURI-ringing",
+      "electronics-engineering:RETURN:0": "ELEC-CURI-ground",
+      "electronics-engineering:RETURN:1": "ELEC-CURI-crosstalk",
+      "electronics-engineering:CLOCK:0": "ELEC-CURI-clock",
+      "electronics-engineering:CLOCK:1": "ELEC-CURI-via",
+      "electronics-engineering:CONVERT:0:2": "ELEC-CONVERTER",
+      "electronics-engineering:CONVERT:1:2": "ELEC-CONVERTER",
+      "electronics-engineering:MEASURE:0:2": "ELEC-MEASURE",
+      "electronics-engineering:MEASURE:1:2": "ELEC-MEASURE",
+      "electronics-engineering:PHYS:0:2": "ELEC-PHYS",
+      "electronics-engineering:INTERFACE:0:2": "ELEC-CURI-adc",
+      "electronics-engineering:MEASURE:1:3": "ELEC-CURI-truth",
+      "electronics-engineering:BOARD:0:2": "ELEC-PDN",
+      "electronics-engineering:REGULATE:0:2": "ELEC-PDN",
+      "electronics-engineering:REGULATE:1:2": "ELEC-CONVERTER",
+      "electronics-engineering:CONTROL:0:2": "ELEC-CTRL",
+      "electronics-engineering:CONTROL:1:2": "ELEC-CTRL",
+      "electronics-engineering:INTERFACE:1:2": "ELEC-INTERFACE",
+      "electronics-engineering:REGULATE:0:3": "ELEC-LINEAR",
+      "electronics-engineering:MAGNETICS:1:2": "ELEC-MAGNETICS",
+      "electronics-engineering:BOARD:0:3": "ELEC-PCB"
     }
   },
   "nodes": [
@@ -8753,7 +8790,8 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:PHYS:0",
+        "ELEC-PHYS",
+        "ELEC-TRANSISTOR",
         "electronics-engineering:PHYS:1"
       ]
     },
@@ -8777,7 +8815,8 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:AMPLIFY:0",
+        "ELEC-NOISE",
+        "ELEC-OPAMP",
         "electronics-engineering:AMPLIFY:1"
       ]
     },
@@ -8802,10 +8841,13 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:REGULATE:0",
-        "electronics-engineering:REGULATE:1",
-        "electronics-engineering:CONTROL:0",
-        "electronics-engineering:CONTROL:1"
+        "ELEC-LINEAR",
+        "ELEC-PDN",
+        "ELEC-CONVERTER",
+        "ELEC-LOSSES",
+        "ELEC-CTRL",
+        "ELEC-RHP",
+        "ELEC-DIGCTRL"
       ]
     },
     {
@@ -8819,7 +8861,8 @@
       "term_ids": [
         "elec-t-0406",
         "elec-t-0405",
-        "elec-t-0444"
+        "elec-t-0444",
+        "elec-t-0430"
       ],
       "question_type": "design",
       "task_scope": "open_goal",
@@ -8829,8 +8872,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:CONVERT:0",
-        "electronics-engineering:CONVERT:1"
+        "ELEC-CONVERTER",
+        "ELEC-TOPOLOGY",
+        "ELEC-DCM"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Read Volt-second balance and topology; source printed page 18"
+        }
       ]
     },
     {
@@ -8852,9 +8904,12 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:MEASURE:0",
-        "electronics-engineering:MEASURE:1",
-        "electronics-engineering:BOARD:0",
+        "ELEC-MEASURE",
+        "ELEC-TERMINATION",
+        "ELEC-NOISE",
+        "ELEC-PDN",
+        "ELEC-PCB",
+        "ELEC-RETURN",
         "electronics-engineering:BOARD:1"
       ]
     },
@@ -8869,7 +8924,10 @@
       "term_ids": [
         "elec-t-0148",
         "elec-t-0188",
-        "elec-t-0118"
+        "elec-t-0118",
+        "elec-t-0003",
+        "elec-t-0079",
+        "elec-t-0071"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -8879,10 +8937,20 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:PHYS:0",
+        "ELEC-PHYS",
+        "ELEC-TRANSISTOR",
         "electronics-engineering:PHYS:1",
-        "electronics-engineering:AMPLIFY:0",
+        "ELEC-NOISE",
+        "ELEC-OPAMP",
         "electronics-engineering:AMPLIFY:1"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "1",
+          "level": "toc_only",
+          "why": "Read Passive impedance and transistor operating points; source printed page 1"
+        }
       ]
     },
     {
@@ -8904,10 +8972,21 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:REGULATE:0",
-        "electronics-engineering:REGULATE:1",
-        "electronics-engineering:MAGNETICS:0",
-        "electronics-engineering:MAGNETICS:1"
+        "ELEC-LINEAR",
+        "ELEC-PDN",
+        "ELEC-CONVERTER",
+        "ELEC-LOSSES",
+        "ELEC-MAGNETICS",
+        "ELEC-ISOLATION",
+        "ELEC-SAFETY"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "9",
+          "level": "inspected",
+          "why": "Read Linear regulator and heat budget; source printed page 636"
+        }
       ]
     },
     {
@@ -8920,7 +8999,9 @@
       "term_ids": [
         "elec-t-0201",
         "elec-t-0195",
-        "elec-t-0018"
+        "elec-t-0018",
+        "elec-t-0131",
+        "elec-t-0120"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
@@ -8930,8 +9011,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:AMPLIFY:0",
+        "ELEC-NOISE",
+        "ELEC-OPAMP",
         "electronics-engineering:AMPLIFY:1"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "8",
+          "level": "inspected",
+          "why": "Read Source noise versus offset and feedback limitations; source printed page 473"
+        }
       ]
     },
     {
@@ -8944,7 +9034,8 @@
       "term_ids": [
         "elec-t-0128",
         "elec-t-0123",
-        "elec-t-0120"
+        "elec-t-0120",
+        "elec-t-0170"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
@@ -8954,10 +9045,20 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:CONTROL:0",
-        "electronics-engineering:CONTROL:1",
-        "electronics-engineering:AMPLIFY:0",
+        "ELEC-CTRL",
+        "ELEC-RHP",
+        "ELEC-DIGCTRL",
+        "ELEC-NOISE",
+        "ELEC-OPAMP",
         "electronics-engineering:AMPLIFY:1"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "Read Plant dynamics and compensator; source printed page 347"
+        }
       ]
     },
     {
@@ -8981,12 +9082,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:MEASURE:0",
-        "electronics-engineering:MEASURE:1",
-        "electronics-engineering:BOARD:0",
+        "ELEC-MEASURE",
+        "ELEC-TERMINATION",
+        "ELEC-NOISE",
+        "ELEC-PDN",
+        "ELEC-PCB",
+        "ELEC-RETURN",
         "electronics-engineering:BOARD:1",
-        "electronics-engineering:REGULATE:0",
-        "electronics-engineering:REGULATE:1"
+        "ELEC-LINEAR",
+        "ELEC-CONVERTER",
+        "ELEC-LOSSES"
       ]
     },
     {
@@ -9008,8 +9113,9 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:CONTROL:0",
-        "electronics-engineering:CONTROL:1"
+        "ELEC-CTRL",
+        "ELEC-RHP",
+        "ELEC-DIGCTRL"
       ]
     },
     {
@@ -9021,7 +9127,8 @@
       ],
       "term_ids": [
         "elec-t-0435",
-        "elec-t-0480"
+        "elec-t-0480",
+        "elec-t-0429"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -9031,8 +9138,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:CONVERT:0",
-        "electronics-engineering:CONVERT:1"
+        "ELEC-CONVERTER",
+        "ELEC-TOPOLOGY",
+        "ELEC-DCM"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "5",
+          "level": "toc_only",
+          "why": "Read Continuous versus discontinuous conduction; source printed page 135"
+        }
       ]
     },
     {
@@ -9045,7 +9161,8 @@
       "term_ids": [
         "elec-t-0488",
         "elec-t-0492",
-        "elec-t-0428"
+        "elec-t-0428",
+        "elec-t-0036"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
@@ -9055,8 +9172,18 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:MAGNETICS:0",
-        "electronics-engineering:MAGNETICS:1"
+        "ELEC-MAGNETICS",
+        "ELEC-LOSSES",
+        "ELEC-ISOLATION",
+        "ELEC-SAFETY"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "10",
+          "level": "toc_only",
+          "why": "Read Core saturation versus copper/core loss; source printed page 409"
+        }
       ]
     },
     {
@@ -9069,7 +9196,8 @@
       "term_ids": [
         "elec-t-0232",
         "elec-t-0233",
-        "elec-t-0234"
+        "elec-t-0234",
+        "elec-t-0395"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
@@ -9079,8 +9207,18 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:MEASURE:0",
-        "electronics-engineering:MEASURE:1"
+        "ELEC-MEASURE",
+        "ELEC-TERMINATION",
+        "ELEC-NOISE",
+        "ELEC-PDN"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "3",
+          "level": "inspected",
+          "why": "Read Probe ground lead or capacitive loading; source printed page 83"
+        }
       ]
     },
     {
@@ -9093,7 +9231,8 @@
       "term_ids": [
         "elec-t-0250",
         "elec-t-0206",
-        "elec-t-0439"
+        "elec-t-0439",
+        "elec-t-0386"
       ],
       "question_type": "empirical_investigation",
       "task_scope": "open_goal",
@@ -9103,8 +9242,18 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:MEASURE:0",
-        "electronics-engineering:MEASURE:1"
+        "ELEC-MEASURE",
+        "ELEC-TERMINATION",
+        "ELEC-NOISE",
+        "ELEC-PDN"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "15",
+          "level": "inspected",
+          "why": "Read Real supply noise versus instrumentation pickup; source printed page 1054"
+        }
       ]
     },
     {
@@ -9117,7 +9266,9 @@
       "term_ids": [
         "elec-t-0296",
         "elec-t-0293",
-        "elec-t-0197"
+        "elec-t-0197",
+        "elec-t-0298",
+        "elec-t-0224"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -9127,8 +9278,19 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:INTERFACE:0",
-        "electronics-engineering:INTERFACE:1"
+        "ELEC-ADC",
+        "ELEC-NOISE",
+        "ELEC-INTERFACE",
+        "ELEC-MCU",
+        "ELEC-PCB"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "13",
+          "level": "toc_only",
+          "why": "Read Analog front-end versus conversion errors; source printed page 879"
+        }
       ]
     },
     {
@@ -9151,7 +9313,9 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:BOARD:0",
+        "ELEC-PCB",
+        "ELEC-PDN",
+        "ELEC-RETURN",
         "electronics-engineering:BOARD:1"
       ]
     },
@@ -9175,8 +9339,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:INTERCONNECT:0",
-        "electronics-engineering:INTERCONNECT:1"
+        "ELEC-RISE",
+        "ELEC-TLINE",
+        "ELEC-TERMINATION"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "1",
+          "level": "inspected",
+          "why": "Read Distributed edge versus lumped wire; source printed page 7"
+        }
       ]
     },
     {
@@ -9189,7 +9362,8 @@
       "term_ids": [
         "elec-t-0335",
         "elec-t-0336",
-        "elec-t-0337"
+        "elec-t-0337",
+        "elec-t-0330"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -9199,8 +9373,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:INTERCONNECT:0",
-        "electronics-engineering:INTERCONNECT:1"
+        "ELEC-RISE",
+        "ELEC-TLINE",
+        "ELEC-TERMINATION"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "4",
+          "level": "inspected",
+          "why": "Read Characteristic impedance and termination choice; source printed page 160"
+        }
       ]
     },
     {
@@ -9212,7 +9395,8 @@
       ],
       "term_ids": [
         "elec-t-0352",
-        "elec-t-0364"
+        "elec-t-0364",
+        "elec-t-0058"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -9222,8 +9406,18 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:RETURN:0",
-        "electronics-engineering:RETURN:1"
+        "ELEC-RETURN",
+        "ELEC-CROSSTALK",
+        "ELEC-GROUNDBOUNCE",
+        "ELEC-PDN"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "5",
+          "level": "inspected",
+          "why": "Read Fast return-current loop and interrupted plane; source printed page 189"
+        }
       ]
     },
     {
@@ -9236,7 +9430,9 @@
       ],
       "term_ids": [
         "elec-t-0211",
-        "elec-t-0353"
+        "elec-t-0353",
+        "elec-t-0354",
+        "elec-t-0028"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
@@ -9246,10 +9442,22 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:RETURN:0",
-        "electronics-engineering:RETURN:1",
-        "electronics-engineering:CLOCK:0",
-        "electronics-engineering:CLOCK:1"
+        "ELEC-RETURN",
+        "ELEC-CROSSTALK",
+        "ELEC-GROUNDBOUNCE",
+        "ELEC-PDN",
+        "ELEC-CLOCK",
+        "ELEC-RISE",
+        "ELEC-VIA",
+        "ELEC-TLINE"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Read Ground bounce and shared inductance; source printed page 66"
+        }
       ]
     },
     {
@@ -9261,7 +9469,9 @@
       ],
       "term_ids": [
         "elec-t-0270",
-        "elec-t-0271"
+        "elec-t-0271",
+        "elec-t-0263",
+        "elec-t-0258"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
@@ -9271,8 +9481,19 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:CLOCK:0",
-        "electronics-engineering:CLOCK:1"
+        "ELEC-CLOCK",
+        "ELEC-RISE",
+        "ELEC-VIA",
+        "ELEC-RETURN",
+        "ELEC-TLINE"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "11",
+          "level": "toc_only",
+          "why": "Read Clock skew and setup/hold margins; source printed page 341"
+        }
       ]
     },
     {
@@ -9285,7 +9506,9 @@
       "term_ids": [
         "elec-t-0372",
         "elec-t-0376",
-        "elec-t-0028"
+        "elec-t-0028",
+        "elec-t-0330",
+        "elec-t-0352"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -9295,8 +9518,19 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:CLOCK:0",
-        "electronics-engineering:CLOCK:1"
+        "ELEC-CLOCK",
+        "ELEC-RISE",
+        "ELEC-VIA",
+        "ELEC-RETURN",
+        "ELEC-TLINE"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "7",
+          "level": "toc_only",
+          "why": "Read Continuity and impedance discontinuity; source printed page 249"
+        }
       ]
     },
     {
@@ -9308,7 +9542,8 @@
       ],
       "term_ids": [
         "elec-t-0051",
-        "elec-t-0481"
+        "elec-t-0481",
+        "elec-t-0052"
       ],
       "question_type": "design",
       "task_scope": "open_goal",
@@ -9318,8 +9553,18 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:MAGNETICS:0",
-        "electronics-engineering:MAGNETICS:1"
+        "ELEC-MAGNETICS",
+        "ELEC-LOSSES",
+        "ELEC-ISOLATION",
+        "ELEC-SAFETY"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "6",
+          "level": "toc_only",
+          "why": "Read Isolation, transformer topology and safe implementation; source printed page 178"
+        }
       ]
     },
     {
@@ -9332,7 +9577,8 @@
       "term_ids": [
         "elec-t-0441",
         "elec-t-0440",
-        "elec-t-0444"
+        "elec-t-0444",
+        "elec-t-0422"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -9342,10 +9588,20 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:CONVERT:0",
-        "electronics-engineering:CONVERT:1",
-        "electronics-engineering:REGULATE:0",
-        "electronics-engineering:REGULATE:1"
+        "ELEC-CONVERTER",
+        "ELEC-TOPOLOGY",
+        "ELEC-DCM",
+        "ELEC-LINEAR",
+        "ELEC-PDN",
+        "ELEC-LOSSES"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "3",
+          "level": "toc_only",
+          "why": "Read Switching conversion and losses; source printed page 43"
+        }
       ]
     },
     {
@@ -9357,7 +9613,8 @@
       ],
       "term_ids": [
         "elec-t-0554",
-        "elec-t-0558"
+        "elec-t-0558",
+        "elec-t-0556"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -9367,8 +9624,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:CONTROL:0",
-        "electronics-engineering:CONTROL:1"
+        "ELEC-CTRL",
+        "ELEC-RHP",
+        "ELEC-DIGCTRL"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "19",
+          "level": "toc_only",
+          "why": "Read Sampled-data and quantization effects; source printed page 805"
+        }
       ]
     },
     {
@@ -9391,8 +9657,10 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:MAGNETICS:0",
-        "electronics-engineering:MAGNETICS:1"
+        "ELEC-MAGNETICS",
+        "ELEC-LOSSES",
+        "ELEC-ISOLATION",
+        "ELEC-SAFETY"
       ]
     },
     {
@@ -9415,10 +9683,13 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:CONVERT:0",
-        "electronics-engineering:CONVERT:1",
-        "electronics-engineering:MAGNETICS:0",
-        "electronics-engineering:MAGNETICS:1"
+        "ELEC-CONVERTER",
+        "ELEC-TOPOLOGY",
+        "ELEC-DCM",
+        "ELEC-MAGNETICS",
+        "ELEC-LOSSES",
+        "ELEC-ISOLATION",
+        "ELEC-SAFETY"
       ]
     },
     {
@@ -9441,10 +9712,14 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:PHYS:0",
+        "ELEC-PHYS",
+        "ELEC-TRANSISTOR",
         "electronics-engineering:PHYS:1",
-        "electronics-engineering:INTERFACE:0",
-        "electronics-engineering:INTERFACE:1"
+        "ELEC-ADC",
+        "ELEC-NOISE",
+        "ELEC-INTERFACE",
+        "ELEC-MCU",
+        "ELEC-PCB"
       ]
     },
     {
@@ -9457,7 +9732,9 @@
       "term_ids": [
         "elec-t-0293",
         "elec-t-0291",
-        "elec-t-0313"
+        "elec-t-0313",
+        "elec-t-0285",
+        "elec-t-0283"
       ],
       "question_type": "design",
       "task_scope": "open_goal",
@@ -9467,8 +9744,19 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:INTERFACE:0",
-        "electronics-engineering:INTERFACE:1"
+        "ELEC-ADC",
+        "ELEC-NOISE",
+        "ELEC-INTERFACE",
+        "ELEC-MCU",
+        "ELEC-PCB"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "14",
+          "level": "toc_only",
+          "why": "Read Physical level/protocol versus software; source printed page 989"
+        }
       ]
     },
     {
@@ -9481,7 +9769,9 @@
       "term_ids": [
         "elec-t-0585",
         "elec-t-0363",
-        "elec-t-0058"
+        "elec-t-0058",
+        "elec-t-0388",
+        "elec-t-0364"
       ],
       "question_type": "decomposition",
       "task_scope": "open_goal",
@@ -9491,10 +9781,20 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:BOARD:0",
+        "ELEC-PCB",
+        "ELEC-PDN",
+        "ELEC-RETURN",
         "electronics-engineering:BOARD:1",
-        "electronics-engineering:RETURN:0",
-        "electronics-engineering:RETURN:1"
+        "ELEC-CROSSTALK",
+        "ELEC-GROUNDBOUNCE"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "5",
+          "level": "inspected",
+          "why": "Read Placement, return, supply and connectors; source printed page 189"
+        }
       ]
     },
     {
@@ -9517,10 +9817,14 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:BOARD:0",
+        "ELEC-PCB",
+        "ELEC-PDN",
+        "ELEC-RETURN",
         "electronics-engineering:BOARD:1",
-        "electronics-engineering:MAGNETICS:0",
-        "electronics-engineering:MAGNETICS:1"
+        "ELEC-MAGNETICS",
+        "ELEC-LOSSES",
+        "ELEC-ISOLATION",
+        "ELEC-SAFETY"
       ]
     },
     {
@@ -9543,10 +9847,13 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:BOARD:0",
+        "ELEC-PCB",
+        "ELEC-PDN",
+        "ELEC-RETURN",
         "electronics-engineering:BOARD:1",
-        "electronics-engineering:MEASURE:0",
-        "electronics-engineering:MEASURE:1"
+        "ELEC-MEASURE",
+        "ELEC-TERMINATION",
+        "ELEC-NOISE"
       ]
     },
     {
@@ -9569,9 +9876,13 @@
       ],
       "entry": true,
       "target_ids": [
-        "electronics-engineering:INTERFACE:0",
-        "electronics-engineering:INTERFACE:1",
-        "electronics-engineering:BOARD:0",
+        "ELEC-ADC",
+        "ELEC-NOISE",
+        "ELEC-INTERFACE",
+        "ELEC-MCU",
+        "ELEC-PCB",
+        "ELEC-PDN",
+        "ELEC-RETURN",
         "electronics-engineering:BOARD:1"
       ]
     },
@@ -9583,8 +9894,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "electronics-engineering:CONVERT:0:2",
-        "electronics-engineering:CONVERT:1:2"
+        "ELEC-CONVERTER"
       ],
       "success_criterion": "From voltage, current, frequency and inductance assumptions, calculate ideal conversion and ripple with consistent units and check operating-mode assumptions.",
       "term_ids": [
@@ -9602,8 +9912,7 @@
       "question_type": "empirical_investigation",
       "task_scope": "capability_family",
       "target_ids": [
-        "electronics-engineering:MEASURE:0:2",
-        "electronics-engineering:MEASURE:1:2"
+        "ELEC-MEASURE"
       ],
       "success_criterion": "Compare properly grounded measurements with alternative probe configurations and establish whether the observed ringing persists.",
       "term_ids": [
@@ -9634,11 +9943,12 @@
         "Choose 3.3 kΩ and 1 µF: RC=3.3 ms, about 4.8% residual interference and 0.23% step error. At 5 ms the upper bound is 1.09 ms, so no first-order RC meets both requirements. Consider a notch or higher-order filter; check loading, ADC sampling and tolerances. This is Operation2Bminor's model, not a tested circuit."
       ],
       "target_ids": [
-        "electronics-engineering:PHYS:0:2",
+        "ELEC-PHYS",
         "electronics-engineering:PHYS:1:2",
-        "electronics-engineering:AMPLIFY:0",
+        "ELEC-NOISE",
+        "ELEC-OPAMP",
         "electronics-engineering:AMPLIFY:1:2",
-        "electronics-engineering:INTERFACE:0:2"
+        "ELEC-ADC"
       ],
       "entry": true
     },
@@ -9664,14 +9974,11 @@
         "Check regulator stability with the chosen output capacitor, and repeat with representative burst patterns and source impedance. The calculation is a first-order energy bound, not a hardware-verified fix."
       ],
       "target_ids": [
-        "electronics-engineering:MEASURE:0:2",
-        "electronics-engineering:MEASURE:1:3",
-        "electronics-engineering:BOARD:0:2",
+        "ELEC-MEASURE",
+        "ELEC-PDN",
         "electronics-engineering:BOARD:1:2",
-        "electronics-engineering:REGULATE:0:2",
-        "electronics-engineering:REGULATE:1:2",
-        "electronics-engineering:CONTROL:0:2",
-        "electronics-engineering:CONTROL:1:2"
+        "ELEC-CONVERTER",
+        "ELEC-CTRL"
       ],
       "entry": true
     },
@@ -9697,10 +10004,11 @@
         "Test a stable input, small known steps and the endpoints using independent reference measurements. Compare noise distributions with and without the sensor attached. A successful ADC-code demonstration does not establish the sensor's physical accuracy."
       ],
       "target_ids": [
-        "electronics-engineering:AMPLIFY:0",
+        "ELEC-NOISE",
+        "ELEC-OPAMP",
         "electronics-engineering:AMPLIFY:1:2",
-        "electronics-engineering:INTERFACE:0",
-        "electronics-engineering:INTERFACE:1:2"
+        "ELEC-ADC",
+        "ELEC-INTERFACE"
       ],
       "entry": true
     },
@@ -9726,39 +10034,14 @@
         "Use a current-limited low-voltage source and an electronic load to verify startup, step response and thermal behavior. The assumed efficiency and ideal ripple formula do not certify component ratings or loop stability."
       ],
       "target_ids": [
-        "electronics-engineering:CONVERT:0:2",
-        "electronics-engineering:CONVERT:1:2",
-        "electronics-engineering:REGULATE:0:3",
-        "electronics-engineering:REGULATE:1",
-        "electronics-engineering:CONTROL:0:2",
-        "electronics-engineering:CONTROL:1:2",
-        "electronics-engineering:MAGNETICS:0",
-        "electronics-engineering:MAGNETICS:1:2",
-        "electronics-engineering:BOARD:0:3"
+        "ELEC-CONVERTER",
+        "ELEC-LINEAR",
+        "ELEC-LOSSES",
+        "ELEC-CTRL",
+        "ELEC-MAGNETICS",
+        "ELEC-PCB"
       ],
       "entry": true
-    },
-    {
-      "id": "electronics-engineering:PHYS:0",
-      "question": "How can ordinary electrical components produce a desired behavior without executing instructions?",
-      "context": "I want an everyday circuit from a physical component · Passive impedance and transistor operating points · PHYS",
-      "target_ids": [
-        "ELEC-PHYS",
-        "ELEC-TRANSISTOR"
-      ],
-      "term_ids": [
-        "elec-t-0003",
-        "elec-t-0079",
-        "elec-t-0071"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "1",
-          "level": "toc_only",
-          "why": "Read Passive impedance and transistor operating points; source printed page 1"
-        }
-      ]
     },
     {
       "id": "electronics-engineering:PHYS:1",
@@ -9778,28 +10061,6 @@
           "ref": "3",
           "level": "toc_only",
           "why": "Read Device bias and nonideal loading; source printed page 131"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:AMPLIFY:0",
-      "question": "Why can amplifying a tiny sensor signal also amplify noise or introduce a drifting error?",
-      "context": "An amplifier is noisy or drifts · Source noise versus offset and feedback limitations · AMPLIFY",
-      "target_ids": [
-        "ELEC-NOISE",
-        "ELEC-OPAMP"
-      ],
-      "term_ids": [
-        "elec-t-0201",
-        "elec-t-0131",
-        "elec-t-0120"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "8",
-          "level": "inspected",
-          "why": "Read Source noise versus offset and feedback limitations; source printed page 473"
         }
       ]
     },
@@ -9826,205 +10087,6 @@
       ]
     },
     {
-      "id": "electronics-engineering:REGULATE:0",
-      "question": "Why can a voltage regulator overheat while delivering exactly the right voltage?",
-      "context": "I need a clean low-noise voltage rail · Linear regulator and heat budget · REGULATE",
-      "target_ids": [
-        "ELEC-LINEAR",
-        "ELEC-PDN"
-      ],
-      "term_ids": [
-        "elec-t-0419",
-        "elec-t-0046"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "9",
-          "level": "inspected",
-          "why": "Read Linear regulator and heat budget; source printed page 636"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:REGULATE:1",
-      "question": "How can I waste less battery energy when changing one DC voltage to another?",
-      "context": "Battery runtime or efficiency matters more than simple output · Switching conversion and losses · REGULATE",
-      "target_ids": [
-        "ELEC-CONVERTER",
-        "ELEC-LOSSES"
-      ],
-      "term_ids": [
-        "elec-t-0422",
-        "elec-t-0444",
-        "elec-t-0441"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "3",
-          "level": "toc_only",
-          "why": "Read Switching conversion and losses; source printed page 43"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:CONTROL:0",
-      "question": "Why does a regulated power supply sometimes oscillate after its load changes?",
-      "context": "Regulator oscillates or overshoots after a load step · Plant dynamics and compensator · CONTROL",
-      "target_ids": [
-        "ELEC-CTRL",
-        "ELEC-RHP"
-      ],
-      "term_ids": [
-        "elec-t-0123",
-        "elec-t-0128",
-        "elec-t-0170"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "Read Plant dynamics and compensator; source printed page 347"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:CONTROL:1",
-      "question": "What changes if I replace an analog feedback controller with software?",
-      "context": "The controller has moved from analog to software · Sampled-data and quantization effects · CONTROL",
-      "target_ids": [
-        "ELEC-DIGCTRL",
-        "ELEC-CTRL"
-      ],
-      "term_ids": [
-        "elec-t-0554",
-        "elec-t-0556",
-        "elec-t-0558"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "19",
-          "level": "toc_only",
-          "why": "Read Sampled-data and quantization effects; source printed page 805"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:CONVERT:0",
-      "question": "How can a circuit produce a DC voltage higher or lower than its input?",
-      "context": "I need a different DC voltage · Volt-second balance and topology · CONVERT",
-      "target_ids": [
-        "ELEC-CONVERTER",
-        "ELEC-TOPOLOGY"
-      ],
-      "term_ids": [
-        "elec-t-0405",
-        "elec-t-0406",
-        "elec-t-0430"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "2",
-          "level": "inspected",
-          "why": "Read Volt-second balance and topology; source printed page 18"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:CONVERT:1",
-      "question": "Why can a switching converter behave differently when its load becomes very small?",
-      "context": "Output changes with load or current suddenly stops flowing · Continuous versus discontinuous conduction · CONVERT",
-      "target_ids": [
-        "ELEC-DCM",
-        "ELEC-CONVERTER"
-      ],
-      "term_ids": [
-        "elec-t-0435",
-        "elec-t-0480",
-        "elec-t-0429"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "5",
-          "level": "toc_only",
-          "why": "Read Continuous versus discontinuous conduction; source printed page 135"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:MEASURE:0",
-      "question": "Can connecting an oscilloscope create ringing that was not there before?",
-      "context": "Oscilloscope shows ringing only when it is connected · Probe ground lead or capacitive loading · MEASURE",
-      "target_ids": [
-        "ELEC-MEASURE",
-        "ELEC-TERMINATION"
-      ],
-      "term_ids": [
-        "elec-t-0232",
-        "elec-t-0233",
-        "elec-t-0395"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "3",
-          "level": "inspected",
-          "why": "Read Probe ground lead or capacitive loading; source printed page 83"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:MEASURE:1",
-      "question": "How can I tell whether the noise on my oscilloscope is really in the circuit?",
-      "context": "Measured signal is noisy under load · Real supply noise versus instrumentation pickup · MEASURE",
-      "target_ids": [
-        "ELEC-NOISE",
-        "ELEC-PDN",
-        "ELEC-MEASURE"
-      ],
-      "term_ids": [
-        "elec-t-0250",
-        "elec-t-0386",
-        "elec-t-0439"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "15",
-          "level": "inspected",
-          "why": "Read Real supply noise versus instrumentation pickup; source printed page 1054"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:BOARD:0",
-      "question": "Why might a circuit fail on a PCB even though its schematic is correct?",
-      "context": "Schematic works but physical board misbehaves · Placement, return, supply and connectors · BOARD",
-      "target_ids": [
-        "ELEC-PCB",
-        "ELEC-PDN",
-        "ELEC-RETURN"
-      ],
-      "term_ids": [
-        "elec-t-0585",
-        "elec-t-0388",
-        "elec-t-0364"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "5",
-          "level": "inspected",
-          "why": "Read Placement, return, supply and connectors; source printed page 189"
-        }
-      ]
-    },
-    {
       "id": "electronics-engineering:BOARD:1",
       "question": "Why might a device work on the bench but fail inside its enclosure or under load?",
       "context": "Device works only on the bench · Operational margin, measurement and thermal/safety evidence · BOARD",
@@ -10044,335 +10106,6 @@
           "ref": "15",
           "level": "toc_only",
           "why": "Read Operational margin, measurement and thermal/safety evidence; source printed page 1053"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:MAGNETICS:0",
-      "question": "Why can a transformer overheat or stop behaving as expected when driven too hard?",
-      "context": "Transformer overheats or stops transforming as expected · Core saturation versus copper/core loss · MAGNETICS",
-      "target_ids": [
-        "ELEC-MAGNETICS",
-        "ELEC-LOSSES"
-      ],
-      "term_ids": [
-        "elec-t-0488",
-        "elec-t-0492",
-        "elec-t-0036"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "10",
-          "level": "toc_only",
-          "why": "Read Core saturation versus copper/core loss; source printed page 409"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:MAGNETICS:1",
-      "question": "How can power cross from one circuit to another without an electrical connection between them?",
-      "context": "Isolated converter or mains stage · Isolation, transformer topology and safe implementation · MAGNETICS",
-      "target_ids": [
-        "ELEC-ISOLATION",
-        "ELEC-MAGNETICS",
-        "ELEC-SAFETY"
-      ],
-      "term_ids": [
-        "elec-t-0051",
-        "elec-t-0481",
-        "elec-t-0052"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "Read Isolation, transformer topology and safe implementation; source printed page 178"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:INTERFACE:0",
-      "question": "Why might a digital reading disagree with the actual voltage at a sensor?",
-      "context": "Sensor reports implausible digital values · Analog front-end versus conversion errors · INTERFACE",
-      "target_ids": [
-        "ELEC-ADC",
-        "ELEC-NOISE",
-        "ELEC-INTERFACE"
-      ],
-      "term_ids": [
-        "elec-t-0293",
-        "elec-t-0298",
-        "elec-t-0224"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "13",
-          "level": "toc_only",
-          "why": "Read Analog front-end versus conversion errors; source printed page 879"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:INTERFACE:1",
-      "question": "What has to happen electrically and logically for a microcontroller to command another chip?",
-      "context": "I need an MCU to command a peripheral or FPGA · Physical level/protocol versus software · INTERFACE",
-      "target_ids": [
-        "ELEC-MCU",
-        "ELEC-INTERFACE",
-        "ELEC-PCB"
-      ],
-      "term_ids": [
-        "elec-t-0285",
-        "elec-t-0313",
-        "elec-t-0283"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "14",
-          "level": "toc_only",
-          "why": "Read Physical level/protocol versus software; source printed page 989"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:INTERCONNECT:0",
-      "question": "When does a wire stop behaving like an ideal connection?",
-      "context": "A signal that is logically valid fails on a cable or PCB · Distributed edge versus lumped wire · INTERCONNECT",
-      "target_ids": [
-        "ELEC-RISE",
-        "ELEC-TLINE"
-      ],
-      "term_ids": [
-        "elec-t-0256",
-        "elec-t-0329",
-        "elec-t-0258"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "1",
-          "level": "inspected",
-          "why": "Read Distributed edge versus lumped wire; source printed page 7"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:INTERCONNECT:1",
-      "question": "Why can a digital pulse bounce back and forth on a wire?",
-      "context": "Ringing or reflections occur on a fast bus · Characteristic impedance and termination choice · INTERCONNECT",
-      "target_ids": [
-        "ELEC-TERMINATION",
-        "ELEC-TLINE"
-      ],
-      "term_ids": [
-        "elec-t-0330",
-        "elec-t-0337",
-        "elec-t-0335"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "4",
-          "level": "inspected",
-          "why": "Read Characteristic impedance and termination choice; source printed page 160"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:RETURN:0",
-      "question": "Why can cutting a slot in a ground plane disturb signals traveling above it?",
-      "context": "A trace over ground gap behaves differently from a similar trace · Fast return-current loop and interrupted plane · RETURN",
-      "target_ids": [
-        "ELEC-RETURN",
-        "ELEC-CROSSTALK"
-      ],
-      "term_ids": [
-        "elec-t-0058",
-        "elec-t-0352",
-        "elec-t-0364"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "5",
-          "level": "inspected",
-          "why": "Read Fast return-current loop and interrupted plane; source printed page 189"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:RETURN:1",
-      "question": "Why can several outputs switching together disturb a nearby input?",
-      "context": "Chip switching disrupts neighboring logic · Ground bounce and shared inductance · RETURN",
-      "target_ids": [
-        "ELEC-GROUNDBOUNCE",
-        "ELEC-PDN"
-      ],
-      "term_ids": [
-        "elec-t-0353",
-        "elec-t-0354",
-        "elec-t-0028"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "2",
-          "level": "inspected",
-          "why": "Read Ground bounce and shared inductance; source printed page 66"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:CLOCK:0",
-      "question": "Why can two chips share a clock and still fail to exchange data at high speed?",
-      "context": "Two synchronous chips fail only at high speed · Clock skew and setup/hold margins · CLOCK",
-      "target_ids": [
-        "ELEC-CLOCK",
-        "ELEC-RISE"
-      ],
-      "term_ids": [
-        "elec-t-0270",
-        "elec-t-0263",
-        "elec-t-0258"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "11",
-          "level": "toc_only",
-          "why": "Read Clock skew and setup/hold margins; source printed page 341"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:CLOCK:1",
-      "question": "Why can a connector or a via distort a fast signal even when its connections are correct?",
-      "context": "Fast edges cross connectors or vias · Continuity and impedance discontinuity · CLOCK",
-      "target_ids": [
-        "ELEC-VIA",
-        "ELEC-RETURN",
-        "ELEC-TLINE"
-      ],
-      "term_ids": [
-        "elec-t-0372",
-        "elec-t-0330",
-        "elec-t-0352"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "7",
-          "level": "toc_only",
-          "why": "Read Continuity and impedance discontinuity; source printed page 249"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:CONVERT:0:2",
-      "question": "How can a circuit produce a DC voltage higher or lower than its input?",
-      "context": "I need a different DC voltage · Volt-second balance and topology · CONVERT",
-      "target_ids": [
-        "ELEC-CONVERTER"
-      ],
-      "term_ids": [
-        "elec-t-0405",
-        "elec-t-0406",
-        "elec-t-0430"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "2",
-          "level": "inspected",
-          "why": "Read Volt-second balance and topology; source printed page 18"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:CONVERT:1:2",
-      "question": "Why can a switching converter behave differently when its load becomes very small?",
-      "context": "Output changes with load or current suddenly stops flowing · Continuous versus discontinuous conduction · CONVERT",
-      "target_ids": [
-        "ELEC-CONVERTER"
-      ],
-      "term_ids": [
-        "elec-t-0435",
-        "elec-t-0480",
-        "elec-t-0429"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "5",
-          "level": "toc_only",
-          "why": "Read Continuous versus discontinuous conduction; source printed page 135"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:MEASURE:0:2",
-      "question": "Can connecting an oscilloscope create ringing that was not there before?",
-      "context": "Oscilloscope shows ringing only when it is connected · Probe ground lead or capacitive loading · MEASURE",
-      "target_ids": [
-        "ELEC-MEASURE"
-      ],
-      "term_ids": [
-        "elec-t-0232",
-        "elec-t-0233",
-        "elec-t-0395"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "3",
-          "level": "inspected",
-          "why": "Read Probe ground lead or capacitive loading; source printed page 83"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:MEASURE:1:2",
-      "question": "How can I tell whether the noise on my oscilloscope is really in the circuit?",
-      "context": "Measured signal is noisy under load · Real supply noise versus instrumentation pickup · MEASURE",
-      "target_ids": [
-        "ELEC-MEASURE"
-      ],
-      "term_ids": [
-        "elec-t-0250",
-        "elec-t-0386",
-        "elec-t-0439"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "15",
-          "level": "inspected",
-          "why": "Read Real supply noise versus instrumentation pickup; source printed page 1054"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:PHYS:0:2",
-      "question": "How can ordinary electrical components produce a desired behavior without executing instructions?",
-      "context": "I want an everyday circuit from a physical component · Passive impedance and transistor operating points · PHYS",
-      "target_ids": [
-        "ELEC-PHYS"
-      ],
-      "term_ids": [
-        "elec-t-0003",
-        "elec-t-0079",
-        "elec-t-0071"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "1",
-          "level": "toc_only",
-          "why": "Read Passive impedance and transistor operating points; source printed page 1"
         }
       ]
     },
@@ -10418,71 +10151,6 @@
       ]
     },
     {
-      "id": "electronics-engineering:INTERFACE:0:2",
-      "question": "Why might a digital reading disagree with the actual voltage at a sensor?",
-      "context": "Sensor reports implausible digital values · Analog front-end versus conversion errors · INTERFACE",
-      "target_ids": [
-        "ELEC-ADC",
-        "ELEC-NOISE"
-      ],
-      "term_ids": [
-        "elec-t-0293",
-        "elec-t-0298",
-        "elec-t-0224"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "13",
-          "level": "toc_only",
-          "why": "Read Analog front-end versus conversion errors; source printed page 879"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:MEASURE:1:3",
-      "question": "How can I tell whether the noise on my oscilloscope is really in the circuit?",
-      "context": "Measured signal is noisy under load · Real supply noise versus instrumentation pickup · MEASURE",
-      "target_ids": [
-        "ELEC-PDN",
-        "ELEC-MEASURE"
-      ],
-      "term_ids": [
-        "elec-t-0250",
-        "elec-t-0386",
-        "elec-t-0439"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "15",
-          "level": "inspected",
-          "why": "Read Real supply noise versus instrumentation pickup; source printed page 1054"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:BOARD:0:2",
-      "question": "Why might a circuit fail on a PCB even though its schematic is correct?",
-      "context": "Schematic works but physical board misbehaves · Placement, return, supply and connectors · BOARD",
-      "target_ids": [
-        "ELEC-PDN"
-      ],
-      "term_ids": [
-        "elec-t-0585",
-        "elec-t-0388",
-        "elec-t-0364"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "5",
-          "level": "inspected",
-          "why": "Read Placement, return, supply and connectors; source printed page 189"
-        }
-      ]
-    },
-    {
       "id": "electronics-engineering:BOARD:1:2",
       "question": "Why might a device work on the bench but fail inside its enclosure or under load?",
       "context": "Device works only on the bench · Operational margin, measurement and thermal/safety evidence · BOARD",
@@ -10500,172 +10168,6 @@
           "ref": "15",
           "level": "toc_only",
           "why": "Read Operational margin, measurement and thermal/safety evidence; source printed page 1053"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:REGULATE:0:2",
-      "question": "Why can a voltage regulator overheat while delivering exactly the right voltage?",
-      "context": "I need a clean low-noise voltage rail · Linear regulator and heat budget · REGULATE",
-      "target_ids": [
-        "ELEC-PDN"
-      ],
-      "term_ids": [
-        "elec-t-0419",
-        "elec-t-0046"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "9",
-          "level": "inspected",
-          "why": "Read Linear regulator and heat budget; source printed page 636"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:REGULATE:1:2",
-      "question": "How can I waste less battery energy when changing one DC voltage to another?",
-      "context": "Battery runtime or efficiency matters more than simple output · Switching conversion and losses · REGULATE",
-      "target_ids": [
-        "ELEC-CONVERTER"
-      ],
-      "term_ids": [
-        "elec-t-0422",
-        "elec-t-0444",
-        "elec-t-0441"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "3",
-          "level": "toc_only",
-          "why": "Read Switching conversion and losses; source printed page 43"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:CONTROL:0:2",
-      "question": "Why does a regulated power supply sometimes oscillate after its load changes?",
-      "context": "Regulator oscillates or overshoots after a load step · Plant dynamics and compensator · CONTROL",
-      "target_ids": [
-        "ELEC-CTRL"
-      ],
-      "term_ids": [
-        "elec-t-0123",
-        "elec-t-0128",
-        "elec-t-0170"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "Read Plant dynamics and compensator; source printed page 347"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:CONTROL:1:2",
-      "question": "What changes if I replace an analog feedback controller with software?",
-      "context": "The controller has moved from analog to software · Sampled-data and quantization effects · CONTROL",
-      "target_ids": [
-        "ELEC-CTRL"
-      ],
-      "term_ids": [
-        "elec-t-0554",
-        "elec-t-0556",
-        "elec-t-0558"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "19",
-          "level": "toc_only",
-          "why": "Read Sampled-data and quantization effects; source printed page 805"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:INTERFACE:1:2",
-      "question": "What has to happen electrically and logically for a microcontroller to command another chip?",
-      "context": "I need an MCU to command a peripheral or FPGA · Physical level/protocol versus software · INTERFACE",
-      "target_ids": [
-        "ELEC-INTERFACE"
-      ],
-      "term_ids": [
-        "elec-t-0285",
-        "elec-t-0313",
-        "elec-t-0283"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "14",
-          "level": "toc_only",
-          "why": "Read Physical level/protocol versus software; source printed page 989"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:REGULATE:0:3",
-      "question": "Why can a voltage regulator overheat while delivering exactly the right voltage?",
-      "context": "I need a clean low-noise voltage rail · Linear regulator and heat budget · REGULATE",
-      "target_ids": [
-        "ELEC-LINEAR"
-      ],
-      "term_ids": [
-        "elec-t-0419",
-        "elec-t-0046"
-      ],
-      "references": [
-        {
-          "source_id": "ART-3",
-          "ref": "9",
-          "level": "inspected",
-          "why": "Read Linear regulator and heat budget; source printed page 636"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:MAGNETICS:1:2",
-      "question": "How can power cross from one circuit to another without an electrical connection between them?",
-      "context": "Isolated converter or mains stage · Isolation, transformer topology and safe implementation · MAGNETICS",
-      "target_ids": [
-        "ELEC-MAGNETICS"
-      ],
-      "term_ids": [
-        "elec-t-0051",
-        "elec-t-0481",
-        "elec-t-0052"
-      ],
-      "references": [
-        {
-          "source_id": "POWER-3",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "Read Isolation, transformer topology and safe implementation; source printed page 178"
-        }
-      ]
-    },
-    {
-      "id": "electronics-engineering:BOARD:0:3",
-      "question": "Why might a circuit fail on a PCB even though its schematic is correct?",
-      "context": "Schematic works but physical board misbehaves · Placement, return, supply and connectors · BOARD",
-      "target_ids": [
-        "ELEC-PCB"
-      ],
-      "term_ids": [
-        "elec-t-0585",
-        "elec-t-0388",
-        "elec-t-0364"
-      ],
-      "references": [
-        {
-          "source_id": "HSDD",
-          "ref": "5",
-          "level": "inspected",
-          "why": "Read Placement, return, supply and connectors; source printed page 189"
         }
       ]
     }
