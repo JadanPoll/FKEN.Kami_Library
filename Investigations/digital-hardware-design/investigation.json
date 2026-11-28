@@ -1,9 +1,7 @@
 {
   "id": "digital-hardware-design",
-  "kind": "canonical_research_corpus",
   "title": "Digital hardware — from Verilog/FPGA behavior to VLSI physical design",
   "status": "source-indexed-curiosity-landscape; real hardware validation pending",
-  "updated": "2026-11-27",
   "question": "What can digital hardware compute, how do we design it, and what determines whether it works on actual devices and silicon?",
   "purpose": "Connect natural curiosity to reusable RTL, device, architecture and physical VLSI knowledge using the source collection without re-indexing the books every time.",
   "source_folder": "https://drive.google.com/drive/folders/1veFqc1U0plkG-mpiXaqRW-QLEPY5pvYS",
@@ -44,8 +42,7 @@
           ],
           "entry_node_ids": [
             "DHW-COMB"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "2",
@@ -58,8 +55,7 @@
           ],
           "entry_node_ids": [
             "DHW-FLOW"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "3",
@@ -72,8 +68,7 @@
           ],
           "entry_node_ids": [
             "DHW-COMB"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "4",
@@ -88,8 +83,7 @@
           "entry_node_ids": [
             "DHW-TIMING",
             "DHW-STATE"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "5",
@@ -102,8 +96,7 @@
           ],
           "entry_node_ids": [
             "DHW-STATE"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "6",
@@ -116,8 +109,7 @@
           ],
           "entry_node_ids": [
             "DHW-DATAPATH"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "7",
@@ -132,8 +124,7 @@
           "entry_node_ids": [
             "DHW-COMB",
             "DHW-TIMING"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "8",
@@ -146,8 +137,7 @@
           ],
           "entry_node_ids": [
             "DHW-UART"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "9",
@@ -160,8 +150,7 @@
           ],
           "entry_node_ids": [
             "DHW-PERIPHERALS"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "10",
@@ -174,8 +163,7 @@
           ],
           "entry_node_ids": [
             "DHW-PERIPHERALS"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "11",
@@ -188,8 +176,7 @@
           ],
           "entry_node_ids": [
             "DHW-MEMORY"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "12",
@@ -202,8 +189,7 @@
           ],
           "entry_node_ids": [
             "DHW-MEMORY"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "13",
@@ -216,8 +202,7 @@
           ],
           "entry_node_ids": [
             "DHW-VIDEO"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "14",
@@ -230,8 +215,7 @@
           ],
           "entry_node_ids": [
             "DHW-VIDEO"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "15",
@@ -244,8 +228,7 @@
           ],
           "entry_node_ids": [
             "DHW-SOFTCORE"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "16",
@@ -258,8 +241,7 @@
           ],
           "entry_node_ids": [
             "DHW-SOFTCORE"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "17",
@@ -274,8 +256,7 @@
           "entry_node_ids": [
             "DHW-SOFTCORE",
             "DHW-PERIPHERALS"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         },
         {
           "ref": "18",
@@ -290,10 +271,10 @@
           "entry_node_ids": [
             "DHW-SOFTCORE",
             "DHW-TIMING"
-          ],
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          ]
         }
-      ]
+      ],
+      "locator_status": "chapter_title_verified_printed_start_unverified"
     },
     {
       "source_id": "MEAD-CONWAY",
@@ -312,8 +293,7 @@
           "entry_node_ids": [
             "DHW-MOS",
             "DHW-PHYSICAL-TIMING"
-          ],
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          ]
         },
         {
           "ref": "2",
@@ -327,8 +307,7 @@
           "entry_node_ids": [
             "DHW-FABRICATION",
             "DHW-LAYOUT"
-          ],
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          ]
         },
         {
           "ref": "3",
@@ -342,8 +321,7 @@
           "entry_node_ids": [
             "DHW-DATAPATH",
             "DHW-STATE"
-          ],
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          ]
         },
         {
           "ref": "4",
@@ -357,8 +335,7 @@
           "entry_node_ids": [
             "DHW-LAYOUT",
             "DHW-FABRICATION"
-          ],
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          ]
         },
         {
           "ref": "5",
@@ -372,8 +349,7 @@
           "entry_node_ids": [
             "DHW-DATAPATH",
             "DHW-SOFTCORE"
-          ],
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          ]
         },
         {
           "ref": "6",
@@ -387,8 +363,7 @@
           "entry_node_ids": [
             "DHW-SOFTCORE",
             "DHW-STATE"
-          ],
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          ]
         },
         {
           "ref": "7",
@@ -402,8 +377,7 @@
           "entry_node_ids": [
             "DHW-PHYSICAL-TIMING",
             "DHW-TIMING"
-          ],
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          ]
         },
         {
           "ref": "8",
@@ -417,8 +391,7 @@
           "entry_node_ids": [
             "DHW-PHYSICAL-TIMING",
             "DHW-DATAPATH"
-          ],
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          ]
         },
         {
           "ref": "9",
@@ -432,10 +405,10 @@
           "entry_node_ids": [
             "DHW-MOS",
             "DHW-PHYSICAL-TIMING"
-          ],
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          ]
         }
-      ]
+      ],
+      "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
     }
   ],
   "curiosity_atlas": {
@@ -477,7 +450,6 @@
         "description": "Smaller repeatable operations used inside larger designs."
       }
     ],
-    "entry_policy": "Questions are entry surfaces. Shared technical nodes, book chapters and experiments keep single identities; differences in tools, materials and process generations are explicit.",
     "redirects": {
       "DHW-CURI-simulation:BUILD:0": "DHW-CURI-simulation",
       "DHW-CURI-simulation:BUILD:1": "DHW-CURI-missing",
@@ -854,8 +826,6 @@
       "why": "The same behavior must satisfy logic, state, timing, electrical, toolchain, fabrication and verification constraints.",
       "mechanism_explanation": "Use function, state, timing, interfaces and physical implementation as composable—not interchangeable—contracts.",
       "status": "active_question",
-      "evidence_status": "active_question",
-      "technical_distinctions": [],
       "unresolved_questions": [
         "The linked chapter is a retrieval lead; substantive validation or implementation is not yet documented."
       ],
@@ -878,7 +848,6 @@
       "why": "Code describes behavior; the FPGA configuration depends on synthesis, technology mapping, placement, routing, timing and board constraints.",
       "mechanism_explanation": "The 2008 text shows HDL → synthesis/implementation → device programming on Spartan-3/ISE. Contemporary systems keep the conceptual pipeline but require a platform-specific implementation and bitstream flow.",
       "status": "source_section_inspected",
-      "evidence_status": "source_section_inspected",
       "technical_distinctions": [
         {
           "contrast": "Simulation versus physical realization",
@@ -920,7 +889,6 @@
       "why": "Incomplete assignments can synthesize an unexpected latch; text shape and intended truth table can diverge.",
       "mechanism_explanation": "Chu's RT-level combinational discussion explicitly identifies incomplete branch/output assignment as a way an internal state element or feedback is inferred. Conditional control logic maps to mux/priority structures; a source-level if is not necessarily an instruction executed by a CPU.",
       "status": "source_section_inspected",
-      "evidence_status": "source_section_inspected",
       "technical_distinctions": [
         {
           "contrast": "Combinational versus sequential behavior",
@@ -967,7 +935,6 @@
       "why": "Registers and finite-state machines express different reusable patterns for state evolution.",
       "mechanism_explanation": "Counters and shift registers have regular next-state operations; finite-state machines encode irregular control transitions. Correctness requires explicit reset behavior and observation of state transitions in the intended clock domain.",
       "status": "source_section_inspected",
-      "evidence_status": "source_section_inspected",
       "technical_distinctions": [
         {
           "contrast": "State representation versus implementation",
@@ -1016,7 +983,6 @@
       "why": "An FSMD combines conditional state sequencing with register-transfer operations; a chip datapath and controller can be designed as separate contracts.",
       "mechanism_explanation": "Chu's preface and Ch. 6 outline register-transfer FSMD organization; Mead–Conway Chs. 3, 5 and 6 show how data paths, state and controller choices shape integrated computer structures.",
       "status": "candidate",
-      "evidence_status": "candidate",
       "technical_distinctions": [
         {
           "contrast": "Control flow versus data transformation",
@@ -1061,7 +1027,6 @@
       "why": "Flip-flops require setup/hold; a combinational path and clock distribution bound safe sampling.",
       "mechanism_explanation": "Chu's synchronous circuit discussion separates clock-to-Q, propagation and setup/hold timing. Implementable clock rate depends on the particular mapped path, not the developer's intended nominal frequency.",
       "status": "source_section_inspected",
-      "evidence_status": "source_section_inspected",
       "technical_distinctions": [
         {
           "contrast": "Synchronous functional correctness versus timing closure",
@@ -1110,7 +1075,6 @@
       "why": "UART receiver estimates bit centers from start-edge timing, baud-rate agreement and oversampling.",
       "mechanism_explanation": "Chu's UART section uses 16x baud oversampling to estimate serial bit centers; its baud generator produces one-clock enables rather than a second physical clock domain. Incorrect tick rates or framing can corrupt serial interpretation.",
       "status": "source_section_inspected",
-      "evidence_status": "source_section_inspected",
       "technical_distinctions": [
         {
           "contrast": "Sampling enable versus new clock",
@@ -1150,7 +1114,6 @@
       "why": "An RTL memory can map to registers, block RAM or external SRAM, each with distinct port and timing contracts.",
       "mechanism_explanation": "The source's Chs. 11–12 distinguish external asynchronous SRAM-controller access timing from Spartan-3 specific internal memory usage. Neither inference nor pin-level memory behavior is guaranteed by a plain array declaration.",
       "status": "candidate",
-      "evidence_status": "candidate",
       "technical_distinctions": [
         {
           "contrast": "Functional storage versus memory interface",
@@ -1197,7 +1160,6 @@
       "why": "Physical signaling, protocol state and host/device role are distinct contracts.",
       "mechanism_explanation": "Chu Chs. 9–10 implement PS/2 keyboard and mouse protocols with scan-code interpretation and bidirectional roles. Examples are valuable protocol state machines but the particular physical ports may be absent on newer boards.",
       "status": "candidate",
-      "evidence_status": "candidate",
       "technical_distinctions": [
         {
           "contrast": "Input samples versus protocol events",
@@ -1240,7 +1202,6 @@
       "why": "Pixels require coordinated spatial addressing, scan timing and data bandwidth, not simply writing a 2D array.",
       "mechanism_explanation": "Chu's Chs. 13–14 build VGA graphics synchronization and text/tile addressing. Their legacy VGA electrical and timing interface illustrates constraints that HDMI, DisplayPort and modern display pipelines implement differently.",
       "status": "candidate",
-      "evidence_status": "candidate",
       "technical_distinctions": [
         {
           "contrast": "Image model versus scanout transport",
@@ -1286,7 +1247,6 @@
       "why": "A soft-core executes stored instructions; an FSM or dedicated datapath implements a narrower workload directly.",
       "mechanism_explanation": "Chu Chs. 15–18 introduce PicoBlaze, assembly, I/O and interrupts; Mead–Conway Chs. 5–6 illustrate a datapath/controller composition. A processor trades instruction overhead and state for programmability, not automatic improvement.",
       "status": "candidate",
-      "evidence_status": "candidate",
       "technical_distinctions": [
         {
           "contrast": "Programmable control versus fixed function",
@@ -1352,7 +1312,6 @@
       "why": "MOS gate voltage controls conduction; capacitance and transistor/current limits shape digital switching.",
       "mechanism_explanation": "Mead–Conway Ch. 1 explains MOS switching, inverter operation, loading and delay. A Boolean '1' abstracts away analog transfer curves, transition times, power and noise margins.",
       "status": "source_section_inspected",
-      "evidence_status": "source_section_inspected",
       "technical_distinctions": [
         {
           "contrast": "Logic state versus analog transition",
@@ -1389,7 +1348,6 @@
       "why": "Transistor geometry, wire lengths, contacts, signal loading and design rules shape speed/area/yield.",
       "mechanism_explanation": "The VLSI text spans symbolic layout and design-rule layers rather than treating gates as zero-area symbols; the same netlist can be physically arranged with different parasitic load and routing costs.",
       "status": "candidate",
-      "evidence_status": "candidate",
       "technical_distinctions": [
         {
           "contrast": "Connectivity versus geometry",
@@ -1438,7 +1396,6 @@
       "why": "Wafer-patterning steps, layer alignment and random defects constrain whether designed circuit patterns become functional devices.",
       "mechanism_explanation": "Mead–Conway Ch. 2 covers nMOS process and yield statistics, and Ch. 4 layout-to-fabrication. Historical process rules are illustrative: a modern fabrication requires the actual target foundry PDK, DRC and signoff flow.",
       "status": "source_section_inspected",
-      "evidence_status": "source_section_inspected",
       "technical_distinctions": [
         {
           "contrast": "Simulation versus fabrication yield",
@@ -1485,7 +1442,6 @@
       "why": "Distributed clocks skew; asynchronous events can violate sampling assumptions; handshake/self-timed approaches exchange global clock assumptions for protocol constraints.",
       "mechanism_explanation": "Mead–Conway Ch. 7 discusses clock distribution, synchronization failure and self-timed signaling. A synchronizer may lower failure probability, but cannot remove metastability from physics.",
       "status": "source_section_inspected",
-      "evidence_status": "source_section_inspected",
       "technical_distinctions": [
         {
           "contrast": "Global synchrony versus asynchronous coordination",
@@ -1545,8 +1501,6 @@
         "dhw-t-0032",
         "dhw-t-0084"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "Imagine a counter in simulation whose input changes neatly halfway between clock edges. On the board the input is a button, a wire from another chip, or a different clock. It can change at precisely the moment the receiving flip-flop samples it. The simulator's neat sequence of events has hidden a physical problem.",
         "Separate the failure into three experiments. First prove that the bitstream really controls a known pin with a slow counter. Next expose the suspect internal signals through an LED, UART or integrated logic analyzer. Finally compare behavior at different clock rates and input phases, alongside the actual timing report. A wrong pin, an inferred latch and a setup-time violation can all look like 'nothing works' but require quite different interventions.",
@@ -1591,8 +1545,6 @@
         "dhw-t-0052",
         "dhw-t-0209"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "An FPGA does not ordinarily execute your Verilog line by line. For example, assign led = sw; can become a connection between input and output pins. With a clocked counter, assign led = counter[25]; instead connects an output to a bit of a register that is changing continuously.",
         "At 100 MHz, a 26-bit binary counter repeats every 2^26 clock ticks. Its top bit alternates between low and high, completing one cycle about every 0.67 seconds. An LED lets you see a frequency divider that exists physically in the programmed chip.",
@@ -1629,8 +1581,6 @@
         "dhw-t-0073",
         "dhw-t-0074"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Suppose a wire normally sits high. To send a byte, the transmitter pulls it low for one bit period, sends eight data bits (usually least significant bit first), then returns it high for a stop bit. The receiver does not need a wire carrying the transmitter's clock; both ends agree approximately on the bit duration.",
         "At 115200 baud, a bit lasts about 8.68 microseconds. Detect the falling edge of the start bit, wait roughly half a bit to check that the start is real, then sample each successive bit near its center. A local 16-times-baud enable gives the receiver a convenient finer time grid. The received bits shift into a register; after a valid stop bit, the byte becomes available.",
@@ -1673,8 +1623,6 @@
         "dhw-t-0056",
         "dhw-t-0057"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Think of a display as asking for a color at a succession of coordinates. Two counters track x and y; the horizontal counter wraps at the end of each line, and the vertical counter wraps at the end of a frame. Additional timing marks tell the display where each line and frame begins; blanking intervals are not visible pixels.",
         "Instead of keeping an entire picture in memory, a circuit can answer a question about the current coordinate: if x lies between left and right and y between top and bottom, emit the object's color; otherwise emit the background. Update the object's position once per frame and it moves. A character screen can look up a character and then a row of its glyph in a small ROM.",
@@ -1716,8 +1664,6 @@
         "dhw-t-0056",
         "dhw-t-0057"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A key is not inherently a character. A keyboard detects a physical switch change, encodes it and sends a report. In the PS/2 example, the peripheral supplies a clock and serial data; a receiver collects a start bit, eight data bits, parity and stop bit. A valid frame delivers a scan code, not necessarily an ASCII letter.",
         "The circuit must then remember the context: a release sequence, a modifier key or an extended code can change what the next byte means. Only after parsing these sequences can it emit a useful event such as 'left arrow pressed'. Holding a key and pressing it twice are different events.",
@@ -1765,8 +1711,6 @@
         "dhw-t-0209",
         "dhw-t-0052"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "Suppose the same LED-counter RTL is moved from a board with a 50 MHz clock to one with a 100 MHz clock. The synthesized counter may be logically identical, yet the LED blinks twice as fast. If the LED's pin or polarity changes, it may not blink visibly at all.",
         "Separate portable logic from its board contract: oscillator frequency, pin assignments, reset polarity, I/O voltage, memory and clock-generation primitives. Parameterize the clock-dependent logic and isolate vendor-specific resources behind small modules. Do not blindly reuse a constraints file from another board.",
@@ -1816,8 +1760,6 @@
         "dhw-t-0050",
         "dhw-t-0031"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Consider always_comb if (sel) y = a; else y = b;. If both inputs are wires, the circuit does not have to wait for an instruction to test sel. Synthesis can create a multiplexer: y continuously follows whichever input sel chooses.",
         {
@@ -1862,8 +1804,6 @@
         "dhw-t-0040",
         "dhw-t-0041"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "Imagine telling a circuit: if enable is high, set y to x. You never say what y should be when enable is low. To preserve the behavior that the description implies, synthesis may infer a level-sensitive latch, which remembers the last value when enable goes low.",
         {
@@ -1911,8 +1851,6 @@
         "dhw-t-0074",
         "dhw-t-0077"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "A metal contact does not usually settle instantly. A single press can produce several electrical transitions before the contact becomes stable. At a 100 MHz FPGA clock, even a millisecond contains 100,000 sampling opportunities. A naive rising-edge counter can interpret one human action as many.",
         "Synchronize the asynchronous button signal to the clock domain, require a new sampled level to persist for a chosen interval, then produce a one-clock event on the accepted press transition. These address three different problems: metastability risk, mechanical bounce and distinguishing an event from a held level.",
@@ -1959,8 +1897,6 @@
         "dhw-t-0140",
         "dhw-t-0143"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "An 8-bit multiplier could be a large combinational network that produces the entire answer at once. Or it could repeatedly inspect one bit of the multiplier, conditionally add a shifted multiplicand to an accumulator, and advance to the next bit. The latter needs registers for the partial result and operands, an adder, and control that repeats the operation eight times.",
         "The datapath performs the arithmetic; the controller chooses when to load, step and announce completion. Rather than asking how to express a loop in Verilog, ask which quantities must survive from one clock to the next and which operation may happen on each clock. A software-style for loop in a combinational block may instead synthesize into unrolled hardware.",
@@ -2001,8 +1937,6 @@
         "dhw-t-0002",
         "dhw-t-0059"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Eight registers storing eight-bit values require 64 bits of state. If you scale that idea to a 640 × 480 display, even one bit per pixel needs 307,200 bits. Implementing every bit as a flip-flop may exhaust a small FPGA long before the surrounding logic becomes interesting.",
         "FPGA block RAM stores many bits densely and supplies access ports with particular timing. A synchronous read often returns data a clock later, while a small register array can provide combinational reads. External RAM adds a physical bus, controller timing and possibly variable access latency. The read latency and simultaneous read/write behavior are part of the design, not details that can be ignored.",
@@ -2049,8 +1983,6 @@
         "dhw-t-0044",
         "dhw-t-0045"
       ],
-      "question_type": "decomposition",
-      "task_scope": "open_goal",
       "answer": [
         "A minimal programmable computer needs a program counter, instruction storage, registers or other operand state, arithmetic and logic, and a controller that decides what an instruction does. A load, add and branch can already support useful repeated computations if memory and I/O are defined.",
         "Imagine two registers, an accumulator and a small instruction ROM. Each instruction selects an operation and where its result goes; a conditional branch changes the next instruction address. The same fixed hardware can now blink an LED, count events or run a different program merely by changing instruction memory.",
@@ -2097,8 +2029,6 @@
         "dhw-t-0188",
         "dhw-t-0010"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A register launches a new value after a clock edge. That value travels through gates and wires before the next register can capture it. If the receiver needs it stable before the next edge, the available time must cover clock-to-output delay, combinational propagation, setup time and timing uncertainty.",
         "For an illustrative path of 0.8 ns clock-to-Q, 7 ns logic/routing and 0.7 ns setup plus 0.5 ns uncertainty, the period must be at least 9 ns: about 111 MHz under those assumptions. A 200 MHz clock gives only 5 ns. The circuit may still appear correct in a zero-delay simulation.",
@@ -2150,8 +2080,6 @@
         "dhw-t-0188",
         "dhw-t-0186"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "Suppose one circuit raises a ready signal for one cycle of a 100 MHz clock, while a second circuit samples it at 25 MHz. The pulse lasts 10 ns; the receiving clock samples every 40 ns. It might miss the event completely. If a transition occurs near a sampling edge, the receiver can also enter a metastable state.",
         "A two-flip-flop synchronizer can reduce metastability propagation for a stable single-bit level, but it cannot guarantee capture of a short pulse. For isolated events, hold a request until acknowledgement or use a toggle under a rate constraint. For a stream of multi-bit words, an asynchronous FIFO can preserve ordering and handle different clock rates.",
@@ -2194,8 +2122,6 @@
         "dhw-t-0219",
         "dhw-t-0072"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "At low baud rates a receiver may have many local-clock ticks per bit; at higher rates there are fewer. A baud generator that rounds a division to an integer can produce a different error at each selected rate. The start edge aligns the receiver approximately, then the sampling phase drifts relative to the transmitted bit centers.",
         "With a 50 MHz clock and 16× oversampling at 115200 baud, the ideal interval is about 27.13 clocks. Using 27 clocks gives approximately 115741 baud, an error of +0.47% relative to the target. A different clock or baud may have a much worse integer approximation. Electrical edges, framing settings and the sending device's own clock error matter too.",
@@ -2227,8 +2153,6 @@
         "dhw-t-0083",
         "dhw-t-0216"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A clock is a physical signal traveling along a network of wires and buffers. Two flip-flops may receive what is logically the same edge at different times because their routes and electrical loads differ. This difference is clock skew.",
         "Imagine one register launching data and another capturing it. If the capture clock arrives later, the new value may have extra time before the next capture edge, but a very short path can become more vulnerable to a hold violation. If the capture edge arrives earlier, the setup budget may shrink. The sign of the skew matters.",
@@ -2273,8 +2197,6 @@
         "dhw-t-0161",
         "dhw-t-0174"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A MOS transistor's gate controls the conductivity of a channel between its other terminals. Its gate voltage changes an electric field rather than mechanically opening a contact. This lets a small voltage signal control the charging or discharging of another node.",
         "A CMOS inverter pairs a pull-up transistor with a pull-down transistor. When the input is low, the output is pulled toward the supply; when the input is high, the output is pulled toward ground. A gate therefore restores a digital voltage level rather than simply conveying an abstract true or false.",
@@ -2315,8 +2237,6 @@
         "dhw-t-0145",
         "dhw-t-0179"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Suppose a gate can charge a tiny neighboring input quickly, but is now asked to drive a long wire and many gate inputs. The wire has capacitance and resistance; extra charge must be moved and a distributed interconnect may no longer behave like one instantaneous node.",
         "A rough lumped model has a time constant proportional to resistance times capacitance. Long wires add both, and buffering or changing the physical placement can reduce the delay. Buffers themselves use area and energy. A logically identical netlist can therefore have very different speed after placement and routing.",
@@ -2363,8 +2283,6 @@
         "dhw-t-0161",
         "dhw-t-0008"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A schematic specifies electrical relationships, not the geometry of every transistor and wire. Fabrication requires layers of patterned material whose minimum widths, spacings, overlaps and connectivity must obey the target manufacturing process. Two drawings implementing the same Boolean function can differ in whether they are manufacturable.",
         "Physical design must establish that the layout obeys process rules, extracts the intended circuit and satisfies timing, power and other relevant checks. Even a correctly designed chip can encounter process variation or defects. Manufacturing yield and design correctness are distinct.",
@@ -2414,8 +2332,6 @@
         "dhw-t-0216",
         "dhw-t-0145"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A smaller transistor may reduce capacitance or allow more gates in the same area, but logic performance is not determined by gate size alone. Wires, memory, clock distribution, power delivery and heat can dominate. Narrower wires can have greater resistance, while densely packed switching activity can make energy and temperature constraints more important.",
         "Even dynamic switching power depends on multiple quantities: roughly activity × capacitance × voltage squared × frequency. Changing dimensions, voltage, frequency and the amount of computation can have opposing consequences. More available transistors may be spent on cache or parallelism rather than making a single operation faster.",
@@ -2463,8 +2379,6 @@
         "dhw-t-0169",
         "dhw-t-0179"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Both projects can begin with the same RTL and testbench. In an FPGA, synthesis maps the logic into existing lookup tables, registers, RAM and routing resources. Placement and routing choose connections that a bitstream will configure.",
         "An ASIC flow instead maps logic to cells or transistor circuits for a target manufacturing process, then constructs the physical geometry and checks timing, power, design rules and layout connectivity before fabrication. It cannot generally use an FPGA-specific RAM or PLL primitive unchanged.",
@@ -2514,8 +2428,6 @@
         "dhw-t-0133",
         "dhw-t-0199"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "Imagine receiving sensor samples and computing a threshold alarm. A small state machine can enforce the sequence receive → validate → update → signal. A custom datapath can compare or filter many samples every cycle. A processor can change alarm policy, parse commands and handle exceptions by running different instructions.",
         "The boundaries need not coincide. A CPU might configure a hardware filter, which streams samples independently and interrupts only when an alarm occurs. Compare the actual input rate and allowed latency with the processor's instruction budget, the cost of communication and the resource use of dedicated logic.",
@@ -2570,8 +2482,6 @@
         "dhw-t-0061",
         "dhw-t-0146"
       ],
-      "question_type": "transfer",
-      "task_scope": "conceptual",
       "answer": [
         "An old Spartan-3 project contains at least three different things: a functional idea, an HDL implementation and a device-specific build/interface contract. A UART sampling algorithm can survive a change of FPGA generation. An ISE project file, package pin number, DCM primitive or memory inference template may not.",
         "Take one working example and first recover its clock, reset, input/output behavior and timing assumptions. Port the testbench and portable RTL, then replace the old board constraints and device-specific resources. Inspect the new synthesis and timing reports and exercise one real interface.",
@@ -2618,8 +2528,6 @@
         "dhw-t-0072",
         "dhw-t-0073"
       ],
-      "question_type": "verification",
-      "task_scope": "conceptual",
       "answer": [
         "Imagine a UART that passes every simulation with perfectly timed, isolated bytes but drops the second byte when a downstream consumer stalls. A passing unit test may establish bit reconstruction while saying nothing about buffering, framing recovery, hardware clock accuracy or the physical pin.",
         "Define the end-to-end obligation first: for example, receive a sequence of legal frames and deliver the bytes in order with an explicit policy for overflow and invalid frames. Test consecutive bytes, small baud mismatch, reset during reception and downstream backpressure. Separately inspect synthesis constraints and timing, then send a known real sequence to the board.",
@@ -2639,8 +2547,6 @@
       "id": "DHW-CAP-uart-rx",
       "family_id": "constituent-practice",
       "question": "Can you implement and simulate a UART receiver from a specified baud rate and frame format?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "DHW-UART",
@@ -2662,8 +2568,6 @@
       "id": "DHW-CAP-synchronous-fsm",
       "family_id": "constituent-practice",
       "question": "Can you implement a synthesizable synchronous state machine from a transition table?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "DHW-STATE",
@@ -2688,9 +2592,6 @@
       "id": "DHW-TAC-serial-display",
       "family_id": "applied-challenges",
       "question": "Can I make an FPGA receive numbers from my computer and display them on a screen without dropping characters?",
-      "aliases": [],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "Assume a 50 MHz board, a 115200-baud 8N1 serial connection, and a 640 × 480 display pipeline. A computer sends ASCII digits and newline characters, possibly continuously. Display the most recent complete line (up to 40 characters); a line exceeding 40 characters must be rejected explicitly. No soft CPU is required.",
         "Work out what has to run at each rate, how to move complete characters into the display logic safely, how much memory is needed, and what happens if the display is temporarily unable to accept an update. Decide where state must live before selecting HDL components."
@@ -2751,9 +2652,6 @@
       "id": "DHW-TAC-stream-rate",
       "family_id": "applied-challenges",
       "question": "Can I process a new sensor sample every clock when the calculation itself takes several clocks?",
-      "aliases": [],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "Suppose each unsigned 12-bit sample x must produce y = 3x + 7, with no overflow or lost samples, at one sample per 100 MHz clock. A mapped implementation of the multiplication/shift-add and final addition may exceed the 10 ns clock budget. You can add registers, reuse arithmetic, or change the representation.",
         "Find a design that meets the throughput requirement without confusing throughput with the latency of an individual result. Determine bit widths, align control with data, and decide what would establish that the design meets the physical timing requirement."
@@ -2803,9 +2701,6 @@
       "id": "DHW-TAC-button-debug",
       "family_id": "applied-challenges",
       "question": "My FPGA scoreboard sometimes increments twice or misses a button press. How would I find out why?",
-      "aliases": [],
-      "question_type": "diagnosis",
-      "task_scope": "open_goal",
       "answer": [
         "The board has a 100 MHz oscillator. A physical button increments a score shown on a display. The score should change once per deliberate press, even if the button is held, and remain unchanged on release. Some presses produce two increments; some appear to be missed.",
         "Do not assume the problem is debounce. Determine how to distinguish raw contact bounce, sampling an asynchronous signal, a level interpreted repeatedly as an event, and a display/update-path issue. Decide what traces would make these explanations distinguishable."
@@ -2862,9 +2757,6 @@
       "id": "DHW-TAC-port",
       "family_id": "applied-challenges",
       "question": "Could I move a small FPGA instrument from one board to another without redesigning its behavior?",
-      "aliases": [],
-      "question_type": "transfer",
-      "task_scope": "open_goal",
       "answer": [
         "Assume a working UART-controlled counter instrument with a 50 MHz oscillator, active-low reset, and LED display. The replacement board has a 100 MHz oscillator, different pins and display hardware. You want identical serial commands, counting behavior and observability.",
         "Determine which parts of the old design should survive untouched, which are parameters, which need a board-specific adapter, and how you would prove equivalence without trusting the fact that the new bitstream builds."
@@ -3335,7 +3227,5 @@
       "contrast": "VLSI first principles versus production-ready PDK",
       "distinction": "Mead–Conway teach geometry, timing and process abstractions in an older nMOS technology; modern devices/fabrication require their own process rule decks and signoff."
     }
-  ],
-  "glossary_path": "glossary.json",
-  "glossary_schema": "1.0"
+  ]
 }

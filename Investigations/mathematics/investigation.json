@@ -1,14 +1,10 @@
 {
   "id": "mathematics",
-  "kind": "canonical_research_corpus",
   "title": "Mathematics — generative structures, transformations, invariants, limits and inference",
-  "updated": "2026-11-27",
   "status": "Five canonical mathematical families composed on reading; 14 books, 39 studies and 46 curiosity entrances",
   "question": "What small set of mathematical constructions, structures, transformations and tests generates broad families of questions, theorems and real applications?",
   "purpose": "Navigate from authentic naive questions or ambitious mathematical/engineering goals through a composable mathematical capability landscape to source-backed distinctions and reusable books.",
   "source_folder": "https://drive.google.com/drive/folders/1Qx_V7FAz2EhbmCAijHMr18swPu5GLyZr",
-  "glossary_path": "glossary.json",
-  "glossary_schema": "1.0",
   "curiosity_atlas": {
     "purpose": "Navigate from authentic curiosities, failed arguments, real systems or larger question sets to distinct mechanisms and source passages.",
     "families": [
@@ -53,7 +49,6 @@
         "description": "Counterexamples, missing hypotheses and false equivalences"
       }
     ],
-    "entry_policy": "Question entrances and mathematical sets share one technical corpus. Glossary concepts can remain unlinked until research earns the mapping.",
     "redirects": {
       "MATH-CURI-inclusion": "MATH-CAP-inclusion-exclusion",
       "MATH-CURI-mobius": "MATH-CAP-mobius-inversion",
@@ -807,7 +802,6 @@
       "question": "What makes mathematics generative rather than a collection of formulas?",
       "why": "An analogy is useful only when operations, domains, outputs and invariants are specified.",
       "mechanism_explanation": "Give objects structure, use structure-preserving transformations, derive invariants, use limits or counts to investigate, and prove conclusions under precise hypotheses. Distinct mathematical fields are overlapping toolkits, not book-bound taxonomies.",
-      "status": "research_active",
       "evidence_status": "table_of_contents_lead",
       "term_ids": [
         "math-t-0001",
@@ -822,8 +816,6 @@
           "discriminating_observation": "Use one set and make it a group, ordered set and topological space; list which map types preserve each."
         }
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "references": [
         {
           "source_id": "HALMOS-SET",
@@ -832,7 +824,6 @@
           "pages": "Printed p. 1",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "1: The Axiom of Extension · printed p. 1"
         },
         {
@@ -842,7 +833,6 @@
           "pages": "Printed start unverified",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "2: Groups"
         },
         {
@@ -852,7 +842,6 @@
           "pages": "Printed p. 73",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "2: Topological Spaces and Continuous Functions · printed p. 73"
         },
         {
@@ -862,7 +851,6 @@
           "pages": "Printed p. 159",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "9: General Measure Spaces: Their Properties and Construction · printed p. 159"
         }
       ]
@@ -874,7 +862,6 @@
       "question": "Which apparently similar mathematical operations genuinely transfer across fields?",
       "why": "A graph quotient, quotient ring and quotient topology are not the same theorem; shared names invite counterexamples.",
       "mechanism_explanation": "Quotienting, inversion, duality, completion, spectral decomposition and structure-preserving maps recur across mathematics, but require distinct domain and compatibility contracts.",
-      "status": "research_active",
       "evidence_status": "table_of_contents_lead",
       "term_ids": [
         "math-t-0752",
@@ -889,8 +876,6 @@
           "discriminating_observation": "Transport one construction to a second structure, then find an assumption under which it fails."
         }
       ],
-      "question_type": "transfer",
-      "task_scope": "conceptual",
       "references": [
         {
           "source_id": "ARTIN",
@@ -899,7 +884,6 @@
           "pages": "Printed start unverified",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "11: Rings"
         },
         {
@@ -909,7 +893,6 @@
           "pages": "Printed p. 241",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "3: Partially Ordered Sets · printed p. 241"
         },
         {
@@ -919,7 +902,6 @@
           "pages": "Printed p. 73",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "2: Topological Spaces and Continuous Functions · printed p. 73"
         },
         {
@@ -929,7 +911,6 @@
           "pages": "Printed start unverified",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "4: Fundamental Theorems for Normed and Banach Spaces"
         }
       ]
@@ -938,7 +919,6 @@
       "id": "MATH-CURI-same",
       "family_id": "foundations",
       "question": "When are two differently described things actually the same?",
-      "aliases": [],
       "term_ids": [
         "math-t-0762",
         "math-t-0366",
@@ -948,8 +928,6 @@
         "math-t-0007",
         "math-t-0011"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A square drawn on paper and the same square rotated by 30° are different sets of coordinates, but their lengths and angles agree under a rigid motion. Whether they are 'the same' depends on the structure we want to preserve. A bijection preserves the distinction between individual elements; an isomorphism must additionally preserve the relevant operations or relations.",
         "For example, ℤ under addition and the positive powers of 2 under multiplication correspond by n↦2ⁿ (allowing all integer powers). Addition becomes multiplication: 2^(m+n)=2^m·2^n. We can transport an entire argument across this map. A mere bijection between two sets would not justify that transfer.",
@@ -1000,7 +978,6 @@
       "id": "MATH-CURI-exist",
       "family_id": "foundations",
       "question": "Can I prove something exists even if nobody can construct it?",
-      "aliases": [],
       "term_ids": [
         "math-t-0035",
         "math-t-0782",
@@ -1010,8 +987,6 @@
         "math-t-0442",
         "math-t-0376"
       ],
-      "question_type": "verification",
-      "task_scope": "conceptual",
       "answer": [
         "There exist irrational numbers a and b for which aᵇ is rational. Let c=(√2)^(√2). If c is rational, choose a=b=√2. If c is irrational, choose a=c and b=√2: then aᵇ=(√2)^2=2, which is rational. Either case proves existence without deciding which construction the argument supplies.",
         "This is a proof by cases using the law of excluded middle. An independent theorem can resolve the cases, but the argument itself does not do so. Distinguish a proof of existence from a method that finds a witness and from an algorithm with a usable error or resource bound. The intermediate value theorem, for example, can be combined with bisection when sign information is computable; existence then becomes operationally useful.",
@@ -1056,13 +1031,10 @@
       "id": "MATH-CURI-paradox",
       "family_id": "foundations",
       "question": "Why can't I make a set of absolutely everything?",
-      "aliases": [],
       "term_ids": [
         "math-t-0001",
         "math-t-0033"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Suppose unrestricted set construction allowed R={x : x is a set and x∉x}. Ask whether R belongs to itself. If R∈R, its defining property says R∉R; if R∉R, it satisfies the property and therefore R∈R. Either choice contradicts itself.",
         "The problem is not that self-reference is always forbidden. It is that allowing every property to define a set with no restriction makes the theory inconsistent. In ZF set theory, separation forms a subset of an already existing set; it does not supply a universal set from which Russell's collection can be extracted. The restrictions determine which apparently natural constructions are legitimate."
@@ -1080,14 +1052,11 @@
       "id": "MATH-CURI-structure",
       "family_id": "foundations",
       "question": "What changes when I give the same set addition, order or distance?",
-      "aliases": [],
       "term_ids": [
         "math-t-0055",
         "math-t-0355",
         "math-t-0049"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Take the same set {0,1,2}. With addition modulo 3 it is a cyclic group; with the usual order it is a chain; with distance |a−b| it is a metric space. The elements have not changed, but the statements and transformations that make sense have changed considerably.",
         "The permutation 0→1→2→0 preserves the cyclic structure when viewed as a translation, but it is not an order-preserving map of the usual chain. A structure specifies what relationships matter; a theorem about the underlying elements alone cannot recover those relationships. This is why mathematical abstractions include operations, relations or topology rather than only collections of objects."
@@ -1112,7 +1081,6 @@
       "id": "MATH-CURI-quotient",
       "family_id": "foundations",
       "question": "Can I simplify a problem by treating different things as equivalent?",
-      "aliases": [],
       "term_ids": [
         "math-t-0753",
         "math-t-0008",
@@ -1124,8 +1092,6 @@
         "math-t-0194",
         "math-t-0197"
       ],
-      "question_type": "transfer",
-      "task_scope": "conceptual",
       "answer": [
         "Suppose a clock displays hours 0 through 11. Treat every integer differing by a multiple of 12 as equivalent. The quotient replaces infinitely many integers with twelve equivalence classes, while addition remains meaningful: (a+12k)+(b+12l) differs from a+b by a multiple of 12.",
         "The critical requirement is that the operations descend to classes independently of the representatives chosen. Reducing integers modulo 12 preserves addition and multiplication, but division by an arbitrary nonzero residue is not always possible. Quotienting deliberately forgets distinctions; it is powerful precisely when the forgotten information is irrelevant to the operation we need.",
@@ -1173,15 +1139,12 @@
       "id": "MATH-CURI-basis",
       "family_id": "structures",
       "question": "Why do coordinate systems give different matrices for one transformation?",
-      "aliases": [],
       "term_ids": [
         "math-t-0066",
         "math-t-0064",
         "math-t-0055",
         "math-t-0072"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A matrix records the coordinates of a linear transformation relative to selected input and output bases. The transformation itself is independent of that description. If P maps coordinates in a new basis to coordinates in the old basis, the same endomorphism represented by A becomes P⁻¹AP in the new basis.",
         "Choosing the new basis to consist of eigenvectors makes the matrix diagonal when such a basis exists. This is not a different physical transformation: it exposes independent directions in which the original transformation simply scales. A coordinate change can simplify a problem without changing its invariant properties.",
@@ -1213,13 +1176,10 @@
       "id": "MATH-CURI-dual",
       "family_id": "structures",
       "question": "What does it mean to study an object through all ways of measuring it?",
-      "aliases": [],
       "term_ids": [
         "math-t-0075",
         "math-t-0076"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A linear functional turns a vector into a scalar while preserving addition and scaling. Instead of describing a vector directly, we can ask what every linear measurement would report. In a finite-dimensional vector space, the coordinate-reading functionals form a dual basis, and their values determine the vector.",
         "This becomes useful in optimization and mechanics: forces can be viewed through the work they perform on virtual displacements, and constraints can be assigned multipliers that express the value of relaxing them. The dual space is not automatically the same object as the original space; an inner product supplies one particular identification, while a different inner product can change it."
@@ -1241,15 +1201,12 @@
       "id": "MATH-CURI-diagonal",
       "family_id": "structures",
       "question": "Why can some matrices be split into independent modes while others cannot?",
-      "aliases": [],
       "term_ids": [
         "math-t-0100",
         "math-t-0088",
         "math-t-0096",
         "math-t-0521"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A matrix acts independently on a direction v if Av=λv. If enough independent eigenvectors exist, every state can be written as a combination of such modes, so repeated application simply multiplies each component by λⁿ.",
         "But consider A=[[1,1],[0,1]]. It has only one independent eigenvector, despite having eigenvalue 1 twice. Repeated application gives Aⁿ=[[1,n],[0,1]]: one component accumulates into another. Jordan blocks expose behavior that eigenvalues alone do not describe. Symmetric real matrices avoid this obstruction because they admit an orthonormal eigenbasis.",
@@ -1281,7 +1238,6 @@
       "id": "MATH-CURI-symmetry",
       "family_id": "structures",
       "question": "How can rotating or relabeling objects shrink a huge count?",
-      "aliases": [],
       "term_ids": [
         "math-t-0120",
         "math-t-0121",
@@ -1291,8 +1247,6 @@
         "math-t-0150",
         "math-t-0122"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Counting colored necklaces by counting all strings and dividing by the number of rotations fails when some strings are unchanged by nontrivial rotations. A necklace with every bead the same has fewer distinct rotated representations than a necklace with no rotational symmetry.",
         "Burnside's lemma counts orbits by averaging the number of configurations fixed by each group element. For four beads with two colors, rotations fix 16, 2, 4 and 2 colorings, giving (16+2+4+2)/4=6 necklaces when only rotations are identified. The symmetry changes the counting problem into a family of much simpler fixed-point counts.",
@@ -1342,13 +1296,10 @@
       "id": "MATH-CURI-factor",
       "family_id": "structures",
       "question": "When does factoring stop working as it does for ordinary integers?",
-      "aliases": [],
       "term_ids": [
         "math-t-0173",
         "math-t-0164"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Unique factorization is a property of a number system, not of the word multiplication. In ℤ[√−5], the element 6 has factorizations 2·3 and (1+√−5)(1−√−5). These factors are irreducible in this ring, yet the two factorizations are not equivalent by units and reordering.",
         "The norm N(a+b√−5)=a²+5b² is multiplicative; it helps show why these factors cannot split into smaller nonunit factors. There are no elements of norm 2 or 3. The failure motivates distinguishing irreducible elements from prime elements and recovering factorization at the level of ideals in suitable rings."
@@ -1367,13 +1318,10 @@
       "id": "MATH-CURI-unsolvable",
       "family_id": "structures",
       "question": "How can algebra prove a geometric construction impossible?",
-      "aliases": [],
       "term_ids": [
         "math-t-0194",
         "math-t-0197"
       ],
-      "question_type": "verification",
-      "task_scope": "conceptual",
       "answer": [
         "A straightedge-and-compass construction repeatedly intersects lines and circles. Starting from rational coordinates, these operations only require arithmetic and solving quadratic equations. The resulting coordinate field is built by a tower of extensions whose degrees are at most two.",
         "Doubling a unit cube would require constructing ∛2. Its minimal polynomial x³−2 is irreducible over ℚ and has degree 3. That degree cannot divide a power of two, so the construction is impossible under the stated tools. The obstruction is not a shortage of clever drawings; algebra characterizes what the permitted geometric operations can produce."
@@ -1397,7 +1345,6 @@
       "id": "MATH-CURI-infinite-operator",
       "family_id": "structures",
       "question": "Why can't every finite-matrix trick work on functions?",
-      "aliases": [],
       "term_ids": [
         "math-t-0521",
         "math-t-0530",
@@ -1406,8 +1353,6 @@
         "math-t-0509",
         "math-t-0513"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "In finite dimensions every linear map between normed spaces is continuous, but infinite-dimensional spaces admit operations that amplify increasingly fine features without bound. On differentiable functions with the supremum norm, consider fₙ(x)=sin(nx)/n on [0,2π]. The functions approach zero uniformly, yet their derivatives cos(nx) have supremum norm 1.",
         "Differentiation is therefore not continuous with respect to that input and output norm. Its domain also matters: not every continuous function is differentiable. Choosing a different space or graph norm can make a related operator well behaved. A finite matrix approximation can conceal these domain and convergence obligations.",
@@ -1456,13 +1401,10 @@
       "id": "MATH-CURI-count-many",
       "family_id": "discrete",
       "question": "How can I count a trillion objects without listing any of them?",
-      "aliases": [],
       "term_ids": [
         "math-t-0245",
         "math-t-0283"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A combinatorial object often has a small state sufficient to decide which continuations remain possible. Counting strings without consecutive ones requires remembering only the last bit, not every prefix. A dynamic program counts objects by merging prefixes that have identical future possibilities.",
         "Another route is to count in two ways, or subtract overlapping forbidden conditions using inclusion–exclusion. The generative question is which distinctions the problem actually needs. If a new restriction depends on the last three symbols, the state representation must grow, but it may still be exponentially smaller than the population of complete strings."
@@ -1479,13 +1421,10 @@
       "id": "MATH-CURI-labels",
       "family_id": "discrete",
       "question": "Why does swapping identical objects sometimes change a count?",
-      "aliases": [],
       "term_ids": [
         "math-t-0265",
         "math-t-0252"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "If a count treats two red balls as distinct labeled objects, exchanging them creates another arrangement. If they are indistinguishable, the exchange changes nothing. With n positions and multiplicities n₁,…,nₖ, the number of arrangements is n!/(n₁!···nₖ!) because each distinct arrangement has exactly that many labelings.",
         "But when equivalence depends on a symmetry of the arrangement itself, equal multiplicities need not imply equal orbit sizes. For necklaces and geometric patterns, stabilizers matter. Before dividing a count, identify exactly which permutations preserve the object and whether every equivalence class has the same number of representatives."
@@ -1502,15 +1441,12 @@
       "id": "MATH-CURI-automaton",
       "family_id": "discrete",
       "question": "Can a matrix count all strings accepted by a finite-state machine?",
-      "aliases": [],
       "term_ids": [
         "math-t-0290",
         "math-t-0832",
         "math-t-0283",
         "math-t-0287"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "To count binary strings with no consecutive ones, remember only whether the previous bit was a one. Let aₙ count valid strings ending in zero (or empty initially), bₙ those ending in one. Appending zero is possible from either state; one only from a. Thus aₙ₊₁=aₙ+bₙ, bₙ₊₁=aₙ.",
         {
@@ -1549,13 +1485,10 @@
       "id": "MATH-CURI-bottleneck",
       "family_id": "discrete",
       "question": "How can one cut prove a network cannot carry more flow?",
-      "aliases": [],
       "term_ids": [
         "math-t-0329",
         "math-t-0330"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A boundary separating source and destination must be crossed by every unit delivered. Summing outward crossing capacities bounds net delivery regardless of routing. A feasible flow matching that bound is a certificate: construction supplies a lower bound, the cut an equal upper bound. The max-flow/min-cut theorem guarantees such a pair in finite directed networks with nonnegative capacities."
       ],
@@ -1571,13 +1504,10 @@
       "id": "MATH-CURI-connect",
       "family_id": "discrete",
       "question": "How many genuinely independent paths connect two points?",
-      "aliases": [],
       "term_ids": [
         "math-t-0325",
         "math-t-0326"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Two vertices can be connected by many paths that all pass through one narrow bridge. Counting paths exaggerates resilience. Edge-disjoint paths share no edges; internally vertex-disjoint paths share no intermediate vertices. These express different failure models.",
         "Menger's theorem links the maximum number of disjoint paths to the minimum size of a separating cut (with the appropriate edge or vertex formulation). For unit-capacity edges this can be approached through max flow. Rather than enumerate routes, find the smallest obstruction whose removal would destroy connectivity."
@@ -1594,13 +1524,10 @@
       "id": "MATH-CURI-treewidth",
       "family_id": "discrete",
       "question": "Why might a gigantic graph be easier than a much smaller dense graph?",
-      "aliases": [],
       "term_ids": [
         "math-t-0348",
         "math-t-0345"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A graph with a million vertices arranged in a tree can support many dynamic programs efficiently because each branch communicates with the rest through a small separator. A smaller dense graph may require tracking decisions about many vertices simultaneously.",
         "A tree decomposition organizes vertices into overlapping bags, with edges covered and occurrences of each vertex forming a connected subtree. Treewidth measures the smallest possible maximum bag size minus one. For problems such as graph coloring, a dynamic program can enumerate states inside a bag and combine compatible subtrees. Complexity can be exponential in treewidth rather than total vertex count."
@@ -1617,12 +1544,9 @@
       "id": "MATH-CURI-primes",
       "family_id": "discrete",
       "question": "How can we estimate how many primes exist below an enormous number?",
-      "aliases": [],
       "term_ids": [
         "math-t-0207"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "The prime number theorem says π(x)~x/log x, meaning the ratio of the number of primes up to x to x/log x approaches one as x grows. Near a large x, primes have an average density roughly 1/log x, not a regular spacing.",
         "For x=10⁹, x/log x is about 48.3 million. This is an approximation, not a primality test or an exact count. The logarithmic integral improves estimates in many ranges, while proving explicit error bounds is a deeper question. The striking fact is that an irregular arithmetic property has a predictable large-scale distribution."
@@ -1639,13 +1563,10 @@
       "id": "MATH-CURI-approx-rational",
       "family_id": "discrete",
       "question": "Why can a simple fraction approximate an irrational so well?",
-      "aliases": [],
       "term_ids": [
         "math-t-0223",
         "math-t-0225"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A rational approximation p/q is interesting when its error is small relative to the denominator, not merely when it has many digits. Continued fractions repeatedly extract an integer part and invert the remainder, yielding convergents that often approximate a number extraordinarily well for their denominator.",
         "For π, 22/7 has error about 0.00126, while 355/113 has error about 2.7×10⁻⁷. This structure matters when implementing a nearly irrational gear ratio or clock division using integers. Better approximation can reduce drift but require larger counters or mechanical components."
@@ -1667,7 +1588,6 @@
       "id": "MATH-CURI-limit-integral",
       "family_id": "continuous",
       "question": "Why can't I always swap a limit and an integral?",
-      "aliases": [],
       "term_ids": [
         "math-t-0424",
         "math-t-0470",
@@ -1676,8 +1596,6 @@
         "math-t-0466",
         "math-t-0468"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Consider fₙ(x)=n on 0<x<1/n and zero elsewhere on [0,1]. At every fixed x, fₙ eventually becomes zero, so its pointwise limit is zero. But every integral equals one: the mass becomes taller and narrower rather than disappearing.",
         "The dominated convergence theorem excludes this failure if the functions converge almost everywhere and share an integrable dominating function. Pointwise convergence alone controls individual locations but not how total mass moves. When replacing a continuous model by increasingly concentrated approximations, check whether the limiting operation preserves the quantity you care about.",
@@ -1713,13 +1631,10 @@
       "id": "MATH-CURI-uniform",
       "family_id": "continuous",
       "question": "Why isn't convergence at every point enough to preserve continuity?",
-      "aliases": [],
       "term_ids": [
         "math-t-0423",
         "math-t-0424"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "The functions fₙ(x)=xⁿ on [0,1] are continuous and converge pointwise to zero for x<1 and to one at x=1. Their limit is discontinuous. Each fixed point eventually settles, but the transition region near 1 becomes narrower and never disappears uniformly.",
         "Uniform convergence means a single N works for all x once the error tolerance is chosen. It lets continuity pass to the limit because we can bound the difference between f and one continuous approximant everywhere at once. Pointwise convergence may be sufficient for some tasks, but it gives no global error guarantee on a whole interval."
@@ -1737,7 +1652,6 @@
       "id": "MATH-CURI-complete",
       "family_id": "continuous",
       "question": "Can better approximations converge outside the space I started with?",
-      "aliases": [],
       "term_ids": [
         "math-t-0376",
         "math-t-0375",
@@ -1745,8 +1659,6 @@
         "math-t-0518",
         "math-t-0442"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A sequence of rational approximations to √2 becomes arbitrarily close to itself: for sufficiently late terms, all pairs differ by as little as we like. Yet its limit is not rational. The rational numbers contain a Cauchy sequence whose required limit lies outside their space.",
         "Completeness says that every Cauchy sequence has a limit inside the metric space. Completing ℚ gives ℝ, and completing spaces of functions produces objects such as L² equivalence classes. This is not merely adding missing points; it can make iterative approximation and existence arguments valid in the representation in which we work.",
@@ -1791,13 +1703,10 @@
       "id": "MATH-CURI-fp",
       "family_id": "continuous",
       "question": "Why does repeatedly applying a rule sometimes guarantee exactly one answer?",
-      "aliases": [],
       "term_ids": [
         "math-t-0518",
         "math-t-0442"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Suppose xₙ₊₁=cos xₙ starting in [0,1]. The map sends that interval into itself and its derivative has magnitude at most sin(1)<1 there. It brings any two inputs closer together by a uniform factor, so iterates cannot sustain two distinct fixed points.",
         "On a complete metric space, a contraction that maps the space to itself has exactly one fixed point, and repeated application converges to it. The rate bound depends on the contraction factor. Iteration alone is not a guarantee: x↦2x has a fixed point but drives most initial values away. This distinction turns convergence from a hope into a checkable condition."
@@ -1817,13 +1726,10 @@
       "id": "MATH-CURI-integrable",
       "family_id": "continuous",
       "question": "What should area under a function mean when ordinary sums break down?",
-      "aliases": [],
       "term_ids": [
         "math-t-0466",
         "math-t-0430"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "The indicator of the rationals on [0,1] equals one at rational points and zero at irrational points. Every interval contains both, so every ordinary Riemann upper sum is one and lower sum zero. Yet the rationals are countable and have Lebesgue measure zero.",
         "Lebesgue integration measures sets on which function values occur, rather than requiring local oscillation to shrink on domain partitions. The indicator has integral zero in that theory. This is not a contradiction: the integration methods have different admissibility conditions. The broader representation is especially useful for limits of functions and probability distributions."
@@ -1845,13 +1751,10 @@
       "id": "MATH-CURI-unbounded",
       "family_id": "continuous",
       "question": "Can a perfectly linear operator fail to be continuous?",
-      "aliases": [],
       "term_ids": [
         "math-t-0500",
         "math-t-0530"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Let P be the space of polynomials on [0,1] with the supremum norm, and define T(p)=p′. T is perfectly linear. But pₙ(x)=xⁿ/n has norm 1/n while its derivative x^(n−1) has norm one, so T does not take inputs approaching zero to outputs approaching zero.",
         "A bounded linear operator satisfies ||Tx||≤C||x|| for one finite constant C, which is equivalent to continuity. The example shows why the chosen norm and operator domain are essential. Differentiation can be controlled by a norm that also measures derivatives; changing the metric changes the continuity claim."
@@ -1873,7 +1776,6 @@
       "id": "MATH-CURI-holes",
       "family_id": "space",
       "question": "How can I detect a hole without a picture of the space?",
-      "aliases": [],
       "term_ids": [
         "math-t-0401",
         "math-t-0399",
@@ -1882,8 +1784,6 @@
         "math-t-0366",
         "math-t-0402"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Imagine a loop on a circle. Its winding number cannot change under a continuous deformation within the circle: a loop that winds once cannot be shrunk to a point without leaving the space. This turns a visual idea into an invariant.",
         "The fundamental group records loops up to deformation, with concatenation as its operation. A circle has fundamental group ℤ, while a disk is simply connected because its interior fills the hole. Homology records related but different information in higher dimensions. An invariant can distinguish shapes without coordinates or pictures.",
@@ -1929,13 +1829,10 @@
       "id": "MATH-CURI-compact",
       "family_id": "space",
       "question": "Why doesn't closed and bounded always mean compact?",
-      "aliases": [],
       "term_ids": [
         "math-t-0379",
         "math-t-0498"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "In ℝⁿ a closed bounded set is compact. But in an infinite-dimensional Hilbert space, the closed unit ball contains the orthonormal sequence e₁,e₂,…; distinct terms are distance √2 apart. No subsequence is Cauchy, let alone convergent.",
         "Compactness in a metric space guarantees every sequence has a convergent subsequence within the space. Finite-dimensional boundedness supplies a finite covering property at any fixed resolution; infinite dimensions can contain endlessly many separated directions inside a bounded ball. The theorem depends on dimension, not just the words closed and bounded."
@@ -1959,13 +1856,10 @@
       "id": "MATH-CURI-sphere",
       "family_id": "space",
       "question": "Why is a spherical surface intrinsically unlike a flat sheet?",
-      "aliases": [],
       "term_ids": [
         "math-t-0613",
         "math-t-0626"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "An inhabitant of a sphere can detect curvature without seeing it from outside. Draw a triangle from the north pole down two meridians to the equator and along a quarter of the equator. All three angles can be 90°, unlike a planar triangle.",
         "Gaussian curvature is intrinsic: it can be determined from the metric measured on the surface. A cylinder bends in three-dimensional space but is locally intrinsically flat; a sphere cannot be flattened without distorting distances. This explains why map projection inevitably sacrifices some combination of lengths, areas or angles."
@@ -1984,13 +1878,10 @@
       "id": "MATH-CURI-straight",
       "family_id": "space",
       "question": "What is a straight line on a curved surface?",
-      "aliases": [],
       "term_ids": [
         "math-t-0622",
         "math-t-0620"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A geodesic is the curved-space counterpart of motion that is locally straight under the given metric. On a sphere, great-circle arcs are geodesics. A small circle of constant latitude other than the equator is not, even if a map makes it look horizontal.",
         "Geodesics locally extremize length and satisfy equations determined by the metric; they need not remain globally shortest. A great circle continued beyond the antipodal point is still a geodesic but is no longer the shortest route between its endpoints. The geometry determines straightness, not the appearance in a coordinate chart."
@@ -2009,13 +1900,10 @@
       "id": "MATH-CURI-holomorphic",
       "family_id": "space",
       "question": "Why does complex differentiability impose extraordinary restrictions?",
-      "aliases": [],
       "term_ids": [
         "math-t-0545",
         "math-t-0556"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "For a real function, differentiability tests a limit from two directions along a line. In the complex plane the difference quotient must approach the same complex number from every direction. Writing f=u+iv, this forces relations uₓ=vᵧ and uᵧ=−vₓ where differentiable.",
         "These Cauchy–Riemann relations are only a beginning: holomorphic functions on an open region are analytic there, admitting local power series, and their real and imaginary parts are harmonic. A tiny local condition controls much more global structure than ordinary real differentiability. The complex conjugation map is smooth as a real map but fails complex differentiability everywhere."
@@ -2034,7 +1922,6 @@
       "id": "MATH-CURI-residue",
       "family_id": "space",
       "question": "How can isolated complex singularities compute a real integral?",
-      "aliases": [],
       "term_ids": [
         "math-t-0567",
         "math-t-0563",
@@ -2043,8 +1930,6 @@
         "math-t-0547",
         "math-t-0565"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "The integral of 1/z around a circle enclosing zero is 2πi, while the integral of zᵏ is zero for every other integer exponent k. In a Laurent expansion, the coefficient of 1/z therefore isolates the contribution of a singularity.",
         "For example, integrating 1/(1+x²) over the real line can be completed by a large semicircle in the upper half-plane. The arc contribution tends to zero, and the enclosed simple pole at i has residue 1/(2i), yielding π. The trick works because analytic structure relates a difficult integral along a path to a few local coefficients; the contour and decay assumptions matter.",
@@ -2084,13 +1969,10 @@
       "id": "MATH-CURI-prob-vs-data",
       "family_id": "random",
       "question": "What is the difference between a probability model and evidence from data?",
-      "aliases": [],
       "term_ids": [
         "math-t-0638",
         "math-t-0690"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A probability model specifies how observations would be generated under assumptions, such as independent Bernoulli trials with parameter p. A dataset is one realized sample. The model assigns probabilities to possible data; it does not automatically say how likely the model itself is after observing that data.",
         "If a coin lands heads eight times in ten, several values of p remain plausible. Compare the likelihood of the data under alternatives, consider how the sample was obtained, and check whether independence is reasonable. Model choice, parameter estimation and validation are separate problems."
@@ -2112,13 +1994,10 @@
       "id": "MATH-CURI-independence",
       "family_id": "random",
       "question": "Why does sampling without replacement alter probability formulas?",
-      "aliases": [],
       "term_ids": [
         "math-t-0642",
         "math-t-0643"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Drawing a red card from a deck changes the fraction of red cards remaining if you do not replace it. The conditional probability of a second red is 25/51 after a red first draw, rather than 26/52. The first observation changes the next sampling distribution.",
         "Independence requires P(A∩B)=P(A)P(B), not merely that events happen on separate occasions. Sampling without replacement introduces dependence and reduces some sampling variances. For a tiny sample from a huge population, the independent model can be a useful approximation; for a large sampling fraction it can misrepresent uncertainty."
@@ -2135,13 +2014,10 @@
       "id": "MATH-CURI-markov",
       "family_id": "random",
       "question": "When does a random process eventually forget its initial state?",
-      "aliases": [],
       "term_ids": [
         "math-t-0679",
         "math-t-0681"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A two-state chain might remain in its current state with probability 0.9 and switch with probability 0.1. Starting in state A, the difference between its state distribution and the balanced distribution shrinks by a factor 0.8 each step. Memory of the starting state fades geometrically.",
         "A finite irreducible, aperiodic Markov chain has a unique stationary distribution and converges to it. But a deterministic alternation between two states is irreducible and periodic: it has a stationary distribution while its actual distribution oscillates. Stationarity and convergence are different properties, and slow mixing can make asymptotic statements practically irrelevant."
@@ -2158,13 +2034,10 @@
       "id": "MATH-CURI-estimate",
       "family_id": "random",
       "question": "How do I judge a parameter estimate beyond one observed dataset?",
-      "aliases": [],
       "term_ids": [
         "math-t-0708",
         "math-t-0705"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "An estimate is a random quantity because it depends on a random sample. A sample mean from independent identically distributed observations has variance σ²/n, so increasing sample size typically reduces its random error. But systematic sampling bias does not necessarily shrink with n.",
         "Evaluate an estimator by bias, variance, uncertainty intervals and sensitivity to model assumptions. Repeated sampling or appropriate simulation can reveal its distribution; validation on new data tests some forms of generalization. A precise estimate of the wrong population is still wrong."
@@ -2181,7 +2054,6 @@
       "id": "MATH-CURI-sufficient",
       "family_id": "random",
       "question": "Can a tiny summary retain all information relevant to a statistical parameter?",
-      "aliases": [],
       "term_ids": [
         "math-t-0698",
         "math-t-0703",
@@ -2190,8 +2062,6 @@
         "math-t-0696",
         "math-t-0708"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "For n independent Bernoulli observations with success probability p, the likelihood is p^s(1−p)^(n−s), where s is the number of successes. The order of successes and failures contributes no additional information about p under this model. The count is a sufficient statistic.",
         "This is a strong form of compression: retain only what changes the likelihood for the parameter. If the probability changes over time, the order may suddenly matter. Sufficiency is a contract between a statistic, a model and a parameter, not a universal declaration that all discarded data are irrelevant.",
@@ -2234,15 +2104,12 @@
       "id": "MATH-CURI-pvalue",
       "family_id": "random",
       "question": "Why doesn't a low p-value tell me a hypothesis is probably false?",
-      "aliases": [],
       "term_ids": [
         "math-t-0725",
         "math-t-0721",
         "math-t-0718",
         "math-t-0729"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A p-value is calculated under a specified null model: it measures the probability of a test statistic at least as incompatible with that model as the observed one, according to the chosen test. It is not the posterior probability that the null hypothesis is true.",
         "Imagine testing 100 independent true null hypotheses at a 5% significance threshold. On average five may appear significant. The meaning of a low p-value changes when many tests are tried or the analysis is selected after looking at the data. Effect size, study design and uncertainty matter; a probability about a hypothesis needs additional modeling.",
@@ -2279,7 +2146,6 @@
       "id": "MATH-CURI-transplant",
       "family_id": "transfer",
       "question": "Why are inverses and dualities across branches similar but not equivalent?",
-      "aliases": [],
       "term_ids": [
         "math-t-0752",
         "math-t-0021",
@@ -2291,8 +2157,6 @@
         "math-t-0129",
         "math-t-0127"
       ],
-      "question_type": "transfer",
-      "task_scope": "conceptual",
       "answer": [
         "An inverse of a bijective function undoes a map on elements; a matrix inverse undoes a linear map; a group inverse undoes composition with a single element. They share a compositional identity but operate on different objects and require different conditions.",
         "A left inverse need not be a right inverse in infinite settings. The unilateral shift on sequences is injective but not surjective; shifting back after shifting forward recovers the original, while shifting forward after shifting back can lose a coordinate. This exposes where an analogy transfers and where finite-dimensional assumptions were doing hidden work.",
@@ -2337,13 +2201,10 @@
       "id": "MATH-CURI-topo-algebra",
       "family_id": "transfer",
       "question": "How are a group quotient and quotient topological space related?",
-      "aliases": [],
       "term_ids": [
         "math-t-0753",
         "math-t-0370"
       ],
-      "question_type": "transfer",
-      "task_scope": "conceptual",
       "answer": [
         "A quotient group identifies elements differing by a normal subgroup and defines multiplication on the resulting classes. A quotient topology starts with an equivalence relation and defines a topology on the classes: a set is open exactly when its preimage under the quotient map is open.",
         "Both constructions deliberately forget distinctions and preserve a universal mapping property appropriate to their category. But arbitrary equivalence relations do not support group multiplication, and an algebraic quotient need not preserve a desired topological property. Identifying the two ends of an interval makes a circle; identifying elements modulo 12 makes a cyclic group. The shared operation is identification, not an identical theorem."
@@ -2364,7 +2225,6 @@
       "id": "MATH-CURI-local-global",
       "family_id": "transfer",
       "question": "How can local calculations constrain an entire surface or space?",
-      "aliases": [],
       "term_ids": [
         "math-t-0626",
         "math-t-0401",
@@ -2374,8 +2234,6 @@
         "math-t-0620",
         "math-t-0625"
       ],
-      "question_type": "transfer",
-      "task_scope": "conceptual",
       "answer": [
         "On a curved surface, curvature can be measured in arbitrarily small neighborhoods. Yet the Gauss–Bonnet theorem relates integrated Gaussian curvature, together with boundary terms when present, to the surface's Euler characteristic. For a closed oriented surface, the integral is 2πχ.",
         "A sphere has χ=2, giving total curvature 4π regardless of its smooth deformation that preserves topology. A torus has χ=0: positive and negative curvature can cancel. This is remarkable because a local differential quantity constrains a global topological invariant. Local observations alone need not determine global structure, but some relationships force them to agree.",
@@ -2433,8 +2291,6 @@
         "math-t-0749",
         "math-t-0745"
       ],
-      "question_type": "transfer",
-      "task_scope": "conceptual",
       "answer": [
         "Many hard problems become simple after changing their representation. A recurrence can become matrix multiplication, a convolution can become multiplication after a Fourier transform, and counting configurations can become counting symmetry orbits. The transformation is useful when it preserves the quantity we care about while making the expensive operation cheap.",
         "The important question is what the representation forgets or requires. Fourier diagonalization assumes an appropriate function space and boundary conditions; quotienting may discard distinctions that a later operation needs. A reusable mathematical strategy is to identify the invariant, choose the representation in which it becomes simple, and check whether the original problem can be recovered."
@@ -2452,13 +2308,10 @@
       "id": "MATH-CURI-counterexample",
       "family_id": "prove",
       "question": "What counterexample would expose an assumption I forgot?",
-      "aliases": [],
       "term_ids": [
         "math-t-0026",
         "math-t-0786"
       ],
-      "question_type": "verification",
-      "task_scope": "conceptual",
       "success_criterion": "Given a proposed claim, identify its assumptions, construct a concrete counterexample to an unjustified generalization, and verify precisely which assumption or conclusion fails.",
       "answer": [
         "A plausible theorem can fail because a hidden assumption was used during its derivation. To find that assumption, keep the conclusion false while weakening one condition at a time. The sequence xⁿ on [0,1] disproves preservation of continuity under pointwise limits; it does not disprove the corresponding uniform convergence theorem.",
@@ -2479,14 +2332,11 @@
       "id": "MATH-CURI-normal-word",
       "family_id": "prove",
       "question": "Why does normal mean different things in groups, probability and operators?",
-      "aliases": [],
       "term_ids": [
         "math-t-0127",
         "math-t-0656",
         "math-t-0097"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A normal subgroup is invariant under conjugation, allowing multiplication of cosets to be well-defined. A normal operator commutes with its adjoint, giving important spectral structure. A normal probability distribution has a particular Gaussian density. The shared English word is not a shared mathematical definition.",
         "Some historical or structural analogies exist, but transporting a theorem requires matching the objects and hypotheses, not matching their names. A glossary can reveal recurring ideas while the actual mathematical contract determines which reasoning is legitimate."
@@ -2509,8 +2359,6 @@
       "id": "MATH-CAP-sets-operations",
       "family_id": "foundations",
       "question": "Can you construct unions, intersections, Cartesian products and functions from specified sets?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-SETS"
@@ -2527,8 +2375,6 @@
       "id": "MATH-CAP-equivalence-relations",
       "family_id": "foundations",
       "question": "Can you determine whether a relation is an equivalence relation?",
-      "aliases": [],
-      "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-SETS"
@@ -2545,8 +2391,6 @@
       "id": "MATH-CAP-quotient-sets",
       "family_id": "foundations",
       "question": "Can you construct equivalence classes and the quotient set of a relation?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-MAPS"
@@ -2563,8 +2407,6 @@
       "id": "MATH-CAP-injective-surjective",
       "family_id": "foundations",
       "question": "Can you prove or disprove that a function is injective, surjective or bijective?",
-      "aliases": [],
-      "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-MAPS"
@@ -2581,8 +2423,6 @@
       "id": "MATH-CAP-row-reduction",
       "family_id": "structures",
       "question": "Can you perform Gaussian elimination and identify pivots and free variables?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:LINEAR-SYSTEMS:0"
@@ -2599,8 +2439,6 @@
       "id": "MATH-CAP-linear-systems",
       "family_id": "structures",
       "question": "Can you solve a linear system and characterize all its solutions?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:LINEAR-SYSTEMS:0"
@@ -2617,8 +2455,6 @@
       "id": "MATH-CAP-kernel-image",
       "family_id": "structures",
       "question": "Can you compute a linear map's kernel, image, rank and nullity?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-VECTOR"
@@ -2635,8 +2471,6 @@
       "id": "MATH-CAP-change-basis",
       "family_id": "structures",
       "question": "Can you change coordinates and compute a linear map's matrix in a new basis?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-VECTOR"
@@ -2653,8 +2487,6 @@
       "id": "MATH-CAP-eigenspaces",
       "family_id": "structures",
       "question": "Can you find eigenvalues and eigenspaces and decide whether a matrix diagonalizes?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-SPECTRAL"
@@ -2671,8 +2503,6 @@
       "id": "MATH-CAP-group-cosets",
       "family_id": "structures",
       "question": "Can you compute a group operation, its subgroups and cosets in concrete examples?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-GROUP"
@@ -2689,8 +2519,6 @@
       "id": "MATH-CAP-orbit-stabilizer",
       "family_id": "structures",
       "question": "Can you compute orbits and stabilizers and use them to count symmetric configurations?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-SYMMETRY"
@@ -2707,8 +2535,6 @@
       "id": "MATH-CAP-polynomial-factor",
       "family_id": "structures",
       "question": "Can you factor polynomials or compute gcds over a specified ring or field?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-RINGS"
@@ -2725,8 +2551,6 @@
       "id": "MATH-CAP-hasse-diagram",
       "family_id": "discrete",
       "question": "Can you test whether a relation is a partial order and construct its Hasse diagram?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:DISCRETE:0:2"
@@ -2743,8 +2567,6 @@
       "id": "MATH-CAP-euclidean-algorithm",
       "family_id": "discrete",
       "question": "Can you use the Euclidean algorithm to compute a gcd and a modular inverse?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:ARITHMETIC:0"
@@ -2761,8 +2583,6 @@
       "id": "MATH-CAP-congruence-systems",
       "family_id": "discrete",
       "question": "Can you solve simultaneous congruences and determine when a solution exists?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:ARITHMETIC:0"
@@ -2779,8 +2599,6 @@
       "id": "MATH-CAP-continued-fractions",
       "family_id": "discrete",
       "question": "Can you compute continued-fraction convergents and bound rational approximation error?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:ARITHMETIC:1"
@@ -2800,7 +2618,6 @@
       "aliases": [
         "Can you use inclusion–exclusion to count objects with overlapping restrictions?"
       ],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:DISCRETE:0:3"
@@ -2820,7 +2637,6 @@
       "aliases": [
         "Can you recover local counts from divisor or subset totals using Möbius inversion?"
       ],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:DISCRETE:1"
@@ -2837,8 +2653,6 @@
       "id": "MATH-CAP-generating-functions",
       "family_id": "discrete",
       "question": "Can you construct generating functions and extract coefficients for a counting problem?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-GENFUN"
@@ -2855,8 +2669,6 @@
       "id": "MATH-CAP-graph-connectivity",
       "family_id": "discrete",
       "question": "Can you test graph connectivity and construct spanning trees or separating cuts?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:DISCRETE:3:2"
@@ -2873,8 +2685,6 @@
       "id": "MATH-CAP-max-flow",
       "family_id": "discrete",
       "question": "Can you calculate a maximum flow and certify it with a minimum cut?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:DISCRETE:3:3"
@@ -2891,8 +2701,6 @@
       "id": "MATH-CAP-epsilon-proofs",
       "family_id": "continuous",
       "question": "Can you prove a sequence converges using an epsilon–N argument?",
-      "aliases": [],
-      "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-LIMITS"
@@ -2909,8 +2717,6 @@
       "id": "MATH-CAP-pointwise-uniform",
       "family_id": "continuous",
       "question": "Can you decide whether a sequence of functions converges pointwise or uniformly?",
-      "aliases": [],
-      "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-LIMITS"
@@ -2927,8 +2733,6 @@
       "id": "MATH-CAP-limit-interchange",
       "family_id": "continuous",
       "question": "Can you justify or refute exchanging a limit with an integral?",
-      "aliases": [],
-      "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-INTEGRAL"
@@ -2945,8 +2749,6 @@
       "id": "MATH-CAP-completeness",
       "family_id": "continuous",
       "question": "Can you determine whether a metric space is complete using Cauchy sequences?",
-      "aliases": [],
-      "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-COMPLETE"
@@ -2963,8 +2765,6 @@
       "id": "MATH-CAP-lp-norms",
       "family_id": "continuous",
       "question": "Can you compute Lp norms and distinguish norm, pointwise and weak convergence?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:CONTINUOUS:2:2"
@@ -2981,8 +2781,6 @@
       "id": "MATH-CAP-fixed-point",
       "family_id": "continuous",
       "question": "Can you apply the contraction mapping theorem to certify and approximate a fixed point?",
-      "aliases": [],
-      "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-FIXED"
@@ -2999,8 +2797,6 @@
       "id": "MATH-CAP-residue-integral",
       "family_id": "space",
       "question": "Can you calculate contour integrals using residues?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-RESIDUES"
@@ -3017,8 +2813,6 @@
       "id": "MATH-CAP-topological-continuity",
       "family_id": "space",
       "question": "Can you test continuity using inverse images of open sets?",
-      "aliases": [],
-      "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-TOPOLOGY"
@@ -3035,8 +2829,6 @@
       "id": "MATH-CAP-compactness-test",
       "family_id": "space",
       "question": "Can you prove or disprove compactness in a specified topological or metric space?",
-      "aliases": [],
-      "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:PROOF:2:2"
@@ -3053,8 +2845,6 @@
       "id": "MATH-CAP-fundamental-group",
       "family_id": "space",
       "question": "Can you compute the fundamental group of standard spaces using loops and deformation?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-LOOPS"
@@ -3071,8 +2861,6 @@
       "id": "MATH-CAP-surface-curvature",
       "family_id": "space",
       "question": "Can you compute the first fundamental form and Gaussian curvature of a parametrized surface?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-CURVATURE"
@@ -3089,8 +2877,6 @@
       "id": "MATH-CAP-geodesic-equations",
       "family_id": "space",
       "question": "Can you derive and solve geodesic equations from a given metric?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-GEODESIC"
@@ -3107,8 +2893,6 @@
       "id": "MATH-CAP-conditional-bayes",
       "family_id": "random",
       "question": "Can you compute conditional probabilities and apply Bayes' rule?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:RANDOM:0:2"
@@ -3125,8 +2909,6 @@
       "id": "MATH-CAP-independence",
       "family_id": "random",
       "question": "Can you test whether random variables or events are independent?",
-      "aliases": [],
-      "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:RANDOM:0:2"
@@ -3143,8 +2925,6 @@
       "id": "MATH-CAP-markov-stationary",
       "family_id": "random",
       "question": "Can you compute a Markov chain's stationary distributions and check convergence?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "mathematics:RANDOM:0:3"
@@ -3161,8 +2941,6 @@
       "id": "MATH-CAP-maximum-likelihood",
       "family_id": "random",
       "question": "Can you derive a maximum-likelihood estimator from a specified statistical model?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-ESTIMATE"
@@ -3179,8 +2957,6 @@
       "id": "MATH-CAP-confidence-interval",
       "family_id": "random",
       "question": "Can you construct a confidence interval and state its coverage assumptions?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-STAT"
@@ -3197,8 +2973,6 @@
       "id": "MATH-CAP-hypothesis-test",
       "family_id": "random",
       "question": "Can you calculate a test statistic, p-value and decision for a specified null model?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MATH-TEST"
@@ -3215,13 +2989,10 @@
       "id": "MATH-TACIT-network-capacity",
       "family_id": "discrete",
       "question": "Where should I upgrade a network if increasing the busiest link might accomplish nothing?",
-      "aliases": [],
       "term_ids": [
         "math-t-0329",
         "math-t-0330"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "Directed capacities: S→A=4, S→B=3, A→T=2, B→T=4, A→B=1. Find maximum delivery, certify it, and decide where a single upgrade could help."
@@ -3239,13 +3010,10 @@
       "id": "MATH-TACIT-network-observability",
       "family_id": "structures",
       "question": "Can I recover all the currents in a circuit from only a few measurements?",
-      "aliases": [],
       "term_ids": [
         "math-t-0066",
         "math-t-0064"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "A three-branch network has unknown currents x,y,z. Measurements imply x+y=5 and y+z=7 amperes. You can make one further linear measurement. Determine what is identifiable now, and choose a measurement that uniquely recovers the currents."
@@ -3265,13 +3033,10 @@
       "id": "MATH-TACIT-iterative-solver",
       "family_id": "continuous",
       "question": "Can I stop an iterative computation when its remaining error is small enough, without knowing the answer?",
-      "aliases": [],
       "term_ids": [
         "math-t-0518",
         "math-t-0442"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "A controller computes a target by repeatedly applying g(x)=0.3x+0.7cos(x) on [0,1]. You need absolute error at most 10⁻⁴. Establish whether a fixed point is guaranteed, then derive a stopping rule that only uses consecutive iterates."
@@ -3291,13 +3056,10 @@
       "id": "MATH-TACIT-surface-mapping",
       "family_id": "space",
       "question": "Can I build a map of a curved surface without pretending its distances are flat?",
-      "aliases": [],
       "term_ids": [
         "math-t-0613",
         "math-t-0626"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "A small rover moves on a sphere of radius 10 m. Three waypoints are the north pole and two equator points separated by 90° longitude. Compute the shortest distances along the surface and the triangle's angular excess; explain why a flat distance-preserving map cannot represent this region."
@@ -3317,13 +3079,10 @@
       "id": "MATH-TACIT-detection-inference",
       "family_id": "random",
       "question": "Can I tell whether a defect detector's impressive accuracy makes its alarms useful?",
-      "aliases": [],
       "term_ids": [
         "math-t-0708",
         "math-t-0705"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "A production line has 1% defective parts. A detector flags 95% of defects and falsely flags 2% of good parts. Estimate the proportion of alarms that indicate real defects. Then decide what would happen if the defect rate falls to 0.1%, and design an evaluation that can detect the change."
@@ -3345,13 +3104,10 @@
       "id": "MATH-TACIT-configuration-count",
       "family_id": "structures",
       "question": "How many genuinely different designs can I make if rotating the product does not change it?",
-      "aliases": [],
       "term_ids": [
         "math-t-0120",
         "math-t-0121"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "A circular indicator has six equally spaced slots, each red or blue, with exactly three red. Two patterns are equivalent if related by rotation; reflections remain distinct. Count the designs without enumerating all patterns, and explain why dividing 20 by six fails."
@@ -4838,6 +4594,5 @@
     "geometry-and-topology/investigation.json",
     "probability-and-statistics/investigation.json",
     "discrete-mathematics/investigation.json"
-  ],
-  "question_type_taxonomy": "../../QUESTION_TYPES.md"
+  ]
 }

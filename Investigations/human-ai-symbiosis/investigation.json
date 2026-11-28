@@ -615,8 +615,6 @@
         "hai-t-0050",
         "hai-t-0052"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A language model can produce a sentence that looks exactly like an expert's answer even when the chain of evidence behind it is missing. Its training rewards prediction of plausible text; confident wording is a property of the output, not a calibrated measurement of whether a particular proposition is true.",
         "Imagine asking for a paper that would support a very plausible claim. The title, authors and venue can all fit familiar patterns without corresponding to a real paper. Separate generating a candidate, retrieving a real source, checking the specific passage, and independently testing the claim. A citation can be real and still fail the third step."
@@ -662,8 +660,6 @@
         "hai-t-0089",
         "hai-t-0126"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "Plausible code and system-level correctness are different. A function can compile while a real workflow fails because of incompatible payloads, authentication expiry, browser restrictions or lost state. Exercise the actual workflow and identify the first boundary where behavior diverges; isolate it with a smaller discriminating probe. More generated code is not evidence of progress.",
         "Compilation, unit checks, screenshots and sustained practical utility certify different claims. Tests must attack the uncertainty that matters."
@@ -715,8 +711,6 @@
         "hai-t-0065",
         "hai-t-0084"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "A chat's apparent memory is assembled from the text and other state made available at the time of a request. Earlier decisions can be absent, compressed into a summary, or present but overwhelmed by more recent instructions. This is different from a conventional database lookup in which a key retrieves an exact record.",
         "For a software project, store decisions with their rationale, affected files, and acceptance conditions in the project itself. A new agent should be able to inspect the current implementation and recover why a behavior exists. An enormous transcript is less useful than a short decision record plus the actual artifact."
@@ -762,8 +756,6 @@
         "hai-t-0052",
         "hai-t-0146"
       ],
-      "question_type": "verification",
-      "task_scope": "conceptual",
       "success_criterion": "Given a cited claim, resolve its primary source and check whether the cited passage or evidence actually supports the claim, reporting any mismatch.",
       "answer": [
         "Take an AI claim that a paper shows a tool doubles productivity. First resolve the paper's title and authors to a real publication; then locate the result, sample, task and outcome metric. Twice as many generated lines is not twice as much completed work. A headline can preserve the number and change the proposition.",
@@ -820,8 +812,6 @@
         "hai-t-0049",
         "hai-t-0130"
       ],
-      "question_type": "empirical_investigation",
-      "task_scope": "conceptual",
       "success_criterion": "Compare performance on an unfamiliar, independently attempted transfer task before and after AI-assisted work; distinguish retained ability from answer access.",
       "answer": [
         "A useful distinction is between recognizing a solution while reading it and selecting the machinery yourself when a different problem appears. If AI writes a UART receiver for you, you may understand each line and still be unable to diagnose why bytes fail only at a higher baud rate.",
@@ -873,8 +863,6 @@
         "hai-t-0130",
         "hai-t-0101"
       ],
-      "question_type": "decomposition",
-      "task_scope": "open_goal",
       "answer": [
         "A restaurant owner may know exactly which inventory workflow wastes time without knowing how to implement a database. The saved pizza-shop case is useful because operational knowledge supplies requirements a generic coding prompt would miss. A small useful interface can be built by turning that knowledge into examples and observable acceptance conditions.",
         "But the first successful demo is not the same as an independent ability to maintain software. Start with a workflow that can be tested on real but noncritical data, preserve the original records, and make errors recoverable. The user can judge the outcome even before learning the implementation; repeated changes are an opportunity to learn which technical distinctions actually matter."
@@ -926,8 +914,6 @@
         "hai-t-0086",
         "hai-t-0089"
       ],
-      "question_type": "verification",
-      "task_scope": "conceptual",
       "success_criterion": "Run representative end-to-end workflows after a fresh start and dependency/environment changes; document reproducible failures and remaining maintenance obligations.",
       "answer": [
         "Imagine a tool that works today because it relies on an authenticated browser tab, an undocumented DOM selector and a particular API response. A month later any one can change. The code did not necessarily get worse; its assumptions stopped holding.",
@@ -975,8 +961,6 @@
         "hai-t-0065",
         "hai-t-0084"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "A handoff should transfer the state of the project, not reproduce the emotional and chronological experience of developing it. A new collaborator needs the current goal, invariants, actual files, reproducible entry point and unresolved obstruction. The reason a previous approach failed is often more valuable than its entire conversation.",
         "For example, record that a browser background request reaches the target tab but microphone activation waits until focus. Preserve the observation, the smallest reproducer, and the competing explanations. A new investigator can start at that boundary instead of rediscovering the whole messaging system.",
@@ -1030,8 +1014,6 @@
         "hai-t-0037",
         "hai-t-0095"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Choosing the right problem is a causal contribution, not a ceremonial role. Imagine asking AI to improve a compiler: it could produce thousands of changes without knowing which behavior is binding the project. A human who recognizes that the current tests hide a specific failure can transform the search landscape by inventing a better evaluator.",
         "The saved cases illustrate different contributions: the reported pizza-shop tool depends on the owner's workflow knowledge; the compiler case uses controlled compilation to break a shared failure into smaller ones; the Alpöge account describes mathematical direction and analogy selection alongside model-generated steps, with independent verification unresolved. These are distinct sources of leverage: purpose, representation, domain judgment and evaluation.",
@@ -1086,8 +1068,6 @@
         "hai-t-0146",
         "hai-t-0099"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "Permission should be a function of consequences, not a fixed number of actions. An agent can explore a disposable branch, run read-only probes and compare designs without repeatedly asking. Changing a production database, deleting original material or making an irreversible external commitment is different even if the command is short.",
         "A useful policy asks whether the action is reversible, whether its intended effect is independently checkable, and whether the unresolved choice is about the user's goal rather than implementation. Give the agent autonomy over cheap, recoverable experiments; escalate when an assumption changes the goal or the cost of being wrong becomes substantial.",
@@ -1142,8 +1122,6 @@
         "hai-t-0134",
         "hai-t-0122"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Parallelism helps when tasks are independent and interfaces explicit. If agents change the same state model, duplicate research or make incompatible assumptions, reconciliation can dominate the time saved. Compare one agent and several on the same goal, total compute and acceptance test; distinguish independent work from shared critical-path decisions.",
         "The optimal number of agents depends on task independence, evaluator quality, compute and human attention."
@@ -1193,8 +1171,6 @@
         "hai-t-0065",
         "hai-t-0084"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "open_goal",
       "answer": [
         "When ten changes are made at once, a regression provides little information about which change caused it. Recover the last working behavior first, then reproduce one failing flow with the smallest observable boundary: a request, state transition, stored record or rendered result.",
         "Git history can bisect a reproducible regression, but only if your success criterion matches what actually matters. An API responding 200 is not proof that the user sees the right result. Preserve useful independent changes, isolate the cause, and stop adding mechanisms until a discriminating observation justifies one.",
@@ -1243,8 +1219,6 @@
         "hai-t-0071",
         "hai-t-0065"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "An AI can accelerate writing a local function while slowing the whole project through review, speculative edits, waiting, context reconstruction and reconciliation. The repository's METR case documents a bounded early-2025 setting in which experienced developers took longer with AI available; that does not establish the same effect for every task or tool.",
         "Measure time to a verified working outcome, including the human's review and recovery work. Compare tasks with a known implementation pattern against unfamiliar or tightly coupled ones. The important variable may be the quality of the feedback loop, rather than typing speed or model capability alone.",
@@ -1294,8 +1268,6 @@
         "hai-t-0089",
         "hai-t-0138"
       ],
-      "question_type": "empirical_investigation",
-      "task_scope": "open_goal",
       "answer": [
         "A surprising achievement becomes less mysterious if we reconstruct its causal sequence. What was the initial representation of the problem? What could be checked cheaply? Which failed attempts changed the search? Which interventions were essential rather than merely present?",
         "The compiler fieldwork describes agents converging on a kernel compilation problem, then using controlled compilation with a known compiler to isolate smaller failures. That is a transferable mechanism: change the evaluator so it produces local, independently actionable information. It is not evidence that an arbitrary sixteen-agent team can solve any difficult task.",
@@ -1347,8 +1319,6 @@
         "hai-t-0050",
         "hai-t-0146"
       ],
-      "question_type": "verification",
-      "task_scope": "conceptual",
       "success_criterion": "Separate the stated result from the underlying evidence, examine independent replication or reproducing conditions, and report which parts are verified versus unestablished.",
       "answer": [
         "Split a spectacular claim into the artifact, the proposition and the comparison. Does the artifact run or replay? Does the success condition match the stated result? Is the baseline given comparable resources and assumptions? A formal derivation can be correct for the wrong statement, and an algorithm can improve an evaluator while failing its intended application.",
@@ -1408,8 +1378,6 @@
         "hai-t-0113",
         "hai-t-0108"
       ],
-      "question_type": "transfer",
-      "task_scope": "open_goal",
       "answer": [
         "A large result often contains a small generative mechanism that can be isolated. Instead of reproducing an entire compiler, implement a tiny language with arithmetic, branches and functions; use a reference interpreter to generate expected outputs and compare candidate compilers.",
         "A useful reduction retains the relationship being investigated. If the claim concerns independent agents coordinating through tests, a single trivial function is not representative; retain several independently failing components and a shared integration boundary. Cheap reproduction is about reducing cost while preserving the causal question.",
@@ -1465,8 +1433,6 @@
         "hai-t-0130",
         "hai-t-0126"
       ],
-      "question_type": "empirical_investigation",
-      "task_scope": "conceptual",
       "answer": [
         "Two people using the same model may differ in what they notice, which problems they formulate, how they represent state, what tools they can access, and whether they can judge outputs. A user who knows how to construct a discriminating experiment can obtain a much better next observation from the same model.",
         "Avoid explaining the difference by a single trait such as prompt skill. Compare users on the same task with recorded decisions and artifacts; change one support at a time, such as access to a reference implementation or an executable evaluator. The outcome may depend on a composition of human and system capabilities.",
@@ -1532,8 +1498,6 @@
         "hai-t-0094",
         "hai-t-0064"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "A test can do more than certify a finished artifact: it can make an otherwise opaque search navigable. If a compiler fails to build a large program, the failure may expose almost nothing. Replacing selected components with known-good versions can isolate one subset whose behavior is wrong.",
         "AlphaEvolve's documented mechanism uses an executable evaluator to rank candidate programs and retain useful variants. A richer test can reshape what is searchable, but only for what the evaluator actually measures. If the evaluator rewards an accidental shortcut, improving its score can take us away from the original goal.",
@@ -1585,8 +1549,6 @@
         "hai-t-0049",
         "hai-t-0130"
       ],
-      "question_type": "empirical_investigation",
-      "task_scope": "conceptual",
       "success_criterion": "Define a comparable task population, sampling frame and independently evaluated outcome; report uncertainty, selection bias, resource confounds and which quantiles can actually be estimated.",
       "answer": [
         "A usage taxonomy tells us what people ask about; it cannot by itself measure what they can accomplish. A user who completes one large project and a user who repeatedly fails at the same task might produce similar-looking conversations.",
@@ -1614,7 +1576,6 @@
       "id": "HAI-TACIT-stale-search",
       "family_id": "ordinary-experience",
       "question": "Can I stop an older search request from overwriting a newer one, and prove the fix?",
-      "aliases": [],
       "term_ids": [
         "hai-t-0106",
         "hai-t-0107",
@@ -1625,8 +1586,6 @@
         "hai-t-0102",
         "hai-t-0100"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "The user searches for 'robot' then 'robotics'. The second request finishes first; the old request later replaces its results. Design the smallest behavioral fix and a test distinguishing the old implementation from the new."
@@ -1657,7 +1616,6 @@
       "id": "HAI-TACIT-recover-project",
       "family_id": "learning-and-building",
       "question": "Can I make an AI-built tool recoverable when the original chat and developer disappear?",
-      "aliases": [],
       "term_ids": [
         "hai-t-0100",
         "hai-t-0101",
@@ -1675,8 +1633,6 @@
         "hai-t-0065",
         "hai-t-0084"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "A small inventory web app works on the original developer's machine. A new collaborator has the repository but not the chat. A dependency has changed, and the import workflow fails. Design a handoff that lets them reproduce, localize and repair the failure without guessing the intended behavior."
@@ -1699,7 +1655,6 @@
       "id": "HAI-TACIT-search-evaluator",
       "family_id": "outliers-and-frontiers",
       "question": "Can I turn a vague 'make this faster' AI task into a search that actually finds useful improvements?",
-      "aliases": [],
       "term_ids": [
         "hai-t-0052",
         "hai-t-0106",
@@ -1718,8 +1673,6 @@
         "hai-t-0086",
         "hai-t-0089"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "A data-import tool takes 12 seconds on a representative file. An AI proposes caching, parallel parsing and replacing the parser. A faster run is useless if malformed records silently disappear. Design a cheap evaluation and a search strategy."
@@ -1751,7 +1704,6 @@
       "id": "HAI-TACIT-delegation-policy",
       "family_id": "agency-and-teams",
       "question": "How can I let AI work independently on a project without letting a mistaken assumption destroy useful work?",
-      "aliases": [],
       "term_ids": [
         "hai-t-0044",
         "hai-t-0062",
@@ -1770,8 +1722,6 @@
         "hai-t-0146",
         "hai-t-0099"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "An agent may inspect a repository, create a prototype, migrate stored user data or publish a deployment. The user wants speed but cannot afford lost data. Construct an action policy and a demonstration that it actually protects the work."
@@ -2147,7 +2097,6 @@
   ],
   "established_certificates": [],
   "next_question": "Investigate how two existing exceptional but different AI collaborations work (Carlini parallel compiler versus Mishra-Sharma coupled numerical solver), then relate their mechanisms to ordinary and independent workflows; acquire evidence before assigning percentile ranks.",
-  "updated": "2026-11-27",
   "population_sampling": {
     "tier_labels": [
       "ordinary / population baseline",
@@ -2239,7 +2188,6 @@
     "what_changed": "First comparative investigation through documentary samples, not speculative ranking. Each case records observed workflow, competing mechanism hypotheses, remaining uncertainty and cheap reconstruction probes.",
     "relevance": "Cases inform multiple questions without turning the question tree into a celebrity list."
   },
-  "kind": "canonical_research_corpus",
   "original_curiosity": "I want to investigate the landscape of human–AI intellectual symbiosis, from ordinary users through the 90th, 99th, 99.9th percentiles, and eventually what we might call alien-level intelligence or capability.",
   "original_prompt": "I want to investigate the landscape of human–AI intellectual symbiosis, from ordinary users through the 90th, 99th, 99.9th percentiles, and eventually what we might call alien-level intelligence or capability. I'm interested in how the most capable people use AI to accomplish extraordinary intellectual and engineering work. For example, consider Levent Alpöge's reported use of Claude in pursuing a proof of the Riemann hypothesis. Following RSM and FKEN, let's develop a rich question landscape and investigation tree. I want to discover the people, techniques, workflows, projects, tools, communities, and constituent capabilities that distinguish these levels. Importantly, don't just admire extraordinary outcomes or reduce everything to prompting. Investigate how the capabilities compose, what makes them effective, and how we could progressively reproduce, acquire, and surpass them. The investigations should completely demystify what they did and soften the idea of the 'untouchable legend', while studying average users, percentile tiers, and people using AI in ways similar to mine.",
   "parent_purpose": "Understand the whole human–AI symbiosis distribution and expand my ability to learn, investigate and engineer with AI, without mystifying exceptional practitioners.",
@@ -4805,7 +4753,5 @@
     "Case inclusion is purposefully heterogeneous. A named entrepreneur, research study, AI team, and user case are not comparable units without defining a task and measure.",
     "Mechanisms are proposed explanations. We should not promote them to established conclusions without comparative evidence.",
     "An exceptional result should be demystified through concrete artifacts and reconstructions, without denying genuine expertise or resource limits."
-  ],
-  "glossary_path": "glossary.json",
-  "glossary_schema": "1.0"
+  ]
 }

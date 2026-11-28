@@ -2,7 +2,6 @@
   "id": "mathematics/geometry-and-topology",
   "kind": "mathematics_research_family",
   "title": "Mathematics — Geometry and topology",
-  "updated": "2026-11-22",
   "parent_atlas": "../investigation.json",
   "scope": "Continuity, global shape, topology and intrinsic/extrinsic curvature.",
   "sources": [
@@ -46,7 +45,6 @@
         {
           "ref": "1",
           "title": "Set Theory and Logic",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 1,
           "original_toc_order": 1
@@ -54,7 +52,6 @@
         {
           "ref": "2",
           "title": "Topological Spaces and Continuous Functions",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 73,
           "original_toc_order": 2
@@ -62,7 +59,6 @@
         {
           "ref": "3",
           "title": "Connectedness and Compactness",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 145,
           "original_toc_order": 3
@@ -70,7 +66,6 @@
         {
           "ref": "4",
           "title": "Countability and Separation Axioms",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 187,
           "original_toc_order": 4
@@ -78,7 +73,6 @@
         {
           "ref": "5",
           "title": "The Tychonoff Theorem",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 228,
           "original_toc_order": 5
@@ -86,7 +80,6 @@
         {
           "ref": "6",
           "title": "Metrization Theorems and Paracompactness",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 241,
           "original_toc_order": 6
@@ -94,7 +87,6 @@
         {
           "ref": "7",
           "title": "Complete Metric Spaces and Function Spaces",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 261,
           "original_toc_order": 7
@@ -102,7 +94,6 @@
         {
           "ref": "8",
           "title": "Baire Spaces and Dimension Theory",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 292,
           "original_toc_order": 8
@@ -110,7 +101,6 @@
         {
           "ref": "9",
           "title": "The Fundamental Group",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 317,
           "original_toc_order": 9
@@ -118,7 +108,6 @@
         {
           "ref": "10",
           "title": "Separation Theorems in the Plane",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 372,
           "original_toc_order": 10
@@ -126,7 +115,6 @@
         {
           "ref": "11",
           "title": "The Seifert-van Kampen Theorem",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 403,
           "original_toc_order": 11
@@ -134,7 +122,6 @@
         {
           "ref": "12",
           "title": "Classification of Surfaces",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 468,
           "original_toc_order": 13
@@ -142,14 +129,14 @@
         {
           "ref": "13",
           "title": "Classification of Covering Spaces",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 443,
           "original_toc_order": 12
         }
       ],
       "subsections": [],
-      "source_filename": "13_Topology.pdf"
+      "source_filename": "13_Topology.pdf",
+      "locator_status": "table_of_contents_inspected"
     },
     {
       "source_id": "DOCARMO",
@@ -159,35 +146,30 @@
         {
           "ref": "1",
           "title": "Curves",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 1
         },
         {
           "ref": "2",
           "title": "Regular Surfaces",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 53
         },
         {
           "ref": "3",
           "title": "The Geometry of the Gauss Map",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 136
         },
         {
           "ref": "4",
           "title": "The Intrinsic Geometry of Surfaces",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 220
         },
         {
           "ref": "5",
           "title": "Global Differential Geometry",
-          "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 321
         }
@@ -196,227 +178,191 @@
         {
           "ref": "1-1",
           "title": "Introduction",
-          "printed_page_start": 1,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 1
         },
         {
           "ref": "1-2",
           "title": "Parametrized Curves",
-          "printed_page_start": 2,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 2
         },
         {
           "ref": "1-3",
           "title": "Regular Curves; Arc Length",
-          "printed_page_start": 6,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 6
         },
         {
           "ref": "1-4",
           "title": "The Vector Product in R3",
-          "printed_page_start": 12,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 12
         },
         {
           "ref": "1-5",
           "title": "The Local Theory of Curves Parametrized by Arc Length",
-          "printed_page_start": 17,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 17
         },
         {
           "ref": "1-6",
           "title": "The Local Canonical Form",
-          "printed_page_start": 28,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 28
         },
         {
           "ref": "1-7",
           "title": "Global Properties of Plane Curves",
-          "printed_page_start": 31,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 31
         },
         {
           "ref": "2-1",
           "title": "Introduction",
-          "printed_page_start": 53,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 53
         },
         {
           "ref": "2-2",
           "title": "Regular Surfaces; Inverse Images of Regular Values",
-          "printed_page_start": 54,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 54
         },
         {
           "ref": "2-3",
           "title": "Change of Parameters; Differentiable Functions on Surface",
-          "printed_page_start": 72,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 72
         },
         {
           "ref": "2-4",
           "title": "The Tangent Plane; The Differential of a Map",
-          "printed_page_start": 85,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 85
         },
         {
           "ref": "2-5",
           "title": "The First Fundamental Form; Area",
-          "printed_page_start": 94,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 94
         },
         {
           "ref": "2-6",
           "title": "Orientation of Surfaces",
-          "printed_page_start": 105,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 105
         },
         {
           "ref": "2-7",
           "title": "A Characterization of Compact Orientable Surfaces",
-          "printed_page_start": 112,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 112
         },
         {
           "ref": "2-8",
           "title": "A Geometric Definition of Area",
-          "printed_page_start": 116,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 116
         },
         {
           "ref": "3-1",
           "title": "Introduction",
-          "printed_page_start": 136,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 136
         },
         {
           "ref": "3-3",
           "title": "The Gauss Map in Local Coordinates",
-          "printed_page_start": 155,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 155
         },
         {
           "ref": "3-4",
           "title": "Vector Fields",
-          "printed_page_start": 178,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 178
         },
         {
           "ref": "3-5",
           "title": "Ruled Surfaces and Minimal Surfaces",
-          "printed_page_start": 191,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 191
         },
         {
           "ref": "4-1",
           "title": "Introduction",
-          "printed_page_start": 220,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 220
         },
         {
           "ref": "4-2",
           "title": "Isometries; Conformal Maps",
-          "printed_page_start": 221,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 221
         },
         {
           "ref": "4-3",
           "title": "The Gauss Theorem and the Equations of Compatibility",
-          "printed_page_start": 235,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 235
         },
         {
           "ref": "4-4",
           "title": "Parallel Transport. Geodesics.",
-          "printed_page_start": 241,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 241
         },
         {
           "ref": "4-5",
           "title": "The Gauss-Bonnet Theorem and Its Applications",
-          "printed_page_start": 267,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 267
         },
         {
           "ref": "4-6",
           "title": "The Exponential Map. Geodesic Polar Coordinates",
-          "printed_page_start": 287,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 287
         },
         {
           "ref": "4-7",
           "title": "Further Properties of Geodesics; Convex Neighborhoods",
-          "printed_page_start": 302,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 302
         },
         {
           "ref": "5-1",
           "title": "Introduction",
-          "printed_page_start": 321,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 321
         },
         {
           "ref": "5-2",
           "title": "The Rigidity of the Sphere",
-          "printed_page_start": 323,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 323
         },
         {
           "ref": "5-3",
           "title": "Complete Surfaces. Theorem of Hopf-Rinow",
-          "printed_page_start": 331,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 331
         },
         {
           "ref": "5-4",
           "title": "First and Second Variations of Arc Length; Bonnet’s Theorem",
-          "printed_page_start": 344,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 344
         },
         {
           "ref": "5-5",
           "title": "Jacobi Fields and Conjugate Points",
-          "printed_page_start": 363,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 363
         },
         {
           "ref": "5-6",
           "title": "Covering Spaces; The Theorems of Hadamard",
-          "printed_page_start": 377,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 377
         },
         {
           "ref": "5-7",
           "title": "Global Theorems for Curves: The Fary-Milnor Theorem",
-          "printed_page_start": 396,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 396
         },
         {
           "ref": "5-8",
           "title": "Surfaces of Zero Gaussian Curvature",
-          "printed_page_start": 414,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 414
         },
         {
           "ref": "5-9",
           "title": "Jacobi’s Theorems",
-          "printed_page_start": 421,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 421
         },
         {
           "ref": "5-10",
           "title": "Abstract Surfaces; Further Generalizations",
-          "printed_page_start": 430,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 430
         },
         {
           "ref": "5-11",
           "title": "Hilbert’s Theorem",
-          "printed_page_start": 451,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 451
         }
       ],
-      "source_filename": "10_Differential_Geometry_Differential Geometry of Curves and Surfaces_.pdf"
+      "source_filename": "10_Differential_Geometry_Differential Geometry of Curves and Surfaces_.pdf",
+      "locator_status": "table_of_contents_inspected"
     }
   ],
   "nodes": [
@@ -427,7 +373,6 @@
       "question": "What is continuity when distance is not defined?",
       "why": "A continuous bijection can fail to be homeomorphic; topological equivalence ignores many geometric lengths.",
       "mechanism_explanation": "Open sets and their inverse images define continuity; homeomorphism is a reversible topology-preserving relationship. Metrics are additional structure, not the definition of all topology.",
-      "status": "research_active",
       "evidence_status": "table_of_contents_lead",
       "term_ids": [
         "math-t-0355",
@@ -441,27 +386,21 @@
           "discriminating_observation": "Create two distinct topologies on the same set and see which functions remain continuous."
         }
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "references": [
         {
           "source_id": "MUNKRES",
           "ref": "2",
           "section": "2: Topological Spaces and Continuous Functions",
-          "pages": "Printed p. 73",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "2: Topological Spaces and Continuous Functions · printed p. 73"
         },
         {
           "source_id": "MUNKRES",
           "ref": "3",
           "section": "3: Connectedness and Compactness",
-          "pages": "Printed p. 145",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "3: Connectedness and Compactness · printed p. 145"
         },
         {
@@ -471,7 +410,6 @@
           "pages": "Printed p. 22",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "2: Basic Topology · printed p. 22"
         }
       ]
@@ -483,7 +421,6 @@
       "question": "When can a local condition yield a global finiteness conclusion?",
       "why": "The infinite-dimensional unit ball invalidates naive closed-and-bounded compactness.",
       "mechanism_explanation": "Compactness gives finite subcovers and powers many extrema/subsequence principles. Heine–Borel closed-and-bounded criteria are specific to finite-dimensional Euclidean settings.",
-      "status": "research_active",
       "evidence_status": "table_of_contents_lead",
       "term_ids": [
         "math-t-0379",
@@ -497,17 +434,13 @@
           "discriminating_observation": "Compare bounded sequences in R^n and l2 for convergent subsequences."
         }
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "references": [
         {
           "source_id": "MUNKRES",
           "ref": "3",
           "section": "3: Connectedness and Compactness",
-          "pages": "Printed p. 145",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "3: Connectedness and Compactness · printed p. 145"
         },
         {
@@ -517,7 +450,6 @@
           "pages": "Printed p. 77",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "2.5: Compactness and Finite Dimension · printed p. 77"
         },
         {
@@ -527,7 +459,6 @@
           "pages": "Printed p. 22",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "2: Basic Topology · printed p. 22"
         }
       ]
@@ -539,7 +470,6 @@
       "question": "How can a hole be detected without relying on a picture?",
       "why": "The fundamental group detects some but not all non-homeomorphism distinctions.",
       "mechanism_explanation": "Homotopy classes of loops define the fundamental group; coverings and van Kampen assemble global topology from local pieces under overlap conditions.",
-      "status": "research_active",
       "evidence_status": "source_section_inspected",
       "term_ids": [
         "math-t-0401",
@@ -553,14 +483,11 @@
           "discriminating_observation": "Contract a loop on a disk, then explain why its analogue cannot shrink around an annular hole."
         }
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "references": [
         {
           "source_id": "MUNKRES",
           "ref": "9",
           "section": "9: The Fundamental Group",
-          "pages": "Printed p. 317",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "inspected",
           "locator_level": "source_section_inspected",
@@ -570,20 +497,16 @@
           "source_id": "MUNKRES",
           "ref": "11",
           "section": "11: The Seifert-van Kampen Theorem",
-          "pages": "Printed p. 403",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "11: The Seifert-van Kampen Theorem · printed p. 403"
         },
         {
           "source_id": "MUNKRES",
           "ref": "13",
           "section": "13: Classification of Covering Spaces",
-          "pages": "Printed p. 443",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "13: Classification of Covering Spaces · printed p. 443"
         }
       ]
@@ -595,7 +518,6 @@
       "question": "How can local curvature constrain the whole shape of a surface?",
       "why": "A cylinder has extrinsic bending but zero intrinsic Gaussian curvature, unlike a sphere.",
       "mechanism_explanation": "The intrinsic first fundamental form measures lengths and angles; Gaussian curvature and Gauss–Bonnet connect local geometry with Euler-characteristic topology.",
-      "status": "research_active",
       "evidence_status": "source_section_inspected",
       "term_ids": [
         "math-t-0606",
@@ -609,24 +531,19 @@
           "discriminating_observation": "Contrast sphere, cylinder and plane via intrinsic distances and total curvature."
         }
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "references": [
         {
           "source_id": "DOCARMO",
           "ref": "2-5",
           "section": "2-5: The First Fundamental Form; Area",
-          "pages": "Printed p. 94",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "2-5: The First Fundamental Form; Area · printed p. 94"
         },
         {
           "source_id": "DOCARMO",
           "ref": "4-5",
           "section": "4-5: The Gauss-Bonnet Theorem and Its Applications",
-          "pages": "Printed p. 267",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "inspected",
           "locator_level": "source_section_inspected",
@@ -641,7 +558,6 @@
       "question": "What counts as a straight line on a curved surface?",
       "why": "Locally geodesic need not mean globally shortest between endpoints.",
       "mechanism_explanation": "Geodesics generalize locally straight paths under the surface metric and connection; parallel transport and conjugate points expose additional geometry.",
-      "status": "research_active",
       "evidence_status": "table_of_contents_lead",
       "term_ids": [
         "math-t-0622",
@@ -655,27 +571,21 @@
           "discriminating_observation": "Compare short and long arcs of the same great circle."
         }
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "references": [
         {
           "source_id": "DOCARMO",
           "ref": "4-4",
           "section": "4-4: Parallel Transport. Geodesics.",
-          "pages": "Printed p. 241",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "4-4: Parallel Transport. Geodesics. · printed p. 241"
         },
         {
           "source_id": "DOCARMO",
           "ref": "5-3",
           "section": "5-3: Complete Surfaces. Theorem of Hopf-Rinow",
-          "pages": "Printed p. 331",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "toc_only",
-          "locator_level": "toc_only",
           "why": "5-3: Complete Surfaces. Theorem of Hopf-Rinow · printed p. 331"
         }
       ]

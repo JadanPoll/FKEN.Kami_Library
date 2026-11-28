@@ -1,14 +1,9 @@
 {
   "id": "nvidia-ptx",
-  "kind": "canonical_research_corpus",
   "title": "NVIDIA PTX — How GPU programs actually execute",
   "status": "source-indexed; selected mechanisms inspected; illustrative models not GPU-tested",
-  "updated": "2026-11-28",
   "source_folder": "https://drive.google.com/drive/folders/1aZBuqABEar2u4AN3hW46DwK_vhlPhFk-",
-  "question": "How do we turn parallel work into correct, efficient GPU machine code?",
   "purpose": "A curiosity-led investigative problem book based on the PTX 9.2 ISA specification, not an opcode quiz.",
-  "glossary_path": "glossary.json",
-  "glossary_schema": "1.0",
   "sources": [
     {
       "id": "PTX-9.2",
@@ -2426,7 +2421,6 @@
         "description": "Asynchronous copy, tensor fragments, accelerator coordination"
       }
     ],
-    "entry_policy": "Questions and applied challenges share one record list. Vocabulary may grow independently.",
     "redirects": {
       "PTX-PORT": "PTX-CURI-PORT",
       "PTX-THREAD": "PTX-CURI-THREAD",
@@ -2452,9 +2446,9 @@
       "kind": "major_question",
       "question": "How do we turn parallel work into correct, efficient GPU machine code?",
       "status": "active_question",
-      "evidence_status": "active_question",
-      "term_ids": [],
-      "mechanism_explanation": "Separate the virtual-machine contract, execution geometry, memory movement, communication, arithmetic and target-specific accelerator paths."
+      "answer": [
+        "Separate the virtual-machine contract, execution geometry, memory movement, communication, arithmetic and target-specific accelerator paths."
+      ]
     },
     {
       "id": "PTX-CURI-PORT",
@@ -2467,8 +2461,6 @@
         "ptx-t-0004",
         "ptx-t-0005"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "PTX is a contract between code generators and the target-specific compiler, not the binary instruction stream the GPU executes. A compiler can emit virtual registers, arithmetic and memory operations, then another stage chooses native instructions and physical registers for a particular target. That is why a PTX listing is valuable even when the final machine code looks different.",
         "Portability is conditional: an instruction can require a minimum ISA version or a particular architecture or feature family. Compare the .version and .target directives and the instruction's target notes before treating newer PTX as executable on older hardware. To investigate an optimization, inspect both emitted PTX and native disassembly; one PTX instruction need not correspond to one native instruction."
@@ -2478,30 +2470,20 @@
         {
           "source_id": "PTX-9.2",
           "ref": "1.2",
-          "section": "§1.2 · Goals of PTX",
-          "printed_page_start": 10,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "11.1.1",
-          "section": "§11.1.1 · PTX Module Directives: .version",
-          "printed_page_start": 807,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "11.1.2",
-          "section": "§11.1.2 · PTX Module Directives: .target",
-          "printed_page_start": 808,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -2515,8 +2497,6 @@
         "ptx-t-0014",
         "ptx-t-0009"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Each thread runs the same kernel but reads its position in the launch hierarchy. In a one-dimensional launch, i = blockIdx.x × blockDim.x + threadIdx.x; in PTX the corresponding registers are %ctaid.x, %ntid.x and %tid.x. For 1,000 pixels with blocks of 256, four blocks cover 1,024 positions; guard i < 1000 so the surplus threads do not touch invalid pixels.",
         "A CTA is also a cooperation boundary, not merely an indexing convenience. Threads within it can cooperate through shared storage and synchronization. Cluster-capable targets expose an additional grouping of CTAs. Choose geometry based on what data must be shared, not just the total number of arithmetic operations."
@@ -2526,54 +2506,35 @@
         {
           "source_id": "PTX-9.2",
           "ref": "2.2",
-          "section": "§2.2 · Thread Hierarchy",
-          "printed_page_start": 13,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "2.2.1",
-          "section": "§2.2.1 · Cooperative Thread Arrays",
-          "printed_page_start": 13,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "2.2.2",
-          "section": "§2.2.2 · Cluster of Cooperative Thread Arrays",
-          "printed_page_start": 14,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "10.1",
-          "section": "§10.1 · Special Registers: %tid",
-          "printed_page_start": 776,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "10.2",
-          "section": "§10.2 · Special Registers: %ntid",
-          "printed_page_start": 777,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "10.6",
-          "section": "§10.6 · Special Registers: %ctaid",
-          "printed_page_start": 780,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -2587,8 +2548,6 @@
         "ptx-t-0013",
         "ptx-t-0011"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Picture 32 lanes thresholding pixels. If sixteen take an expensive branch and sixteen do not, SIMT hardware may issue instructions for different active subsets; useful work per issued instruction can fall. Predication expresses conditional execution without necessarily branching, but does not make disabled lanes perform useful work.",
         "Volta and later maintain per-thread execution state and regroup threads into SIMT units. This is not a promise of independent scalar cores or implicit synchronization between lanes. If neighboring threads exchange a value after divergent work, use the appropriate explicit collective and participation contract. A useful experiment compares clustered versus randomly distributed predicates at equal branch counts."
@@ -2598,38 +2557,25 @@
         {
           "source_id": "PTX-9.2",
           "ref": "3.1",
-          "section": "§3.1 · A Set of SIMT Multiprocessors",
-          "printed_page_start": 19,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "3.2",
-          "section": "§3.2 · Independent Thread Scheduling",
-          "printed_page_start": 21,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.3",
-          "section": "§9.3 · Predicated Execution",
-          "printed_page_start": 122,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.5",
-          "section": "§9.5 · Divergence of Threads in Control Constructs",
-          "printed_page_start": 128,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -2642,8 +2588,6 @@
         "ptx-t-0022",
         "ptx-t-0025"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "PTX registers are virtual. The native compiler allocates finite physical registers; a kernel that needs many live values per thread can limit how many warps reside on an SM. If values spill, accesses to thread-private local memory can add traffic. More registers can also remove recomputation or enable reuse, so reducing register count is not automatically beneficial.",
         "Compare actual register counts, spills, occupancy and time for several tile sizes or unroll factors. PTX alone does not establish register allocation or performance."
@@ -2653,38 +2597,25 @@
         {
           "source_id": "PTX-9.2",
           "ref": "5.1.1",
-          "section": "§5.1.1 · Register State Space",
-          "printed_page_start": 34,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.1.5",
-          "section": "§5.1.5 · Local State Space",
-          "printed_page_start": 36,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "6.6",
-          "section": "§6.6 · Operand Costs",
-          "printed_page_start": 96,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "11.4.1",
-          "section": "§11.4.1 · Performance-Tuning Directives: .maxnreg",
-          "printed_page_start": 826,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
       ],
       "evidence_status": "toc_lead_only",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -2699,8 +2630,6 @@
         "ptx-t-0022",
         "ptx-t-0024"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "PTX has explicit state spaces as well as generic addresses. Generic addressing maps ranges of addresses to different state spaces; cvta can convert between generic and state-space representations when the address belongs to that space. This makes generic device functions possible while preserving the option to use specific load/store operations.",
         "Do not confuse a pointer's bit width with its validity in a state space. A shared-memory offset is not automatically a valid global pointer. The owning CTA or cluster, lifetime, alignment and instruction's address-space contract still matter."
@@ -2710,30 +2639,20 @@
         {
           "source_id": "PTX-9.2",
           "ref": "5.1",
-          "section": "§5.1 · State Spaces",
-          "printed_page_start": 33,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "6.4.1.1",
-          "section": "§6.4.1.1 · Generic Addressing",
-          "printed_page_start": 93,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.20",
-          "section": "§9.7.9.20 · Data Movement and Conversion Instructions: cvta",
-          "printed_page_start": 295,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -2747,8 +2666,6 @@
         "ptx-t-0034",
         "ptx-t-0032"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "The computation may be identical while addresses presented by neighboring lanes differ. With row-major 32-bit elements, adjacent lanes reading adjacent columns access a compact 128-byte span; reading down a column with a wide row stride scatters addresses. The precise global transaction count depends on the hardware and alignment.",
         "A transpose tile can turn both global reads and writes into contiguous patterns by rearranging data in shared memory. But shared storage has banks: a column access can cause contention even after global accesses have improved. Padding or a compatible swizzled layout can change the bank mapping. PTX specifies tensor swizzle modes; device-specific transaction and bank behavior needs separate measurement."
@@ -2758,46 +2675,30 @@
         {
           "source_id": "PTX-9.2",
           "ref": "2.3",
-          "section": "§2.3 · Memory Hierarchy",
-          "printed_page_start": 15,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "3.3",
-          "section": "§3.3 · On-chip Shared Memory",
-          "printed_page_start": 21,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.4.5",
-          "section": "§5.4.5 · Alignment",
-          "printed_page_start": 53,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.5.7",
-          "section": "§5.5.7 · Swizzling Modes",
-          "printed_page_start": 78,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.1",
-          "section": "§9.7.13.1 · Parallel Synchronization and Communication Instructions: bar, barrier",
-          "printed_page_start": 379,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -2810,8 +2711,6 @@
         "ptx-t-0049",
         "ptx-t-0054"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Cache modifiers express performance preferences, not a new memory-consistency contract. A producer writing a payload and then a flag needs an appropriate release/acquire relationship with the consumer, including compatible scope and an observation of the published flag. Changing .ca to .cg is not a general correctness fix.",
         "This distinction is powerful because it separates performance knobs from guarantees. If results are wrong, establish the ordering protocol first; then measure cache choices with an equivalent correct program."
@@ -2821,30 +2720,20 @@
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.1",
-          "section": "§9.7.9.1 · Cache Operators",
-          "printed_page_start": 254,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "8.8",
-          "section": "§8.8 · Release and Acquire Patterns",
-          "printed_page_start": 109,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "8.9.4",
-          "section": "§8.9.4 · Memory synchronization",
-          "printed_page_start": 111,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -2859,8 +2748,6 @@
         "ptx-t-0034",
         "ptx-t-0077"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Tensor maps describe multidimensional data, including layout and supported access parameters. Tensor copy operations can express a tile or an im2col-style view, so the movement operation can generate a structured set of addresses rather than relying on every consumer to calculate its own scalar load.",
         "For convolution, the logical window may overlap its neighbors or extend outside the image. Tensor access modes define traversal and boundary behavior; shared layout must also match the next consumer. A descriptor is a compact contract between storage, transfer and computation, not a generic promise that every convolution shape is supported."
@@ -2870,46 +2757,30 @@
         {
           "source_id": "PTX-9.2",
           "ref": "5.5.3",
-          "section": "§5.5.3 · Tiled Mode",
-          "printed_page_start": 58,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.5.4",
-          "section": "§5.5.4 · im2col mode",
-          "printed_page_start": 62,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.5.7",
-          "section": "§5.5.7 · Swizzling Modes",
-          "printed_page_start": 78,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.5.8",
-          "section": "§5.5.8 · Tensor-map",
-          "printed_page_start": 89,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.25",
-          "section": "§9.7.9.25 · Data Movement and Conversion Instructions: Asynchronous copy",
-          "printed_page_start": 313,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -2922,8 +2793,6 @@
         "ptx-t-0013",
         "ptx-t-0043"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Within a full warp, each lane can exchange register values through shfl.sync. To sum 32 numbers, use offsets 16, 8, 4, 2 and 1 with downward shuffles and add only valid partner values. Lane zero then holds the total. The data moves between lane registers without the programmer staging every step in shared memory.",
         "The member mask and participation rules matter. An out-of-range or inactive source is not a general zero-padding mechanism. For partial input, initialize inactive data positions to zero while keeping all participating lanes executing the collective, or design a correctly masked reduction. Across multiple warps a second cooperation stage is required."
@@ -2933,22 +2802,15 @@
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.6",
-          "section": "§9.7.9.6 · Data Movement and Conversion Instructions: shfl.sync",
-          "printed_page_start": 263,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.1",
-          "section": "§9.7.13.1 · Parallel Synchronization and Communication Instructions: bar, barrier",
-          "printed_page_start": 379,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -2961,8 +2823,6 @@
         "ptx-t-0021",
         "ptx-t-0047"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A read-add-write sequence can lose updates when two threads read the same old count. An atomic add makes the update indivisible at the required scope. Correctness does not eliminate contention: a popular bin is still a shared destination.",
         "Aggregate identical keys within a warp or build private CTA histograms, then merge. This exchanges memory footprint and merge work for fewer contended global updates. Uniform random inputs and a single hot bin can lead to radically different best designs."
@@ -2972,38 +2832,25 @@
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.5",
-          "section": "§9.7.13.5 · Parallel Synchronization and Communication Instructions: atom",
-          "printed_page_start": 388,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.6",
-          "section": "§9.7.13.6 · Parallel Synchronization and Communication Instructions: red",
-          "printed_page_start": 393,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.10",
-          "section": "§9.7.13.10 · Parallel Synchronization and Communication Instructions: match.sync",
-          "printed_page_start": 403,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.1",
-          "section": "§9.7.13.1 · Parallel Synchronization and Communication Instructions: bar, barrier",
-          "printed_page_start": 379,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -3018,8 +2865,6 @@
         "ptx-t-0053",
         "ptx-t-0051"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A flag is not enough merely because its source-code write follows the payload write. A release operation on the flag and a compatible acquire observing the publication establish the required ordering in the specified scope, assuming the other memory-model conditions hold. A .cta scope is insufficient for unrelated CTAs.",
         "Synchronization has multiple dimensions: which threads, which memory operations, what ordering and which access proxy. A fence orders operations; it is not by itself a rendezvous or a guarantee another CTA will be scheduled. For independent blocks, use a launch boundary where a spinning consumer could prevent progress."
@@ -3029,62 +2874,40 @@
         {
           "source_id": "PTX-9.2",
           "ref": "8.5",
-          "section": "§8.5 · Scope",
-          "printed_page_start": 107,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "8.6",
-          "section": "§8.6 · Proxies",
-          "printed_page_start": 108,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "8.8",
-          "section": "§8.8 · Release and Acquire Patterns",
-          "printed_page_start": 109,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "8.9.4",
-          "section": "§8.9.4 · Memory synchronization",
-          "printed_page_start": 111,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.4",
-          "section": "§9.7.13.4 · Parallel Synchronization and Communication Instructions: membar / fence",
-          "printed_page_start": 385,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.8",
-          "section": "§9.7.9.8 · Data Movement and Conversion Instructions: ld",
-          "printed_page_start": 267,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.11",
-          "section": "§9.7.9.11 · Data Movement and Conversion Instructions: st",
-          "printed_page_start": 276,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -3099,8 +2922,6 @@
         "ptx-t-0072",
         "ptx-t-0067"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Floating-point addition is not associative. A parallel reduction changes grouping, and fused multiply-add rounds the combined product and sum once rather than rounding two separate operations. Lower-precision inputs, accumulator format, subnormal handling and conversion modes can further change results.",
         "For example, in ordinary FP32 rounding, (1e8 + 1) − 1e8 may give zero while (1e8 − 1e8) + 1 gives one. Both orders represent the same real expression. A robust comparison specifies tolerances, input range and cancellation cases rather than requiring every kernel to reproduce one sequential order bit-for-bit."
@@ -3110,46 +2931,30 @@
         {
           "source_id": "PTX-9.2",
           "ref": "5.2.3",
-          "section": "§5.2.3 · Alternate Floating-Point Data Formats",
-          "printed_page_start": 42,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "6.5.2",
-          "section": "§6.5.2 · Rounding Modifiers",
-          "printed_page_start": 96,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.3.6",
-          "section": "§9.7.3.6 · Floating Point Instructions: fma",
-          "printed_page_start": 178,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.4",
-          "section": "§9.7.4 · Half Precision Floating-Point Instructions",
-          "printed_page_start": 206,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.5",
-          "section": "§9.7.5 · Mixed Precision Floating-Point Instructions",
-          "printed_page_start": 226,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -3163,8 +2968,6 @@
         "ptx-t-0080",
         "ptx-t-0079"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "An asynchronous copy starts a transfer while the issuing thread continues. Two disjoint buffers let computation consume tile k while a transfer fills tile k+1. In an ideal steady state, per-tile time approaches max(copy time, compute time) rather than their sum.",
         "Issuing does not mean completion. PTX provides async groups and mbarrier-based completion, depending on the operation. Wait for the relevant completion and ensure visibility to all consumers; do not reuse a buffer while an outstanding transfer or consumer still owns it. More buffers consume shared memory and can reduce residency."
@@ -3174,30 +2977,20 @@
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.25",
-          "section": "§9.7.9.25 · Data Movement and Conversion Instructions: Asynchronous copy",
-          "printed_page_start": 313,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.15",
-          "section": "§9.7.13.15 · Parallel Synchronization and Communication Instructions: mbarrier",
-          "printed_page_start": 408,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.15.7",
-          "section": "§9.7.15.7 · Asynchronous wgmma Proxy Operations",
-          "printed_page_start": 624,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -3213,8 +3006,6 @@
         "ptx-t-0088",
         "ptx-t-0090"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A matrix instruction is a collective contract: participating lanes hold defined fragments of input and accumulator matrices, or use the prescribed shared/tensor-memory descriptors. Together they issue an operation corresponding to D = A×B+C. The arrangement of values across lanes matters; a lane does not necessarily own a full output row.",
         "PTX documents different interfaces for warp-level mma, asynchronous warpgroup operations and fifth-generation TensorCore operations. They are not interchangeable spellings. A target-specific kernel must respect shape, operand layout, datatype, participation and completion requirements. The fifth-generation interface even exposes explicitly allocated tensor memory."
@@ -3224,38 +3015,25 @@
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.14.5",
-          "section": "§9.7.14.5 · Matrix multiply-accumulate operation using mma instruction",
-          "printed_page_start": 456,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.15.1",
-          "section": "§9.7.15.1 · Warpgroup",
-          "printed_page_start": 575,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.15.5",
-          "section": "§9.7.15.5 · Asynchronous Warpgroup Level Matrix Multiply-Accumulate Operation using wgmma.mma_async instruction",
-          "printed_page_start": 577,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.16.1",
-          "section": "§9.7.16.1 · Tensor Memory",
-          "printed_page_start": 628,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -3268,8 +3046,6 @@
         "ptx-t-0073",
         "ptx-t-0072"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Sparse matrix acceleration depends on the representation. The sparse MMA family expects a supported structured sparsity pattern and associated metadata; arbitrary zeros in a dense array do not automatically make the instruction skip work. Compressing the supported operand and supplying position metadata allows the instruction to reconstruct the intended products.",
         "The tradeoff is not simply zero count versus FLOPs. Check whether the workload already obeys the required pattern, whether pruning changes results, how much packing costs, and whether the target supports the intended sparse instruction. Compare end-to-end time and numerical quality, not just theoretical tensor operation count."
@@ -3279,22 +3055,15 @@
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.14.6",
-          "section": "§9.7.14.6 · Matrix multiply-accumulate operation using mma.sp instruction with sparse matrix A",
-          "printed_page_start": 538,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.15.6",
-          "section": "§9.7.15.6 · Asynchronous Warpgroup Level Multiply-and-Accumulate Operation using wgmma.mma_async.sp instruction",
-          "printed_page_start": 609,
-          "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
       ],
       "evidence_status": "source_section_inspected",
-      "status": "source_indexed",
       "parent_id": "PTX-ROOT"
     },
     {
@@ -3324,8 +3093,6 @@
         "ptx-t-0022",
         "ptx-t-0024"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "Start with a reference transpose B[c,r]=A[r,c]. A direct thread-per-element implementation makes either reads or writes strided. Work out a 32×32 tile, shared staging, synchronization and separate output coordinates. Explain how partial tiles are handled."
@@ -3361,8 +3128,6 @@
         "ptx-t-0053",
         "ptx-t-0051"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "Build a 256-bin histogram for 1,048,576 byte-valued samples. Compare the behavior of a single global histogram with local aggregation for both uniform and all-identical inputs."
@@ -3407,8 +3172,6 @@
         "ptx-t-0022",
         "ptx-t-0025"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "For a candidate tile, assume copies take 180 ns and compute takes 220 ns; there are 64 tiles. Design the ownership and completion protocol for an overlapping pipeline before choosing an architecture-specific instruction."
@@ -3442,8 +3205,6 @@
         "ptx-t-0042",
         "ptx-t-0021"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "Design a single-publication mailbox containing an aligned 32-bit payload and a ready flag initially zero. First reason about the memory model; then decide when it is safer to use two kernel launches."
@@ -3481,8 +3242,6 @@
         "ptx-t-0085",
         "ptx-t-0073"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "Compare a reference FP32 or higher-precision dot product against low-precision operands with a higher-precision accumulator. Include cancellation, small values, large values and ordinary application inputs."

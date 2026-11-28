@@ -509,8 +509,7 @@
       "question": "What physical structures and properties can we create?",
       "why": "Broadens beyond familiar product categories",
       "status": "candidate",
-      "kind": "question",
-      "term_ids": []
+      "kind": "question"
     },
     {
       "id": "MFG-Q1b",
@@ -518,8 +517,7 @@
       "question": "What cannot we manufacture, and which limits are fundamental versus contingent?",
       "why": "Separates impossible from not-yet-practical",
       "status": "candidate",
-      "kind": "question",
-      "term_ids": []
+      "kind": "question"
     },
     {
       "id": "MFG-Q1c",
@@ -527,8 +525,7 @@
       "question": "How did the present manufacturing frontier arise?",
       "why": "Exposes historical technology dependencies",
       "status": "candidate",
-      "kind": "question",
-      "term_ids": []
+      "kind": "question"
     },
     {
       "id": "MFG-Q2a",
@@ -536,8 +533,7 @@
       "question": "What capabilities would give me the greatest manufacturing reach?",
       "why": "Optimizes generative competence rather than a tool checklist",
       "status": "candidate",
-      "kind": "question",
-      "term_ids": []
+      "kind": "question"
     },
     {
       "id": "MFG-Q2b",
@@ -545,8 +541,7 @@
       "question": "What can I accomplish through accessible external manufacturing?",
       "why": "Distinguishes agency from owning equipment",
       "status": "candidate",
-      "kind": "question",
-      "term_ids": []
+      "kind": "question"
     },
     {
       "id": "MFG-Q2c",
@@ -554,8 +549,7 @@
       "question": "What would operational confidence on unfamiliar manufacturing tasks look like?",
       "why": "Creates meaningful competence criteria",
       "status": "candidate",
-      "kind": "question",
-      "term_ids": []
+      "kind": "question"
     },
     {
       "id": "MFG-Q5a",
@@ -563,8 +557,7 @@
       "question": "Which initial capability sets can generate or unlock others?",
       "why": "Studies bootstrap structure",
       "status": "candidate",
-      "kind": "question",
-      "term_ids": []
+      "kind": "question"
     },
     {
       "id": "MFG-Q5b",
@@ -572,8 +565,7 @@
       "question": "Which capabilities are bottlenecks, bridges, or multiplicative complements?",
       "why": "Identifies leverage",
       "status": "candidate",
-      "kind": "question",
-      "term_ids": []
+      "kind": "question"
     },
     {
       "id": "MFG-Q5c",
@@ -1044,8 +1036,7 @@
       "question": "I need a wheel to move one step, stop, then move again.",
       "why": "Distinguish required motion during movement, holding accuracy during rest, cycle speed, force and acceleration before selecting the drive.",
       "status": "navigation_question",
-      "kind": "frustration_entry",
-      "term_ids": []
+      "kind": "frustration_entry"
     },
     {
       "id": "MFG-ISSUE-QUANTITY",
@@ -1101,8 +1092,7 @@
       "question": "How can I cut this material without burning or distorting its edges?",
       "why": "Compare thermal versus erosion cutting and the resulting edge quality, support, thickness and finishing requirements.",
       "status": "navigation_question",
-      "kind": "frustration_entry",
-      "term_ids": []
+      "kind": "frustration_entry"
     },
     {
       "id": "MFG-ISSUE-CAVITY",
@@ -1253,8 +1243,6 @@
         "mfg-t-0068",
         "mfg-t-0133"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "A paper clip that springs back has mostly deformed elastically. If you bend it far enough that it stays bent, the outer fibers have exceeded their elastic limit. Bending it back does not simply undo the microscopic rearrangements: repeated plastic strain accumulates damage, and tiny cracks can initiate and grow near the bend.",
         "For a round wire of diameter d bent around a radius R measured to its centerline, the outer-fiber strain is roughly d/(2R) when d is small relative to R. Making the bend radius larger or spreading deformation along a longer length reduces peak strain. This is why a spring-shaped wire can survive many movements that would break a sharp kink.",
@@ -1303,8 +1291,6 @@
         "mfg-t-0013",
         "mfg-t-0068"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "A filament-printed clip can fail even when its polymer would survive the same deformation in a molded part. The printed object is assembled from deposited tracks and interfaces between layers; a load pulling those interfaces apart can be very different from one carried along a continuous track.",
         "Look at where the crack starts: a sharp root raises local stress, a layer boundary may offer a weak fracture path, and repeated bending can grow damage even if one bend succeeds. Printing the clip flat rather than upright may align continuous tracks with the tensile load. A larger fillet and longer compliant arm can reduce local strain without changing the required tip motion.",
@@ -1358,8 +1344,6 @@
         "mfg-t-0004",
         "mfg-t-0002"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Stiffness measures how much a part deforms under a load; strength measures how much stress it can withstand before a specified failure. A long thin steel strip can be easy to bend and still tolerate a substantial load in tension. Geometry changes the stiffness without changing the material's strength.",
         "For a rectangular cantilever, I=bt³/12 and tip stiffness is 3EI/L³. Doubling thickness makes it eight times stiffer, while doubling length makes it eight times more compliant. A tape measure adds curvature to a thin strip so it resists bending in one direction and coils readily in another. Clever geometry can provide very different behavior from the same material.",
@@ -1408,8 +1392,6 @@
         "mfg-t-0039",
         "mfg-t-0004"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "A thin region joining two thicker pieces can bend elastically instead of rotating on a pin. In a living hinge, motion is distributed through a flexible material region; in a metal flexure, beams can guide a platform through a small rotation or translation with no sliding surfaces.",
         "The advantage is little backlash, friction or assembly. The cost is limited travel and stress: the hinge must accommodate strain every cycle. A carefully shaped compliant mechanism can move its effective pivot away from any physical joint. A small hinge in a plastic lid and a precision flexure stage are examples of the same design opportunity at different scales.",
@@ -1459,8 +1441,6 @@
         "mfg-t-0040",
         "mfg-t-0004"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A part can survive a load once and fail after many repetitions at a stress below its static strength. Surface defects, notches and microstructural boundaries can initiate fatigue cracks; each cycle can extend a crack until the remaining material can no longer carry the load.",
         "A useful design distinguishes the mean stress, alternating stress and local concentration. Smoothing a sharp transition or increasing the bend radius can improve life without changing nominal loading. An accelerated fatigue test is informative only when it reproduces the important failure mechanism; overheating a polymer to speed the test may introduce a different one.",
@@ -1513,8 +1493,6 @@
         "mfg-t-0077",
         "mfg-t-0109"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "CAD treats a nominal 10 mm pin and 10 mm hole as perfect boundaries; actual parts have size, shape and position variation. Even conforming parts can interfere if the pin is oversize and hole undersize. For a sliding fit, start with the smallest possible hole minus the largest possible pin, then consider ovality, alignment, roughness and temperature. One lucky prototype does not establish repeatability.",
         "Measure the printer and compensation behavior before adjusting nominal clearances."
@@ -1559,8 +1537,6 @@
         "mfg-t-0077",
         "mfg-t-0109"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "A hole in a sliced model is a path that deposited material must leave open. Extrusion width, excess material, shrinkage, layer resolution and corner motion can move the real boundary inward. Small holes have a large boundary-to-area ratio, so a fixed dimensional error consumes more of their useful opening.",
         "Print a coupon with several nominal hole sizes and measure along two axes. If errors are nearly constant in diameter, a fixed compensation may work; if they scale with size or differ by direction, calibration, shrinkage or motion may matter. A clearance hole and a precision bearing seat need different remedies; drilling or reaming a printed pilot hole can be better than tuning the entire printer."
@@ -1601,8 +1577,6 @@
         "mfg-t-0139",
         "mfg-t-0060"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "If a shaft rotates about an axis that does not pass through its center of mass, its unbalanced mass produces a rotating force proportional to m r ω². Doubling speed quadruples that force. Even a geometrically balanced rotor can wobble if bearings are loose, a coupling is misaligned or the structure has a natural frequency near the forcing frequency.",
         "Run at several speeds and observe whether vibration follows rotation, grows sharply at one frequency, or changes when load direction changes. Balance, alignment, stiffness and damping attack different causes. Adding a stronger motor may make a resonance much worse.",
@@ -1661,8 +1635,6 @@
         "mfg-t-0044",
         "mfg-t-0013"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "A lead screw can reverse its motor direction without moving the carriage immediately: the nut must cross the clearance between opposing thread faces. This lost motion is backlash. Elastic deformation under load, friction, thermal expansion and step loss can produce other forms of position error.",
         "Approach the same target from opposite directions and compare actual position using an independent indicator. A repeatable direction-dependent difference suggests backlash; a load-dependent error suggests compliance; cumulative missed steps suggest loss of drive synchronization. A preloaded nut reduces clearance, while feedback measures the actual output rather than merely trusting motor steps.",
@@ -1716,8 +1688,6 @@
         "mfg-t-0077",
         "mfg-t-0109"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Each manufacturing operation samples a distribution of outcomes. A tool wears, a mold changes temperature, material batches vary and fixtures locate parts imperfectly. Even if every part meets its individual drawing, an assembly may fail when their deviations combine.",
         "For a process centered on a target, separate bias from scatter. Measuring ten consecutive parts and ten parts after a tool change can expose different variation. Inspecting final parts can reject failures, but a stable process that controls the causes of variation produces more useful parts with less inspection. Interchangeability is a contract about ranges, not a promise of identical geometry."
@@ -1755,8 +1725,6 @@
         "mfg-t-0025",
         "mfg-t-0026"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "A ratchet and pawl convert reciprocating motion into one-way incremental advance: the driving pawl moves the wheel on the forward stroke and slips over teeth on return while a holding pawl prevents reversal. A Geneva drive instead converts continuous rotation into discrete steps with dwell intervals.",
         "An electronically controlled stepper or servo can vary the indexing schedule, but position under load and holding torque must still be considered. If the steps must align exactly with a processing station, the important question is not just whether motion is intermittent, but what establishes and holds the final position."
@@ -1784,8 +1752,6 @@
         "mfg-t-0050",
         "mfg-t-0040"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A lever trades displacement for force. If a person pushes 10 times farther from the pivot than the load acts, an ideal lever can multiply the input force by ten while moving the load only one tenth as far. A hydraulic cylinder makes a similar trade through different piston areas: equal pressure acts on unequal areas.",
         "Neither creates energy. Raising a 1000 N load by 1 cm requires at least 10 J, regardless of mechanism. Friction, bending and seal leakage increase the input work. A screw jack can multiply force and sometimes hold position without continuous motor power, but self-locking is conditional on friction and thread geometry.",
@@ -1829,8 +1795,6 @@
         "mfg-t-0025",
         "mfg-t-0026"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Imagine filling bottles: each bottle must stand still under a nozzle, then advance. A Geneva mechanism encodes this sequence in geometry. A pin on a continuously rotating wheel enters a slot in a second wheel, advances it, and exits; a curved locking surface holds the output stationary between engagements. Four slots give a quarter turn per cycle without stopping the motor.",
         "A cam can encode a chosen motion profile including dwell, a ratchet advances without reversing on the return stroke, and a clutch and brake control coupling to the load. These are different ways of creating intermittent motion. Doubling input speed with unchanged geometry doubles velocities and quadruples accelerations, making impact and wear more important. Could you extend the dwell without slowing the motor? This explanation follows Operational2B's calibration.",
@@ -1878,8 +1842,6 @@
         "mfg-t-0139",
         "mfg-t-0060"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "A mechanism guides motion by constraining unwanted degrees of freedom. Two separated bearings on a shaft prevent many transverse and angular motions while permitting rotation. A dovetail or linear rail constrains a carriage to translation; parallelogram flexures can approximate translation without sliding contact.",
         "More constraints are not always better. Two independently mounted rails can bind if their axes are not parallel; a redundant constraint turns small alignment error into internal force. Exact constraint design deliberately controls which freedoms each contact removes, rather than relying on every surface to be perfect.",
@@ -1919,8 +1881,6 @@
         "mfg-t-0050",
         "mfg-t-0040"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "Two gears transmit tangential force at their pitch circles. A small gear driving a larger one makes the larger shaft rotate more slowly while producing greater torque. In the ideal lossless case, torque times angular velocity is conserved: P=τω.",
         "A 5:1 reduction can multiply torque by five and divide speed by five, before losses. Real gears also add inertia, tooth stress and backlash. Selecting a gear ratio means matching the motor's useful torque-speed region to the load's required motion; the largest ratio is not automatically the best."
@@ -1956,8 +1916,6 @@
         "mfg-t-0117",
         "mfg-t-0114"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A closed hollow object cannot always be produced by cutting material away from a solid block, because a tool must reach the internal surfaces. Casting can use a removable sand or soluble core; blow molding expands a heated tube or preform against a mold; two open shells can be joined after forming.",
         "Additive manufacturing can create internal cavities directly, but uncured resin, loose powder or supports must still escape. Compare access for tooling, core removal, wall thickness control and inspection. The shape that seems easy in CAD may be difficult because of the sequence of physical operations needed to create it.",
@@ -1998,8 +1956,6 @@
         "mfg-t-0095",
         "mfg-t-0094"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "A waterjet transfers momentum from a high-speed jet, often carrying abrasive particles, to erode material. It avoids the thermal cutting mechanism of a laser or plasma arc, so the edge need not pass through a large heat-affected zone. Mechanical milling and sawing offer other routes when tool access and forces are acceptable.",
         "The trade changes from heat to jet taper, surface striations, cutting speed, fixturing and material behavior. A thin flexible sheet can deflect under a cutting force, even if it never gets hot. Choose the process based on the property that must survive the cut, not merely whether the tool is hot.",
@@ -2044,8 +2000,6 @@
         "mfg-t-0120",
         "mfg-t-0187"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A fresh extrusion is a soft strand whose shape depends on where it is anchored and how quickly it cools. A short bridge can span between two supports while under tension; an isolated extrusion has nothing to hold its position. An overhang is possible when each layer overlaps enough of the previous one.",
         "Orienting the part can turn an impossible unsupported wall into a sequence of supported layers. Supports, soluble materials and bridging settings extend the possible geometry at the cost of removal, surface quality and time. Powder-bed processes can support some shapes with surrounding powder, but that does not eliminate all constraints on heat, distortion or powder removal.",
@@ -2085,8 +2039,6 @@
         "mfg-t-0109",
         "mfg-t-0187"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "A filament bridge behaves more like a hot viscous strand than a rigid beam during deposition. Gravity pulls it downward while its ends are anchored; cooling and tension determine when its shape becomes stable. A longer span gives more opportunity to sag before solidifying.",
         "Compare a series of bridges while varying cooling, speed and extrusion amount one at a time. More cooling may help the bridge but weaken bonding elsewhere; a slower pass can deposit more heat or give more cooling time depending on the process. If the span is critical, reorient the design or provide a sacrificial support rather than assuming settings alone can remove the geometric limitation.",
@@ -2127,8 +2079,6 @@
         "mfg-t-0120",
         "mfg-t-0187"
       ],
-      "question_type": "diagnosis",
-      "task_scope": "conceptual",
       "answer": [
         "A tall narrow print is a lever attached to a small footprint. A small sideways nozzle force near its top generates a large moment at the bed. Cooling shrinkage can lift a corner and reduce the effective contact area, making collisions and tipping more likely.",
         "Increase adhesion or footprint with a brim, reduce acceleration, improve first-layer consistency, or reorient the part. A taller print that fails only at certain moves suggests dynamic collision or oscillation rather than simply bad initial adhesion. Inspect the first visible displacement instead of only the final pile of filament.",
@@ -2171,8 +2121,6 @@
         "mfg-t-0086",
         "mfg-t-0080"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "A manufacturing method has setup costs and per-part costs. A 3D printer may produce the first part cheaply with almost no tooling, while injection molding requires an expensive mold but can make subsequent parts quickly. Compare total cost C(N)=setup+N·unit cost, not unit cost at an unspecified volume.",
         "If tooling costs $10,000 and molded parts cost $1 each versus $8 printed, the simplistic crossover is about 1,429 parts. But tooling lead time, design changes, yield and inventory can shift the decision. The same design may need a prototype process, a bridge process and a production process as demand becomes clearer.",
@@ -2228,8 +2176,6 @@
         "mfg-t-0129",
         "mfg-t-0131"
       ],
-      "question_type": "decomposition",
-      "task_scope": "open_goal",
       "answer": [
         "Owning machines is different from having access to manufacturing capability. A design can be factored into commodity parts, printed or laser-cut custom pieces, and features requiring an outside supplier. Fasteners, shafts, bearings and motors can remove much of the need to fabricate precision components yourself.",
         "Start from interfaces: which dimensions actually control function, and which can be delegated to a supplier? Use local prototyping to discover the geometry and outside fabrication for the difficult material or tolerance. A design that uses standard bearings and a purchased shaft can be more capable than a completely custom assembly made on inadequate equipment.",
@@ -2285,8 +2231,6 @@
         "mfg-t-0086",
         "mfg-t-0080"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A mold is an investment in reusable geometry. Instead of individually cutting every part, a carefully made cavity and core constrain material into the desired shape over many cycles. Tooling must also provide filling, cooling, venting, release and predictable shrinkage; these functions explain why it is much more than a negative shape of the product.",
         "A mold may contain expensive machined inserts, moving slides and temperature control. A small feature that creates an undercut can require a new moving mechanism. The design of the part and the design of the process therefore influence one another; a small shape change may remove an entire tooling operation."
@@ -2322,8 +2266,6 @@
         "mfg-t-0086",
         "mfg-t-0080"
       ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
       "answer": [
         "A molded part is tied to a physical cavity. Removing plastic from the product may require adding steel to the mold, which can be much harder than cutting steel away. Changing a wall or boss can also affect filling, cooling, ejector locations and the way the part shrinks.",
         "This asymmetry motivates replaceable inserts and delaying irreversible tooling decisions until fit and function are demonstrated. A printed prototype is cheap to revise but does not reproduce every production property. Choose tests that retire the uncertainty which would be expensive to discover after committing tooling.",
@@ -2354,8 +2296,6 @@
       "id": "MFG-CAP-tolerance-stack",
       "family_id": "fit",
       "question": "Can you calculate a tolerance stack and determine whether assembled parts have clearance or interference?",
-      "aliases": [],
-      "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
         "MFG-TOLERANCE",
@@ -2373,8 +2313,6 @@
       "id": "MFG-CAP-print-orientation",
       "family_id": "shapes",
       "question": "Can you select an FFM print orientation for a given loading direction and support constraint?",
-      "aliases": [],
-      "question_type": "design",
       "task_scope": "capability_family",
       "target_ids": [
         "MFG-FFM-ORIENT"
@@ -2408,8 +2346,6 @@
         "mfg-t-0133",
         "mfg-t-0141"
       ],
-      "question_type": "design",
-      "task_scope": "open_goal",
       "answer": [
         "A screw joint can clamp two parts and transmit shear through friction; a rivet creates a permanent mechanical connection; welding joins material through local melting or solid-state processes; adhesive spreads load across an area. These alternatives differ in how they transmit force and whether they can be disassembled.",
         "A joint can fail in the fastener, the surrounding material, the bond interface or by fatigue as parts slip. A thin plastic boss may fail before a strong steel screw. Start from the load path, access for assembly, serviceability and environment; then compare the joint's failure modes rather than selecting a method by strength alone.",
@@ -2441,7 +2377,6 @@
       "id": "MFG-TACIT-sliding-guide",
       "family_id": "fit",
       "question": "Can I make a printed sliding guide that still fits after making ten copies?",
-      "aliases": [],
       "term_ids": [
         "mfg-t-0128",
         "mfg-t-0133",
@@ -2452,8 +2387,6 @@
         "mfg-t-0126",
         "mfg-t-0071"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "A printed guide needs at least 0.15 mm total clearance, but over 0.6 mm produces unacceptable play. Both mating dimensions can deviate by ±0.15 mm. Can changing only nominal clearance guarantee both requirements?"
@@ -2474,7 +2407,6 @@
       "id": "MFG-TACIT-production-route",
       "family_id": "reach",
       "question": "How should I make a small enclosure that might sell ten units or ten thousand?",
-      "aliases": [],
       "term_ids": [
         "mfg-t-0084",
         "mfg-t-0070",
@@ -2490,8 +2422,6 @@
         "mfg-t-0086",
         "mfg-t-0080"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "You need an enclosure with a removable lid, mounting holes and a protected internal cavity. Printing costs $12 per good unit; a proposed molding route costs $18,000 in tooling and $2.50 per good unit. The design is still changing. Decide which process to use now and what evidence would justify switching."
@@ -2514,7 +2444,6 @@
       "id": "MFG-TACIT-repeatable-stage",
       "family_id": "fit",
       "question": "Can I make a low-cost positioning stage return to the same location from either direction?",
-      "aliases": [],
       "term_ids": [
         "mfg-t-0040",
         "mfg-t-0060",
@@ -2533,8 +2462,6 @@
         "mfg-t-0132",
         "mfg-t-0133"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "A screw-driven stage needs ±0.10 mm repeatability. A dial indicator shows a 0.32 mm difference when the same commanded position is approached from opposite directions, and an additional 0.05 mm variation over repeated same-direction approaches. Diagnose the likely binding limitation and design an economical intervention."
@@ -2555,7 +2482,6 @@
       "id": "MFG-TACIT-compliant-latch",
       "family_id": "breakage",
       "question": "Can I design a snap-fit battery cover that opens repeatedly without breaking?",
-      "aliases": [],
       "term_ids": [
         "mfg-t-0026",
         "mfg-t-0040",
@@ -2573,8 +2499,6 @@
         "mfg-t-0039",
         "mfg-t-0004"
       ],
-      "question_type": "design",
-      "task_scope": "specified_instance",
       "applied_challenge": true,
       "answer": [
         "A cover uses a rectangular cantilever latch 24 mm long and 1.2 mm thick, and must deflect 2 mm during removal. Compare a short stiff latch against a longer flexure. Decide what to prototype and how to distinguish one successful opening from repeatable service."
@@ -5014,8 +4938,5 @@
       "manufacturing-orientation:OUTSOURCE:2:2": "MFG-TOLERANCE",
       "manufacturing-orientation:WOBBLE:2:2": "MFG-FUNC-RIGID"
     }
-  },
-  "glossary_path": "glossary.json",
-  "glossary_schema": "1.0",
-  "updated": "2026-11-27"
+  }
 }
