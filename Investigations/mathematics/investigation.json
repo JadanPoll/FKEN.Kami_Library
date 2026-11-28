@@ -326,7 +326,7 @@
     {
       "id": "mathematics:question:objects",
       "entry": true,
-      "question": "Which mathematical objects can we construct?",
+      "question": "When are two very differently described mathematical objects actually the same?",
       "context": "Start from sets and equivalences; add structures and existence contracts",
       "target_ids": [
         "MATH-CURI-same",
@@ -381,7 +381,7 @@
     {
       "id": "mathematics:question:transform",
       "entry": true,
-      "question": "Which transformations preserve useful information?",
+      "question": "What can I change about a mathematical object without changing the problem it represents?",
       "context": "Symmetry, linear maps, quotients and spectra",
       "target_ids": [
         "MATH-CURI-basis",
@@ -434,7 +434,7 @@
     {
       "id": "mathematics:question:discrete",
       "entry": true,
-      "question": "How do massive finite possibilities become tractable?",
+      "question": "How can I count or search an enormous collection without examining its members one by one?",
       "context": "Enumeration, generating functions, graph obstructions and arithmetic",
       "target_ids": [
         "MATH-CURI-count-many",
@@ -487,7 +487,7 @@
     {
       "id": "mathematics:question:limits",
       "entry": true,
-      "question": "When do approximations and limits justify conclusions?",
+      "question": "When can increasingly good approximations still lead to the wrong mathematical conclusion?",
       "context": "Uniform convergence, completeness, Lebesgue integration and operators",
       "target_ids": [
         "MATH-CURI-limit-integral",
@@ -533,7 +533,7 @@
     {
       "id": "mathematics:question:shape",
       "entry": true,
-      "question": "How does local geometry relate to global topology?",
+      "question": "How can I discover something about the shape of an entire space by studying small pieces of it?",
       "context": "Holes, compactness, intrinsic curvature, analytic rigidity",
       "target_ids": [
         "MATH-CURI-holes",
@@ -579,7 +579,7 @@
     {
       "id": "mathematics:question:uncertainty",
       "entry": true,
-      "question": "What do randomness and data let us claim?",
+      "question": "What can a finite amount of random data tell me about something I cannot observe directly?",
       "context": "Probability laws, stochastic dynamics, estimator risks and tests",
       "target_ids": [
         "MATH-CURI-prob-vs-data",
@@ -624,7 +624,7 @@
     {
       "id": "mathematics:question:transfer",
       "entry": true,
-      "question": "Which generative mathematical operations recur across subjects?",
+      "question": "Why do counting, undoing operations and identifying equivalent objects keep leading to similar mathematics?",
       "context": "Quotient, symmetry, inversion, limits, fixed points and spectral decompositions",
       "target_ids": [
         "MATH-CURI-transplant",
@@ -663,7 +663,7 @@
     {
       "id": "mathematics:question:diagnosis",
       "entry": true,
-      "question": "Which missing hypothesis makes the proof fail?",
+      "question": "How can I find the missing assumption in a plausible but false mathematical argument?",
       "context": "Find invalid equivalences, limit swaps, domains and statistical claims",
       "target_ids": [
         "MATH-CURI-counterexample",
@@ -700,7 +700,7 @@
     {
       "id": "mathematics:question:applications",
       "entry": true,
-      "question": "Which components generate useful algorithms or engineering tools?",
+      "question": "How can an abstract mathematical idea become a faster algorithm or a useful computational tool?",
       "context": "Representations, counting, network certificates, fixed points and inference",
       "target_ids": [
         "MATH-CURI-basis",
@@ -2808,7 +2808,7 @@
     },
     {
       "id": "mathematics:STRUCTURE:0",
-      "question": "Are we comparing cardinality, operation laws or topology?",
+      "question": "Why can two sets with the same number of elements still have different mathematical structure?",
       "context": "These objects look alike · What mathematical structure must a transformation preserve?",
       "answer": [
         "Equality of counts does not imply structural equivalence."
@@ -2855,7 +2855,7 @@
     },
     {
       "id": "mathematics:STRUCTURE:1",
-      "question": "Which group action and orbit quotient is valid?",
+      "question": "How can treating symmetric objects as equivalent simplify a mathematical problem?",
       "context": "The problem contains symmetries · What mathematical structure must a transformation preserve?",
       "answer": [
         "The action, not appearance, defines equivalent configurations."
@@ -2902,7 +2902,7 @@
     },
     {
       "id": "mathematics:STRUCTURE:2",
-      "question": "Which ring/ideal/extension property survives?",
+      "question": "What happens to arithmetic when I identify some numbers or algebraic expressions as equivalent?",
       "context": "An unfamiliar number system factors strangely · What mathematical structure must a transformation preserve?",
       "answer": [
         "Prime elements and prime ideals are different objects."
@@ -2949,7 +2949,7 @@
     },
     {
       "id": "mathematics:PROOF:0",
-      "question": "Is it constructive, choice-dependent or contractive?",
+      "question": "Can a proof show that something exists without telling me how to find it?",
       "context": "It seems obvious something exists · Where does the mathematical argument require an additional hypothesis?",
       "answer": [
         "Maximality proofs need not provide a feasible algorithm."
@@ -2995,7 +2995,7 @@
     },
     {
       "id": "mathematics:PROOF:1",
-      "question": "Was convergence uniform, dominated or monotone?",
+      "question": "Why can exchanging a limit with an integral give the wrong answer?",
       "context": "I switched a limit with another operation · Where does the mathematical argument require an additional hypothesis?",
       "answer": [
         "Pointwise convergence is not generally sufficient."
@@ -3041,7 +3041,7 @@
     },
     {
       "id": "mathematics:PROOF:2",
-      "question": "Check compactness and inverse continuity conditions",
+      "question": "When does a continuous one-to-one map have a continuous inverse?",
       "context": "I assumed a continuous map or bounded space was well behaved · Where does the mathematical argument require an additional hypothesis?",
       "answer": [
         "Closed-and-bounded is not a universal compactness criterion."
@@ -3089,7 +3089,7 @@
     },
     {
       "id": "mathematics:SPACE:0",
-      "question": "Use homeomorphism and loop invariants",
+      "question": "How can a loop reveal a hole in a space even when I cannot draw the space?",
       "context": "Two spaces seem locally similar but differ globally · What global geometric structure is invisible locally?",
       "answer": [
         "A local chart does not classify global holes."
@@ -3135,7 +3135,7 @@
     },
     {
       "id": "mathematics:SPACE:1",
-      "question": "Use intrinsic metric and Gauss–Bonnet assumptions",
+      "question": "How can measuring curvature locally tell me something about an entire surface?",
       "context": "A curved surface has surprising lengths or total curvature · What global geometric structure is invisible locally?",
       "answer": [
         "Local geodesicity is not global minimality."
@@ -3181,7 +3181,7 @@
     },
     {
       "id": "mathematics:SPACE:2",
-      "question": "Use Cauchy formula and valid residue contours",
+      "question": "How can an integral around a closed curve reveal information about singularities inside it?",
       "context": "Complex differentiability restricts possible maps · What global geometric structure is invisible locally?",
       "answer": [
         "Analyticity and contour topology matter."
@@ -3227,7 +3227,7 @@
     },
     {
       "id": "mathematics:TRANSFER:0",
-      "question": "Identify the compatibility conditions in both settings",
+      "question": "When can a method from one branch of mathematics really be transferred to another?",
       "context": "Several fields use quotient or inverse terminology · Which operations can be transported between mathematical domains?",
       "answer": [
         "Names do not certify transferable laws."
@@ -3275,7 +3275,7 @@
     },
     {
       "id": "mathematics:TRANSFER:1",
-      "question": "Distinguish incidence inversion, series and linear maps",
+      "question": "Why can seemingly different summation problems all be solved by inversion?",
       "context": "I need to encode counts using algebra · Which operations can be transported between mathematical domains?",
       "answer": [
         "Check that the representation retains needed semantics."
@@ -3323,7 +3323,7 @@
     },
     {
       "id": "mathematics:TRANSFER:2",
-      "question": "Check topology, curvature and compactness hypotheses",
+      "question": "When does a theorem about one kind of space stop working in another?",
       "context": "I need local facts to yield global conclusions · Which operations can be transported between mathematical domains?",
       "answer": [
         "Local-to-global reasoning requires global premises."
@@ -3371,7 +3371,7 @@
     },
     {
       "id": "mathematics:LINEAR:0",
-      "question": "Separate the underlying map from its basis-dependent entries",
+      "question": "Why can one linear transformation have several different matrices?",
       "context": "Changing coordinates gives a new matrix · What information is preserved by a linear representation?",
       "answer": [
         "Rank and nullity remain invariant."
@@ -3402,7 +3402,7 @@
     },
     {
       "id": "mathematics:LINEAR:1",
-      "question": "Check Jordan structure, normality or self-adjointness",
+      "question": "Why can some linear transformations be separated into independent modes while others cannot?",
       "context": "I cannot diagonalize the transformation · What information is preserved by a linear representation?",
       "answer": [
         "Eigenvectors need not span."
@@ -3433,7 +3433,7 @@
     },
     {
       "id": "mathematics:LINEAR:2",
-      "question": "Check its norm, domain and infinite-dimensional topology",
+      "question": "What changes when a linear transformation acts on an infinite-dimensional space?",
       "context": "A linear functional or operator behaves strangely · What information is preserved by a linear representation?",
       "answer": [
         "Not all linear maps are bounded."
@@ -3479,7 +3479,7 @@
     },
     {
       "id": "mathematics:CONTINUOUS:0",
-      "question": "Inspect domination, monotonicity and uniformity",
+      "question": "Why does a sequence of functions converging at every point not guarantee that their integrals converge?",
       "context": "An integral and pointwise limit disagree · Which limit, norm or completeness assumption matters?",
       "answer": [
         "No unrestricted interchange theorem exists."
@@ -3525,7 +3525,7 @@
     },
     {
       "id": "mathematics:CONTINUOUS:1",
-      "question": "Check completeness and contraction conditions",
+      "question": "Why might a sequence of increasingly close approximations never reach an object in the original space?",
       "context": "Iterates approach a value outside the domain · Which limit, norm or completeness assumption matters?",
       "answer": [
         "Small successive differences are insufficient."
@@ -3570,7 +3570,7 @@
     },
     {
       "id": "mathematics:CONTINUOUS:2",
-      "question": "Compare almost-everywhere, weak and norm convergence",
+      "question": "Can functions converge in one mathematical sense but fail to converge in another?",
       "context": "Functions converge in one sense but not another · Which limit, norm or completeness assumption matters?",
       "answer": [
         "Topologies define different convergence notions."
@@ -3616,7 +3616,7 @@
     },
     {
       "id": "mathematics:DISCRETE:0",
-      "question": "Use correct labeling and inclusion-exclusion",
+      "question": "How can I count overlapping collections without counting the same object twice?",
       "context": "I need to count overlapping constrained cases · How can combinatorial scale be compressed into manageable operators?",
       "answer": [
         "Different distinguishability creates different counts."
@@ -3662,7 +3662,7 @@
     },
     {
       "id": "mathematics:DISCRETE:1",
-      "question": "Invert using the correct Möbius function",
+      "question": "If I know totals over overlapping families, can I recover the individual contributions?",
       "context": "I only know cumulative divisor/subset totals · How can combinatorial scale be compressed into manageable operators?",
       "answer": [
         "Poset order determines the inverse."
@@ -3692,7 +3692,7 @@
     },
     {
       "id": "mathematics:DISCRETE:2",
-      "question": "Encode allowed transitions into matrix powers",
+      "question": "How can multiplying matrices count possible strings without listing them?",
       "context": "A finite-state rule generates many strings · How can combinatorial scale be compressed into manageable operators?",
       "answer": [
         "The automaton state must preserve the restrictions."
@@ -3722,7 +3722,7 @@
     },
     {
       "id": "mathematics:DISCRETE:3",
-      "question": "Look for a graph cut, matching or structural obstruction",
+      "question": "How can I prove that no assignment or route satisfying a set of constraints exists?",
       "context": "A network cannot sustain sufficient throughput · How can combinatorial scale be compressed into manageable operators?",
       "answer": [
         "Many apparent routes can share one bottleneck."
@@ -3770,7 +3770,7 @@
     },
     {
       "id": "mathematics:RANDOM:0",
-      "question": "Distinguish independent trials, random walks and Markov transitions",
+      "question": "Why does the probability of the next event sometimes depend on the previous one?",
       "context": "The outcome sequence has dependence · Which statement follows from a probability model versus actual data?",
       "answer": [
         "Markov is not independent increments."
@@ -3817,7 +3817,7 @@
     },
     {
       "id": "mathematics:RANDOM:1",
-      "question": "Check likelihood, sufficiency and risk",
+      "question": "How can I decide whether my data contains all the information needed to estimate a parameter?",
       "context": "I want a useful parameter estimate · Which statement follows from a probability model versus actual data?",
       "answer": [
         "One good-looking estimate cannot establish low risk."
@@ -3863,7 +3863,7 @@
     },
     {
       "id": "mathematics:RANDOM:2",
-      "question": "Compare p-value, power, coverage and posterior claims",
+      "question": "Why can a statistically significant result still fail to establish what I wanted to know?",
       "context": "A statistical test was significant · Which statement follows from a probability model versus actual data?",
       "answer": [
         "P(data|null) is not P(null|data)."
@@ -3894,7 +3894,7 @@
     },
     {
       "id": "mathematics:STRUCTURE:0:2",
-      "question": "Are we comparing cardinality, operation laws or topology?",
+      "question": "Why can two sets with the same number of elements still have different mathematical structure?",
       "context": "These objects look alike · What mathematical structure must a transformation preserve?",
       "answer": [
         "Equality of counts does not imply structural equivalence."
@@ -3940,7 +3940,7 @@
     },
     {
       "id": "mathematics:STRUCTURE:0:3",
-      "question": "Are we comparing cardinality, operation laws or topology?",
+      "question": "Why can two sets with the same number of elements still have different mathematical structure?",
       "context": "These objects look alike · What mathematical structure must a transformation preserve?",
       "answer": [
         "Equality of counts does not imply structural equivalence."
@@ -4016,7 +4016,7 @@
     },
     {
       "id": "mathematics:STRUCTURE:1:2",
-      "question": "Which group action and orbit quotient is valid?",
+      "question": "How can treating symmetric objects as equivalent simplify a mathematical problem?",
       "context": "The problem contains symmetries · What mathematical structure must a transformation preserve?",
       "answer": [
         "The action, not appearance, defines equivalent configurations."
@@ -4062,7 +4062,7 @@
     },
     {
       "id": "mathematics:STRUCTURE:1:3",
-      "question": "Which group action and orbit quotient is valid?",
+      "question": "How can treating symmetric objects as equivalent simplify a mathematical problem?",
       "context": "The problem contains symmetries · What mathematical structure must a transformation preserve?",
       "answer": [
         "The action, not appearance, defines equivalent configurations."
@@ -4108,7 +4108,7 @@
     },
     {
       "id": "mathematics:STRUCTURE:2:2",
-      "question": "Which ring/ideal/extension property survives?",
+      "question": "What happens to arithmetic when I identify some numbers or algebraic expressions as equivalent?",
       "context": "An unfamiliar number system factors strangely · What mathematical structure must a transformation preserve?",
       "answer": [
         "Prime elements and prime ideals are different objects."
@@ -4154,7 +4154,7 @@
     },
     {
       "id": "mathematics:DISCRETE:0:2",
-      "question": "Use correct labeling and inclusion-exclusion",
+      "question": "How can I count overlapping collections without counting the same object twice?",
       "context": "I need to count overlapping constrained cases · How can combinatorial scale be compressed into manageable operators?",
       "answer": [
         "Different distinguishability creates different counts."
@@ -4259,7 +4259,7 @@
     },
     {
       "id": "mathematics:DISCRETE:0:3",
-      "question": "Use correct labeling and inclusion-exclusion",
+      "question": "How can I count overlapping collections without counting the same object twice?",
       "context": "I need to count overlapping constrained cases · How can combinatorial scale be compressed into manageable operators?",
       "answer": [
         "Different distinguishability creates different counts."
@@ -4304,7 +4304,7 @@
     },
     {
       "id": "mathematics:DISCRETE:3:2",
-      "question": "Look for a graph cut, matching or structural obstruction",
+      "question": "How can I prove that no assignment or route satisfying a set of constraints exists?",
       "context": "A network cannot sustain sufficient throughput · How can combinatorial scale be compressed into manageable operators?",
       "answer": [
         "Many apparent routes can share one bottleneck."
@@ -4350,7 +4350,7 @@
     },
     {
       "id": "mathematics:DISCRETE:3:3",
-      "question": "Look for a graph cut, matching or structural obstruction",
+      "question": "How can I prove that no assignment or route satisfying a set of constraints exists?",
       "context": "A network cannot sustain sufficient throughput · How can combinatorial scale be compressed into manageable operators?",
       "answer": [
         "Many apparent routes can share one bottleneck."
@@ -4396,7 +4396,7 @@
     },
     {
       "id": "mathematics:CONTINUOUS:0:2",
-      "question": "Inspect domination, monotonicity and uniformity",
+      "question": "Why does a sequence of functions converging at every point not guarantee that their integrals converge?",
       "context": "An integral and pointwise limit disagree · Which limit, norm or completeness assumption matters?",
       "answer": [
         "No unrestricted interchange theorem exists."
@@ -4441,7 +4441,7 @@
     },
     {
       "id": "mathematics:CONTINUOUS:0:3",
-      "question": "Inspect domination, monotonicity and uniformity",
+      "question": "Why does a sequence of functions converging at every point not guarantee that their integrals converge?",
       "context": "An integral and pointwise limit disagree · Which limit, norm or completeness assumption matters?",
       "answer": [
         "No unrestricted interchange theorem exists."
@@ -4486,7 +4486,7 @@
     },
     {
       "id": "mathematics:CONTINUOUS:1:2",
-      "question": "Check completeness and contraction conditions",
+      "question": "Why might a sequence of increasingly close approximations never reach an object in the original space?",
       "context": "Iterates approach a value outside the domain · Which limit, norm or completeness assumption matters?",
       "answer": [
         "Small successive differences are insufficient."
@@ -4530,7 +4530,7 @@
     },
     {
       "id": "mathematics:CONTINUOUS:2:2",
-      "question": "Compare almost-everywhere, weak and norm convergence",
+      "question": "Can functions converge in one mathematical sense but fail to converge in another?",
       "context": "Functions converge in one sense but not another · Which limit, norm or completeness assumption matters?",
       "answer": [
         "Topologies define different convergence notions."
@@ -4575,7 +4575,7 @@
     },
     {
       "id": "mathematics:CONTINUOUS:1:3",
-      "question": "Check completeness and contraction conditions",
+      "question": "Why might a sequence of increasingly close approximations never reach an object in the original space?",
       "context": "Iterates approach a value outside the domain · Which limit, norm or completeness assumption matters?",
       "answer": [
         "Small successive differences are insufficient."
@@ -4619,7 +4619,7 @@
     },
     {
       "id": "mathematics:SPACE:2:2",
-      "question": "Use Cauchy formula and valid residue contours",
+      "question": "How can an integral around a closed curve reveal information about singularities inside it?",
       "context": "Complex differentiability restricts possible maps · What global geometric structure is invisible locally?",
       "answer": [
         "Analyticity and contour topology matter."
@@ -4664,7 +4664,7 @@
     },
     {
       "id": "mathematics:SPACE:0:2",
-      "question": "Use homeomorphism and loop invariants",
+      "question": "How can a loop reveal a hole in a space even when I cannot draw the space?",
       "context": "Two spaces seem locally similar but differ globally · What global geometric structure is invisible locally?",
       "answer": [
         "A local chart does not classify global holes."
@@ -4709,7 +4709,7 @@
     },
     {
       "id": "mathematics:PROOF:2:2",
-      "question": "Check compactness and inverse continuity conditions",
+      "question": "When does a continuous one-to-one map have a continuous inverse?",
       "context": "I assumed a continuous map or bounded space was well behaved · Where does the mathematical argument require an additional hypothesis?",
       "answer": [
         "Closed-and-bounded is not a universal compactness criterion."
@@ -4755,7 +4755,7 @@
     },
     {
       "id": "mathematics:SPACE:0:3",
-      "question": "Use homeomorphism and loop invariants",
+      "question": "How can a loop reveal a hole in a space even when I cannot draw the space?",
       "context": "Two spaces seem locally similar but differ globally · What global geometric structure is invisible locally?",
       "answer": [
         "A local chart does not classify global holes."
@@ -4800,7 +4800,7 @@
     },
     {
       "id": "mathematics:SPACE:1:2",
-      "question": "Use intrinsic metric and Gauss–Bonnet assumptions",
+      "question": "How can measuring curvature locally tell me something about an entire surface?",
       "context": "A curved surface has surprising lengths or total curvature · What global geometric structure is invisible locally?",
       "answer": [
         "Local geodesicity is not global minimality."
@@ -4845,7 +4845,7 @@
     },
     {
       "id": "mathematics:SPACE:1:3",
-      "question": "Use intrinsic metric and Gauss–Bonnet assumptions",
+      "question": "How can measuring curvature locally tell me something about an entire surface?",
       "context": "A curved surface has surprising lengths or total curvature · What global geometric structure is invisible locally?",
       "answer": [
         "Local geodesicity is not global minimality."
@@ -4890,7 +4890,7 @@
     },
     {
       "id": "mathematics:RANDOM:0:2",
-      "question": "Distinguish independent trials, random walks and Markov transitions",
+      "question": "Why does the probability of the next event sometimes depend on the previous one?",
       "context": "The outcome sequence has dependence · Which statement follows from a probability model versus actual data?",
       "answer": [
         "Markov is not independent increments."
@@ -4936,7 +4936,7 @@
     },
     {
       "id": "mathematics:RANDOM:0:3",
-      "question": "Distinguish independent trials, random walks and Markov transitions",
+      "question": "Why does the probability of the next event sometimes depend on the previous one?",
       "context": "The outcome sequence has dependence · Which statement follows from a probability model versus actual data?",
       "answer": [
         "Markov is not independent increments."
@@ -4982,7 +4982,7 @@
     },
     {
       "id": "mathematics:RANDOM:1:2",
-      "question": "Check likelihood, sufficiency and risk",
+      "question": "How can I decide whether my data contains all the information needed to estimate a parameter?",
       "context": "I want a useful parameter estimate · Which statement follows from a probability model versus actual data?",
       "answer": [
         "One good-looking estimate cannot establish low risk."
@@ -5027,7 +5027,7 @@
     },
     {
       "id": "mathematics:RANDOM:1:3",
-      "question": "Check likelihood, sufficiency and risk",
+      "question": "How can I decide whether my data contains all the information needed to estimate a parameter?",
       "context": "I want a useful parameter estimate · Which statement follows from a probability model versus actual data?",
       "answer": [
         "One good-looking estimate cannot establish low risk."
@@ -5072,7 +5072,7 @@
     },
     {
       "id": "mathematics:DISCRETE:3:4",
-      "question": "Look for a graph cut, matching or structural obstruction",
+      "question": "How can I prove that no assignment or route satisfying a set of constraints exists?",
       "context": "A network cannot sustain sufficient throughput · How can combinatorial scale be compressed into manageable operators?",
       "answer": [
         "Many apparent routes can share one bottleneck."
@@ -5119,7 +5119,7 @@
     },
     {
       "id": "mathematics:PROOF:0:2",
-      "question": "Is it constructive, choice-dependent or contractive?",
+      "question": "Can a proof show that something exists without telling me how to find it?",
       "context": "It seems obvious something exists · Where does the mathematical argument require an additional hypothesis?",
       "answer": [
         "Maximality proofs need not provide a feasible algorithm."
