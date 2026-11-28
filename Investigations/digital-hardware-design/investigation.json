@@ -597,7 +597,7 @@
     {
       "id": "digital-hardware-design:question:what-can-compute",
       "entry": true,
-      "question": "What physical circuits are capable of useful computation?",
+      "question": "How can a circuit made from switches remember, calculate and make decisions?",
       "context": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
       "target_ids": [
         "DHW-CURI-if",
@@ -689,7 +689,7 @@
     {
       "id": "digital-hardware-design:question:timing-and-failure",
       "entry": true,
-      "question": "Why do working designs fail with changing time or physical conditions?",
+      "question": "Why can the same digital circuit work at one clock speed and fail at another?",
       "context": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
       "target_ids": [
         "DHW-CURI-fast",
@@ -732,7 +732,7 @@
     {
       "id": "digital-hardware-design:question:silicon-and-design",
       "entry": true,
-      "question": "What makes an abstract logic function physically manufacturable?",
+      "question": "How does a circuit drawn in code become a physical silicon chip?",
       "context": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
       "target_ids": [
         "DHW-CURI-transistor",
@@ -774,7 +774,7 @@
     {
       "id": "digital-hardware-design:question:architecture-and-tradeoffs",
       "entry": true,
-      "question": "Which representation and implementation earns its complexity?",
+      "question": "When should I build a dedicated circuit instead of a programmable processor?",
       "context": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
       "target_ids": [
         "DHW-CURI-latch",
@@ -2719,7 +2719,7 @@
     },
     {
       "id": "digital-hardware-design:BUILD:0",
-      "question": "Was the failure behavioral, pin/clock/reset wiring, resource mapping, or a violated timing constraint?",
+      "question": "Why might an FPGA design simulate correctly but fail when I put it on the board?",
       "context": "Functional output differs between simulator and physical device · Mapping and physical-implementation flow · BUILD",
       "target_ids": [
         "DHW-FLOW",
@@ -2749,7 +2749,7 @@
     },
     {
       "id": "digital-hardware-design:BUILD:1",
-      "question": "Does the board actually offer that device, voltage, interface or connection?",
+      "question": "Why can correct FPGA logic still be unable to communicate with a real peripheral?",
       "context": "The design is correct but cannot reach the real peripheral · Board clock, pins and I/O interface contract · BUILD",
       "target_ids": [
         "DHW-FLOW",
@@ -2779,7 +2779,7 @@
     },
     {
       "id": "digital-hardware-design:TIME:0",
-      "question": "Which register-to-register path, clock skew or external path budget is violated?",
+      "question": "What actually stops a digital circuit from running at a higher clock speed?",
       "context": "It is correct at slow clock but fails at higher frequency · Path delay and setup/hold margin · TIME",
       "target_ids": [
         "DHW-TIMING"
@@ -2808,7 +2808,7 @@
     },
     {
       "id": "digital-hardware-design:TIME:1",
-      "question": "What ownership/handshake/sampling guarantee prevents a transient violating downstream state?",
+      "question": "How can two circuits with independent clocks exchange data without corrupting it?",
       "context": "Asynchronous signals arrive between clock edges · Clock-domain crossing and metastability · TIME",
       "target_ids": [
         "DHW-PHYSICAL-TIMING",
@@ -2837,7 +2837,7 @@
     },
     {
       "id": "digital-hardware-design:BUILD:0:2",
-      "question": "Was the failure behavioral, pin/clock/reset wiring, resource mapping, or a violated timing constraint?",
+      "question": "Why might an FPGA design simulate correctly but fail when I put it on the board?",
       "context": "Functional output differs between simulator and physical device · Mapping and physical-implementation flow · BUILD",
       "target_ids": [
         "DHW-FLOW"
@@ -2866,7 +2866,7 @@
     },
     {
       "id": "digital-hardware-design:BUILD:1:2",
-      "question": "Does the board actually offer that device, voltage, interface or connection?",
+      "question": "Why can correct FPGA logic still be unable to communicate with a real peripheral?",
       "context": "The design is correct but cannot reach the real peripheral · Board clock, pins and I/O interface contract · BUILD",
       "target_ids": [
         "DHW-FLOW"
@@ -2895,7 +2895,7 @@
     },
     {
       "id": "digital-hardware-design:SERIAL:0",
-      "question": "How does the receiver find the start bit and where is the data sampled?",
+      "question": "How can a receiver recover bytes from a wire when no clock is transmitted?",
       "context": "Serial bytes are corrupted intermittently · UART bit-center sampling and baud tolerance · SERIAL",
       "target_ids": [
         "DHW-UART"
@@ -2922,7 +2922,7 @@
     },
     {
       "id": "digital-hardware-design:SERIAL:1",
-      "question": "Can sampling be implemented as synchronous enables without creating another clock domain?",
+      "question": "Can I sample a slow serial signal without adding another clock to my FPGA?",
       "context": "A baud generator seems to need another clock · Clock-enable ticks versus new generated clock domain · SERIAL",
       "target_ids": [
         "DHW-UART"
@@ -2951,7 +2951,7 @@
     },
     {
       "id": "digital-hardware-design:VIDEO:0",
-      "question": "Are pixel ticks, blanking and sync periods generated to match the interface's timing contract?",
+      "question": "How does a digital circuit tell a display where each row and frame begins?",
       "context": "Output video is not synchronized · VGA pixel/line/frame timing · VIDEO",
       "target_ids": [
         "DHW-VIDEO"
@@ -2976,7 +2976,7 @@
     },
     {
       "id": "digital-hardware-design:VIDEO:1",
-      "question": "How are screen coordinates converted into glyph or tile indices and pixel data?",
+      "question": "How can I draw text or sprites without storing every pixel?",
       "context": "I want text or sprites without storing every pixel · Character and tile-mapped graphics architecture · VIDEO",
       "target_ids": [
         "DHW-VIDEO",
@@ -3006,7 +3006,7 @@
     },
     {
       "id": "digital-hardware-design:PERIPHERAL:0",
-      "question": "What constitutes the complete command, and can errors recover?",
+      "question": "How does a sequence of electrical transitions become a keyboard or mouse event?",
       "context": "A keyboard or mouse sends transitions that need decoding · Physical event to protocol frame · PERIPHERAL",
       "target_ids": [
         "DHW-PERIPHERALS"
@@ -3029,7 +3029,7 @@
     },
     {
       "id": "digital-hardware-design:PERIPHERAL:1",
-      "question": "What does the target module need to preserve and when can the receiver accept more events?",
+      "question": "What happens if a peripheral sends data faster than the receiving circuit can consume it?",
       "context": "Data is valid but not arriving in usable time · Interface buffer and protocol backpressure · PERIPHERAL",
       "target_ids": [
         "DHW-PERIPHERALS",
@@ -3059,7 +3059,7 @@
     },
     {
       "id": "digital-hardware-design:PORTABLE:0",
-      "question": "Which HDL constructs describe common hardware, and which rely on Spartan-3 or ISE?",
+      "question": "Why can the same Verilog run on one FPGA board but not another?",
       "context": "I can use the RTL concept but not the old tools or board · Portable RTL versus vendor-specific primitives and constraints · PORTABLE",
       "target_ids": [
         "DHW-FLOW",
@@ -3089,7 +3089,7 @@
     },
     {
       "id": "digital-hardware-design:PORTABLE:1",
-      "question": "What functional flexibility, verification route, production cost and technology constraint actually changes?",
+      "question": "When would making a custom chip instead of programming an FPGA be worthwhile?",
       "context": "I am comparing FPGA configuration with physical ASIC realization · Reprogrammable LUT fabric versus fixed transistor masks · PORTABLE",
       "target_ids": [
         "DHW-FLOW",
@@ -3120,7 +3120,7 @@
     },
     {
       "id": "digital-hardware-design:COMB:0",
-      "question": "Does every output receive a value for every input combination?",
+      "question": "Why can a circuit unexpectedly remember a value when I never asked for memory?",
       "context": "A previously computed value persists unexpectedly · Unintended latch from incomplete assignment · COMB",
       "target_ids": [
         "DHW-COMB"
@@ -3146,7 +3146,7 @@
     },
     {
       "id": "digital-hardware-design:COMB:1",
-      "question": "Which branch priorities and gate structures are inferred, rather than which line executes first?",
+      "question": "What physical circuit does an if statement in Verilog become?",
       "context": "The output is a complex mux or priority circuit · Hardware interpretation of conditional RTL · COMB",
       "target_ids": [
         "DHW-COMB"
@@ -3175,7 +3175,7 @@
     },
     {
       "id": "digital-hardware-design:CONTROL:0",
-      "question": "Can a limited datapath be reused over multiple cycles with explicit control?",
+      "question": "How can a small circuit perform a calculation too large to fit in one clock cycle?",
       "context": "Arithmetic is broken into repeated small steps · FSM plus datapath and register transfers · CONTROL",
       "target_ids": [
         "DHW-STATE"
@@ -3204,7 +3204,7 @@
     },
     {
       "id": "digital-hardware-design:COMB:1:2",
-      "question": "Which branch priorities and gate structures are inferred, rather than which line executes first?",
+      "question": "What physical circuit does an if statement in Verilog become?",
       "context": "The output is a complex mux or priority circuit · Hardware interpretation of conditional RTL · COMB",
       "target_ids": [
         "DHW-COMB",
@@ -3234,7 +3234,7 @@
     },
     {
       "id": "digital-hardware-design:STATE:0",
-      "question": "Does the input trace contain several transitions and how does a synchronizer/debouncer recognize one event?",
+      "question": "Why can pressing a mechanical button once look like several presses to a circuit?",
       "context": "Mechanical switch causes multiple changes · Contact bounce versus edge detection · STATE",
       "target_ids": [
         "DHW-STATE",
@@ -3264,7 +3264,7 @@
     },
     {
       "id": "digital-hardware-design:STATE:1",
-      "question": "Which history is necessary to determine the next output and transition?",
+      "question": "How can a digital circuit remember just enough of the past to decide what to do next?",
       "context": "Behavior must depend on earlier events · Registers and finite-state control · STATE",
       "target_ids": [
         "DHW-STATE"
@@ -3292,7 +3292,7 @@
     },
     {
       "id": "digital-hardware-design:CONTROL:0:2",
-      "question": "Can a limited datapath be reused over multiple cycles with explicit control?",
+      "question": "How can a small circuit perform a calculation too large to fit in one clock cycle?",
       "context": "Arithmetic is broken into repeated small steps · FSM plus datapath and register transfers · CONTROL",
       "target_ids": [
         "DHW-DATAPATH",
@@ -3322,7 +3322,7 @@
     },
     {
       "id": "digital-hardware-design:CONTROL:1",
-      "question": "Which tasks change in firmware and which are fixed-time datapath contracts?",
+      "question": "Which parts of a changing machine's behavior should be programmed rather than wired into its circuits?",
       "context": "The operation is easier as programmable commands · Microprogrammed or stored-program controller · CONTROL",
       "target_ids": [
         "DHW-SOFTCORE",
@@ -3352,7 +3352,7 @@
     },
     {
       "id": "digital-hardware-design:MEMORY:0",
-      "question": "What memory primitive, port timing and read-during-write behavior does the synthesizer implement?",
+      "question": "When should I store data in individual registers rather than dedicated FPGA memory?",
       "context": "I need a small FIFO or buffer inside the FPGA · Registers versus mapped on-chip block RAM · MEMORY",
       "target_ids": [
         "DHW-MEMORY"
@@ -3378,7 +3378,7 @@
     },
     {
       "id": "digital-hardware-design:MEMORY:1",
-      "question": "When is the address/data stable, when can the memory respond, and who arbitrates use?",
+      "question": "How does an FPGA read and write memory that sits outside the chip?",
       "context": "My large memory lives outside the FPGA · External SRAM transaction and timing controller · MEMORY",
       "target_ids": [
         "DHW-MEMORY"
@@ -3405,7 +3405,7 @@
     },
     {
       "id": "digital-hardware-design:SOFTCORE:0",
-      "question": "What operation must be represented as data/instructions instead of fixed wiring?",
+      "question": "Why would I build a processor inside an FPGA rather than wire each operation directly?",
       "context": "The control changes often or needs programs · Processor-based reprogrammable control · SOFTCORE",
       "target_ids": [
         "DHW-SOFTCORE",
@@ -3435,7 +3435,7 @@
     },
     {
       "id": "digital-hardware-design:SOFTCORE:1",
-      "question": "Can hardwired hardware perform the work without instruction overhead and with simpler latency?",
+      "question": "When can a dedicated hardware circuit do a job better than a processor running instructions?",
       "context": "Hard timing dominates and operations are fixed · Dedicated state machine or datapath · SOFTCORE",
       "target_ids": [
         "DHW-DATAPATH",
@@ -3465,7 +3465,7 @@
     },
     {
       "id": "digital-hardware-design:MOS:0",
-      "question": "What load capacitance, fan-out and available current set the transition time?",
+      "question": "Why does a digital gate switch more slowly when it drives many other gates?",
       "context": "A logic gate works, but slower under load · Transistor drive and capacitive switching · MOS",
       "target_ids": [
         "DHW-MOS"
@@ -3489,7 +3489,7 @@
     },
     {
       "id": "digital-hardware-design:MOS:1",
-      "question": "Which dimensions/voltages actually scale and what physical constraints dominate?",
+      "question": "Why does shrinking transistors not automatically make a chip faster or more efficient?",
       "context": "I want smaller gates and better efficiency · Device scaling and interconnect tradeoffs · MOS",
       "target_ids": [
         "DHW-MOS",
@@ -3519,7 +3519,7 @@
     },
     {
       "id": "digital-hardware-design:PHYSICALCLOCK:0",
-      "question": "Which path assumptions break when sampling edges do not arrive simultaneously?",
+      "question": "Why does a single clock signal arrive at different parts of a chip at different times?",
       "context": "One clock reaches different parts at different times · Clock distribution and skew · PHYSICALCLOCK",
       "target_ids": [
         "DHW-PHYSICAL-TIMING"
@@ -3546,7 +3546,7 @@
     },
     {
       "id": "digital-hardware-design:PHYSICALCLOCK:1",
-      "question": "Would local sequencing and acknowledgments remove a problematic global timing assumption?",
+      "question": "Could circuits coordinate without sharing one global clock?",
       "context": "A globally synchronous design has risky asynchronous boundaries · Handshake, synchronization and self-timed coordination · PHYSICALCLOCK",
       "target_ids": [
         "DHW-PHYSICAL-TIMING"
@@ -3573,7 +3573,7 @@
     },
     {
       "id": "digital-hardware-design:SERIAL:1:2",
-      "question": "Can sampling be implemented as synchronous enables without creating another clock domain?",
+      "question": "Can I sample a slow serial signal without adding another clock to my FPGA?",
       "context": "A baud generator seems to need another clock · Clock-enable ticks versus new generated clock domain · SERIAL",
       "target_ids": [
         "DHW-UART",
@@ -3603,7 +3603,7 @@
     },
     {
       "id": "digital-hardware-design:LAYOUT:0",
-      "question": "Can an electrically equivalent layout reduce wire/capacitance without violating process rules?",
+      "question": "Why can moving wires around a chip change its speed even when the logic is unchanged?",
       "context": "The circuit is logically correct but physical routing is expensive · Geometry and parasitic interconnect constraints · LAYOUT",
       "target_ids": [
         "DHW-LAYOUT",
@@ -3633,7 +3633,7 @@
     },
     {
       "id": "digital-hardware-design:LAYOUT:1",
-      "question": "Which layer, contact and spacing rule controls a reliable physical implementation?",
+      "question": "Why can't I draw transistor connections anywhere I like when designing a chip?",
       "context": "Two mask shapes touch or overlap incorrectly · Process design rules and layer semantics · LAYOUT",
       "target_ids": [
         "DHW-LAYOUT",
@@ -3663,7 +3663,7 @@
     },
     {
       "id": "digital-hardware-design:FAB:0",
-      "question": "How is expected yield affected by defect density, chip area and process control?",
+      "question": "Why don't all chips made from the same design work?",
       "context": "Chips from the same mask do not all function · Process defects and yield statistics · FAB",
       "target_ids": [
         "DHW-FABRICATION"
@@ -3690,7 +3690,7 @@
     },
     {
       "id": "digital-hardware-design:FAB:1",
-      "question": "Which layout artifact, design rules and shared fabrication service are actually required?",
+      "question": "How could I get a custom chip manufactured without owning a semiconductor factory?",
       "context": "I want a one-off custom chip without my own fab · Multiproject chip and design-to-fabrication handoff · FAB",
       "target_ids": [
         "DHW-LAYOUT",
@@ -3720,7 +3720,7 @@
     },
     {
       "id": "digital-hardware-design:PORTABLE:1:2",
-      "question": "What functional flexibility, verification route, production cost and technology constraint actually changes?",
+      "question": "When would making a custom chip instead of programming an FPGA be worthwhile?",
       "context": "I am comparing FPGA configuration with physical ASIC realization · Reprogrammable LUT fabric versus fixed transistor masks · PORTABLE",
       "target_ids": [
         "DHW-FLOW"
@@ -3749,7 +3749,7 @@
     },
     {
       "id": "digital-hardware-design:STATE:0:2",
-      "question": "Does the input trace contain several transitions and how does a synchronizer/debouncer recognize one event?",
+      "question": "Why can pressing a mechanical button once look like several presses to a circuit?",
       "context": "Mechanical switch causes multiple changes · Contact bounce versus edge detection · STATE",
       "target_ids": [
         "DHW-STATE"
@@ -3778,7 +3778,7 @@
     },
     {
       "id": "digital-hardware-design:TIME:1:2",
-      "question": "What ownership/handshake/sampling guarantee prevents a transient violating downstream state?",
+      "question": "How can two circuits with independent clocks exchange data without corrupting it?",
       "context": "Asynchronous signals arrive between clock edges · Clock-domain crossing and metastability · TIME",
       "target_ids": [
         "DHW-TIMING"
@@ -3806,7 +3806,7 @@
     },
     {
       "id": "digital-hardware-design:CONTROL:1:2",
-      "question": "Which tasks change in firmware and which are fixed-time datapath contracts?",
+      "question": "Which parts of a changing machine's behavior should be programmed rather than wired into its circuits?",
       "context": "The operation is easier as programmable commands · Microprogrammed or stored-program controller · CONTROL",
       "target_ids": [
         "DHW-DATAPATH"
@@ -3835,7 +3835,7 @@
     },
     {
       "id": "digital-hardware-design:VIDEO:1:2",
-      "question": "How are screen coordinates converted into glyph or tile indices and pixel data?",
+      "question": "How can I draw text or sprites without storing every pixel?",
       "context": "I want text or sprites without storing every pixel · Character and tile-mapped graphics architecture · VIDEO",
       "target_ids": [
         "DHW-VIDEO"
@@ -3864,7 +3864,7 @@
     },
     {
       "id": "digital-hardware-design:PORTABLE:0:2",
-      "question": "Which HDL constructs describe common hardware, and which rely on Spartan-3 or ISE?",
+      "question": "Why can the same Verilog run on one FPGA board but not another?",
       "context": "I can use the RTL concept but not the old tools or board · Portable RTL versus vendor-specific primitives and constraints · PORTABLE",
       "target_ids": [
         "DHW-FLOW"
