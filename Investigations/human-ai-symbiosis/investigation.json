@@ -749,7 +749,6 @@
     },
     {
       "id": "HAI-CURI-confidence",
-      "family_id": "ordinary-experience",
       "question": "Why does AI sound certain even when it is wrong?",
       "aliases": [
         "hallucination",
@@ -789,7 +788,6 @@
     },
     {
       "id": "HAI-CURI-failed-code",
-      "family_id": "ordinary-experience",
       "question": "Why can AI write code so quickly but still fail to build a working app?",
       "aliases": [
         "AI code doesn't work",
@@ -836,7 +834,6 @@
     },
     {
       "id": "HAI-CURI-forget",
-      "family_id": "ordinary-experience",
       "question": "Why does AI forget decisions we made earlier?",
       "aliases": [
         "lost context",
@@ -877,7 +874,6 @@
     },
     {
       "id": "HAI-CURI-trust",
-      "family_id": "ordinary-experience",
       "question": "How can I tell whether an AI-cited study or achievement is real?",
       "aliases": [
         "fake citations",
@@ -930,7 +926,6 @@
     },
     {
       "id": "HAI-CURI-learn",
-      "family_id": "learning-and-building",
       "question": "Am I actually learning with AI, or only getting answers?",
       "aliases": [
         "AI tutor",
@@ -976,7 +971,6 @@
     },
     {
       "id": "HAI-CURI-beginner",
-      "family_id": "learning-and-building",
       "question": "Can someone who cannot code yet build something genuinely useful with AI?",
       "aliases": [
         "beginner software",
@@ -1024,7 +1018,6 @@
     },
     {
       "id": "HAI-CURI-maintain",
-      "family_id": "learning-and-building",
       "question": "How do I know whether an AI-made tool will still work next month?",
       "aliases": [
         "maintainability",
@@ -1068,7 +1061,6 @@
     },
     {
       "id": "HAI-CURI-handoff",
-      "family_id": "learning-and-building",
       "question": "How can a new chat or collaborator continue a large project without starting over?",
       "aliases": [
         "handoff",
@@ -1109,7 +1101,6 @@
     },
     {
       "id": "HAI-CURI-human",
-      "family_id": "agency-and-teams",
       "question": "What does the human actually contribute to an exceptional AI project?",
       "aliases": [
         "human in the loop",
@@ -1167,7 +1158,6 @@
     },
     {
       "id": "HAI-CURI-approval",
-      "family_id": "agency-and-teams",
       "question": "When should the AI ask permission instead of continuing on its own?",
       "aliases": [
         "autonomy",
@@ -1212,7 +1202,6 @@
     },
     {
       "id": "HAI-CURI-many-agents",
-      "family_id": "agency-and-teams",
       "question": "Why can a team of AI agents be worse than one good agent?",
       "aliases": [
         "parallel agents",
@@ -1263,7 +1252,6 @@
     },
     {
       "id": "HAI-CURI-failed-edits",
-      "family_id": "agency-and-teams",
       "question": "What should I do when an AI makes many changes but the project gets worse?",
       "aliases": [
         "rollback",
@@ -1307,7 +1295,6 @@
     },
     {
       "id": "HAI-CURI-speed",
-      "family_id": "agency-and-teams",
       "question": "Why can AI make an experienced engineer slower?",
       "aliases": [
         "productivity",
@@ -1352,7 +1339,6 @@
     },
     {
       "id": "HAI-CURI-legend",
-      "family_id": "outliers-and-frontiers",
       "question": "How did someone make an AI do something that seems impossible?",
       "aliases": [
         "superhuman AI",
@@ -1399,7 +1385,6 @@
     },
     {
       "id": "HAI-CURI-verify",
-      "family_id": "outliers-and-frontiers",
       "question": "How can we know whether a spectacular AI research claim actually holds up?",
       "aliases": [
         "AI theorem proof",
@@ -1451,7 +1436,6 @@
     },
     {
       "id": "HAI-CURI-cheaper",
-      "family_id": "outliers-and-frontiers",
       "question": "Can I reproduce the useful part of a famous AI experiment on ordinary hardware?",
       "aliases": [
         "cheap reproduction",
@@ -1505,7 +1489,6 @@
     },
     {
       "id": "HAI-CURI-unequal",
-      "family_id": "outliers-and-frontiers",
       "question": "Why do people using similar AI tools get such different results?",
       "aliases": [
         "AI power users",
@@ -1562,7 +1545,6 @@
     },
     {
       "id": "HAI-CURI-new-tests",
-      "family_id": "outliers-and-frontiers",
       "question": "Could a new test make AI capable of tackling an entirely new class of problems?",
       "aliases": [
         "evaluation",
@@ -1620,7 +1602,6 @@
     },
     {
       "id": "HAI-CURI-measure-populations",
-      "family_id": "outliers-and-frontiers",
       "question": "How can we measure the distribution of human–AI collaboration capabilities?",
       "aliases": [
         "How good are ordinary and exceptional AI users?",
@@ -1674,7 +1655,6 @@
     },
     {
       "id": "HAI-TACIT-stale-search",
-      "family_id": "ordinary-experience",
       "question": "Can I stop an older search request from overwriting a newer one, and prove the fix?",
       "term_ids": [
         "hai-t-0106",
@@ -1714,7 +1694,6 @@
     },
     {
       "id": "HAI-TACIT-recover-project",
-      "family_id": "learning-and-building",
       "question": "Can I make an AI-built tool recoverable when the original chat and developer disappear?",
       "term_ids": [
         "hai-t-0100",
@@ -1753,7 +1732,6 @@
     },
     {
       "id": "HAI-TACIT-search-evaluator",
-      "family_id": "outliers-and-frontiers",
       "question": "Can I turn a vague 'make this faster' AI task into a search that actually finds useful improvements?",
       "term_ids": [
         "hai-t-0052",
@@ -1802,7 +1780,6 @@
     },
     {
       "id": "HAI-TACIT-delegation-policy",
-      "family_id": "agency-and-teams",
       "question": "How can I let AI work independently on a project without letting a mistaken assumption destroy useful work?",
       "term_ids": [
         "hai-t-0044",
@@ -4077,127 +4054,6 @@
       "role": "Measured productivity and task-horizon methods that constrain claims of exceptional AI effectiveness"
     }
   ],
-  "curiosity_atlas": {
-    "purpose": "Begin from everyday uses, frustrations, professional ambitions or extraordinary claims, then encounter the relevant technical explanations, evidence and contrasting cases without flattening the investigation.",
-    "families": [
-      {
-        "id": "ordinary-experience",
-        "label": "Why does AI behave this way?",
-        "description": "Plausibility, missing context, verification and everyday usefulness"
-      },
-      {
-        "id": "learning-and-building",
-        "label": "Can I learn or make something real with AI?",
-        "description": "Operational skill, software quality, projects and continuity"
-      },
-      {
-        "id": "agency-and-teams",
-        "label": "How should humans and agents actually work together?",
-        "description": "Delegation, evaluation, coordination, reversibility and costs"
-      },
-      {
-        "id": "outliers-and-frontiers",
-        "label": "What explains the most extraordinary outcomes?",
-        "description": "Credible evidence, human expertise, resources, reproduction and new capabilities"
-      }
-    ],
-    "redirects": {
-      "HAI-CURI-confidence:HAI-BRG-trust:0": "HAI-CURI-trust",
-      "HAI-CURI-confidence:HAI-BRG-trust:1": "human-ai-symbiosis:HAI-BRG-trust:1",
-      "HAI-CURI-failed-code:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
-      "HAI-CURI-failed-code:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
-      "HAI-CURI-failed-code:HAI-BRG-economics:0": "HAI-CURI-speed",
-      "HAI-CURI-failed-code:HAI-BRG-economics:1": "HAI-CURI-many-agents",
-      "HAI-CURI-forget:HAI-BRG-continuity:0": "HAI-CURI-handoff",
-      "HAI-CURI-forget:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
-      "HAI-CURI-trust:HAI-BRG-trust:0": "HAI-CURI-trust",
-      "HAI-CURI-trust:HAI-BRG-trust:1": "human-ai-symbiosis:HAI-BRG-trust:1",
-      "HAI-CURI-trust:HAI-BRG-demystify:0": "HAI-CURI-legend",
-      "HAI-CURI-trust:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
-      "HAI-CURI-learn:HAI-BRG-learning:0": "HAI-CURI-learn",
-      "HAI-CURI-learn:HAI-BRG-learning:1": "HAI-CURI-cheaper",
-      "HAI-CURI-beginner:HAI-BRG-learning:0": "HAI-CURI-learn",
-      "HAI-CURI-beginner:HAI-BRG-learning:1": "HAI-CURI-cheaper",
-      "HAI-CURI-beginner:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
-      "HAI-CURI-beginner:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
-      "HAI-CURI-maintain:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
-      "HAI-CURI-maintain:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
-      "HAI-CURI-maintain:HAI-BRG-continuity:0": "HAI-CURI-handoff",
-      "HAI-CURI-maintain:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
-      "HAI-CURI-handoff:HAI-BRG-continuity:0": "HAI-CURI-handoff",
-      "HAI-CURI-handoff:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
-      "HAI-CURI-human:HAI-BRG-agency:0": "HAI-CURI-approval",
-      "HAI-CURI-human:HAI-BRG-agency:1": "HAI-CURI-human",
-      "HAI-CURI-human:HAI-BRG-demystify:0": "HAI-CURI-legend",
-      "HAI-CURI-human:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
-      "HAI-CURI-approval:HAI-BRG-agency:0": "HAI-CURI-approval",
-      "HAI-CURI-approval:HAI-BRG-agency:1": "HAI-CURI-human",
-      "HAI-CURI-many-agents:HAI-BRG-parallel:0": "human-ai-symbiosis:HAI-BRG-parallel:0",
-      "HAI-CURI-many-agents:HAI-BRG-parallel:1": "human-ai-symbiosis:HAI-BRG-parallel:1",
-      "HAI-CURI-many-agents:HAI-BRG-economics:0": "HAI-CURI-speed",
-      "HAI-CURI-many-agents:HAI-BRG-economics:1": "HAI-CURI-many-agents",
-      "HAI-CURI-failed-edits:HAI-BRG-continuity:0": "HAI-CURI-handoff",
-      "HAI-CURI-failed-edits:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
-      "HAI-CURI-failed-edits:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
-      "HAI-CURI-failed-edits:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
-      "HAI-CURI-speed:HAI-BRG-economics:0": "HAI-CURI-speed",
-      "HAI-CURI-speed:HAI-BRG-economics:1": "HAI-CURI-many-agents",
-      "HAI-CURI-legend:HAI-BRG-demystify:0": "HAI-CURI-legend",
-      "HAI-CURI-legend:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
-      "HAI-CURI-verify:HAI-BRG-trust:0": "HAI-CURI-trust",
-      "HAI-CURI-verify:HAI-BRG-trust:1": "human-ai-symbiosis:HAI-BRG-trust:1",
-      "HAI-CURI-verify:HAI-BRG-demystify:0": "HAI-CURI-legend",
-      "HAI-CURI-verify:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
-      "HAI-CURI-cheaper:HAI-BRG-demystify:0": "HAI-CURI-legend",
-      "HAI-CURI-cheaper:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
-      "HAI-CURI-cheaper:HAI-BRG-learning:0": "HAI-CURI-learn",
-      "HAI-CURI-cheaper:HAI-BRG-learning:1": "HAI-CURI-cheaper",
-      "HAI-CURI-unequal:HAI-BRG-population:0": "HAI-CURI-measure-populations",
-      "HAI-CURI-unequal:HAI-BRG-population:1": "HAI-CURI-unequal",
-      "HAI-CURI-unequal:HAI-BRG-economics:0": "HAI-CURI-speed",
-      "HAI-CURI-unequal:HAI-BRG-economics:1": "HAI-CURI-many-agents",
-      "HAI-CURI-new-tests:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
-      "HAI-CURI-new-tests:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
-      "HAI-CURI-new-tests:HAI-BRG-demystify:0": "HAI-CURI-legend",
-      "HAI-CURI-new-tests:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
-      "HAI-CURI-measure-populations:HAI-BRG-population:0": "HAI-CURI-measure-populations",
-      "HAI-CURI-measure-populations:HAI-BRG-population:1": "HAI-CURI-unequal",
-      "HAI-TACIT-stale-search:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
-      "HAI-TACIT-stale-search:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
-      "HAI-TACIT-stale-search:HAI-BRG-economics:0": "HAI-CURI-speed",
-      "HAI-TACIT-stale-search:HAI-BRG-economics:1": "HAI-CURI-many-agents",
-      "HAI-TACIT-recover-project:HAI-BRG-continuity:0": "HAI-CURI-handoff",
-      "HAI-TACIT-recover-project:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
-      "HAI-TACIT-search-evaluator:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
-      "HAI-TACIT-search-evaluator:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
-      "HAI-TACIT-search-evaluator:HAI-BRG-demystify:0": "HAI-CURI-legend",
-      "HAI-TACIT-search-evaluator:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
-      "HAI-TACIT-delegation-policy:HAI-BRG-agency:0": "HAI-CURI-approval",
-      "HAI-TACIT-delegation-policy:HAI-BRG-agency:1": "HAI-CURI-human",
-      "set:daily-use": "human-ai-symbiosis:question:daily-use",
-      "set:durable-work": "human-ai-symbiosis:question:durable-work",
-      "set:agency-and-evaluation": "human-ai-symbiosis:question:agency-and-evaluation",
-      "set:exceptional-workflows": "human-ai-symbiosis:question:exceptional-workflows",
-      "set:population-and-transfer": "human-ai-symbiosis:question:population-and-transfer",
-      "human-ai-symbiosis:HAI-BRG-trust:0": "HAI-CURI-trust",
-      "human-ai-symbiosis:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
-      "human-ai-symbiosis:HAI-BRG-economics:0": "HAI-CURI-speed",
-      "human-ai-symbiosis:HAI-BRG-economics:1": "HAI-CURI-many-agents",
-      "human-ai-symbiosis:HAI-BRG-continuity:0": "HAI-CURI-handoff",
-      "human-ai-symbiosis:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
-      "human-ai-symbiosis:HAI-BRG-demystify:0": "HAI-CURI-legend",
-      "human-ai-symbiosis:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
-      "human-ai-symbiosis:HAI-BRG-learning:0": "HAI-CURI-learn",
-      "human-ai-symbiosis:HAI-BRG-learning:1": "HAI-CURI-cheaper",
-      "human-ai-symbiosis:HAI-BRG-agency:0": "HAI-CURI-approval",
-      "human-ai-symbiosis:HAI-BRG-agency:1": "HAI-CURI-human",
-      "human-ai-symbiosis:HAI-BRG-population:0": "HAI-CURI-measure-populations",
-      "human-ai-symbiosis:HAI-BRG-population:1": "HAI-CURI-unequal",
-      "set:questions": "HAI-00",
-      "set:fieldwork": "FW-ROOT",
-      "CMP-CARLINI-CLAX": "HAI-I11"
-    }
-  },
   "relations": [
     {
       "from": "HAI-Q01B",
@@ -4721,5 +4577,101 @@
       "to": "HAI-Q05C",
       "relationship": "informs"
     }
-  ]
+  ],
+  "redirects": {
+    "HAI-CURI-confidence:HAI-BRG-trust:0": "HAI-CURI-trust",
+    "HAI-CURI-confidence:HAI-BRG-trust:1": "human-ai-symbiosis:HAI-BRG-trust:1",
+    "HAI-CURI-failed-code:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
+    "HAI-CURI-failed-code:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+    "HAI-CURI-failed-code:HAI-BRG-economics:0": "HAI-CURI-speed",
+    "HAI-CURI-failed-code:HAI-BRG-economics:1": "HAI-CURI-many-agents",
+    "HAI-CURI-forget:HAI-BRG-continuity:0": "HAI-CURI-handoff",
+    "HAI-CURI-forget:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
+    "HAI-CURI-trust:HAI-BRG-trust:0": "HAI-CURI-trust",
+    "HAI-CURI-trust:HAI-BRG-trust:1": "human-ai-symbiosis:HAI-BRG-trust:1",
+    "HAI-CURI-trust:HAI-BRG-demystify:0": "HAI-CURI-legend",
+    "HAI-CURI-trust:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
+    "HAI-CURI-learn:HAI-BRG-learning:0": "HAI-CURI-learn",
+    "HAI-CURI-learn:HAI-BRG-learning:1": "HAI-CURI-cheaper",
+    "HAI-CURI-beginner:HAI-BRG-learning:0": "HAI-CURI-learn",
+    "HAI-CURI-beginner:HAI-BRG-learning:1": "HAI-CURI-cheaper",
+    "HAI-CURI-beginner:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
+    "HAI-CURI-beginner:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+    "HAI-CURI-maintain:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
+    "HAI-CURI-maintain:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+    "HAI-CURI-maintain:HAI-BRG-continuity:0": "HAI-CURI-handoff",
+    "HAI-CURI-maintain:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
+    "HAI-CURI-handoff:HAI-BRG-continuity:0": "HAI-CURI-handoff",
+    "HAI-CURI-handoff:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
+    "HAI-CURI-human:HAI-BRG-agency:0": "HAI-CURI-approval",
+    "HAI-CURI-human:HAI-BRG-agency:1": "HAI-CURI-human",
+    "HAI-CURI-human:HAI-BRG-demystify:0": "HAI-CURI-legend",
+    "HAI-CURI-human:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
+    "HAI-CURI-approval:HAI-BRG-agency:0": "HAI-CURI-approval",
+    "HAI-CURI-approval:HAI-BRG-agency:1": "HAI-CURI-human",
+    "HAI-CURI-many-agents:HAI-BRG-parallel:0": "human-ai-symbiosis:HAI-BRG-parallel:0",
+    "HAI-CURI-many-agents:HAI-BRG-parallel:1": "human-ai-symbiosis:HAI-BRG-parallel:1",
+    "HAI-CURI-many-agents:HAI-BRG-economics:0": "HAI-CURI-speed",
+    "HAI-CURI-many-agents:HAI-BRG-economics:1": "HAI-CURI-many-agents",
+    "HAI-CURI-failed-edits:HAI-BRG-continuity:0": "HAI-CURI-handoff",
+    "HAI-CURI-failed-edits:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
+    "HAI-CURI-failed-edits:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
+    "HAI-CURI-failed-edits:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+    "HAI-CURI-speed:HAI-BRG-economics:0": "HAI-CURI-speed",
+    "HAI-CURI-speed:HAI-BRG-economics:1": "HAI-CURI-many-agents",
+    "HAI-CURI-legend:HAI-BRG-demystify:0": "HAI-CURI-legend",
+    "HAI-CURI-legend:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
+    "HAI-CURI-verify:HAI-BRG-trust:0": "HAI-CURI-trust",
+    "HAI-CURI-verify:HAI-BRG-trust:1": "human-ai-symbiosis:HAI-BRG-trust:1",
+    "HAI-CURI-verify:HAI-BRG-demystify:0": "HAI-CURI-legend",
+    "HAI-CURI-verify:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
+    "HAI-CURI-cheaper:HAI-BRG-demystify:0": "HAI-CURI-legend",
+    "HAI-CURI-cheaper:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
+    "HAI-CURI-cheaper:HAI-BRG-learning:0": "HAI-CURI-learn",
+    "HAI-CURI-cheaper:HAI-BRG-learning:1": "HAI-CURI-cheaper",
+    "HAI-CURI-unequal:HAI-BRG-population:0": "HAI-CURI-measure-populations",
+    "HAI-CURI-unequal:HAI-BRG-population:1": "HAI-CURI-unequal",
+    "HAI-CURI-unequal:HAI-BRG-economics:0": "HAI-CURI-speed",
+    "HAI-CURI-unequal:HAI-BRG-economics:1": "HAI-CURI-many-agents",
+    "HAI-CURI-new-tests:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
+    "HAI-CURI-new-tests:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+    "HAI-CURI-new-tests:HAI-BRG-demystify:0": "HAI-CURI-legend",
+    "HAI-CURI-new-tests:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
+    "HAI-CURI-measure-populations:HAI-BRG-population:0": "HAI-CURI-measure-populations",
+    "HAI-CURI-measure-populations:HAI-BRG-population:1": "HAI-CURI-unequal",
+    "HAI-TACIT-stale-search:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
+    "HAI-TACIT-stale-search:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+    "HAI-TACIT-stale-search:HAI-BRG-economics:0": "HAI-CURI-speed",
+    "HAI-TACIT-stale-search:HAI-BRG-economics:1": "HAI-CURI-many-agents",
+    "HAI-TACIT-recover-project:HAI-BRG-continuity:0": "HAI-CURI-handoff",
+    "HAI-TACIT-recover-project:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
+    "HAI-TACIT-search-evaluator:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
+    "HAI-TACIT-search-evaluator:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+    "HAI-TACIT-search-evaluator:HAI-BRG-demystify:0": "HAI-CURI-legend",
+    "HAI-TACIT-search-evaluator:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
+    "HAI-TACIT-delegation-policy:HAI-BRG-agency:0": "HAI-CURI-approval",
+    "HAI-TACIT-delegation-policy:HAI-BRG-agency:1": "HAI-CURI-human",
+    "set:daily-use": "human-ai-symbiosis:question:daily-use",
+    "set:durable-work": "human-ai-symbiosis:question:durable-work",
+    "set:agency-and-evaluation": "human-ai-symbiosis:question:agency-and-evaluation",
+    "set:exceptional-workflows": "human-ai-symbiosis:question:exceptional-workflows",
+    "set:population-and-transfer": "human-ai-symbiosis:question:population-and-transfer",
+    "human-ai-symbiosis:HAI-BRG-trust:0": "HAI-CURI-trust",
+    "human-ai-symbiosis:HAI-BRG-evaluation:0": "HAI-CURI-failed-code",
+    "human-ai-symbiosis:HAI-BRG-economics:0": "HAI-CURI-speed",
+    "human-ai-symbiosis:HAI-BRG-economics:1": "HAI-CURI-many-agents",
+    "human-ai-symbiosis:HAI-BRG-continuity:0": "HAI-CURI-handoff",
+    "human-ai-symbiosis:HAI-BRG-continuity:1": "HAI-CURI-failed-edits",
+    "human-ai-symbiosis:HAI-BRG-demystify:0": "HAI-CURI-legend",
+    "human-ai-symbiosis:HAI-BRG-demystify:1": "HAI-CURI-new-tests",
+    "human-ai-symbiosis:HAI-BRG-learning:0": "HAI-CURI-learn",
+    "human-ai-symbiosis:HAI-BRG-learning:1": "HAI-CURI-cheaper",
+    "human-ai-symbiosis:HAI-BRG-agency:0": "HAI-CURI-approval",
+    "human-ai-symbiosis:HAI-BRG-agency:1": "HAI-CURI-human",
+    "human-ai-symbiosis:HAI-BRG-population:0": "HAI-CURI-measure-populations",
+    "human-ai-symbiosis:HAI-BRG-population:1": "HAI-CURI-unequal",
+    "set:questions": "HAI-00",
+    "set:fieldwork": "FW-ROOT",
+    "CMP-CARLINI-CLAX": "HAI-I11"
+  }
 }

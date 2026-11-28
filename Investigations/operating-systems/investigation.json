@@ -1,10 +1,6 @@
 {
   "id": "operating-systems",
   "title": "Operating systems — curiosity, technical investigations, and book navigation",
-  "status": "question-tree-established-investigations-not-yet-undertaken",
-  "question": "What should an operating system make possible, what guarantees does it owe, and how are those guarantees realized?",
-  "source_library": "https://drive.google.com/drive/folders/1cIv2hj5vmrohtneuPG9uALVkDHLqWVGC",
-  "source_preference": "Google Drive/Kami first; preserve the user's annotations in PDFs and link evidence rather than copying files",
   "sources": [
     {
       "id": "OSTEP",
@@ -321,7 +317,8 @@
           "ref": "51",
           "printed_page_start": 653
         }
-      ]
+      ],
+      "limitations": "Conceptual operating-system abstractions; chapters 4 and 6 begin at the process abstraction, not a full firmware or bootloader implementation. Not current kernel implementation documentation."
     },
     {
       "id": "MES",
@@ -432,7 +429,8 @@
           "ref": "14"
         }
       ],
-      "verification": "chapter_title_and_role_inspected_in_2024_pdf_preface"
+      "verification": "chapter_title_and_role_inspected_in_2024_pdf_preface",
+      "limitations": "Bare-metal firmware, not an embedded-OS manual; exact printed page starts and PDF viewer offsets unverified."
     },
     {
       "id": "COD-RV",
@@ -1133,7 +1131,8 @@
           "printed_page_start": 590
         }
       ],
-      "verification": "table_of_contents_inspected_in_connected_pdf"
+      "verification": "table_of_contents_inspected_in_connected_pdf",
+      "limitations": "Introductory architecture, not the full RISC-V privileged ISA contract for concrete trap, translation and protection behavior."
     },
     {
       "id": "COD-ARM",
@@ -1773,7 +1772,8 @@
           "printed_page_start": 577
         }
       ],
-      "verification": "table_of_contents_inspected_in_connected_pdf"
+      "verification": "table_of_contents_inspected_in_connected_pdf",
+      "limitations": "LEGv8 is a deliberately restricted pedagogical subset, not real ARMv8 instruction or privileged behavior."
     },
     {
       "id": "TLPI",
@@ -2232,7 +2232,8 @@
           "printed_page_start": 1375
         }
       ],
-      "verification": "toc_start_and_next_boundary"
+      "verification": "toc_start_and_next_boundary",
+      "limitations": "Application-facing API and contracts, not a kernel implementation manual."
     },
     {
       "id": "LKD",
@@ -2385,7 +2386,8 @@
           "printed_page_start": 395
         }
       ],
-      "verification": "toc_start_and_next_boundary"
+      "verification": "toc_start_and_next_boundary",
+      "limitations": "Third edition, 2010; current Linux kernel structures and procedures may differ."
     }
   ],
   "nodes": [
@@ -2630,7 +2632,7 @@
       "parent_id": null,
       "question": "How can operating systems make computation usable, shareable, safe, persistent, and composable?",
       "status": "open",
-      "why": "Unifies purposes without assuming today's kernel structures are logically necessary\n\nI want to build an OS! What do I actually want to make, and what would count as an OS?",
+      "why": "Unifies purposes without assuming today's kernel structures are logically necessary\n\nI want to build an OS! What do I actually want to make, and what would count as an OS?\n\nChoose whether the purpose is to understand the computer, build an OS that remains useful, create a different computing experience, or gain the ability to build and modify components. A complete new kernel is only one possible means.",
       "term_ids": [
         "os-t-0001",
         "os-t-0002",
@@ -3381,7 +3383,6 @@
     },
     {
       "id": "OS-CURI-freeze",
-      "family_id": "unexpected-behavior",
       "question": "Why does one frozen app not always freeze the whole computer?",
       "aliases": [
         "program not responding",
@@ -3432,7 +3433,6 @@
     },
     {
       "id": "OS-CURI-busy",
-      "family_id": "unexpected-behavior",
       "question": "Why is the computer busy even when nothing useful gets done?",
       "aliases": [
         "100 percent CPU",
@@ -3471,7 +3471,6 @@
     },
     {
       "id": "OS-CURI-memory",
-      "family_id": "memory-and-protection",
       "question": "Why does running out of memory slow everything down or kill one app?",
       "aliases": [
         "out of memory",
@@ -3513,7 +3512,6 @@
     },
     {
       "id": "OS-CURI-same-address",
-      "family_id": "memory-and-protection",
       "question": "How can two programs use the same memory address without colliding?",
       "aliases": [
         "virtual memory",
@@ -3555,7 +3553,6 @@
     },
     {
       "id": "OS-CURI-permission",
-      "family_id": "memory-and-protection",
       "question": "Why can an app read one thing but not a camera, another app or a remote service?",
       "aliases": [
         "app sandbox",
@@ -3610,7 +3607,6 @@
     },
     {
       "id": "OS-CURI-device",
-      "family_id": "devices-and-interfaces",
       "question": "Why does plugging in a device sometimes need a driver or cause a freeze?",
       "aliases": [
         "USB driver",
@@ -3653,7 +3649,6 @@
     },
     {
       "id": "OS-CURI-save",
-      "family_id": "what-survives",
       "question": "Why can a file be lost even though I pressed Save?",
       "aliases": [
         "power loss",
@@ -3697,7 +3692,6 @@
     },
     {
       "id": "OS-CURI-recovery",
-      "family_id": "what-survives",
       "question": "What must a computer do to recover safely after a crash?",
       "aliases": [
         "journaling",
@@ -3749,7 +3743,6 @@
     },
     {
       "id": "OS-CURI-remote",
-      "family_id": "what-survives",
       "question": "Why can I disconnect from a computer and find my programs still running?",
       "aliases": [
         "remote desktop",
@@ -3808,7 +3801,6 @@
     },
     {
       "id": "OS-CURI-restart",
-      "family_id": "what-survives",
       "question": "What is the difference between closing a window, logging out and restarting?",
       "aliases": [
         "process lifecycle",
@@ -3860,7 +3852,6 @@
     },
     {
       "id": "OS-CURI-boot",
-      "family_id": "create-a-system",
       "question": "How does a computer get from turning on to running my own code?",
       "aliases": [
         "bootloader",
@@ -3903,7 +3894,6 @@
     },
     {
       "id": "OS-CURI-browser-os",
-      "family_id": "create-a-system",
       "question": "Could I make a browser, console or robot into the computer's entire interface?",
       "aliases": [
         "browser OS",
@@ -3942,7 +3932,6 @@
     },
     {
       "id": "OS-CURI-small-os",
-      "family_id": "create-a-system",
       "question": "What is the smallest useful OS I could build without reinventing everything?",
       "aliases": [
         "minimal operating system",
@@ -3996,7 +3985,6 @@
     },
     {
       "id": "OS-CURI-distributed",
-      "family_id": "distributed-systems",
       "question": "Can several computers behave like one coherent system?",
       "aliases": [
         "distributed operating system",
@@ -4036,7 +4024,6 @@
     },
     {
       "id": "OS-CURI-robot",
-      "family_id": "devices-and-interfaces",
       "question": "What should happen when software controlling a real device gets stuck?",
       "aliases": [
         "real time system",
@@ -4079,7 +4066,6 @@
     },
     {
       "id": "OS-CAP-page-translation",
-      "family_id": "memory-and-protection",
       "question": "Can you translate a virtual address through page-table entries and determine access permissions?",
       "task_scope": "capability_family",
       "target_ids": [
@@ -4112,7 +4098,6 @@
     },
     {
       "id": "OS-CAP-round-robin-scheduling",
-      "family_id": "unexpected-behavior",
       "question": "Can you trace a round-robin scheduler and calculate waiting and response times?",
       "task_scope": "capability_family",
       "target_ids": [
@@ -4139,7 +4124,6 @@
     },
     {
       "id": "OS-CURI-concurrency-correctness",
-      "family_id": "unexpected-behavior",
       "question": "How can concurrent programs coordinate shared state without races or deadlock?",
       "aliases": [
         "Two threads update the same variable",
@@ -4192,7 +4176,6 @@
     },
     {
       "id": "OS-TACIT-crash-safe-save",
-      "family_id": "what-survives",
       "question": "Can I make an editor save a document so a crash leaves either the old or new version?",
       "term_ids": [
         "os-t-0101",
@@ -4220,7 +4203,6 @@
     },
     {
       "id": "OS-TACIT-session-continuity",
-      "family_id": "what-survives",
       "question": "Can I tell whether a remote desktop reconnected to my running machine or silently started a new one?",
       "term_ids": [
         "os-t-0007",
@@ -4260,7 +4242,6 @@
     },
     {
       "id": "OS-TACIT-buffer-shutdown",
-      "family_id": "unexpected-behavior",
       "question": "Can I build a producer–consumer pipeline that does not lose accepted jobs when the user closes it?",
       "term_ids": [
         "os-t-0046",
@@ -4293,7 +4274,6 @@
     },
     {
       "id": "OS-TACIT-device-liveness",
-      "family_id": "devices-and-interfaces",
       "question": "Can I keep a motor-control device responsive when its host program becomes stuck?",
       "term_ids": [
         "os-t-0023",
@@ -9089,6 +9069,404 @@
         "OS-07",
         "OS-08"
       ]
+    },
+    {
+      "id": "OS-SRC-MES-PREFACE",
+      "parent_id": "OS-01",
+      "title": "Preface > About This Book / Organization of This Book",
+      "answer": [
+        "The author describes the book as bare-metal firmware engineering, explicitly distinguishing it from an embedded-OS manual. The preface organizes the book as fourteen capability chapters, including architecture, hardware bring-up, interrupts, activity control, peripherals, debugging, connected devices, optimization, numeric techniques, power and motors.",
+        "Read it to understand which tasks software performs without a kernel and which OS facilities may or may not earn their overhead."
+      ],
+      "references": [
+        {
+          "source_id": "MES",
+          "section": "Preface > About This Book / Organization of This Book",
+          "level": "inspected",
+          "locator_status": "text_inspected_page_not_established"
+        }
+      ]
+    },
+    {
+      "id": "OS-SRC-MES-INTERRUPTS",
+      "parent_id": "OS-06",
+      "title": "Chapter 5 — Interrupts; interrupt latency versus system latency",
+      "answer": [
+        "The book distinguishes the processor's time from IRQ arrival to ISR start from a worst-case system response bound affected by periods when interrupts are disabled. Interrupt handling and saved context consume cycles, and long handlers increase latency.",
+        "An interrupt handler existing does not establish a real-time response guarantee; identify worst-case blocking and execution delays."
+      ],
+      "references": [
+        {
+          "source_id": "MES",
+          "section": "Chapter 5 — Interrupts; interrupt latency versus system latency",
+          "level": "inspected",
+          "locator_status": "text_inspected_page_not_established"
+        }
+      ]
+    },
+    {
+      "id": "OS-SRC-ARM-LEGv8",
+      "parent_id": "OS-07",
+      "title": "Preface and Chapter 2, instruction set terminology (LEGv8 versus ARMv8)",
+      "answer": [
+        "The authors introduce LEGv8 as a deliberately restricted pedagogical subset based on ARMv8 and explicitly distinguish its instruction set from real ARMv8.",
+        "Do not implement or debug real ARM exception/translation behavior from LEGv8 exercises alone; consult the actual architecture reference and target processor manuals."
+      ],
+      "references": [
+        {
+          "source_id": "COD-ARM",
+          "section": "Preface and Chapter 2, instruction set terminology (LEGv8 versus ARMv8)",
+          "level": "inspected",
+          "locator_status": "text_inspected_page_not_established"
+        }
+      ]
+    },
+    {
+      "id": "OS-SRC-RV-PRIV",
+      "parent_id": "OS-03",
+      "title": "Further Reading > Chapter 5; references to The RISC-V Instruction Set Manual Volume II: Privileged Architecture",
+      "answer": [
+        "The architecture book itself directs readers to the privileged architecture manual for layered privilege modes, translation and protection details beyond the introductory Chapter 5 presentation.",
+        "Use the architecture book to understand the physical contract, but use privileged ISA specifications for an implementable supervisor trap or page-table design."
+      ],
+      "references": [
+        {
+          "source_id": "COD-RV",
+          "section": "Further Reading > Chapter 5; references to The RISC-V Instruction Set Manual Volume II: Privileged Architecture",
+          "level": "inspected",
+          "locator_status": "text_inspected_page_not_established"
+        }
+      ]
+    },
+    {
+      "id": "bare-metal-or-kernel",
+      "parent_id": "OS-00",
+      "question": "Which OS functions genuinely need a privileged kernel?",
+      "answer": [
+        "A superloop, finite-state machine, IRQ handlers and peripheral drivers can run directly on hardware; adding multiple independently untrusted programs changes isolation, resource arbitration and recovery requirements."
+      ],
+      "target_ids": [
+        "OS-01",
+        "OS-02",
+        "OS-06",
+        "OS-07"
+      ],
+      "references": [
+        {
+          "source_id": "MES",
+          "ref": "2",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "5",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "6",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "8",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "2",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "4",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "6",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "LKD",
+          "ref": "3",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "LKD",
+          "ref": "5",
+          "level": "toc_only"
+        }
+      ],
+      "minimum_reconstruction_probe": "Try satisfying the actual device requirement bare-metal; identify the first unmet contract that justifies a scheduler, protection domain, or service boundary."
+    },
+    {
+      "id": "interrupt-to-event",
+      "parent_id": "OS-00",
+      "question": "How does a physical event become safe software action?",
+      "answer": [
+        "Hardware raises an event, the processor takes an exception/interrupt path, low-level code saves state and acknowledges it, and deferred work or a main loop completes the operation under timing and concurrency constraints."
+      ],
+      "target_ids": [
+        "OS-04",
+        "OS-06"
+      ],
+      "references": [
+        {
+          "source_id": "MES",
+          "ref": "4",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "5",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "6",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-RV",
+          "ref": "4.10",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-ARM",
+          "ref": "4.9",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "36",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "LKD",
+          "ref": "7",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "LKD",
+          "ref": "8",
+          "level": "toc_only"
+        }
+      ],
+      "minimum_reconstruction_probe": "Measure worst-case IRQ-to-useful-response latency, including masking, handler time and deferred work; compare polling and interrupts."
+    },
+    {
+      "id": "memory-stack",
+      "parent_id": "OS-00",
+      "question": "What lies beneath a process address and a memory fault?",
+      "answer": [
+        "The instruction set produces virtual addresses; translations and permissions affect access; caches and coherence determine performance/visibility, while the OS supplies mappings, allocation, page-fault and reclaim policies."
+      ],
+      "target_ids": [
+        "OS-03",
+        "OS-07"
+      ],
+      "references": [
+        {
+          "source_id": "COD-RV",
+          "ref": "5.3",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-RV",
+          "ref": "5.7",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-RV",
+          "ref": "5.10",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-ARM",
+          "ref": "5.3",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-ARM",
+          "ref": "5.7",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-ARM",
+          "ref": "5.10",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 13–23",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "LKD",
+          "ref": "12",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "LKD",
+          "ref": "15",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "LKD",
+          "ref": "16",
+          "level": "toc_only"
+        }
+      ],
+      "minimum_reconstruction_probe": "Differentiate translation/permission faults, physical memory pressure, cache misses and shared-memory ordering with their own measurements."
+    },
+    {
+      "id": "build-to-first-instruction",
+      "parent_id": "OS-00",
+      "question": "What turns source code into control of a real device?",
+      "answer": [
+        "Compiler, assembler and linker produce an executable image; the processor executes instructions through an implementation, but firmware reset/boot handoff and board-specific peripheral setup remain platform contracts."
+      ],
+      "target_ids": [
+        "OS-01",
+        "OS-06",
+        "OS-07"
+      ],
+      "references": [
+        {
+          "source_id": "COD-RV",
+          "ref": "2.12",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-RV",
+          "section": "§4.3–4.10",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-ARM",
+          "ref": "2.12",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-ARM",
+          "section": "§4.3–4.9",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "3",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "9",
+          "level": "toc_only"
+        }
+      ],
+      "minimum_reconstruction_probe": "Separate a hosted program startup example from reset vector, linker mapping, initialization, trap vector and actual bootloader responsibility."
+    },
+    {
+      "id": "shared-work-and-cache",
+      "parent_id": "OS-00",
+      "question": "How do multiple cores share memory without silently corrupting progress?",
+      "answer": [
+        "ISA synchronization primitives, memory hierarchy/cache coherence and OS thread synchronization solve different pieces of the shared-memory problem. Coherence does not automatically provide atomicity for an application invariant."
+      ],
+      "target_ids": [
+        "OS-02",
+        "OS-04"
+      ],
+      "references": [
+        {
+          "source_id": "COD-RV",
+          "ref": "2.11",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-RV",
+          "ref": "5.10",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-ARM",
+          "ref": "2.11",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "COD-ARM",
+          "ref": "5.10",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 26–33",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "TLPI",
+          "section": "Chs. 29–31",
+          "level": "toc_only"
+        }
+      ],
+      "minimum_reconstruction_probe": "Construct a concurrent operation with well-defined ownership and measure whether the invariant survives interleavings and stalls."
+    },
+    {
+      "id": "firmware-over-time",
+      "parent_id": "OS-00",
+      "question": "What makes a useful physical computer persist beyond a successful demo?",
+      "answer": [
+        "The device must bound memory, power, response times, peripheral errors, firmware update and recovery procedures; the OS may simplify services but does not by itself prove a safe physical session."
+      ],
+      "target_ids": [
+        "OS-04",
+        "OS-05",
+        "OS-06",
+        "OS-08"
+      ],
+      "references": [
+        {
+          "source_id": "MES",
+          "ref": "8",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "9",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "10",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "11",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "13",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "MES",
+          "ref": "14",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "42",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "48",
+          "level": "toc_only"
+        }
+      ],
+      "minimum_reconstruction_probe": "Exercise representative faults, resets, power limits and updates; check that controlled hardware reaches safe states and correctly recovers."
     }
   ],
   "relations": [
@@ -9448,421 +9826,91 @@
       "relationship": "related_question"
     }
   ],
-  "notes": [
-    "OSTEP and TLPI are the primary conceptual/interface sources; LKD is a 2010 snapshot, not a current-Linux implementation oracle.",
-    "OSTEP's book starts OS execution at the process abstraction; its chapters 4/6 do not constitute a full firmware/bootloader how-to.",
-    "Older OSTEP text is a conceptual source, not implementation documentation for a current kernel.",
-    "Questions may map to overlapping routes. Chapters are stored once and referenced by their numbers.",
-    "LKD is the third edition from 2010; Linux kernel structures and procedures may have changed",
-    "TLPI provides API/contracts and is not a kernel implementation manual",
-    "OSTEP is a conceptual OS book; processor startup/firmware details need platform-specific sources",
-    "Some references support adjacent context, not a full answer to the question",
-    "All page ranges are printed, source-specific reading leads unless a passage is examined; MES chapter boundaries and PDF/Kami offsets remain unverified."
-  ],
-  "original_curiosity": "I want to build an OS!",
-  "parent_purpose_questions": [
-    "Do I mainly want to learn how computers work by building one?",
-    "Do I want a usable system I can keep improving?",
-    "Do I want to make a different kind of computer or OS experience?",
-    "Do I want to gain the ability to build and modify OS components?",
-    "Might building a whole OS be a route toward a larger purpose rather than the goal itself?"
-  ],
-  "curiosity_atlas": {
-    "purpose": "Enter OS knowledge through ordinary frustrations, observations or intended creations; each entry points to the same technical questions, source routes and evolving evidence.",
-    "families": [
-      {
-        "id": "unexpected-behavior",
-        "label": "What decides which programs run and when?",
-        "description": "How execution state, preemption, scheduling and contention determine progress."
-      },
-      {
-        "id": "what-survives",
-        "label": "What stays alive or persists?",
-        "description": "What is retained by processes, sessions and durable storage; how failures are recovered."
-      },
-      {
-        "id": "create-a-system",
-        "label": "Could I build a different computing environment?",
-        "description": "How bootstrapping, interfaces and reusable components determine what an OS can be."
-      },
-      {
-        "id": "memory-and-protection",
-        "label": "How do programs share memory without interfering?",
-        "description": "Address translation, isolation, residency and access control."
-      },
-      {
-        "id": "devices-and-interfaces",
-        "label": "How does software control real devices?",
-        "description": "Drivers, device completion, hardware boundaries and failure handling."
-      },
-      {
-        "id": "distributed-systems",
-        "label": "Can several computers behave like one?",
-        "description": "Remote execution, resource ownership and the limits of a single system abstraction."
-      }
-    ],
-    "redirects": {
-      "OS-CURI-freeze:OS-BRG-runtime:0": "OS-CURI-freeze",
-      "OS-CURI-freeze:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
-      "OS-CURI-freeze:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
-      "OS-CURI-freeze:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
-      "OS-CURI-busy:OS-BRG-runtime:0": "OS-CURI-freeze",
-      "OS-CURI-busy:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
-      "OS-CURI-busy:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
-      "OS-CURI-busy:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
-      "OS-CURI-memory:OS-BRG-memory:0": "OS-CURI-same-address",
-      "OS-CURI-memory:OS-BRG-memory:1": "operating-systems:OS-BRG-memory:1",
-      "OS-CURI-memory:OS-BRG-runtime:0": "OS-CURI-freeze",
-      "OS-CURI-memory:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
-      "OS-CURI-same-address:OS-BRG-memory:0": "OS-CURI-same-address",
-      "OS-CURI-same-address:OS-BRG-memory:1": "operating-systems:OS-BRG-memory:1",
-      "OS-CURI-permission:OS-BRG-boundary:0": "OS-CURI-permission",
-      "OS-CURI-permission:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
-      "OS-CURI-device:OS-BRG-runtime:0": "OS-CURI-freeze",
-      "OS-CURI-device:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
-      "OS-CURI-device:OS-BRG-boundary:0": "OS-CURI-permission",
-      "OS-CURI-device:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
-      "OS-CURI-save:OS-BRG-durability:0": "OS-05",
-      "OS-CURI-save:OS-BRG-durability:1": "OS-CURI-recovery",
-      "OS-CURI-recovery:OS-BRG-durability:0": "OS-05",
-      "OS-CURI-recovery:OS-BRG-durability:1": "OS-CURI-recovery",
-      "OS-CURI-recovery:OS-BRG-lifetime:0": "OS-CURI-restart",
-      "OS-CURI-recovery:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
-      "OS-CURI-remote:OS-BRG-lifetime:0": "OS-CURI-restart",
-      "OS-CURI-remote:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
-      "OS-CURI-remote:OS-BRG-distribution:0": "OS-CURI-remote",
-      "OS-CURI-remote:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1",
-      "OS-CURI-restart:OS-BRG-lifetime:0": "OS-CURI-restart",
-      "OS-CURI-restart:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
-      "OS-CURI-restart:OS-BRG-durability:0": "OS-05",
-      "OS-CURI-restart:OS-BRG-durability:1": "OS-CURI-recovery",
-      "OS-CURI-boot:OS-BRG-platform:0": "OS-CURI-small-os",
-      "OS-CURI-boot:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
-      "OS-CURI-boot:OS-BRG-boundary:0": "OS-CURI-permission",
-      "OS-CURI-boot:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
-      "OS-CURI-browser-os:OS-BRG-platform:0": "OS-CURI-small-os",
-      "OS-CURI-browser-os:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
-      "OS-CURI-small-os:OS-BRG-platform:0": "OS-CURI-small-os",
-      "OS-CURI-small-os:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
-      "OS-CURI-small-os:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
-      "OS-CURI-small-os:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
-      "OS-CURI-distributed:OS-BRG-distribution:0": "OS-CURI-remote",
-      "OS-CURI-distributed:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1",
-      "OS-CURI-robot:OS-BRG-runtime:0": "OS-CURI-freeze",
-      "OS-CURI-robot:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
-      "OS-CURI-robot:OS-BRG-platform:0": "OS-CURI-small-os",
-      "OS-CURI-robot:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
-      "OS-CAP-page-translation:OS-BRG-page-walk:0": "OS-03",
-      "OS-CAP-round-robin-scheduling:OS-BRG-scheduler-trace:0": "OS-02",
-      "OS-CURI-concurrency-correctness:OS-BRG-coordination:0": "OS-04",
-      "OS-CURI-concurrency-correctness:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1:2",
-      "OS-TACIT-crash-safe-save:OS-BRG-durability:0": "OS-05",
-      "OS-TACIT-crash-safe-save:OS-BRG-durability:1": "OS-CURI-recovery",
-      "OS-TACIT-session-continuity:OS-BRG-lifetime:0": "OS-CURI-restart",
-      "OS-TACIT-session-continuity:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
-      "OS-TACIT-session-continuity:OS-BRG-distribution:0": "OS-CURI-remote",
-      "OS-TACIT-session-continuity:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1:2",
-      "OS-TACIT-buffer-shutdown:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
-      "OS-TACIT-buffer-shutdown:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
-      "OS-TACIT-device-liveness:OS-BRG-runtime:0": "OS-CURI-freeze",
-      "OS-TACIT-device-liveness:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1:2",
-      "OS-TACIT-device-liveness:OS-BRG-platform:0": "OS-08",
-      "OS-TACIT-device-liveness:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1:2",
-      "set:systems-as-experience": "operating-systems:question:systems-as-experience",
-      "set:programs-and-resources": "operating-systems:question:programs-and-resources",
-      "set:failures-and-recovery": "operating-systems:question:failures-and-recovery",
-      "set:connected-computers": "operating-systems:question:connected-computers",
-      "operating-systems:OS-BRG-runtime:0": "OS-CURI-freeze",
-      "operating-systems:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
-      "operating-systems:OS-BRG-memory:0": "OS-CURI-same-address",
-      "operating-systems:OS-BRG-boundary:0": "OS-CURI-permission",
-      "operating-systems:OS-BRG-durability:0": "OS-05",
-      "operating-systems:OS-BRG-durability:1": "OS-CURI-recovery",
-      "operating-systems:OS-BRG-lifetime:0": "OS-CURI-restart",
-      "operating-systems:OS-BRG-distribution:0": "OS-CURI-remote",
-      "operating-systems:OS-BRG-platform:0": "OS-CURI-small-os",
-      "operating-systems:OS-BRG-page-walk:0": "OS-03",
-      "operating-systems:OS-BRG-scheduler-trace:0": "OS-02",
-      "operating-systems:OS-BRG-coordination:0:2": "OS-04",
-      "operating-systems:OS-BRG-platform:0:2": "OS-08",
-      "set:questions": "OS-00"
-    }
+  "redirects": {
+    "OS-CURI-freeze:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-CURI-freeze:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+    "OS-CURI-freeze:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
+    "OS-CURI-freeze:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+    "OS-CURI-busy:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-CURI-busy:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+    "OS-CURI-busy:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
+    "OS-CURI-busy:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+    "OS-CURI-memory:OS-BRG-memory:0": "OS-CURI-same-address",
+    "OS-CURI-memory:OS-BRG-memory:1": "operating-systems:OS-BRG-memory:1",
+    "OS-CURI-memory:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-CURI-memory:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+    "OS-CURI-same-address:OS-BRG-memory:0": "OS-CURI-same-address",
+    "OS-CURI-same-address:OS-BRG-memory:1": "operating-systems:OS-BRG-memory:1",
+    "OS-CURI-permission:OS-BRG-boundary:0": "OS-CURI-permission",
+    "OS-CURI-permission:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
+    "OS-CURI-device:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-CURI-device:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+    "OS-CURI-device:OS-BRG-boundary:0": "OS-CURI-permission",
+    "OS-CURI-device:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
+    "OS-CURI-save:OS-BRG-durability:0": "OS-05",
+    "OS-CURI-save:OS-BRG-durability:1": "OS-CURI-recovery",
+    "OS-CURI-recovery:OS-BRG-durability:0": "OS-05",
+    "OS-CURI-recovery:OS-BRG-durability:1": "OS-CURI-recovery",
+    "OS-CURI-recovery:OS-BRG-lifetime:0": "OS-CURI-restart",
+    "OS-CURI-recovery:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+    "OS-CURI-remote:OS-BRG-lifetime:0": "OS-CURI-restart",
+    "OS-CURI-remote:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+    "OS-CURI-remote:OS-BRG-distribution:0": "OS-CURI-remote",
+    "OS-CURI-remote:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1",
+    "OS-CURI-restart:OS-BRG-lifetime:0": "OS-CURI-restart",
+    "OS-CURI-restart:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+    "OS-CURI-restart:OS-BRG-durability:0": "OS-05",
+    "OS-CURI-restart:OS-BRG-durability:1": "OS-CURI-recovery",
+    "OS-CURI-boot:OS-BRG-platform:0": "OS-CURI-small-os",
+    "OS-CURI-boot:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+    "OS-CURI-boot:OS-BRG-boundary:0": "OS-CURI-permission",
+    "OS-CURI-boot:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
+    "OS-CURI-browser-os:OS-BRG-platform:0": "OS-CURI-small-os",
+    "OS-CURI-browser-os:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+    "OS-CURI-small-os:OS-BRG-platform:0": "OS-CURI-small-os",
+    "OS-CURI-small-os:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+    "OS-CURI-small-os:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
+    "OS-CURI-small-os:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+    "OS-CURI-distributed:OS-BRG-distribution:0": "OS-CURI-remote",
+    "OS-CURI-distributed:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1",
+    "OS-CURI-robot:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-CURI-robot:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+    "OS-CURI-robot:OS-BRG-platform:0": "OS-CURI-small-os",
+    "OS-CURI-robot:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+    "OS-CAP-page-translation:OS-BRG-page-walk:0": "OS-03",
+    "OS-CAP-round-robin-scheduling:OS-BRG-scheduler-trace:0": "OS-02",
+    "OS-CURI-concurrency-correctness:OS-BRG-coordination:0": "OS-04",
+    "OS-CURI-concurrency-correctness:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1:2",
+    "OS-TACIT-crash-safe-save:OS-BRG-durability:0": "OS-05",
+    "OS-TACIT-crash-safe-save:OS-BRG-durability:1": "OS-CURI-recovery",
+    "OS-TACIT-session-continuity:OS-BRG-lifetime:0": "OS-CURI-restart",
+    "OS-TACIT-session-continuity:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+    "OS-TACIT-session-continuity:OS-BRG-distribution:0": "OS-CURI-remote",
+    "OS-TACIT-session-continuity:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1:2",
+    "OS-TACIT-buffer-shutdown:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
+    "OS-TACIT-buffer-shutdown:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+    "OS-TACIT-device-liveness:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-TACIT-device-liveness:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1:2",
+    "OS-TACIT-device-liveness:OS-BRG-platform:0": "OS-08",
+    "OS-TACIT-device-liveness:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1:2",
+    "set:systems-as-experience": "operating-systems:question:systems-as-experience",
+    "set:programs-and-resources": "operating-systems:question:programs-and-resources",
+    "set:failures-and-recovery": "operating-systems:question:failures-and-recovery",
+    "set:connected-computers": "operating-systems:question:connected-computers",
+    "operating-systems:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "operating-systems:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
+    "operating-systems:OS-BRG-memory:0": "OS-CURI-same-address",
+    "operating-systems:OS-BRG-boundary:0": "OS-CURI-permission",
+    "operating-systems:OS-BRG-durability:0": "OS-05",
+    "operating-systems:OS-BRG-durability:1": "OS-CURI-recovery",
+    "operating-systems:OS-BRG-lifetime:0": "OS-CURI-restart",
+    "operating-systems:OS-BRG-distribution:0": "OS-CURI-remote",
+    "operating-systems:OS-BRG-platform:0": "OS-CURI-small-os",
+    "operating-systems:OS-BRG-page-walk:0": "OS-03",
+    "operating-systems:OS-BRG-scheduler-trace:0": "OS-02",
+    "operating-systems:OS-BRG-coordination:0:2": "OS-04",
+    "operating-systems:OS-BRG-platform:0:2": "OS-08",
+    "set:questions": "OS-00"
   },
-  "related_source_folders": [
-    {
-      "url": "https://drive.google.com/drive/folders/1Yfk9GlplruQzpIsPq7ks3fmMYNz7lFvS",
-      "label": "Embedded systems and computer architecture",
-      "source_ids": [
-        "MES",
-        "COD-RV",
-        "COD-ARM"
-      ],
-      "role": "Direct Drive shelf for the three hardware/bare-metal complements to OS abstraction, interface, and implementation texts"
-    }
-  ],
-  "source_inspected_observations": [
-    {
-      "id": "OS-SRC-MES-PREFACE",
-      "source_id": "MES",
-      "location": "Preface > About This Book / Organization of This Book",
-      "status": "text_inspected_page_not_established",
-      "observation": "The author describes the book as bare-metal firmware engineering, explicitly distinguishing it from an embedded-OS manual. The preface organizes the book as fourteen capability chapters, including architecture, hardware bring-up, interrupts, activity control, peripherals, debugging, connected devices, optimization, numeric techniques, power and motors.",
-      "consequence": "Read it to understand which tasks software performs without a kernel and which OS facilities may or may not earn their overhead."
-    },
-    {
-      "id": "OS-SRC-MES-INTERRUPTS",
-      "source_id": "MES",
-      "location": "Chapter 5 — Interrupts; interrupt latency versus system latency",
-      "status": "text_inspected_page_not_established",
-      "observation": "The book distinguishes the processor's time from IRQ arrival to ISR start from a worst-case system response bound affected by periods when interrupts are disabled. Interrupt handling and saved context consume cycles, and long handlers increase latency.",
-      "consequence": "An interrupt handler existing does not establish a real-time response guarantee; identify worst-case blocking and execution delays."
-    },
-    {
-      "id": "OS-SRC-ARM-LEGv8",
-      "source_id": "COD-ARM",
-      "location": "Preface and Chapter 2, instruction set terminology (LEGv8 versus ARMv8)",
-      "status": "text_inspected_page_not_established",
-      "observation": "The authors introduce LEGv8 as a deliberately restricted pedagogical subset based on ARMv8 and explicitly distinguish its instruction set from real ARMv8.",
-      "consequence": "Do not implement or debug real ARM exception/translation behavior from LEGv8 exercises alone; consult the actual architecture reference and target processor manuals."
-    },
-    {
-      "id": "OS-SRC-RV-PRIV",
-      "source_id": "COD-RV",
-      "location": "Further Reading > Chapter 5; references to The RISC-V Instruction Set Manual Volume II: Privileged Architecture",
-      "status": "text_inspected_page_not_established",
-      "observation": "The architecture book itself directs readers to the privileged architecture manual for layered privilege modes, translation and protection details beyond the introductory Chapter 5 presentation.",
-      "consequence": "Use the architecture book to understand the physical contract, but use privileged ISA specifications for an implementable supervisor trap or page-table design."
-    }
-  ],
-  "cross_book_factors": [
-    {
-      "id": "bare-metal-or-kernel",
-      "question": "Which OS functions genuinely need a privileged kernel?",
-      "mechanism": "A superloop, finite-state machine, IRQ handlers and peripheral drivers can run directly on hardware; adding multiple independently untrusted programs changes isolation, resource arbitration and recovery requirements.",
-      "source_routes": [
-        {
-          "id": "MES",
-          "sections": [
-            "Ch. 2",
-            "Ch. 5",
-            "Ch. 6",
-            "Ch. 8"
-          ]
-        },
-        {
-          "id": "OSTEP",
-          "sections": [
-            "Ch. 2",
-            "Ch. 4",
-            "Ch. 6"
-          ]
-        },
-        {
-          "id": "LKD",
-          "sections": [
-            "Ch. 3",
-            "Ch. 5"
-          ]
-        }
-      ],
-      "discriminator": "Try satisfying the actual device requirement bare-metal; identify the first unmet contract that justifies a scheduler, protection domain, or service boundary.",
-      "technical_node_ids": [
-        "OS-01",
-        "OS-02",
-        "OS-06",
-        "OS-07"
-      ]
-    },
-    {
-      "id": "interrupt-to-event",
-      "question": "How does a physical event become safe software action?",
-      "mechanism": "Hardware raises an event, the processor takes an exception/interrupt path, low-level code saves state and acknowledges it, and deferred work or a main loop completes the operation under timing and concurrency constraints.",
-      "source_routes": [
-        {
-          "id": "MES",
-          "sections": [
-            "Ch. 4",
-            "Ch. 5",
-            "Ch. 6"
-          ]
-        },
-        {
-          "id": "COD-RV",
-          "sections": [
-            "§4.10"
-          ]
-        },
-        {
-          "id": "COD-ARM",
-          "sections": [
-            "§4.9"
-          ]
-        },
-        {
-          "id": "OSTEP",
-          "sections": [
-            "Ch. 36"
-          ]
-        },
-        {
-          "id": "LKD",
-          "sections": [
-            "Ch. 7",
-            "Ch. 8"
-          ]
-        }
-      ],
-      "discriminator": "Measure worst-case IRQ-to-useful-response latency, including masking, handler time and deferred work; compare polling and interrupts.",
-      "technical_node_ids": [
-        "OS-04",
-        "OS-06"
-      ]
-    },
-    {
-      "id": "memory-stack",
-      "question": "What lies beneath a process address and a memory fault?",
-      "mechanism": "The instruction set produces virtual addresses; translations and permissions affect access; caches and coherence determine performance/visibility, while the OS supplies mappings, allocation, page-fault and reclaim policies.",
-      "source_routes": [
-        {
-          "id": "COD-RV",
-          "sections": [
-            "§5.3",
-            "§5.7",
-            "§5.10"
-          ]
-        },
-        {
-          "id": "COD-ARM",
-          "sections": [
-            "§5.3",
-            "§5.7",
-            "§5.10"
-          ]
-        },
-        {
-          "id": "OSTEP",
-          "sections": [
-            "Chs. 13–23"
-          ]
-        },
-        {
-          "id": "LKD",
-          "sections": [
-            "Ch. 12",
-            "Ch. 15",
-            "Ch. 16"
-          ]
-        }
-      ],
-      "discriminator": "Differentiate translation/permission faults, physical memory pressure, cache misses and shared-memory ordering with their own measurements.",
-      "technical_node_ids": [
-        "OS-03",
-        "OS-07"
-      ]
-    },
-    {
-      "id": "build-to-first-instruction",
-      "question": "What turns source code into control of a real device?",
-      "mechanism": "Compiler, assembler and linker produce an executable image; the processor executes instructions through an implementation, but firmware reset/boot handoff and board-specific peripheral setup remain platform contracts.",
-      "source_routes": [
-        {
-          "id": "COD-RV",
-          "sections": [
-            "§2.12",
-            "§4.3–4.10"
-          ]
-        },
-        {
-          "id": "COD-ARM",
-          "sections": [
-            "§2.12",
-            "§4.3–4.9"
-          ]
-        },
-        {
-          "id": "MES",
-          "sections": [
-            "Ch. 3",
-            "Ch. 9"
-          ]
-        }
-      ],
-      "discriminator": "Separate a hosted program startup example from reset vector, linker mapping, initialization, trap vector and actual bootloader responsibility.",
-      "technical_node_ids": [
-        "OS-01",
-        "OS-06",
-        "OS-07"
-      ]
-    },
-    {
-      "id": "shared-work-and-cache",
-      "question": "How do multiple cores share memory without silently corrupting progress?",
-      "mechanism": "ISA synchronization primitives, memory hierarchy/cache coherence and OS thread synchronization solve different pieces of the shared-memory problem. Coherence does not automatically provide atomicity for an application invariant.",
-      "source_routes": [
-        {
-          "id": "COD-RV",
-          "sections": [
-            "§2.11",
-            "§5.10"
-          ]
-        },
-        {
-          "id": "COD-ARM",
-          "sections": [
-            "§2.11",
-            "§5.10"
-          ]
-        },
-        {
-          "id": "OSTEP",
-          "sections": [
-            "Chs. 26–33"
-          ]
-        },
-        {
-          "id": "TLPI",
-          "sections": [
-            "Chs. 29–31"
-          ]
-        }
-      ],
-      "discriminator": "Construct a concurrent operation with well-defined ownership and measure whether the invariant survives interleavings and stalls.",
-      "technical_node_ids": [
-        "OS-02",
-        "OS-04"
-      ]
-    },
-    {
-      "id": "firmware-over-time",
-      "question": "What makes a useful physical computer persist beyond a successful demo?",
-      "mechanism": "The device must bound memory, power, response times, peripheral errors, firmware update and recovery procedures; the OS may simplify services but does not by itself prove a safe physical session.",
-      "source_routes": [
-        {
-          "id": "MES",
-          "sections": [
-            "Ch. 8",
-            "Ch. 9",
-            "Ch. 10",
-            "Ch. 11",
-            "Ch. 13",
-            "Ch. 14"
-          ]
-        },
-        {
-          "id": "OSTEP",
-          "sections": [
-            "Ch. 42",
-            "Ch. 48"
-          ]
-        }
-      ],
-      "discriminator": "Exercise representative faults, resets, power limits and updates; check that controlled hardware reaches safe states and correctly recovers.",
-      "technical_node_ids": [
-        "OS-04",
-        "OS-05",
-        "OS-06",
-        "OS-08"
-      ]
-    }
-  ]
+  "source_folder": "https://drive.google.com/drive/folders/1cIv2hj5vmrohtneuPG9uALVkDHLqWVGC"
 }
