@@ -477,1189 +477,144 @@
         "description": "Smaller repeatable operations used inside larger designs."
       }
     ],
-    "entry_policy": "Questions are entry surfaces. Shared technical nodes, book chapters and experiments keep single identities; differences in tools, materials and process generations are explicit."
-  },
-  "navigation_bridges": [
-    {
-      "id": "BUILD",
-      "question": "BUILD",
-      "choices": [
-        {
-          "label": "Functional output differs between simulator and physical device",
-          "technical_title": "Mapping and physical-implementation flow",
-          "distinguishing_question": "Was the failure behavioral, pin/clock/reset wiring, resource mapping, or a violated timing constraint?",
-          "targets": [
-            "DHW-FLOW",
-            "DHW-TIMING"
-          ],
-          "term_ids": [
-            "dhw-t-0045",
-            "dhw-t-0219",
-            "dhw-t-0058",
-            "dhw-t-0099",
-            "dhw-t-0091",
-            "dhw-t-0092",
-            "dhw-t-0090",
-            "dhw-t-0069",
-            "dhw-t-0093",
-            "dhw-t-0005",
-            "dhw-t-0052"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "2",
-              "level": "inspected",
-              "why": "Mapping and physical-implementation flow — Was the failure behavioral, pin/clock/reset wiring, resource mapping, or a violated timing constraint?"
-            }
-          ]
-        },
-        {
-          "label": "The design is correct but cannot reach the real peripheral",
-          "technical_title": "Board clock, pins and I/O interface contract",
-          "distinguishing_question": "Does the board actually offer that device, voltage, interface or connection?",
-          "targets": [
-            "DHW-FLOW",
-            "DHW-PERIPHERALS"
-          ],
-          "term_ids": [
-            "dhw-t-0209",
-            "dhw-t-0219",
-            "dhw-t-0058",
-            "dhw-t-0099",
-            "dhw-t-0091",
-            "dhw-t-0092",
-            "dhw-t-0090",
-            "dhw-t-0069",
-            "dhw-t-0093",
-            "dhw-t-0005",
-            "dhw-t-0052"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "2",
-              "level": "toc_only",
-              "why": "Board clock, pins and I/O interface contract — Does the board actually offer that device, voltage, interface or connection?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0045",
-        "dhw-t-0219",
-        "dhw-t-0058",
-        "dhw-t-0099",
-        "dhw-t-0091",
-        "dhw-t-0092",
-        "dhw-t-0090",
-        "dhw-t-0069",
-        "dhw-t-0093",
-        "dhw-t-0005",
-        "dhw-t-0052",
-        "dhw-t-0209"
-      ]
-    },
-    {
-      "id": "COMB",
-      "question": "COMB",
-      "choices": [
-        {
-          "label": "A previously computed value persists unexpectedly",
-          "technical_title": "Unintended latch from incomplete assignment",
-          "distinguishing_question": "Does every output receive a value for every input combination?",
-          "targets": [
-            "DHW-COMB"
-          ],
-          "term_ids": [
-            "dhw-t-0006",
-            "dhw-t-0025",
-            "dhw-t-0026",
-            "dhw-t-0027",
-            "dhw-t-0022",
-            "dhw-t-0003",
-            "dhw-t-0010",
-            "dhw-t-0216"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "3",
-              "level": "inspected",
-              "why": "Unintended latch from incomplete assignment — Does every output receive a value for every input combination?"
-            }
-          ]
-        },
-        {
-          "label": "The output is a complex mux or priority circuit",
-          "technical_title": "Hardware interpretation of conditional RTL",
-          "distinguishing_question": "Which branch priorities and gate structures are inferred, rather than which line executes first?",
-          "targets": [
-            "DHW-COMB",
-            "DHW-DATAPATH"
-          ],
-          "term_ids": [
-            "dhw-t-0002",
-            "dhw-t-0006",
-            "dhw-t-0025",
-            "dhw-t-0026",
-            "dhw-t-0027",
-            "dhw-t-0022",
-            "dhw-t-0003",
-            "dhw-t-0010",
-            "dhw-t-0216",
-            "dhw-t-0040",
-            "dhw-t-0041"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "3",
-              "level": "inspected",
-              "why": "Hardware interpretation of conditional RTL — Which branch priorities and gate structures are inferred, rather than which line executes first?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0006",
-        "dhw-t-0025",
-        "dhw-t-0026",
-        "dhw-t-0027",
-        "dhw-t-0022",
-        "dhw-t-0003",
-        "dhw-t-0010",
-        "dhw-t-0216",
-        "dhw-t-0002",
-        "dhw-t-0040",
-        "dhw-t-0041"
-      ]
-    },
-    {
-      "id": "STATE",
-      "question": "STATE",
-      "choices": [
-        {
-          "label": "Mechanical switch causes multiple changes",
-          "technical_title": "Contact bounce versus edge detection",
-          "distinguishing_question": "Does the input trace contain several transitions and how does a synchronizer/debouncer recognize one event?",
-          "targets": [
-            "DHW-STATE",
-            "DHW-TIMING"
-          ],
-          "term_ids": [
-            "dhw-t-0083",
-            "dhw-t-0031",
-            "dhw-t-0038",
-            "dhw-t-0044",
-            "dhw-t-0032",
-            "dhw-t-0045",
-            "dhw-t-0133",
-            "dhw-t-0010",
-            "dhw-t-0079",
-            "dhw-t-0216",
-            "dhw-t-0219"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "5",
-              "level": "toc_only",
-              "why": "Contact bounce versus edge detection — Does the input trace contain several transitions and how does a synchronizer/debouncer recognize one event?"
-            }
-          ]
-        },
-        {
-          "label": "Behavior must depend on earlier events",
-          "technical_title": "Registers and finite-state control",
-          "distinguishing_question": "Which history is necessary to determine the next output and transition?",
-          "targets": [
-            "DHW-STATE"
-          ],
-          "term_ids": [
-            "dhw-t-0031",
-            "dhw-t-0038",
-            "dhw-t-0044",
-            "dhw-t-0032",
-            "dhw-t-0045",
-            "dhw-t-0133",
-            "dhw-t-0010",
-            "dhw-t-0079",
-            "dhw-t-0216",
-            "dhw-t-0219"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "4",
-              "level": "toc_only",
-              "why": "Registers and finite-state control — Which history is necessary to determine the next output and transition?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0083",
-        "dhw-t-0031",
-        "dhw-t-0038",
-        "dhw-t-0044",
-        "dhw-t-0032",
-        "dhw-t-0045",
-        "dhw-t-0133",
-        "dhw-t-0010",
-        "dhw-t-0079",
-        "dhw-t-0216",
-        "dhw-t-0219"
-      ]
-    },
-    {
-      "id": "CONTROL",
-      "question": "CONTROL",
-      "choices": [
-        {
-          "label": "Arithmetic is broken into repeated small steps",
-          "technical_title": "FSM plus datapath and register transfers",
-          "distinguishing_question": "Can a limited datapath be reused over multiple cycles with explicit control?",
-          "targets": [
-            "DHW-DATAPATH",
-            "DHW-STATE"
-          ],
-          "term_ids": [
-            "dhw-t-0032",
-            "dhw-t-0038",
-            "dhw-t-0041",
-            "dhw-t-0216",
-            "dhw-t-0040",
-            "dhw-t-0042",
-            "dhw-t-0050",
-            "dhw-t-0031",
-            "dhw-t-0044",
-            "dhw-t-0045",
-            "dhw-t-0133"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "6",
-              "level": "toc_only",
-              "why": "FSM plus datapath and register transfers — Can a limited datapath be reused over multiple cycles with explicit control?"
-            }
-          ]
-        },
-        {
-          "label": "The operation is easier as programmable commands",
-          "technical_title": "Microprogrammed or stored-program controller",
-          "distinguishing_question": "Which tasks change in firmware and which are fixed-time datapath contracts?",
-          "targets": [
-            "DHW-SOFTCORE",
-            "DHW-DATAPATH"
-          ],
-          "term_ids": [
-            "dhw-t-0041",
-            "dhw-t-0199",
-            "dhw-t-0139",
-            "dhw-t-0140",
-            "dhw-t-0143",
-            "dhw-t-0144",
-            "dhw-t-0038",
-            "dhw-t-0040",
-            "dhw-t-0042",
-            "dhw-t-0050",
-            "dhw-t-0032"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "6",
-              "level": "toc_only",
-              "why": "Microprogrammed or stored-program controller — Which tasks change in firmware and which are fixed-time datapath contracts?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0032",
-        "dhw-t-0038",
-        "dhw-t-0041",
-        "dhw-t-0216",
-        "dhw-t-0040",
-        "dhw-t-0042",
-        "dhw-t-0050",
-        "dhw-t-0031",
-        "dhw-t-0044",
-        "dhw-t-0045",
-        "dhw-t-0133",
-        "dhw-t-0199",
-        "dhw-t-0139",
-        "dhw-t-0140",
-        "dhw-t-0143"
-      ]
-    },
-    {
-      "id": "TIME",
-      "question": "TIME",
-      "choices": [
-        {
-          "label": "It is correct at slow clock but fails at higher frequency",
-          "technical_title": "Path delay and setup/hold margin",
-          "distinguishing_question": "Which register-to-register path, clock skew or external path budget is violated?",
-          "targets": [
-            "DHW-TIMING"
-          ],
-          "term_ids": [
-            "dhw-t-0032",
-            "dhw-t-0084",
-            "dhw-t-0219",
-            "dhw-t-0072",
-            "dhw-t-0073",
-            "dhw-t-0074",
-            "dhw-t-0077",
-            "dhw-t-0075",
-            "dhw-t-0100",
-            "dhw-t-0185",
-            "dhw-t-0216"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "4",
-              "level": "inspected",
-              "why": "Path delay and setup/hold margin — Which register-to-register path, clock skew or external path budget is violated?"
-            }
-          ]
-        },
-        {
-          "label": "Asynchronous signals arrive between clock edges",
-          "technical_title": "Clock-domain crossing and metastability",
-          "distinguishing_question": "What ownership/handshake/sampling guarantee prevents a transient violating downstream state?",
-          "targets": [
-            "DHW-PHYSICAL-TIMING",
-            "DHW-TIMING"
-          ],
-          "term_ids": [
-            "dhw-t-0079",
-            "dhw-t-0080",
-            "dhw-t-0082",
-            "dhw-t-0188",
-            "dhw-t-0219",
-            "dhw-t-0185",
-            "dhw-t-0084",
-            "dhw-t-0186",
-            "dhw-t-0083",
-            "dhw-t-0216"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "7",
-              "level": "inspected",
-              "why": "Clock-domain crossing and metastability — What ownership/handshake/sampling guarantee prevents a transient violating downstream state?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0032",
-        "dhw-t-0084",
-        "dhw-t-0219",
-        "dhw-t-0072",
-        "dhw-t-0073",
-        "dhw-t-0074",
-        "dhw-t-0077",
-        "dhw-t-0075",
-        "dhw-t-0100",
-        "dhw-t-0185",
-        "dhw-t-0216",
-        "dhw-t-0079",
-        "dhw-t-0080",
-        "dhw-t-0082",
-        "dhw-t-0188"
-      ]
-    },
-    {
-      "id": "SERIAL",
-      "question": "SERIAL",
-      "choices": [
-        {
-          "label": "Serial bytes are corrupted intermittently",
-          "technical_title": "UART bit-center sampling and baud tolerance",
-          "distinguishing_question": "How does the receiver find the start bit and where is the data sampled?",
-          "targets": [
-            "DHW-UART"
-          ],
-          "term_ids": [
-            "dhw-t-0108",
-            "dhw-t-0112",
-            "dhw-t-0111",
-            "dhw-t-0110",
-            "dhw-t-0049",
-            "dhw-t-0109",
-            "dhw-t-0008",
-            "dhw-t-0079",
-            "dhw-t-0216"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "8",
-              "level": "inspected",
-              "why": "UART bit-center sampling and baud tolerance — How does the receiver find the start bit and where is the data sampled?"
-            }
-          ]
-        },
-        {
-          "label": "A baud generator seems to need another clock",
-          "technical_title": "Clock-enable ticks versus new generated clock domain",
-          "distinguishing_question": "Can sampling be implemented as synchronous enables without creating another clock domain?",
-          "targets": [
-            "DHW-UART",
-            "DHW-TIMING"
-          ],
-          "term_ids": [
-            "dhw-t-0048",
-            "dhw-t-0049",
-            "dhw-t-0079",
-            "dhw-t-0216",
-            "dhw-t-0219",
-            "dhw-t-0108",
-            "dhw-t-0111",
-            "dhw-t-0110",
-            "dhw-t-0109",
-            "dhw-t-0008",
-            "dhw-t-0072"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "8",
-              "level": "inspected",
-              "why": "Clock-enable ticks versus new generated clock domain — Can sampling be implemented as synchronous enables without creating another clock domain?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0108",
-        "dhw-t-0112",
-        "dhw-t-0111",
-        "dhw-t-0110",
-        "dhw-t-0049",
-        "dhw-t-0109",
-        "dhw-t-0008",
-        "dhw-t-0079",
-        "dhw-t-0216",
-        "dhw-t-0048",
-        "dhw-t-0219",
-        "dhw-t-0072"
-      ]
-    },
-    {
-      "id": "MEMORY",
-      "question": "MEMORY",
-      "choices": [
-        {
-          "label": "I need a small FIFO or buffer inside the FPGA",
-          "technical_title": "Registers versus mapped on-chip block RAM",
-          "distinguishing_question": "What memory primitive, port timing and read-during-write behavior does the synthesizer implement?",
-          "targets": [
-            "DHW-MEMORY"
-          ],
-          "term_ids": [
-            "dhw-t-0057",
-            "dhw-t-0058",
-            "dhw-t-0064",
-            "dhw-t-0119",
-            "dhw-t-0056",
-            "dhw-t-0002",
-            "dhw-t-0059",
-            "dhw-t-0120"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "12",
-              "level": "toc_only",
-              "why": "Registers versus mapped on-chip block RAM — What memory primitive, port timing and read-during-write behavior does the synthesizer implement?"
-            }
-          ]
-        },
-        {
-          "label": "My large memory lives outside the FPGA",
-          "technical_title": "External SRAM transaction and timing controller",
-          "distinguishing_question": "When is the address/data stable, when can the memory respond, and who arbitrates use?",
-          "targets": [
-            "DHW-MEMORY"
-          ],
-          "term_ids": [
-            "dhw-t-0058",
-            "dhw-t-0119",
-            "dhw-t-0120",
-            "dhw-t-0216",
-            "dhw-t-0064",
-            "dhw-t-0056",
-            "dhw-t-0057",
-            "dhw-t-0002",
-            "dhw-t-0059"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "11",
-              "level": "toc_only",
-              "why": "External SRAM transaction and timing controller — When is the address/data stable, when can the memory respond, and who arbitrates use?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0057",
-        "dhw-t-0058",
-        "dhw-t-0064",
-        "dhw-t-0119",
-        "dhw-t-0056",
-        "dhw-t-0002",
-        "dhw-t-0059",
-        "dhw-t-0120",
-        "dhw-t-0216"
-      ]
-    },
-    {
-      "id": "VIDEO",
-      "question": "VIDEO",
-      "choices": [
-        {
-          "label": "Output video is not synchronized",
-          "technical_title": "VGA pixel/line/frame timing",
-          "distinguishing_question": "Are pixel ticks, blanking and sync periods generated to match the interface's timing contract?",
-          "targets": [
-            "DHW-VIDEO"
-          ],
-          "term_ids": [
-            "dhw-t-0125",
-            "dhw-t-0126",
-            "dhw-t-0127",
-            "dhw-t-0128",
-            "dhw-t-0130",
-            "dhw-t-0010",
-            "dhw-t-0216"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "13",
-              "level": "toc_only",
-              "why": "VGA pixel/line/frame timing — Are pixel ticks, blanking and sync periods generated to match the interface's timing contract?"
-            }
-          ]
-        },
-        {
-          "label": "I want text or sprites without storing every pixel",
-          "technical_title": "Character and tile-mapped graphics architecture",
-          "distinguishing_question": "How are screen coordinates converted into glyph or tile indices and pixel data?",
-          "targets": [
-            "DHW-VIDEO",
-            "DHW-MEMORY"
-          ],
-          "term_ids": [
-            "dhw-t-0125",
-            "dhw-t-0126",
-            "dhw-t-0127",
-            "dhw-t-0128",
-            "dhw-t-0130",
-            "dhw-t-0010",
-            "dhw-t-0216",
-            "dhw-t-0064",
-            "dhw-t-0119",
-            "dhw-t-0056",
-            "dhw-t-0057"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "14",
-              "level": "toc_only",
-              "why": "Character and tile-mapped graphics architecture — How are screen coordinates converted into glyph or tile indices and pixel data?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0125",
-        "dhw-t-0126",
-        "dhw-t-0127",
-        "dhw-t-0128",
-        "dhw-t-0130",
-        "dhw-t-0010",
-        "dhw-t-0216",
-        "dhw-t-0064",
-        "dhw-t-0119",
-        "dhw-t-0056",
-        "dhw-t-0057"
-      ]
-    },
-    {
-      "id": "PERIPHERAL",
-      "question": "PERIPHERAL",
-      "choices": [
-        {
-          "label": "A keyboard or mouse sends transitions that need decoding",
-          "technical_title": "Physical event to protocol frame",
-          "distinguishing_question": "What constitutes the complete command, and can errors recover?",
-          "targets": [
-            "DHW-PERIPHERALS"
-          ],
-          "term_ids": [
-            "dhw-t-0216",
-            "dhw-t-0121",
-            "dhw-t-0122",
-            "dhw-t-0118",
-            "dhw-t-0137"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "9",
-              "level": "toc_only",
-              "why": "Physical event to protocol frame — What constitutes the complete command, and can errors recover?"
-            }
-          ]
-        },
-        {
-          "label": "Data is valid but not arriving in usable time",
-          "technical_title": "Interface buffer and protocol backpressure",
-          "distinguishing_question": "What does the target module need to preserve and when can the receiver accept more events?",
-          "targets": [
-            "DHW-PERIPHERALS",
-            "DHW-MEMORY"
-          ],
-          "term_ids": [
-            "dhw-t-0117",
-            "dhw-t-0118",
-            "dhw-t-0193",
-            "dhw-t-0216",
-            "dhw-t-0121",
-            "dhw-t-0122",
-            "dhw-t-0137",
-            "dhw-t-0064",
-            "dhw-t-0119",
-            "dhw-t-0056",
-            "dhw-t-0057"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "10",
-              "level": "toc_only",
-              "why": "Interface buffer and protocol backpressure — What does the target module need to preserve and when can the receiver accept more events?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0209",
-        "dhw-t-0216",
-        "dhw-t-0121",
-        "dhw-t-0122",
-        "dhw-t-0118",
-        "dhw-t-0137",
-        "dhw-t-0117",
-        "dhw-t-0193",
-        "dhw-t-0064",
-        "dhw-t-0119",
-        "dhw-t-0056",
-        "dhw-t-0057"
-      ]
-    },
-    {
-      "id": "SOFTCORE",
-      "question": "SOFTCORE",
-      "choices": [
-        {
-          "label": "The control changes often or needs programs",
-          "technical_title": "Processor-based reprogrammable control",
-          "distinguishing_question": "What operation must be represented as data/instructions instead of fixed wiring?",
-          "targets": [
-            "DHW-SOFTCORE",
-            "DHW-DATAPATH"
-          ],
-          "term_ids": [
-            "dhw-t-0139",
-            "dhw-t-0140",
-            "dhw-t-0143",
-            "dhw-t-0144",
-            "dhw-t-0038",
-            "dhw-t-0041",
-            "dhw-t-0040",
-            "dhw-t-0042",
-            "dhw-t-0050",
-            "dhw-t-0032",
-            "dhw-t-0216"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "15",
-              "level": "toc_only",
-              "why": "Processor-based reprogrammable control — What operation must be represented as data/instructions instead of fixed wiring?"
-            }
-          ]
-        },
-        {
-          "label": "Hard timing dominates and operations are fixed",
-          "technical_title": "Dedicated state machine or datapath",
-          "distinguishing_question": "Can hardwired hardware perform the work without instruction overhead and with simpler latency?",
-          "targets": [
-            "DHW-DATAPATH",
-            "DHW-STATE"
-          ],
-          "term_ids": [
-            "dhw-t-0041",
-            "dhw-t-0216",
-            "dhw-t-0236",
-            "dhw-t-0040",
-            "dhw-t-0042",
-            "dhw-t-0050",
-            "dhw-t-0032",
-            "dhw-t-0031",
-            "dhw-t-0038",
-            "dhw-t-0044",
-            "dhw-t-0045"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "6",
-              "level": "toc_only",
-              "why": "Dedicated state machine or datapath — Can hardwired hardware perform the work without instruction overhead and with simpler latency?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0139",
-        "dhw-t-0140",
-        "dhw-t-0143",
-        "dhw-t-0144",
-        "dhw-t-0038",
-        "dhw-t-0041",
-        "dhw-t-0040",
-        "dhw-t-0042",
-        "dhw-t-0050",
-        "dhw-t-0032",
-        "dhw-t-0216",
-        "dhw-t-0236",
-        "dhw-t-0031",
-        "dhw-t-0044",
-        "dhw-t-0045"
-      ]
-    },
-    {
-      "id": "MOS",
-      "question": "MOS",
-      "choices": [
-        {
-          "label": "A logic gate works, but slower under load",
-          "technical_title": "Transistor drive and capacitive switching",
-          "distinguishing_question": "What load capacitance, fan-out and available current set the transition time?",
-          "targets": [
-            "DHW-MOS"
-          ],
-          "term_ids": [
-            "dhw-t-0010",
-            "dhw-t-0156",
-            "dhw-t-0148",
-            "dhw-t-0152",
-            "dhw-t-0158",
-            "dhw-t-0155"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "1",
-              "level": "inspected",
-              "why": "Transistor drive and capacitive switching — What load capacitance, fan-out and available current set the transition time?"
-            }
-          ]
-        },
-        {
-          "label": "I want smaller gates and better efficiency",
-          "technical_title": "Device scaling and interconnect tradeoffs",
-          "distinguishing_question": "Which dimensions/voltages actually scale and what physical constraints dominate?",
-          "targets": [
-            "DHW-MOS",
-            "DHW-LAYOUT"
-          ],
-          "term_ids": [
-            "dhw-t-0167",
-            "dhw-t-0148",
-            "dhw-t-0152",
-            "dhw-t-0158",
-            "dhw-t-0156",
-            "dhw-t-0155",
-            "dhw-t-0171",
-            "dhw-t-0173",
-            "dhw-t-0160",
-            "dhw-t-0161",
-            "dhw-t-0174"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "1",
-              "level": "toc_only",
-              "why": "Device scaling and interconnect tradeoffs — Which dimensions/voltages actually scale and what physical constraints dominate?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0010",
-        "dhw-t-0156",
-        "dhw-t-0148",
-        "dhw-t-0152",
-        "dhw-t-0158",
-        "dhw-t-0155",
-        "dhw-t-0167",
-        "dhw-t-0171",
-        "dhw-t-0173",
-        "dhw-t-0160",
-        "dhw-t-0161",
-        "dhw-t-0174"
-      ]
-    },
-    {
-      "id": "LAYOUT",
-      "question": "LAYOUT",
-      "choices": [
-        {
-          "label": "The circuit is logically correct but physical routing is expensive",
-          "technical_title": "Geometry and parasitic interconnect constraints",
-          "distinguishing_question": "Can an electrically equivalent layout reduce wire/capacitance without violating process rules?",
-          "targets": [
-            "DHW-LAYOUT",
-            "DHW-MOS"
-          ],
-          "term_ids": [
-            "dhw-t-0008",
-            "dhw-t-0172",
-            "dhw-t-0216",
-            "dhw-t-0171",
-            "dhw-t-0173",
-            "dhw-t-0160",
-            "dhw-t-0161",
-            "dhw-t-0174",
-            "dhw-t-0145",
-            "dhw-t-0179",
-            "dhw-t-0148"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "4",
-              "level": "toc_only",
-              "why": "Geometry and parasitic interconnect constraints — Can an electrically equivalent layout reduce wire/capacitance without violating process rules?"
-            }
-          ]
-        },
-        {
-          "label": "Two mask shapes touch or overlap incorrectly",
-          "technical_title": "Process design rules and layer semantics",
-          "distinguishing_question": "Which layer, contact and spacing rule controls a reliable physical implementation?",
-          "targets": [
-            "DHW-LAYOUT",
-            "DHW-FABRICATION"
-          ],
-          "term_ids": [
-            "dhw-t-0171",
-            "dhw-t-0173",
-            "dhw-t-0160",
-            "dhw-t-0161",
-            "dhw-t-0174",
-            "dhw-t-0008",
-            "dhw-t-0145",
-            "dhw-t-0172",
-            "dhw-t-0179",
-            "dhw-t-0216",
-            "dhw-t-0168"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "2",
-              "level": "toc_only",
-              "why": "Process design rules and layer semantics — Which layer, contact and spacing rule controls a reliable physical implementation?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0172",
-        "dhw-t-0008",
-        "dhw-t-0216",
-        "dhw-t-0171",
-        "dhw-t-0173",
-        "dhw-t-0160",
-        "dhw-t-0161",
-        "dhw-t-0174",
-        "dhw-t-0145",
-        "dhw-t-0179",
-        "dhw-t-0148",
-        "dhw-t-0168"
-      ]
-    },
-    {
-      "id": "FAB",
-      "question": "FAB",
-      "choices": [
-        {
-          "label": "Chips from the same mask do not all function",
-          "technical_title": "Process defects and yield statistics",
-          "distinguishing_question": "How is expected yield affected by defect density, chip area and process control?",
-          "targets": [
-            "DHW-FABRICATION"
-          ],
-          "term_ids": [
-            "dhw-t-0179",
-            "dhw-t-0180",
-            "dhw-t-0168",
-            "dhw-t-0178",
-            "dhw-t-0176",
-            "dhw-t-0182",
-            "dhw-t-0149",
-            "dhw-t-0172",
-            "dhw-t-0174"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "2",
-              "level": "inspected",
-              "why": "Process defects and yield statistics — How is expected yield affected by defect density, chip area and process control?"
-            }
-          ]
-        },
-        {
-          "label": "I want a one-off custom chip without my own fab",
-          "technical_title": "Multiproject chip and design-to-fabrication handoff",
-          "distinguishing_question": "Which layout artifact, design rules and shared fabrication service are actually required?",
-          "targets": [
-            "DHW-LAYOUT",
-            "DHW-FABRICATION"
-          ],
-          "term_ids": [
-            "dhw-t-0168",
-            "dhw-t-0172",
-            "dhw-t-0171",
-            "dhw-t-0173",
-            "dhw-t-0160",
-            "dhw-t-0161",
-            "dhw-t-0174",
-            "dhw-t-0008",
-            "dhw-t-0145",
-            "dhw-t-0179",
-            "dhw-t-0216"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "4",
-              "level": "toc_only",
-              "why": "Multiproject chip and design-to-fabrication handoff — Which layout artifact, design rules and shared fabrication service are actually required?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0179",
-        "dhw-t-0180",
-        "dhw-t-0168",
-        "dhw-t-0178",
-        "dhw-t-0176",
-        "dhw-t-0182",
-        "dhw-t-0149",
-        "dhw-t-0172",
-        "dhw-t-0174",
-        "dhw-t-0171",
-        "dhw-t-0173",
-        "dhw-t-0160",
-        "dhw-t-0161",
-        "dhw-t-0008"
-      ]
-    },
-    {
-      "id": "PHYSICALCLOCK",
-      "question": "PHYSICALCLOCK",
-      "choices": [
-        {
-          "label": "One clock reaches different parts at different times",
-          "technical_title": "Clock distribution and skew",
-          "distinguishing_question": "Which path assumptions break when sampling edges do not arrive simultaneously?",
-          "targets": [
-            "DHW-PHYSICAL-TIMING"
-          ],
-          "term_ids": [
-            "dhw-t-0185",
-            "dhw-t-0219",
-            "dhw-t-0082",
-            "dhw-t-0080",
-            "dhw-t-0084",
-            "dhw-t-0188",
-            "dhw-t-0186",
-            "dhw-t-0083",
-            "dhw-t-0216"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "7",
-              "level": "inspected",
-              "why": "Clock distribution and skew — Which path assumptions break when sampling edges do not arrive simultaneously?"
-            }
-          ]
-        },
-        {
-          "label": "A globally synchronous design has risky asynchronous boundaries",
-          "technical_title": "Handshake, synchronization and self-timed coordination",
-          "distinguishing_question": "Would local sequencing and acknowledgments remove a problematic global timing assumption?",
-          "targets": [
-            "DHW-PHYSICAL-TIMING"
-          ],
-          "term_ids": [
-            "dhw-t-0188",
-            "dhw-t-0185",
-            "dhw-t-0082",
-            "dhw-t-0080",
-            "dhw-t-0084",
-            "dhw-t-0186",
-            "dhw-t-0083",
-            "dhw-t-0216",
-            "dhw-t-0219"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "7",
-              "level": "inspected",
-              "why": "Handshake, synchronization and self-timed coordination — Would local sequencing and acknowledgments remove a problematic global timing assumption?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0185",
-        "dhw-t-0219",
-        "dhw-t-0082",
-        "dhw-t-0080",
-        "dhw-t-0084",
-        "dhw-t-0188",
-        "dhw-t-0186",
-        "dhw-t-0083",
-        "dhw-t-0216"
-      ]
-    },
-    {
-      "id": "PORTABLE",
-      "question": "PORTABLE",
-      "choices": [
-        {
-          "label": "I can use the RTL concept but not the old tools or board",
-          "technical_title": "Portable RTL versus vendor-specific primitives and constraints",
-          "distinguishing_question": "Which HDL constructs describe common hardware, and which rely on Spartan-3 or ISE?",
-          "targets": [
-            "DHW-FLOW",
-            "DHW-MEMORY"
-          ],
-          "term_ids": [
-            "dhw-t-0002",
-            "dhw-t-0005",
-            "dhw-t-0059",
-            "dhw-t-0216",
-            "dhw-t-0058",
-            "dhw-t-0099",
-            "dhw-t-0091",
-            "dhw-t-0092",
-            "dhw-t-0090",
-            "dhw-t-0069",
-            "dhw-t-0093"
-          ],
-          "references": [
-            {
-              "source_id": "CHU-VERILOG",
-              "ref": "2",
-              "level": "inspected",
-              "why": "Portable RTL versus vendor-specific primitives and constraints — Which HDL constructs describe common hardware, and which rely on Spartan-3 or ISE?"
-            }
-          ]
-        },
-        {
-          "label": "I am comparing FPGA configuration with physical ASIC realization",
-          "technical_title": "Reprogrammable LUT fabric versus fixed transistor masks",
-          "distinguishing_question": "What functional flexibility, verification route, production cost and technology constraint actually changes?",
-          "targets": [
-            "DHW-FLOW",
-            "DHW-LAYOUT",
-            "DHW-FABRICATION"
-          ],
-          "term_ids": [
-            "dhw-t-0058",
-            "dhw-t-0061",
-            "dhw-t-0146",
-            "dhw-t-0169",
-            "dhw-t-0099",
-            "dhw-t-0091",
-            "dhw-t-0092",
-            "dhw-t-0090",
-            "dhw-t-0069",
-            "dhw-t-0093",
-            "dhw-t-0005"
-          ],
-          "references": [
-            {
-              "source_id": "MEAD-CONWAY",
-              "ref": "4",
-              "level": "toc_only",
-              "why": "Reprogrammable LUT fabric versus fixed transistor masks — What functional flexibility, verification route, production cost and technology constraint actually changes?"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "dhw-t-0002",
-        "dhw-t-0005",
-        "dhw-t-0059",
-        "dhw-t-0216",
-        "dhw-t-0058",
-        "dhw-t-0099",
-        "dhw-t-0091",
-        "dhw-t-0092",
-        "dhw-t-0090",
-        "dhw-t-0069",
-        "dhw-t-0093",
-        "dhw-t-0061",
-        "dhw-t-0146",
-        "dhw-t-0169"
-      ]
+    "entry_policy": "Questions are entry surfaces. Shared technical nodes, book chapters and experiments keep single identities; differences in tools, materials and process generations are explicit.",
+    "redirects": {
+      "DHW-CURI-simulation:BUILD:0": "digital-hardware-design:BUILD:0",
+      "DHW-CURI-simulation:BUILD:1": "digital-hardware-design:BUILD:1",
+      "DHW-CURI-simulation:TIME:0": "digital-hardware-design:TIME:0",
+      "DHW-CURI-simulation:TIME:1": "digital-hardware-design:TIME:1",
+      "DHW-CURI-led:BUILD:0": "digital-hardware-design:BUILD:0:2",
+      "DHW-CURI-led:BUILD:1": "digital-hardware-design:BUILD:1:2",
+      "DHW-CURI-uart:SERIAL:0": "digital-hardware-design:SERIAL:0",
+      "DHW-CURI-uart:SERIAL:1": "digital-hardware-design:SERIAL:1",
+      "DHW-CURI-vga:VIDEO:0": "digital-hardware-design:VIDEO:0",
+      "DHW-CURI-vga:VIDEO:1": "digital-hardware-design:VIDEO:1",
+      "DHW-CURI-keyboard:PERIPHERAL:0": "digital-hardware-design:PERIPHERAL:0",
+      "DHW-CURI-keyboard:PERIPHERAL:1": "digital-hardware-design:PERIPHERAL:1",
+      "DHW-CURI-missing:PORTABLE:0": "digital-hardware-design:PORTABLE:0",
+      "DHW-CURI-missing:PORTABLE:1": "digital-hardware-design:PORTABLE:1",
+      "DHW-CURI-missing:BUILD:0": "digital-hardware-design:BUILD:0",
+      "DHW-CURI-missing:BUILD:1": "digital-hardware-design:BUILD:1",
+      "DHW-CURI-if:COMB:0": "digital-hardware-design:COMB:0",
+      "DHW-CURI-if:COMB:1": "digital-hardware-design:COMB:1",
+      "DHW-CURI-if:CONTROL:0": "digital-hardware-design:CONTROL:0",
+      "DHW-CURI-latch:COMB:0": "digital-hardware-design:COMB:0",
+      "DHW-CURI-latch:COMB:1": "digital-hardware-design:COMB:1:2",
+      "DHW-CURI-debounce:STATE:0": "digital-hardware-design:STATE:0",
+      "DHW-CURI-debounce:STATE:1": "digital-hardware-design:STATE:1",
+      "DHW-CURI-debounce:TIME:0": "digital-hardware-design:TIME:0",
+      "DHW-CURI-debounce:TIME:1": "digital-hardware-design:TIME:1",
+      "DHW-CURI-fsm:CONTROL:0": "digital-hardware-design:CONTROL:0:2",
+      "DHW-CURI-fsm:CONTROL:1": "digital-hardware-design:CONTROL:1",
+      "DHW-CURI-memory:MEMORY:0": "digital-hardware-design:MEMORY:0",
+      "DHW-CURI-memory:MEMORY:1": "digital-hardware-design:MEMORY:1",
+      "DHW-CURI-cpu:SOFTCORE:0": "digital-hardware-design:SOFTCORE:0",
+      "DHW-CURI-cpu:SOFTCORE:1": "digital-hardware-design:SOFTCORE:1",
+      "DHW-CURI-cpu:CONTROL:0": "digital-hardware-design:CONTROL:0:2",
+      "DHW-CURI-cpu:CONTROL:1": "digital-hardware-design:CONTROL:1",
+      "DHW-CURI-fast:TIME:0": "digital-hardware-design:TIME:0",
+      "DHW-CURI-fast:TIME:1": "digital-hardware-design:TIME:1",
+      "DHW-CURI-fast:MOS:0": "digital-hardware-design:MOS:0",
+      "DHW-CURI-fast:MOS:1": "digital-hardware-design:MOS:1",
+      "DHW-CURI-cdc:TIME:0": "digital-hardware-design:TIME:0",
+      "DHW-CURI-cdc:TIME:1": "digital-hardware-design:TIME:1",
+      "DHW-CURI-cdc:PHYSICALCLOCK:0": "digital-hardware-design:PHYSICALCLOCK:0",
+      "DHW-CURI-cdc:PHYSICALCLOCK:1": "digital-hardware-design:PHYSICALCLOCK:1",
+      "DHW-CURI-uart-glitch:SERIAL:0": "digital-hardware-design:SERIAL:0",
+      "DHW-CURI-uart-glitch:SERIAL:1": "digital-hardware-design:SERIAL:1:2",
+      "DHW-CURI-clockwire:PHYSICALCLOCK:0": "digital-hardware-design:PHYSICALCLOCK:0",
+      "DHW-CURI-clockwire:PHYSICALCLOCK:1": "digital-hardware-design:PHYSICALCLOCK:1",
+      "DHW-CURI-transistor:MOS:0": "digital-hardware-design:MOS:0",
+      "DHW-CURI-transistor:MOS:1": "digital-hardware-design:MOS:1",
+      "DHW-CURI-wires:MOS:0": "digital-hardware-design:MOS:0",
+      "DHW-CURI-wires:MOS:1": "digital-hardware-design:MOS:1",
+      "DHW-CURI-wires:LAYOUT:0": "digital-hardware-design:LAYOUT:0",
+      "DHW-CURI-wires:LAYOUT:1": "digital-hardware-design:LAYOUT:1",
+      "DHW-CURI-chips:FAB:0": "digital-hardware-design:FAB:0",
+      "DHW-CURI-chips:FAB:1": "digital-hardware-design:FAB:1",
+      "DHW-CURI-chips:LAYOUT:0": "digital-hardware-design:LAYOUT:0",
+      "DHW-CURI-chips:LAYOUT:1": "digital-hardware-design:LAYOUT:1",
+      "DHW-CURI-area:MOS:0": "digital-hardware-design:MOS:0",
+      "DHW-CURI-area:MOS:1": "digital-hardware-design:MOS:1",
+      "DHW-CURI-area:LAYOUT:0": "digital-hardware-design:LAYOUT:0",
+      "DHW-CURI-area:LAYOUT:1": "digital-hardware-design:LAYOUT:1",
+      "DHW-CURI-hdl-vs-silicon:PORTABLE:0": "digital-hardware-design:PORTABLE:0",
+      "DHW-CURI-hdl-vs-silicon:PORTABLE:1": "digital-hardware-design:PORTABLE:1",
+      "DHW-CURI-hdl-vs-silicon:FAB:0": "digital-hardware-design:FAB:0",
+      "DHW-CURI-hdl-vs-silicon:FAB:1": "digital-hardware-design:FAB:1",
+      "DHW-CURI-firmware:SOFTCORE:0": "digital-hardware-design:SOFTCORE:0",
+      "DHW-CURI-firmware:SOFTCORE:1": "digital-hardware-design:SOFTCORE:1",
+      "DHW-CURI-firmware:CONTROL:0": "digital-hardware-design:CONTROL:0:2",
+      "DHW-CURI-firmware:CONTROL:1": "digital-hardware-design:CONTROL:1",
+      "DHW-CURI-tool-old:PORTABLE:0": "digital-hardware-design:PORTABLE:0",
+      "DHW-CURI-tool-old:PORTABLE:1": "digital-hardware-design:PORTABLE:1:2",
+      "DHW-CURI-test:BUILD:0": "digital-hardware-design:BUILD:0",
+      "DHW-CURI-test:BUILD:1": "digital-hardware-design:BUILD:1",
+      "DHW-CURI-test:TIME:0": "digital-hardware-design:TIME:0",
+      "DHW-CURI-test:TIME:1": "digital-hardware-design:TIME:1",
+      "DHW-CURI-test:FAB:0": "digital-hardware-design:FAB:0",
+      "DHW-CURI-test:FAB:1": "digital-hardware-design:FAB:1",
+      "DHW-CAP-uart-rx:SERIAL:0": "digital-hardware-design:SERIAL:0",
+      "DHW-CAP-uart-rx:SERIAL:1": "digital-hardware-design:SERIAL:1",
+      "DHW-CAP-synchronous-fsm:STATE:0": "digital-hardware-design:STATE:0:2",
+      "DHW-CAP-synchronous-fsm:STATE:1": "digital-hardware-design:STATE:1",
+      "DHW-TAC-serial-display:SERIAL:0": "digital-hardware-design:SERIAL:0",
+      "DHW-TAC-serial-display:SERIAL:1": "digital-hardware-design:SERIAL:1:2",
+      "DHW-TAC-serial-display:VIDEO:0": "digital-hardware-design:VIDEO:0",
+      "DHW-TAC-serial-display:VIDEO:1": "digital-hardware-design:VIDEO:1",
+      "DHW-TAC-serial-display:MEMORY:0": "digital-hardware-design:MEMORY:0",
+      "DHW-TAC-serial-display:MEMORY:1": "digital-hardware-design:MEMORY:1",
+      "DHW-TAC-serial-display:TIME:0": "digital-hardware-design:TIME:0",
+      "DHW-TAC-serial-display:TIME:1": "digital-hardware-design:TIME:1:2",
+      "DHW-TAC-stream-rate:CONTROL:0": "digital-hardware-design:CONTROL:0:2",
+      "DHW-TAC-stream-rate:CONTROL:1": "digital-hardware-design:CONTROL:1:2",
+      "DHW-TAC-stream-rate:TIME:0": "digital-hardware-design:TIME:0",
+      "DHW-TAC-stream-rate:TIME:1": "digital-hardware-design:TIME:1:2",
+      "DHW-TAC-button-debug:STATE:0": "digital-hardware-design:STATE:0",
+      "DHW-TAC-button-debug:STATE:1": "digital-hardware-design:STATE:1",
+      "DHW-TAC-button-debug:TIME:0": "digital-hardware-design:TIME:0",
+      "DHW-TAC-button-debug:TIME:1": "digital-hardware-design:TIME:1",
+      "DHW-TAC-button-debug:PHYSICALCLOCK:0": "digital-hardware-design:PHYSICALCLOCK:0",
+      "DHW-TAC-button-debug:PHYSICALCLOCK:1": "digital-hardware-design:PHYSICALCLOCK:1",
+      "DHW-TAC-button-debug:VIDEO:0": "digital-hardware-design:VIDEO:0",
+      "DHW-TAC-button-debug:VIDEO:1": "digital-hardware-design:VIDEO:1:2",
+      "DHW-TAC-port:PORTABLE:0": "digital-hardware-design:PORTABLE:0:2",
+      "DHW-TAC-port:PORTABLE:1": "digital-hardware-design:PORTABLE:1:2",
+      "DHW-TAC-port:BUILD:0": "digital-hardware-design:BUILD:0:2",
+      "DHW-TAC-port:BUILD:1": "digital-hardware-design:BUILD:1",
+      "DHW-TAC-port:SERIAL:0": "digital-hardware-design:SERIAL:0",
+      "DHW-TAC-port:SERIAL:1": "digital-hardware-design:SERIAL:1",
+      "DHW-TAC-port:VIDEO:0": "digital-hardware-design:VIDEO:0",
+      "DHW-TAC-port:VIDEO:1": "digital-hardware-design:VIDEO:1:2",
+      "set:what-can-compute": "digital-hardware-design:question:what-can-compute",
+      "set:build-a-device": "digital-hardware-design:question:build-a-device",
+      "set:timing-and-failure": "digital-hardware-design:question:timing-and-failure",
+      "set:silicon-and-design": "digital-hardware-design:question:silicon-and-design",
+      "set:architecture-and-tradeoffs": "digital-hardware-design:question:architecture-and-tradeoffs"
     }
-  ],
-  "landscape_views": [
+  },
+  "nodes": [
     {
-      "id": "what-can-compute",
-      "title": "What physical circuits are capable of useful computation?",
-      "short_label": "Capabilities",
-      "root_id": "DHW-ROOT",
-      "node_ids": [
-        "DHW-ROOT",
+      "id": "digital-hardware-design:question:what-can-compute",
+      "entry": true,
+      "question": "What physical circuits are capable of useful computation?",
+      "context": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
+      "target_ids": [
+        "DHW-CURI-if",
+        "DHW-CURI-latch",
+        "DHW-CURI-debounce",
+        "DHW-CURI-fsm",
+        "DHW-CURI-cpu",
+        "DHW-CURI-transistor",
+        "DHW-CURI-wires",
+        "DHW-CURI-chips",
+        "DHW-CURI-area",
         "DHW-MOS",
         "DHW-COMB",
         "DHW-STATE",
         "DHW-DATAPATH",
         "DHW-SOFTCORE"
       ],
-      "family_ids": [
-        "logic",
-        "physical"
-      ],
-      "rationale": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
       "term_ids": [
         "dhw-t-0001",
         "dhw-t-0058",
@@ -1677,15 +632,29 @@
         "dhw-t-0006",
         "dhw-t-0025",
         "dhw-t-0026"
+      ],
+      "aliases": [
+        "Capabilities"
       ]
     },
     {
-      "id": "build-a-device",
-      "title": "How do I make an FPGA design work on actual hardware?",
-      "short_label": "Build it",
-      "root_id": "DHW-ROOT",
-      "node_ids": [
-        "DHW-ROOT",
+      "id": "digital-hardware-design:question:build-a-device",
+      "entry": true,
+      "question": "How do I make an FPGA design work on actual hardware?",
+      "context": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
+      "target_ids": [
+        "DHW-CURI-simulation",
+        "DHW-CURI-led",
+        "DHW-CURI-uart",
+        "DHW-CURI-vga",
+        "DHW-CURI-keyboard",
+        "DHW-CURI-missing",
+        "DHW-CURI-if",
+        "DHW-CURI-latch",
+        "DHW-CURI-debounce",
+        "DHW-CURI-fsm",
+        "DHW-CURI-memory",
+        "DHW-CURI-cpu",
         "DHW-FLOW",
         "DHW-COMB",
         "DHW-STATE",
@@ -1695,11 +664,6 @@
         "DHW-PERIPHERALS",
         "DHW-VIDEO"
       ],
-      "family_ids": [
-        "visible",
-        "logic"
-      ],
-      "rationale": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
       "term_ids": [
         "dhw-t-0058",
         "dhw-t-0001",
@@ -1717,15 +681,25 @@
         "dhw-t-0093",
         "dhw-t-0052",
         "dhw-t-0059"
+      ],
+      "aliases": [
+        "Build it"
       ]
     },
     {
-      "id": "timing-and-failure",
-      "title": "Why do working designs fail with changing time or physical conditions?",
-      "short_label": "Timing",
-      "root_id": "DHW-ROOT",
-      "node_ids": [
-        "DHW-ROOT",
+      "id": "digital-hardware-design:question:timing-and-failure",
+      "entry": true,
+      "question": "Why do working designs fail with changing time or physical conditions?",
+      "context": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
+      "target_ids": [
+        "DHW-CURI-fast",
+        "DHW-CURI-cdc",
+        "DHW-CURI-uart-glitch",
+        "DHW-CURI-clockwire",
+        "DHW-CURI-transistor",
+        "DHW-CURI-wires",
+        "DHW-CURI-chips",
+        "DHW-CURI-area",
         "DHW-TIMING",
         "DHW-PHYSICAL-TIMING",
         "DHW-UART",
@@ -1733,11 +707,6 @@
         "DHW-FLOW",
         "DHW-FABRICATION"
       ],
-      "family_ids": [
-        "time",
-        "physical"
-      ],
-      "rationale": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
       "term_ids": [
         "dhw-t-0001",
         "dhw-t-0058",
@@ -1755,15 +724,24 @@
         "dhw-t-0084",
         "dhw-t-0100",
         "dhw-t-0185"
+      ],
+      "aliases": [
+        "Timing"
       ]
     },
     {
-      "id": "silicon-and-design",
-      "title": "What makes an abstract logic function physically manufacturable?",
-      "short_label": "Silicon",
-      "root_id": "DHW-ROOT",
-      "node_ids": [
-        "DHW-ROOT",
+      "id": "digital-hardware-design:question:silicon-and-design",
+      "entry": true,
+      "question": "What makes an abstract logic function physically manufacturable?",
+      "context": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
+      "target_ids": [
+        "DHW-CURI-transistor",
+        "DHW-CURI-wires",
+        "DHW-CURI-chips",
+        "DHW-CURI-area",
+        "DHW-CURI-hdl-vs-silicon",
+        "DHW-CURI-firmware",
+        "DHW-CURI-test",
         "DHW-MOS",
         "DHW-LAYOUT",
         "DHW-FABRICATION",
@@ -1771,11 +749,6 @@
         "DHW-DATAPATH",
         "DHW-SOFTCORE"
       ],
-      "family_ids": [
-        "physical",
-        "choice"
-      ],
-      "rationale": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
       "term_ids": [
         "dhw-t-0010",
         "dhw-t-0001",
@@ -1793,15 +766,26 @@
         "dhw-t-0171",
         "dhw-t-0173",
         "dhw-t-0160"
+      ],
+      "aliases": [
+        "Silicon"
       ]
     },
     {
-      "id": "architecture-and-tradeoffs",
-      "title": "Which representation and implementation earns its complexity?",
-      "short_label": "Alternatives",
-      "root_id": "DHW-ROOT",
-      "node_ids": [
-        "DHW-ROOT",
+      "id": "digital-hardware-design:question:architecture-and-tradeoffs",
+      "entry": true,
+      "question": "Which representation and implementation earns its complexity?",
+      "context": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
+      "target_ids": [
+        "DHW-CURI-latch",
+        "DHW-CURI-debounce",
+        "DHW-CURI-fsm",
+        "DHW-CURI-memory",
+        "DHW-CURI-cpu",
+        "DHW-CURI-hdl-vs-silicon",
+        "DHW-CURI-firmware",
+        "DHW-CURI-tool-old",
+        "DHW-CURI-test",
         "DHW-FLOW",
         "DHW-DATAPATH",
         "DHW-SOFTCORE",
@@ -1810,11 +794,6 @@
         "DHW-LAYOUT",
         "DHW-FABRICATION"
       ],
-      "family_ids": [
-        "choice",
-        "logic"
-      ],
-      "rationale": "Choose a purpose and inspect the same shared technical records through a narrower decision landscape.",
       "term_ids": [
         "dhw-t-0001",
         "dhw-t-0058",
@@ -1832,10 +811,11 @@
         "dhw-t-0093",
         "dhw-t-0052",
         "dhw-t-0059"
+      ],
+      "aliases": [
+        "Alternatives"
       ]
-    }
-  ],
-  "nodes": [
+    },
     {
       "id": "DHW-ROOT",
       "parent_id": null,
@@ -2517,10 +1497,6 @@
         "works in testbench",
         "hardware bug"
       ],
-      "bridge_ids": [
-        "BUILD",
-        "TIME"
-      ],
       "term_ids": [
         "dhw-t-0058",
         "dhw-t-0091",
@@ -2546,7 +1522,13 @@
         "Separate the failure into three experiments. First prove that the bitstream really controls a known pin with a slow counter. Next expose the suspect internal signals through an LED, UART or integrated logic analyzer. Finally compare behavior at different clock rates and input phases, alongside the actual timing report. A wrong pin, an inferred latch and a setup-time violation can all look like 'nothing works' but require quite different interventions.",
         "A passing RTL simulation establishes behavior under the testbench's model. Synthesis, placement, routing, constraints and the physical interface add obligations. Slowing the clock is informative for a long data path, but cannot repair a wrong pin assignment or guarantee safe asynchronous sampling."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:BUILD:0",
+        "digital-hardware-design:BUILD:1",
+        "digital-hardware-design:TIME:0",
+        "digital-hardware-design:TIME:1"
+      ]
     },
     {
       "id": "DHW-CURI-led",
@@ -2555,9 +1537,6 @@
       "aliases": [
         "blink LED",
         "what runs FPGA code"
-      ],
-      "bridge_ids": [
-        "BUILD"
       ],
       "term_ids": [
         "dhw-t-0058",
@@ -2582,7 +1561,8 @@
         "The interesting transition is from describing behavior to allocating gates, flip-flops and routing. The bitstream configures those resources; a board constraint associates led with a package pin and suitable I/O standard. An active-low LED reverses the apparent logic. The same HDL can therefore work differently on two boards even though the computation is unchanged."
       ],
       "target_ids": [
-        "DHW-FLOW"
+        "digital-hardware-design:BUILD:0:2",
+        "digital-hardware-design:BUILD:1:2"
       ],
       "entry": true
     },
@@ -2593,10 +1573,6 @@
       "aliases": [
         "UART receiver",
         "serial data"
-      ],
-      "bridge_ids": [
-        "SERIAL",
-        "TIME"
       ],
       "term_ids": [
         "dhw-t-0008",
@@ -2625,7 +1601,8 @@
         "Could we use the same wire to transfer a never-ending stream without start bits? We would need some other means of maintaining agreement about bit boundaries."
       ],
       "target_ids": [
-        "DHW-UART"
+        "digital-hardware-design:SERIAL:0",
+        "digital-hardware-design:SERIAL:1"
       ],
       "entry": true
     },
@@ -2637,9 +1614,6 @@
         "VGA",
         "video timing",
         "pixel scan"
-      ],
-      "bridge_ids": [
-        "VIDEO"
       ],
       "term_ids": [
         "dhw-t-0125",
@@ -2662,8 +1636,8 @@
         "For a 640 × 480 RGB888 image, a framebuffer needs 921,600 bytes. A simple scene described by a few coordinates can require vastly less state. The distinction between storing an image and computing a pixel as it is requested opens a whole landscape of sprites, tiles, procedural graphics and video pipelines. The display electrical protocol is a separate contract from this computation."
       ],
       "target_ids": [
-        "DHW-VIDEO",
-        "DHW-MEMORY"
+        "digital-hardware-design:VIDEO:0",
+        "digital-hardware-design:VIDEO:1"
       ],
       "entry": true
     },
@@ -2674,9 +1648,6 @@
       "aliases": [
         "scan code",
         "PS2"
-      ],
-      "bridge_ids": [
-        "PERIPHERAL"
       ],
       "term_ids": [
         "dhw-t-0122",
@@ -2699,7 +1670,11 @@
         "The circuit must then remember the context: a release sequence, a modifier key or an extended code can change what the next byte means. Only after parsing these sequences can it emit a useful event such as 'left arrow pressed'. Holding a key and pressing it twice are different events.",
         "Modern USB keyboards use a different transport and require USB host functionality, but the separation remains: electrical signaling → protocol bytes → key events → application intent. Where would you put key remapping, repeat behavior or modifier handling if you wanted a keyboard-controlled game entirely in hardware?"
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:PERIPHERAL:0",
+        "digital-hardware-design:PERIPHERAL:1"
+      ]
     },
     {
       "id": "DHW-CURI-missing",
@@ -2708,10 +1683,6 @@
       "aliases": [
         "FPGA portability",
         "different FPGA pinout"
-      ],
-      "bridge_ids": [
-        "PORTABLE",
-        "BUILD"
       ],
       "term_ids": [
         "dhw-t-0058",
@@ -2738,7 +1709,13 @@
         "Separate portable logic from its board contract: oscillator frequency, pin assignments, reset polarity, I/O voltage, memory and clock-generation primitives. Parameterize the clock-dependent logic and isolate vendor-specific resources behind small modules. Do not blindly reuse a constraints file from another board.",
         "The bitstream is specific to the target device and physical implementation. Rebuild it, check the timing constraints and confirm a small known board interaction before porting the whole system. This is the same reason an old VGA example may be computationally reusable but require an entirely different electrical output path."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:PORTABLE:0",
+        "digital-hardware-design:PORTABLE:1",
+        "digital-hardware-design:BUILD:0",
+        "digital-hardware-design:BUILD:1"
+      ]
     },
     {
       "id": "DHW-CURI-if",
@@ -2747,10 +1724,6 @@
       "aliases": [
         "if hardware",
         "hardware RTL"
-      ],
-      "bridge_ids": [
-        "COMB",
-        "CONTROL"
       ],
       "term_ids": [
         "dhw-t-0002",
@@ -2781,8 +1754,9 @@
         "Try drawing the first description with gates and the second with a flip-flop and a feedback multiplexer. What changes if several conditionals drive different outputs simultaneously? The important question is not how many statements the program has, but what physical resources and data dependencies its behavior requires."
       ],
       "target_ids": [
-        "DHW-COMB",
-        "DHW-STATE"
+        "digital-hardware-design:COMB:0",
+        "digital-hardware-design:COMB:1",
+        "digital-hardware-design:CONTROL:0"
       ],
       "entry": true
     },
@@ -2793,9 +1767,6 @@
       "aliases": [
         "inferred latch",
         "always block bug"
-      ],
-      "bridge_ids": [
-        "COMB"
       ],
       "term_ids": [
         "dhw-t-0010",
@@ -2820,7 +1791,11 @@
         },
         "A latch is not inherently a broken component. The error is using storage where you intended a pure function of current inputs. Inspect what happens on the missing branch, and ask whether the output should follow an input, become a default value, or remember the past. If remembering is deliberate, express the intended clocked or level-sensitive storage contract explicitly."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:COMB:0",
+        "digital-hardware-design:COMB:1:2"
+      ]
     },
     {
       "id": "DHW-CURI-debounce",
@@ -2829,10 +1804,6 @@
       "aliases": [
         "switch bounce",
         "edge detect"
-      ],
-      "bridge_ids": [
-        "STATE",
-        "TIME"
       ],
       "term_ids": [
         "dhw-t-0083",
@@ -2859,7 +1830,13 @@
         "Synchronize the asynchronous button signal to the clock domain, require a new sampled level to persist for a chosen interval, then produce a one-clock event on the accepted press transition. These address three different problems: metastability risk, mechanical bounce and distinguishing an event from a held level.",
         "For example, a 10 ms stable interval at 100 MHz requires 1,000,000 cycles (a 20-bit counter is sufficient). That interval is a design choice, not a universal switch specification. Observe real bounce or vary its duration in simulation. A synchronizer alone does not debounce; a debounce filter alone is not a clock-domain crossing solution."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:STATE:0",
+        "digital-hardware-design:STATE:1",
+        "digital-hardware-design:TIME:0",
+        "digital-hardware-design:TIME:1"
+      ]
     },
     {
       "id": "DHW-CURI-fsm",
@@ -2868,9 +1845,6 @@
       "aliases": [
         "FSMD",
         "iterative divider"
-      ],
-      "bridge_ids": [
-        "CONTROL"
       ],
       "term_ids": [
         "dhw-t-0040",
@@ -2896,7 +1870,11 @@
         "The datapath performs the arithmetic; the controller chooses when to load, step and announce completion. Rather than asking how to express a loop in Verilog, ask which quantities must survive from one clock to the next and which operation may happen on each clock. A software-style for loop in a combinational block may instead synthesize into unrolled hardware.",
         "This exposes a tradeoff: reusable arithmetic saves area but takes cycles; parallel arithmetic spends resources to reduce latency. Pipelines can further change throughput independently of latency. Could a new calculation start before the previous one finishes?"
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:CONTROL:0:2",
+        "digital-hardware-design:CONTROL:1"
+      ]
     },
     {
       "id": "DHW-CURI-memory",
@@ -2906,9 +1884,6 @@
         "block ram",
         "external SRAM",
         "memory controller"
-      ],
-      "bridge_ids": [
-        "MEMORY"
       ],
       "term_ids": [
         "dhw-t-0056",
@@ -2928,7 +1903,11 @@
         "FPGA block RAM stores many bits densely and supplies access ports with particular timing. A synchronous read often returns data a clock later, while a small register array can provide combinational reads. External RAM adds a physical bus, controller timing and possibly variable access latency. The read latency and simultaneous read/write behavior are part of the design, not details that can be ignored.",
         "Choose the storage based on access patterns: random indexed data, sequential streaming, multiple concurrent readers, or a line buffer. Sometimes the most powerful optimization is not buying more memory but changing what must be stored at all. A tile map or procedural image generator is very different from a framebuffer."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:MEMORY:0",
+        "digital-hardware-design:MEMORY:1"
+      ]
     },
     {
       "id": "DHW-CURI-cpu",
@@ -2938,10 +1917,6 @@
         "softcore",
         "PicoBlaze",
         "CPU"
-      ],
-      "bridge_ids": [
-        "SOFTCORE",
-        "CONTROL"
       ],
       "term_ids": [
         "dhw-t-0058",
@@ -2968,7 +1943,13 @@
         "Imagine two registers, an accumulator and a small instruction ROM. Each instruction selects an operation and where its result goes; a conditional branch changes the next instruction address. The same fixed hardware can now blink an LED, count events or run a different program merely by changing instruction memory.",
         "This is the difference between a hardwired counter and a stored-program machine. A soft processor such as PicoBlaze is a source example, not a requirement to invent a CPU from scratch. When should an operation become a dedicated peripheral instead of instructions? When might a tiny processor controlling custom parallel hardware be better than either alone?"
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:SOFTCORE:0",
+        "digital-hardware-design:SOFTCORE:1",
+        "digital-hardware-design:CONTROL:0:2",
+        "digital-hardware-design:CONTROL:1"
+      ]
     },
     {
       "id": "DHW-CURI-fast",
@@ -2977,10 +1958,6 @@
       "aliases": [
         "setup hold",
         "timing closure"
-      ],
-      "bridge_ids": [
-        "TIME",
-        "MOS"
       ],
       "term_ids": [
         "dhw-t-0072",
@@ -3007,7 +1984,13 @@
         "For an illustrative path of 0.8 ns clock-to-Q, 7 ns logic/routing and 0.7 ns setup plus 0.5 ns uncertainty, the period must be at least 9 ns: about 111 MHz under those assumptions. A 200 MHz clock gives only 5 ns. The circuit may still appear correct in a zero-delay simulation.",
         "Split the long path with another register and you may increase the sustainable clock rate, but the answer takes more cycles and related control/data must be aligned. Short paths also have hold-time constraints that lowering frequency generally does not fix. A timing report tells you which actual path fails, not merely that a requested frequency is ambitious."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:TIME:0",
+        "digital-hardware-design:TIME:1",
+        "digital-hardware-design:MOS:0",
+        "digital-hardware-design:MOS:1"
+      ]
     },
     {
       "id": "DHW-CURI-cdc",
@@ -3018,10 +2001,6 @@
         "metastability",
         "synchronizer",
         "Why can two individually working circuits fail when connected?"
-      ],
-      "bridge_ids": [
-        "TIME",
-        "PHYSICALCLOCK"
       ],
       "term_ids": [
         "dhw-t-0080",
@@ -3049,8 +2028,10 @@
         "Synchronizing every bit of a changing data bus independently does not guarantee a coherent word. First decide whether you must transfer a level, an event or data. That distinction tells you which communication contract is necessary and which apparent fixes are inadequate."
       ],
       "target_ids": [
-        "DHW-PHYSICAL-TIMING",
-        "DHW-TIMING"
+        "digital-hardware-design:TIME:0",
+        "digital-hardware-design:TIME:1",
+        "digital-hardware-design:PHYSICALCLOCK:0",
+        "digital-hardware-design:PHYSICALCLOCK:1"
       ],
       "entry": true
     },
@@ -3061,9 +2042,6 @@
       "aliases": [
         "baud mismatch",
         "UART framing"
-      ],
-      "bridge_ids": [
-        "SERIAL"
       ],
       "term_ids": [
         "dhw-t-0108",
@@ -3086,7 +2064,11 @@
         "With a 50 MHz clock and 16× oversampling at 115200 baud, the ideal interval is about 27.13 clocks. Using 27 clocks gives approximately 115741 baud, an error of +0.47% relative to the target. A different clock or baud may have a much worse integer approximation. Electrical edges, framing settings and the sending device's own clock error matter too.",
         "Measure or simulate the actual transmitted bit duration, verify the receiver's enable spacing, and test patterns such as 0x55, 0x00 and 0xFF across modest baud mismatch. Do not confuse a baud-rate setting with the actual waveform. If a divider is too coarse, a fractional accumulator can distribute ticks more accurately."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:SERIAL:0",
+        "digital-hardware-design:SERIAL:1:2"
+      ]
     },
     {
       "id": "DHW-CURI-clockwire",
@@ -3095,9 +2077,6 @@
       "aliases": [
         "clock skew",
         "clock tree"
-      ],
-      "bridge_ids": [
-        "PHYSICALCLOCK"
       ],
       "term_ids": [
         "dhw-t-0084",
@@ -3118,7 +2097,11 @@
         "Imagine one register launching data and another capturing it. If the capture clock arrives later, the new value may have extra time before the next capture edge, but a very short path can become more vulnerable to a hold violation. If the capture edge arrives earlier, the setup budget may shrink. The sign of the skew matters.",
         "Dedicated FPGA clock resources and ASIC clock-tree synthesis attempt to control these delays and uncertainties. You cannot safely assume an arbitrary logic-generated clock behaves like a dedicated clock network. Often a clock enable is enough to make some logic update less frequently without creating a second clock domain."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:PHYSICALCLOCK:0",
+        "digital-hardware-design:PHYSICALCLOCK:1"
+      ]
     },
     {
       "id": "DHW-CURI-transistor",
@@ -3128,9 +2111,6 @@
         "MOSFET",
         "CMOS gate",
         "inverter"
-      ],
-      "bridge_ids": [
-        "MOS"
       ],
       "term_ids": [
         "dhw-t-0148",
@@ -3155,7 +2135,11 @@
         "A CMOS inverter pairs a pull-up transistor with a pull-down transistor. When the input is low, the output is pulled toward the supply; when the input is high, the output is pulled toward ground. A gate therefore restores a digital voltage level rather than simply conveying an abstract true or false.",
         "The output has capacitance: switching it requires moving charge. A larger load can make transitions slower and consume more switching energy. Boolean logic is a useful abstraction precisely because we can normally ignore these analog details—until timing, supply voltage or noise invalidates that abstraction. The historical Mead–Conway process examples are not modern transistor sizing rules."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:MOS:0",
+        "digital-hardware-design:MOS:1"
+      ]
     },
     {
       "id": "DHW-CURI-wires",
@@ -3164,10 +2148,6 @@
       "aliases": [
         "parasitic capacitance",
         "physical routing"
-      ],
-      "bridge_ids": [
-        "MOS",
-        "LAYOUT"
       ],
       "term_ids": [
         "dhw-t-0159",
@@ -3194,7 +2174,13 @@
         "A rough lumped model has a time constant proportional to resistance times capacitance. Long wires add both, and buffering or changing the physical placement can reduce the delay. Buffers themselves use area and energy. A logically identical netlist can therefore have very different speed after placement and routing.",
         "This is why a fast algorithm expressed in HDL does not automatically become fast hardware. Inspect routing delay separately from logic delay on the critical path. Physical locality can be as valuable as reducing the number of logical operations."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:MOS:0",
+        "digital-hardware-design:MOS:1",
+        "digital-hardware-design:LAYOUT:0",
+        "digital-hardware-design:LAYOUT:1"
+      ]
     },
     {
       "id": "DHW-CURI-chips",
@@ -3203,10 +2189,6 @@
       "aliases": [
         "fabrication yield",
         "chip defects"
-      ],
-      "bridge_ids": [
-        "FAB",
-        "LAYOUT"
       ],
       "term_ids": [
         "dhw-t-0168",
@@ -3232,7 +2214,13 @@
         "Physical design must establish that the layout obeys process rules, extracts the intended circuit and satisfies timing, power and other relevant checks. Even a correctly designed chip can encounter process variation or defects. Manufacturing yield and design correctness are distinct.",
         "An FPGA lets you configure an already manufactured chip; fabricating an ASIC creates a new physical circuit. Historical Mead–Conway layout examples expose the abstraction boundary, but a current chip must use the actual foundry process design kit and signoff flow. Could we preserve our functional RTL while changing every physical implementation decision?"
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:FAB:0",
+        "digital-hardware-design:FAB:1",
+        "digital-hardware-design:LAYOUT:0",
+        "digital-hardware-design:LAYOUT:1"
+      ]
     },
     {
       "id": "DHW-CURI-area",
@@ -3242,10 +2230,6 @@
         "scaling",
         "power delay",
         "layout"
-      ],
-      "bridge_ids": [
-        "MOS",
-        "LAYOUT"
       ],
       "term_ids": [
         "dhw-t-0172",
@@ -3272,7 +2256,13 @@
         "Even dynamic switching power depends on multiple quantities: roughly activity × capacitance × voltage squared × frequency. Changing dimensions, voltage, frequency and the amount of computation can have opposing consequences. More available transistors may be spent on cache or parallelism rather than making a single operation faster.",
         "Compare two designs by useful work per second, area, power and the workload that actually exercises them. The question is not simply how small a gate can be, but what useful system becomes possible within the physical budget."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:MOS:0",
+        "digital-hardware-design:MOS:1",
+        "digital-hardware-design:LAYOUT:0",
+        "digital-hardware-design:LAYOUT:1"
+      ]
     },
     {
       "id": "DHW-CURI-hdl-vs-silicon",
@@ -3281,10 +2271,6 @@
       "aliases": [
         "FPGA vs ASIC",
         "bitstream vs mask"
-      ],
-      "bridge_ids": [
-        "PORTABLE",
-        "FAB"
       ],
       "term_ids": [
         "dhw-t-0058",
@@ -3311,7 +2297,13 @@
         "An ASIC flow instead maps logic to cells or transistor circuits for a target manufacturing process, then constructs the physical geometry and checks timing, power, design rules and layout connectivity before fabrication. It cannot generally use an FPGA-specific RAM or PLL primitive unchanged.",
         "An FPGA is reprogrammable and useful for rapid experimentation; a custom chip may deliver greater density or efficiency at sufficient volume, but fabrication and verification are costly. The reusable object is the functional contract and portable RTL, not the device configuration. What would you need to learn before deciding to move a prototype into custom silicon?"
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:PORTABLE:0",
+        "digital-hardware-design:PORTABLE:1",
+        "digital-hardware-design:FAB:0",
+        "digital-hardware-design:FAB:1"
+      ]
     },
     {
       "id": "DHW-CURI-firmware",
@@ -3320,10 +2312,6 @@
       "aliases": [
         "softcore or hardware",
         "FSMD"
-      ],
-      "bridge_ids": [
-        "SOFTCORE",
-        "CONTROL"
       ],
       "term_ids": [
         "dhw-t-0038",
@@ -3350,7 +2338,13 @@
         "The boundaries need not coincide. A CPU might configure a hardware filter, which streams samples independently and interrupts only when an alarm occurs. Compare the actual input rate and allowed latency with the processor's instruction budget, the cost of communication and the resource use of dedicated logic.",
         "Changing policies favor programmability; hard per-sample deadlines can favor hardware. But don't introduce a processor just because control contains conditionals, or build custom logic for an infrequently used operation without a reason. A real throughput measurement can change the partition."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:SOFTCORE:0",
+        "digital-hardware-design:SOFTCORE:1",
+        "digital-hardware-design:CONTROL:0:2",
+        "digital-hardware-design:CONTROL:1"
+      ]
     },
     {
       "id": "DHW-CURI-tool-old",
@@ -3361,9 +2355,6 @@
         "Vivado",
         "Yosys",
         "What parts of a 2008 Spartan-3 tutorial are still useful today?"
-      ],
-      "bridge_ids": [
-        "PORTABLE"
       ],
       "term_ids": [
         "dhw-t-0059",
@@ -3391,8 +2382,8 @@
         "The interesting reusable skill is transferring a hardware design across platforms without treating every line of an old tutorial as equally timeless. Preserve the old example as evidence, not a universal build recipe."
       ],
       "target_ids": [
-        "DHW-FLOW",
-        "DHW-MEMORY"
+        "digital-hardware-design:PORTABLE:0",
+        "digital-hardware-design:PORTABLE:1:2"
       ],
       "entry": true
     },
@@ -3404,11 +2395,6 @@
         "FPGA validation",
         "timing report",
         "integration test"
-      ],
-      "bridge_ids": [
-        "BUILD",
-        "TIME",
-        "FAB"
       ],
       "term_ids": [
         "dhw-t-0058",
@@ -3435,7 +2421,15 @@
         "Define the end-to-end obligation first: for example, receive a sequence of legal frames and deliver the bytes in order with an explicit policy for overflow and invalid frames. Test consecutive bytes, small baud mismatch, reset during reception and downstream backpressure. Separately inspect synthesis constraints and timing, then send a known real sequence to the board.",
         "The important certificate is a specific observable outcome under stated conditions. A synthesis report, a passing testbench and a physical loopback answer different questions. Keep the exact test input, expected output and implementation version so a future change can reproduce the evidence."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "digital-hardware-design:BUILD:0",
+        "digital-hardware-design:BUILD:1",
+        "digital-hardware-design:TIME:0",
+        "digital-hardware-design:TIME:1",
+        "digital-hardware-design:FAB:0",
+        "digital-hardware-design:FAB:1"
+      ]
     },
     {
       "id": "DHW-CAP-uart-rx",
@@ -3444,11 +2438,9 @@
       "aliases": [],
       "question_type": "execution",
       "task_scope": "capability_family",
-      "bridge_ids": [
-        "SERIAL"
-      ],
       "target_ids": [
-        "DHW-UART"
+        "digital-hardware-design:SERIAL:0",
+        "digital-hardware-design:SERIAL:1"
       ],
       "success_criterion": "Produce an HDL receiver and verify start detection, center sampling, parity/frame boundaries and back-to-back bytes with a protocol-aware simulation.",
       "term_ids": [
@@ -3469,11 +2461,9 @@
       "aliases": [],
       "question_type": "execution",
       "task_scope": "capability_family",
-      "bridge_ids": [
-        "STATE"
-      ],
       "target_ids": [
-        "DHW-STATE"
+        "digital-hardware-design:STATE:0:2",
+        "digital-hardware-design:STATE:1"
       ],
       "success_criterion": "Implement state transitions and output behavior without accidental latches; verify reset and all defined transitions in simulation.",
       "term_ids": [
@@ -3508,17 +2498,15 @@
         "Here's the real constraint: the sender can transmit a new short line much faster than 60 display frames/s. If every line must be displayed for an entire frame, unlimited lossless traffic is impossible with finite buffering. The requirement says most recent complete line, so intermediate complete lines may be superseded, but the parser must not drop characters. Keep receiving at system-clock speed; snapshot a complete validated line for display, and make the overwrite policy explicit. If the sender must observe every line, add flow control or change the requirement.",
         "Check against a known byte stream including adjacent newline-delimited lines, overlong input, and updates crossing frame boundaries. Compare the line parser's committed output with a software oracle; then inspect visible frames and board timing. Chu chs. 8, 13–14 are the existing serial and raster/text reading routes. The architecture here is a worked design, not a tested physical implementation."
       ],
-      "bridge_ids": [
-        "SERIAL",
-        "VIDEO",
-        "MEMORY",
-        "TIME"
-      ],
       "target_ids": [
-        "DHW-UART",
-        "DHW-VIDEO",
-        "DHW-MEMORY",
-        "DHW-TIMING"
+        "digital-hardware-design:SERIAL:0",
+        "digital-hardware-design:SERIAL:1:2",
+        "digital-hardware-design:VIDEO:0",
+        "digital-hardware-design:VIDEO:1",
+        "digital-hardware-design:MEMORY:0",
+        "digital-hardware-design:MEMORY:1",
+        "digital-hardware-design:TIME:0",
+        "digital-hardware-design:TIME:1:2"
       ],
       "success_criterion": "Given representative input and a display timing contract, produce an architecture with a coherent line-update protocol, explicit loss policy, and tests distinguishing parser correctness from physical display correctness.",
       "term_ids": [
@@ -3576,14 +2564,11 @@
         "With no backpressure in this contract, every valid input produces its corresponding output one clock after the first-stage capture. A reference queue can compare the output sequence, including gaps and the maximum input. Data values during invalid cycles are irrelevant. If downstream backpressure is introduced, the valid-only pipeline must change to preserve pending results.",
         "Whether the design actually achieves 100 MHz cannot be inferred from the two stages alone. Run synthesis/place/route with a 10 ns clock constraint and inspect the worst path; if a stage fails, further pipeline or map arithmetic differently. The source routes are Chu ch. 6 (datapath/controller) and ch. 4 timing; the specific example is illustrative RTL."
       ],
-      "bridge_ids": [
-        "CONTROL",
-        "TIME"
-      ],
       "target_ids": [
-        "DHW-DATAPATH",
-        "DHW-TIMING",
-        "DHW-STATE"
+        "digital-hardware-design:CONTROL:0:2",
+        "digital-hardware-design:CONTROL:1:2",
+        "digital-hardware-design:TIME:0",
+        "digital-hardware-design:TIME:1:2"
       ],
       "success_criterion": "Produce a bit-width-correct, ordered streaming implementation, compare against an independent arithmetic oracle on a continuous stream with gaps, and distinguish simulated throughput from timing closure.",
       "term_ids": [
@@ -3629,17 +2614,15 @@
         "Vary the input conditions: a long hold, contact chatter, a brief glitch, and two deliberate presses with enough separation. Use an independent expected-event sequence, not a test that merely repeats the implementation. If a deliberate press is shorter than the chosen debounce interval, missing it is expected; now the specification must trade responsiveness against bounce rejection.",
         "Compare actual board traces with the simulation. A simulation of bounce cannot establish a physical synchronizer's metastability failure rate. If the score is transferred to a separate pixel clock, use a coherent snapshot or handshake instead of independently sampling all changing bits. Chu ch. 5 is a TOC-level debounce lead; the specific diagnostic sequence is proposed, not an observed board failure."
       ],
-      "bridge_ids": [
-        "STATE",
-        "TIME",
-        "PHYSICALCLOCK",
-        "VIDEO"
-      ],
       "target_ids": [
-        "DHW-STATE",
-        "DHW-TIMING",
-        "DHW-PHYSICAL-TIMING",
-        "DHW-VIDEO"
+        "digital-hardware-design:STATE:0",
+        "digital-hardware-design:STATE:1",
+        "digital-hardware-design:TIME:0",
+        "digital-hardware-design:TIME:1",
+        "digital-hardware-design:PHYSICALCLOCK:0",
+        "digital-hardware-design:PHYSICALCLOCK:1",
+        "digital-hardware-design:VIDEO:0",
+        "digital-hardware-design:VIDEO:1:2"
       ],
       "success_criterion": "Given raw and internal waveforms, isolate the stage causing double/missed events; implement a repair and demonstrate one increment per accepted press with stated timing limits.",
       "term_ids": [
@@ -3691,17 +2674,15 @@
         "Keep the core's command-level test vectors identical. Test the new serial adapter against wire timing, verify actual pin constraints and reset polarity, and build for the correct device. Verify display behavior with the new adapter separately. A passing functional equivalence test does not prove the new placement meets its clock constraint.",
         "Check one real serial exchange and observe the counter through both the display and serial readback. If the new board has no equivalent display, the functional intent may still be preserved through a different output representation. The legacy project is a reference, not a portable bitstream. Chu ch. 2 and ch. 8 supply the indexed flow and serial mechanisms."
       ],
-      "bridge_ids": [
-        "PORTABLE",
-        "BUILD",
-        "SERIAL",
-        "VIDEO"
-      ],
       "target_ids": [
-        "DHW-FLOW",
-        "DHW-UART",
-        "DHW-VIDEO",
-        "DHW-PERIPHERALS"
+        "digital-hardware-design:PORTABLE:0:2",
+        "digital-hardware-design:PORTABLE:1:2",
+        "digital-hardware-design:BUILD:0:2",
+        "digital-hardware-design:BUILD:1",
+        "digital-hardware-design:SERIAL:0",
+        "digital-hardware-design:SERIAL:1",
+        "digital-hardware-design:VIDEO:0",
+        "digital-hardware-design:VIDEO:1:2"
       ],
       "success_criterion": "Recover and preserve the functional interface, separate platform-specific obligations, and compare old and new implementations using the same representative command/response traces.",
       "term_ids": [
@@ -3735,6 +2716,1180 @@
         "dhw-t-0137"
       ],
       "entry": true
+    },
+    {
+      "id": "digital-hardware-design:BUILD:0",
+      "question": "Was the failure behavioral, pin/clock/reset wiring, resource mapping, or a violated timing constraint?",
+      "context": "Functional output differs between simulator and physical device · Mapping and physical-implementation flow · BUILD",
+      "target_ids": [
+        "DHW-FLOW",
+        "DHW-TIMING"
+      ],
+      "term_ids": [
+        "dhw-t-0045",
+        "dhw-t-0219",
+        "dhw-t-0058",
+        "dhw-t-0099",
+        "dhw-t-0091",
+        "dhw-t-0092",
+        "dhw-t-0090",
+        "dhw-t-0069",
+        "dhw-t-0093",
+        "dhw-t-0005",
+        "dhw-t-0052"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Mapping and physical-implementation flow — Was the failure behavioral, pin/clock/reset wiring, resource mapping, or a violated timing constraint?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:BUILD:1",
+      "question": "Does the board actually offer that device, voltage, interface or connection?",
+      "context": "The design is correct but cannot reach the real peripheral · Board clock, pins and I/O interface contract · BUILD",
+      "target_ids": [
+        "DHW-FLOW",
+        "DHW-PERIPHERALS"
+      ],
+      "term_ids": [
+        "dhw-t-0209",
+        "dhw-t-0219",
+        "dhw-t-0058",
+        "dhw-t-0099",
+        "dhw-t-0091",
+        "dhw-t-0092",
+        "dhw-t-0090",
+        "dhw-t-0069",
+        "dhw-t-0093",
+        "dhw-t-0005",
+        "dhw-t-0052"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "2",
+          "level": "toc_only",
+          "why": "Board clock, pins and I/O interface contract — Does the board actually offer that device, voltage, interface or connection?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:TIME:0",
+      "question": "Which register-to-register path, clock skew or external path budget is violated?",
+      "context": "It is correct at slow clock but fails at higher frequency · Path delay and setup/hold margin · TIME",
+      "target_ids": [
+        "DHW-TIMING"
+      ],
+      "term_ids": [
+        "dhw-t-0032",
+        "dhw-t-0084",
+        "dhw-t-0219",
+        "dhw-t-0072",
+        "dhw-t-0073",
+        "dhw-t-0074",
+        "dhw-t-0077",
+        "dhw-t-0075",
+        "dhw-t-0100",
+        "dhw-t-0185",
+        "dhw-t-0216"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "4",
+          "level": "inspected",
+          "why": "Path delay and setup/hold margin — Which register-to-register path, clock skew or external path budget is violated?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:TIME:1",
+      "question": "What ownership/handshake/sampling guarantee prevents a transient violating downstream state?",
+      "context": "Asynchronous signals arrive between clock edges · Clock-domain crossing and metastability · TIME",
+      "target_ids": [
+        "DHW-PHYSICAL-TIMING",
+        "DHW-TIMING"
+      ],
+      "term_ids": [
+        "dhw-t-0079",
+        "dhw-t-0080",
+        "dhw-t-0082",
+        "dhw-t-0188",
+        "dhw-t-0219",
+        "dhw-t-0185",
+        "dhw-t-0084",
+        "dhw-t-0186",
+        "dhw-t-0083",
+        "dhw-t-0216"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "7",
+          "level": "inspected",
+          "why": "Clock-domain crossing and metastability — What ownership/handshake/sampling guarantee prevents a transient violating downstream state?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:BUILD:0:2",
+      "question": "Was the failure behavioral, pin/clock/reset wiring, resource mapping, or a violated timing constraint?",
+      "context": "Functional output differs between simulator and physical device · Mapping and physical-implementation flow · BUILD",
+      "target_ids": [
+        "DHW-FLOW"
+      ],
+      "term_ids": [
+        "dhw-t-0045",
+        "dhw-t-0219",
+        "dhw-t-0058",
+        "dhw-t-0099",
+        "dhw-t-0091",
+        "dhw-t-0092",
+        "dhw-t-0090",
+        "dhw-t-0069",
+        "dhw-t-0093",
+        "dhw-t-0005",
+        "dhw-t-0052"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Mapping and physical-implementation flow — Was the failure behavioral, pin/clock/reset wiring, resource mapping, or a violated timing constraint?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:BUILD:1:2",
+      "question": "Does the board actually offer that device, voltage, interface or connection?",
+      "context": "The design is correct but cannot reach the real peripheral · Board clock, pins and I/O interface contract · BUILD",
+      "target_ids": [
+        "DHW-FLOW"
+      ],
+      "term_ids": [
+        "dhw-t-0209",
+        "dhw-t-0219",
+        "dhw-t-0058",
+        "dhw-t-0099",
+        "dhw-t-0091",
+        "dhw-t-0092",
+        "dhw-t-0090",
+        "dhw-t-0069",
+        "dhw-t-0093",
+        "dhw-t-0005",
+        "dhw-t-0052"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "2",
+          "level": "toc_only",
+          "why": "Board clock, pins and I/O interface contract — Does the board actually offer that device, voltage, interface or connection?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:SERIAL:0",
+      "question": "How does the receiver find the start bit and where is the data sampled?",
+      "context": "Serial bytes are corrupted intermittently · UART bit-center sampling and baud tolerance · SERIAL",
+      "target_ids": [
+        "DHW-UART"
+      ],
+      "term_ids": [
+        "dhw-t-0108",
+        "dhw-t-0112",
+        "dhw-t-0111",
+        "dhw-t-0110",
+        "dhw-t-0049",
+        "dhw-t-0109",
+        "dhw-t-0008",
+        "dhw-t-0079",
+        "dhw-t-0216"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "8",
+          "level": "inspected",
+          "why": "UART bit-center sampling and baud tolerance — How does the receiver find the start bit and where is the data sampled?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:SERIAL:1",
+      "question": "Can sampling be implemented as synchronous enables without creating another clock domain?",
+      "context": "A baud generator seems to need another clock · Clock-enable ticks versus new generated clock domain · SERIAL",
+      "target_ids": [
+        "DHW-UART"
+      ],
+      "term_ids": [
+        "dhw-t-0048",
+        "dhw-t-0049",
+        "dhw-t-0079",
+        "dhw-t-0216",
+        "dhw-t-0219",
+        "dhw-t-0108",
+        "dhw-t-0111",
+        "dhw-t-0110",
+        "dhw-t-0109",
+        "dhw-t-0008",
+        "dhw-t-0072"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "8",
+          "level": "inspected",
+          "why": "Clock-enable ticks versus new generated clock domain — Can sampling be implemented as synchronous enables without creating another clock domain?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:VIDEO:0",
+      "question": "Are pixel ticks, blanking and sync periods generated to match the interface's timing contract?",
+      "context": "Output video is not synchronized · VGA pixel/line/frame timing · VIDEO",
+      "target_ids": [
+        "DHW-VIDEO"
+      ],
+      "term_ids": [
+        "dhw-t-0125",
+        "dhw-t-0126",
+        "dhw-t-0127",
+        "dhw-t-0128",
+        "dhw-t-0130",
+        "dhw-t-0010",
+        "dhw-t-0216"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "13",
+          "level": "toc_only",
+          "why": "VGA pixel/line/frame timing — Are pixel ticks, blanking and sync periods generated to match the interface's timing contract?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:VIDEO:1",
+      "question": "How are screen coordinates converted into glyph or tile indices and pixel data?",
+      "context": "I want text or sprites without storing every pixel · Character and tile-mapped graphics architecture · VIDEO",
+      "target_ids": [
+        "DHW-VIDEO",
+        "DHW-MEMORY"
+      ],
+      "term_ids": [
+        "dhw-t-0125",
+        "dhw-t-0126",
+        "dhw-t-0127",
+        "dhw-t-0128",
+        "dhw-t-0130",
+        "dhw-t-0010",
+        "dhw-t-0216",
+        "dhw-t-0064",
+        "dhw-t-0119",
+        "dhw-t-0056",
+        "dhw-t-0057"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "14",
+          "level": "toc_only",
+          "why": "Character and tile-mapped graphics architecture — How are screen coordinates converted into glyph or tile indices and pixel data?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:PERIPHERAL:0",
+      "question": "What constitutes the complete command, and can errors recover?",
+      "context": "A keyboard or mouse sends transitions that need decoding · Physical event to protocol frame · PERIPHERAL",
+      "target_ids": [
+        "DHW-PERIPHERALS"
+      ],
+      "term_ids": [
+        "dhw-t-0216",
+        "dhw-t-0121",
+        "dhw-t-0122",
+        "dhw-t-0118",
+        "dhw-t-0137"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "Physical event to protocol frame — What constitutes the complete command, and can errors recover?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:PERIPHERAL:1",
+      "question": "What does the target module need to preserve and when can the receiver accept more events?",
+      "context": "Data is valid but not arriving in usable time · Interface buffer and protocol backpressure · PERIPHERAL",
+      "target_ids": [
+        "DHW-PERIPHERALS",
+        "DHW-MEMORY"
+      ],
+      "term_ids": [
+        "dhw-t-0117",
+        "dhw-t-0118",
+        "dhw-t-0193",
+        "dhw-t-0216",
+        "dhw-t-0121",
+        "dhw-t-0122",
+        "dhw-t-0137",
+        "dhw-t-0064",
+        "dhw-t-0119",
+        "dhw-t-0056",
+        "dhw-t-0057"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "10",
+          "level": "toc_only",
+          "why": "Interface buffer and protocol backpressure — What does the target module need to preserve and when can the receiver accept more events?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:PORTABLE:0",
+      "question": "Which HDL constructs describe common hardware, and which rely on Spartan-3 or ISE?",
+      "context": "I can use the RTL concept but not the old tools or board · Portable RTL versus vendor-specific primitives and constraints · PORTABLE",
+      "target_ids": [
+        "DHW-FLOW",
+        "DHW-MEMORY"
+      ],
+      "term_ids": [
+        "dhw-t-0002",
+        "dhw-t-0005",
+        "dhw-t-0059",
+        "dhw-t-0216",
+        "dhw-t-0058",
+        "dhw-t-0099",
+        "dhw-t-0091",
+        "dhw-t-0092",
+        "dhw-t-0090",
+        "dhw-t-0069",
+        "dhw-t-0093"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Portable RTL versus vendor-specific primitives and constraints — Which HDL constructs describe common hardware, and which rely on Spartan-3 or ISE?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:PORTABLE:1",
+      "question": "What functional flexibility, verification route, production cost and technology constraint actually changes?",
+      "context": "I am comparing FPGA configuration with physical ASIC realization · Reprogrammable LUT fabric versus fixed transistor masks · PORTABLE",
+      "target_ids": [
+        "DHW-FLOW",
+        "DHW-LAYOUT",
+        "DHW-FABRICATION"
+      ],
+      "term_ids": [
+        "dhw-t-0058",
+        "dhw-t-0061",
+        "dhw-t-0146",
+        "dhw-t-0169",
+        "dhw-t-0099",
+        "dhw-t-0091",
+        "dhw-t-0092",
+        "dhw-t-0090",
+        "dhw-t-0069",
+        "dhw-t-0093",
+        "dhw-t-0005"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "4",
+          "level": "toc_only",
+          "why": "Reprogrammable LUT fabric versus fixed transistor masks — What functional flexibility, verification route, production cost and technology constraint actually changes?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:COMB:0",
+      "question": "Does every output receive a value for every input combination?",
+      "context": "A previously computed value persists unexpectedly · Unintended latch from incomplete assignment · COMB",
+      "target_ids": [
+        "DHW-COMB"
+      ],
+      "term_ids": [
+        "dhw-t-0006",
+        "dhw-t-0025",
+        "dhw-t-0026",
+        "dhw-t-0027",
+        "dhw-t-0022",
+        "dhw-t-0003",
+        "dhw-t-0010",
+        "dhw-t-0216"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "3",
+          "level": "inspected",
+          "why": "Unintended latch from incomplete assignment — Does every output receive a value for every input combination?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:COMB:1",
+      "question": "Which branch priorities and gate structures are inferred, rather than which line executes first?",
+      "context": "The output is a complex mux or priority circuit · Hardware interpretation of conditional RTL · COMB",
+      "target_ids": [
+        "DHW-COMB"
+      ],
+      "term_ids": [
+        "dhw-t-0002",
+        "dhw-t-0006",
+        "dhw-t-0025",
+        "dhw-t-0026",
+        "dhw-t-0027",
+        "dhw-t-0022",
+        "dhw-t-0003",
+        "dhw-t-0010",
+        "dhw-t-0216",
+        "dhw-t-0040",
+        "dhw-t-0041"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "3",
+          "level": "inspected",
+          "why": "Hardware interpretation of conditional RTL — Which branch priorities and gate structures are inferred, rather than which line executes first?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:CONTROL:0",
+      "question": "Can a limited datapath be reused over multiple cycles with explicit control?",
+      "context": "Arithmetic is broken into repeated small steps · FSM plus datapath and register transfers · CONTROL",
+      "target_ids": [
+        "DHW-STATE"
+      ],
+      "term_ids": [
+        "dhw-t-0032",
+        "dhw-t-0038",
+        "dhw-t-0041",
+        "dhw-t-0216",
+        "dhw-t-0040",
+        "dhw-t-0042",
+        "dhw-t-0050",
+        "dhw-t-0031",
+        "dhw-t-0044",
+        "dhw-t-0045",
+        "dhw-t-0133"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "6",
+          "level": "toc_only",
+          "why": "FSM plus datapath and register transfers — Can a limited datapath be reused over multiple cycles with explicit control?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:COMB:1:2",
+      "question": "Which branch priorities and gate structures are inferred, rather than which line executes first?",
+      "context": "The output is a complex mux or priority circuit · Hardware interpretation of conditional RTL · COMB",
+      "target_ids": [
+        "DHW-COMB",
+        "DHW-DATAPATH"
+      ],
+      "term_ids": [
+        "dhw-t-0002",
+        "dhw-t-0006",
+        "dhw-t-0025",
+        "dhw-t-0026",
+        "dhw-t-0027",
+        "dhw-t-0022",
+        "dhw-t-0003",
+        "dhw-t-0010",
+        "dhw-t-0216",
+        "dhw-t-0040",
+        "dhw-t-0041"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "3",
+          "level": "inspected",
+          "why": "Hardware interpretation of conditional RTL — Which branch priorities and gate structures are inferred, rather than which line executes first?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:STATE:0",
+      "question": "Does the input trace contain several transitions and how does a synchronizer/debouncer recognize one event?",
+      "context": "Mechanical switch causes multiple changes · Contact bounce versus edge detection · STATE",
+      "target_ids": [
+        "DHW-STATE",
+        "DHW-TIMING"
+      ],
+      "term_ids": [
+        "dhw-t-0083",
+        "dhw-t-0031",
+        "dhw-t-0038",
+        "dhw-t-0044",
+        "dhw-t-0032",
+        "dhw-t-0045",
+        "dhw-t-0133",
+        "dhw-t-0010",
+        "dhw-t-0079",
+        "dhw-t-0216",
+        "dhw-t-0219"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "5",
+          "level": "toc_only",
+          "why": "Contact bounce versus edge detection — Does the input trace contain several transitions and how does a synchronizer/debouncer recognize one event?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:STATE:1",
+      "question": "Which history is necessary to determine the next output and transition?",
+      "context": "Behavior must depend on earlier events · Registers and finite-state control · STATE",
+      "target_ids": [
+        "DHW-STATE"
+      ],
+      "term_ids": [
+        "dhw-t-0031",
+        "dhw-t-0038",
+        "dhw-t-0044",
+        "dhw-t-0032",
+        "dhw-t-0045",
+        "dhw-t-0133",
+        "dhw-t-0010",
+        "dhw-t-0079",
+        "dhw-t-0216",
+        "dhw-t-0219"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "4",
+          "level": "toc_only",
+          "why": "Registers and finite-state control — Which history is necessary to determine the next output and transition?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:CONTROL:0:2",
+      "question": "Can a limited datapath be reused over multiple cycles with explicit control?",
+      "context": "Arithmetic is broken into repeated small steps · FSM plus datapath and register transfers · CONTROL",
+      "target_ids": [
+        "DHW-DATAPATH",
+        "DHW-STATE"
+      ],
+      "term_ids": [
+        "dhw-t-0032",
+        "dhw-t-0038",
+        "dhw-t-0041",
+        "dhw-t-0216",
+        "dhw-t-0040",
+        "dhw-t-0042",
+        "dhw-t-0050",
+        "dhw-t-0031",
+        "dhw-t-0044",
+        "dhw-t-0045",
+        "dhw-t-0133"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "6",
+          "level": "toc_only",
+          "why": "FSM plus datapath and register transfers — Can a limited datapath be reused over multiple cycles with explicit control?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:CONTROL:1",
+      "question": "Which tasks change in firmware and which are fixed-time datapath contracts?",
+      "context": "The operation is easier as programmable commands · Microprogrammed or stored-program controller · CONTROL",
+      "target_ids": [
+        "DHW-SOFTCORE",
+        "DHW-DATAPATH"
+      ],
+      "term_ids": [
+        "dhw-t-0041",
+        "dhw-t-0199",
+        "dhw-t-0139",
+        "dhw-t-0140",
+        "dhw-t-0143",
+        "dhw-t-0144",
+        "dhw-t-0038",
+        "dhw-t-0040",
+        "dhw-t-0042",
+        "dhw-t-0050",
+        "dhw-t-0032"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "6",
+          "level": "toc_only",
+          "why": "Microprogrammed or stored-program controller — Which tasks change in firmware and which are fixed-time datapath contracts?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:MEMORY:0",
+      "question": "What memory primitive, port timing and read-during-write behavior does the synthesizer implement?",
+      "context": "I need a small FIFO or buffer inside the FPGA · Registers versus mapped on-chip block RAM · MEMORY",
+      "target_ids": [
+        "DHW-MEMORY"
+      ],
+      "term_ids": [
+        "dhw-t-0057",
+        "dhw-t-0058",
+        "dhw-t-0064",
+        "dhw-t-0119",
+        "dhw-t-0056",
+        "dhw-t-0002",
+        "dhw-t-0059",
+        "dhw-t-0120"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "12",
+          "level": "toc_only",
+          "why": "Registers versus mapped on-chip block RAM — What memory primitive, port timing and read-during-write behavior does the synthesizer implement?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:MEMORY:1",
+      "question": "When is the address/data stable, when can the memory respond, and who arbitrates use?",
+      "context": "My large memory lives outside the FPGA · External SRAM transaction and timing controller · MEMORY",
+      "target_ids": [
+        "DHW-MEMORY"
+      ],
+      "term_ids": [
+        "dhw-t-0058",
+        "dhw-t-0119",
+        "dhw-t-0120",
+        "dhw-t-0216",
+        "dhw-t-0064",
+        "dhw-t-0056",
+        "dhw-t-0057",
+        "dhw-t-0002",
+        "dhw-t-0059"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "11",
+          "level": "toc_only",
+          "why": "External SRAM transaction and timing controller — When is the address/data stable, when can the memory respond, and who arbitrates use?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:SOFTCORE:0",
+      "question": "What operation must be represented as data/instructions instead of fixed wiring?",
+      "context": "The control changes often or needs programs · Processor-based reprogrammable control · SOFTCORE",
+      "target_ids": [
+        "DHW-SOFTCORE",
+        "DHW-DATAPATH"
+      ],
+      "term_ids": [
+        "dhw-t-0139",
+        "dhw-t-0140",
+        "dhw-t-0143",
+        "dhw-t-0144",
+        "dhw-t-0038",
+        "dhw-t-0041",
+        "dhw-t-0040",
+        "dhw-t-0042",
+        "dhw-t-0050",
+        "dhw-t-0032",
+        "dhw-t-0216"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "15",
+          "level": "toc_only",
+          "why": "Processor-based reprogrammable control — What operation must be represented as data/instructions instead of fixed wiring?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:SOFTCORE:1",
+      "question": "Can hardwired hardware perform the work without instruction overhead and with simpler latency?",
+      "context": "Hard timing dominates and operations are fixed · Dedicated state machine or datapath · SOFTCORE",
+      "target_ids": [
+        "DHW-DATAPATH",
+        "DHW-STATE"
+      ],
+      "term_ids": [
+        "dhw-t-0041",
+        "dhw-t-0216",
+        "dhw-t-0236",
+        "dhw-t-0040",
+        "dhw-t-0042",
+        "dhw-t-0050",
+        "dhw-t-0032",
+        "dhw-t-0031",
+        "dhw-t-0038",
+        "dhw-t-0044",
+        "dhw-t-0045"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "6",
+          "level": "toc_only",
+          "why": "Dedicated state machine or datapath — Can hardwired hardware perform the work without instruction overhead and with simpler latency?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:MOS:0",
+      "question": "What load capacitance, fan-out and available current set the transition time?",
+      "context": "A logic gate works, but slower under load · Transistor drive and capacitive switching · MOS",
+      "target_ids": [
+        "DHW-MOS"
+      ],
+      "term_ids": [
+        "dhw-t-0010",
+        "dhw-t-0156",
+        "dhw-t-0148",
+        "dhw-t-0152",
+        "dhw-t-0158",
+        "dhw-t-0155"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "1",
+          "level": "inspected",
+          "why": "Transistor drive and capacitive switching — What load capacitance, fan-out and available current set the transition time?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:MOS:1",
+      "question": "Which dimensions/voltages actually scale and what physical constraints dominate?",
+      "context": "I want smaller gates and better efficiency · Device scaling and interconnect tradeoffs · MOS",
+      "target_ids": [
+        "DHW-MOS",
+        "DHW-LAYOUT"
+      ],
+      "term_ids": [
+        "dhw-t-0167",
+        "dhw-t-0148",
+        "dhw-t-0152",
+        "dhw-t-0158",
+        "dhw-t-0156",
+        "dhw-t-0155",
+        "dhw-t-0171",
+        "dhw-t-0173",
+        "dhw-t-0160",
+        "dhw-t-0161",
+        "dhw-t-0174"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "1",
+          "level": "toc_only",
+          "why": "Device scaling and interconnect tradeoffs — Which dimensions/voltages actually scale and what physical constraints dominate?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:PHYSICALCLOCK:0",
+      "question": "Which path assumptions break when sampling edges do not arrive simultaneously?",
+      "context": "One clock reaches different parts at different times · Clock distribution and skew · PHYSICALCLOCK",
+      "target_ids": [
+        "DHW-PHYSICAL-TIMING"
+      ],
+      "term_ids": [
+        "dhw-t-0185",
+        "dhw-t-0219",
+        "dhw-t-0082",
+        "dhw-t-0080",
+        "dhw-t-0084",
+        "dhw-t-0188",
+        "dhw-t-0186",
+        "dhw-t-0083",
+        "dhw-t-0216"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "7",
+          "level": "inspected",
+          "why": "Clock distribution and skew — Which path assumptions break when sampling edges do not arrive simultaneously?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:PHYSICALCLOCK:1",
+      "question": "Would local sequencing and acknowledgments remove a problematic global timing assumption?",
+      "context": "A globally synchronous design has risky asynchronous boundaries · Handshake, synchronization and self-timed coordination · PHYSICALCLOCK",
+      "target_ids": [
+        "DHW-PHYSICAL-TIMING"
+      ],
+      "term_ids": [
+        "dhw-t-0188",
+        "dhw-t-0185",
+        "dhw-t-0082",
+        "dhw-t-0080",
+        "dhw-t-0084",
+        "dhw-t-0186",
+        "dhw-t-0083",
+        "dhw-t-0216",
+        "dhw-t-0219"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "7",
+          "level": "inspected",
+          "why": "Handshake, synchronization and self-timed coordination — Would local sequencing and acknowledgments remove a problematic global timing assumption?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:SERIAL:1:2",
+      "question": "Can sampling be implemented as synchronous enables without creating another clock domain?",
+      "context": "A baud generator seems to need another clock · Clock-enable ticks versus new generated clock domain · SERIAL",
+      "target_ids": [
+        "DHW-UART",
+        "DHW-TIMING"
+      ],
+      "term_ids": [
+        "dhw-t-0048",
+        "dhw-t-0049",
+        "dhw-t-0079",
+        "dhw-t-0216",
+        "dhw-t-0219",
+        "dhw-t-0108",
+        "dhw-t-0111",
+        "dhw-t-0110",
+        "dhw-t-0109",
+        "dhw-t-0008",
+        "dhw-t-0072"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "8",
+          "level": "inspected",
+          "why": "Clock-enable ticks versus new generated clock domain — Can sampling be implemented as synchronous enables without creating another clock domain?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:LAYOUT:0",
+      "question": "Can an electrically equivalent layout reduce wire/capacitance without violating process rules?",
+      "context": "The circuit is logically correct but physical routing is expensive · Geometry and parasitic interconnect constraints · LAYOUT",
+      "target_ids": [
+        "DHW-LAYOUT",
+        "DHW-MOS"
+      ],
+      "term_ids": [
+        "dhw-t-0008",
+        "dhw-t-0172",
+        "dhw-t-0216",
+        "dhw-t-0171",
+        "dhw-t-0173",
+        "dhw-t-0160",
+        "dhw-t-0161",
+        "dhw-t-0174",
+        "dhw-t-0145",
+        "dhw-t-0179",
+        "dhw-t-0148"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "4",
+          "level": "toc_only",
+          "why": "Geometry and parasitic interconnect constraints — Can an electrically equivalent layout reduce wire/capacitance without violating process rules?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:LAYOUT:1",
+      "question": "Which layer, contact and spacing rule controls a reliable physical implementation?",
+      "context": "Two mask shapes touch or overlap incorrectly · Process design rules and layer semantics · LAYOUT",
+      "target_ids": [
+        "DHW-LAYOUT",
+        "DHW-FABRICATION"
+      ],
+      "term_ids": [
+        "dhw-t-0171",
+        "dhw-t-0173",
+        "dhw-t-0160",
+        "dhw-t-0161",
+        "dhw-t-0174",
+        "dhw-t-0008",
+        "dhw-t-0145",
+        "dhw-t-0172",
+        "dhw-t-0179",
+        "dhw-t-0216",
+        "dhw-t-0168"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "2",
+          "level": "toc_only",
+          "why": "Process design rules and layer semantics — Which layer, contact and spacing rule controls a reliable physical implementation?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:FAB:0",
+      "question": "How is expected yield affected by defect density, chip area and process control?",
+      "context": "Chips from the same mask do not all function · Process defects and yield statistics · FAB",
+      "target_ids": [
+        "DHW-FABRICATION"
+      ],
+      "term_ids": [
+        "dhw-t-0179",
+        "dhw-t-0180",
+        "dhw-t-0168",
+        "dhw-t-0178",
+        "dhw-t-0176",
+        "dhw-t-0182",
+        "dhw-t-0149",
+        "dhw-t-0172",
+        "dhw-t-0174"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Process defects and yield statistics — How is expected yield affected by defect density, chip area and process control?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:FAB:1",
+      "question": "Which layout artifact, design rules and shared fabrication service are actually required?",
+      "context": "I want a one-off custom chip without my own fab · Multiproject chip and design-to-fabrication handoff · FAB",
+      "target_ids": [
+        "DHW-LAYOUT",
+        "DHW-FABRICATION"
+      ],
+      "term_ids": [
+        "dhw-t-0168",
+        "dhw-t-0172",
+        "dhw-t-0171",
+        "dhw-t-0173",
+        "dhw-t-0160",
+        "dhw-t-0161",
+        "dhw-t-0174",
+        "dhw-t-0008",
+        "dhw-t-0145",
+        "dhw-t-0179",
+        "dhw-t-0216"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "4",
+          "level": "toc_only",
+          "why": "Multiproject chip and design-to-fabrication handoff — Which layout artifact, design rules and shared fabrication service are actually required?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:PORTABLE:1:2",
+      "question": "What functional flexibility, verification route, production cost and technology constraint actually changes?",
+      "context": "I am comparing FPGA configuration with physical ASIC realization · Reprogrammable LUT fabric versus fixed transistor masks · PORTABLE",
+      "target_ids": [
+        "DHW-FLOW"
+      ],
+      "term_ids": [
+        "dhw-t-0058",
+        "dhw-t-0061",
+        "dhw-t-0146",
+        "dhw-t-0169",
+        "dhw-t-0099",
+        "dhw-t-0091",
+        "dhw-t-0092",
+        "dhw-t-0090",
+        "dhw-t-0069",
+        "dhw-t-0093",
+        "dhw-t-0005"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "4",
+          "level": "toc_only",
+          "why": "Reprogrammable LUT fabric versus fixed transistor masks — What functional flexibility, verification route, production cost and technology constraint actually changes?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:STATE:0:2",
+      "question": "Does the input trace contain several transitions and how does a synchronizer/debouncer recognize one event?",
+      "context": "Mechanical switch causes multiple changes · Contact bounce versus edge detection · STATE",
+      "target_ids": [
+        "DHW-STATE"
+      ],
+      "term_ids": [
+        "dhw-t-0083",
+        "dhw-t-0031",
+        "dhw-t-0038",
+        "dhw-t-0044",
+        "dhw-t-0032",
+        "dhw-t-0045",
+        "dhw-t-0133",
+        "dhw-t-0010",
+        "dhw-t-0079",
+        "dhw-t-0216",
+        "dhw-t-0219"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "5",
+          "level": "toc_only",
+          "why": "Contact bounce versus edge detection — Does the input trace contain several transitions and how does a synchronizer/debouncer recognize one event?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:TIME:1:2",
+      "question": "What ownership/handshake/sampling guarantee prevents a transient violating downstream state?",
+      "context": "Asynchronous signals arrive between clock edges · Clock-domain crossing and metastability · TIME",
+      "target_ids": [
+        "DHW-TIMING"
+      ],
+      "term_ids": [
+        "dhw-t-0079",
+        "dhw-t-0080",
+        "dhw-t-0082",
+        "dhw-t-0188",
+        "dhw-t-0219",
+        "dhw-t-0185",
+        "dhw-t-0084",
+        "dhw-t-0186",
+        "dhw-t-0083",
+        "dhw-t-0216"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "7",
+          "level": "inspected",
+          "why": "Clock-domain crossing and metastability — What ownership/handshake/sampling guarantee prevents a transient violating downstream state?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:CONTROL:1:2",
+      "question": "Which tasks change in firmware and which are fixed-time datapath contracts?",
+      "context": "The operation is easier as programmable commands · Microprogrammed or stored-program controller · CONTROL",
+      "target_ids": [
+        "DHW-DATAPATH"
+      ],
+      "term_ids": [
+        "dhw-t-0041",
+        "dhw-t-0199",
+        "dhw-t-0139",
+        "dhw-t-0140",
+        "dhw-t-0143",
+        "dhw-t-0144",
+        "dhw-t-0038",
+        "dhw-t-0040",
+        "dhw-t-0042",
+        "dhw-t-0050",
+        "dhw-t-0032"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-CONWAY",
+          "ref": "6",
+          "level": "toc_only",
+          "why": "Microprogrammed or stored-program controller — Which tasks change in firmware and which are fixed-time datapath contracts?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:VIDEO:1:2",
+      "question": "How are screen coordinates converted into glyph or tile indices and pixel data?",
+      "context": "I want text or sprites without storing every pixel · Character and tile-mapped graphics architecture · VIDEO",
+      "target_ids": [
+        "DHW-VIDEO"
+      ],
+      "term_ids": [
+        "dhw-t-0125",
+        "dhw-t-0126",
+        "dhw-t-0127",
+        "dhw-t-0128",
+        "dhw-t-0130",
+        "dhw-t-0010",
+        "dhw-t-0216",
+        "dhw-t-0064",
+        "dhw-t-0119",
+        "dhw-t-0056",
+        "dhw-t-0057"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "14",
+          "level": "toc_only",
+          "why": "Character and tile-mapped graphics architecture — How are screen coordinates converted into glyph or tile indices and pixel data?"
+        }
+      ]
+    },
+    {
+      "id": "digital-hardware-design:PORTABLE:0:2",
+      "question": "Which HDL constructs describe common hardware, and which rely on Spartan-3 or ISE?",
+      "context": "I can use the RTL concept but not the old tools or board · Portable RTL versus vendor-specific primitives and constraints · PORTABLE",
+      "target_ids": [
+        "DHW-FLOW"
+      ],
+      "term_ids": [
+        "dhw-t-0002",
+        "dhw-t-0005",
+        "dhw-t-0059",
+        "dhw-t-0216",
+        "dhw-t-0058",
+        "dhw-t-0099",
+        "dhw-t-0091",
+        "dhw-t-0092",
+        "dhw-t-0090",
+        "dhw-t-0069",
+        "dhw-t-0093"
+      ],
+      "references": [
+        {
+          "source_id": "CHU-VERILOG",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Portable RTL versus vendor-specific primitives and constraints — Which HDL constructs describe common hardware, and which rely on Spartan-3 or ISE?"
+        }
+      ]
     }
   ],
   "relations": [

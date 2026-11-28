@@ -7375,718 +7375,161 @@
         "description": "MCUs, sensor interfaces, design choices and reliability"
       }
     ],
-    "entry_policy": "Curiosity questions can remain ordinary-language. The independently growing domain glossary is a vocabulary landscape, not a list whose terms must all be stuffed into the questions."
-  },
-  "navigation_bridges": [
-    {
-      "id": "PHYS",
-      "question": "PHYS",
-      "term_ids": [
-        "elec-t-0003",
-        "elec-t-0079",
-        "elec-t-0071",
-        "elec-t-0018",
-        "elec-t-0078"
-      ],
-      "choices": [
-        {
-          "label": "I want an everyday circuit from a physical component",
-          "technical_title": "Passive impedance and transistor operating points",
-          "distinguishing_question": "Does the required behavior follow linear passive laws, a transistor operating range, or feedback?",
-          "targets": [
-            "ELEC-PHYS",
-            "ELEC-TRANSISTOR"
-          ],
-          "term_ids": [
-            "elec-t-0003",
-            "elec-t-0079",
-            "elec-t-0071"
-          ],
-          "references": [
-            {
-              "source_id": "ART-3",
-              "ref": "1",
-              "level": "toc_only",
-              "why": "Read Passive impedance and transistor operating points; source printed page 1"
-            }
-          ]
-        },
-        {
-          "label": "My circuit output is correct only under one operating condition",
-          "technical_title": "Device bias and nonideal loading",
-          "distinguishing_question": "Which operating-point or load change invalidates the idealized schematic?",
-          "targets": [
-            "ELEC-TRANSISTOR",
-            "ELEC-OPAMP"
-          ],
-          "term_ids": [
-            "elec-t-0018",
-            "elec-t-0078"
-          ],
-          "references": [
-            {
-              "source_id": "ART-3",
-              "ref": "3",
-              "level": "toc_only",
-              "why": "Read Device bias and nonideal loading; source printed page 131"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "AMPLIFY",
-      "question": "AMPLIFY",
-      "term_ids": [
-        "elec-t-0201",
-        "elec-t-0131",
-        "elec-t-0120",
-        "elec-t-0130",
-        "elec-t-0128",
-        "elec-t-0194"
-      ],
-      "choices": [
-        {
-          "label": "An amplifier is noisy or drifts",
-          "technical_title": "Source noise versus offset and feedback limitations",
-          "distinguishing_question": "Which bandwidth, source resistance and temperature expose the failure?",
-          "targets": [
-            "ELEC-NOISE",
-            "ELEC-OPAMP"
-          ],
-          "term_ids": [
-            "elec-t-0201",
-            "elec-t-0131",
-            "elec-t-0120"
-          ],
-          "references": [
-            {
-              "source_id": "ART-3",
-              "ref": "8",
-              "level": "inspected",
-              "why": "Read Source noise versus offset and feedback limitations; source printed page 473"
-            }
-          ]
-        },
-        {
-          "label": "An amplifier rings or clips",
-          "technical_title": "Loop response or slew/rail limitation",
-          "distinguishing_question": "Is the failure stability, output/current limit or a dynamic range violation?",
-          "targets": [
-            "ELEC-OPAMP",
-            "ELEC-MEASURE"
-          ],
-          "term_ids": [
-            "elec-t-0130",
-            "elec-t-0128",
-            "elec-t-0194"
-          ],
-          "references": [
-            {
-              "source_id": "ART-3",
-              "ref": "4",
-              "level": "toc_only",
-              "why": "Read Loop response or slew/rail limitation; source printed page 223"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "MEASURE",
-      "question": "MEASURE",
-      "term_ids": [
-        "elec-t-0232",
-        "elec-t-0233",
-        "elec-t-0395",
-        "elec-t-0250",
-        "elec-t-0386",
-        "elec-t-0439"
-      ],
-      "choices": [
-        {
-          "label": "Oscilloscope shows ringing only when it is connected",
-          "technical_title": "Probe ground lead or capacitive loading",
-          "distinguishing_question": "Does changing probe return geometry change the waveform?",
-          "targets": [
-            "ELEC-MEASURE",
-            "ELEC-TERMINATION"
-          ],
-          "term_ids": [
-            "elec-t-0232",
-            "elec-t-0233",
-            "elec-t-0395"
-          ],
-          "references": [
-            {
-              "source_id": "HSDD",
-              "ref": "3",
-              "level": "inspected",
-              "why": "Read Probe ground lead or capacitive loading; source printed page 83"
-            }
-          ]
-        },
-        {
-          "label": "Measured signal is noisy under load",
-          "technical_title": "Real supply noise versus instrumentation pickup",
-          "distinguishing_question": "Can measurements separate true ripple, coupled signal and probing artifacts?",
-          "targets": [
-            "ELEC-NOISE",
-            "ELEC-PDN",
-            "ELEC-MEASURE"
-          ],
-          "term_ids": [
-            "elec-t-0250",
-            "elec-t-0386",
-            "elec-t-0439"
-          ],
-          "references": [
-            {
-              "source_id": "ART-3",
-              "ref": "15",
-              "level": "inspected",
-              "why": "Read Real supply noise versus instrumentation pickup; source printed page 1054"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REGULATE",
-      "question": "REGULATE",
-      "term_ids": [
-        "elec-t-0419",
-        "elec-t-0046",
-        "elec-t-0422",
-        "elec-t-0444",
-        "elec-t-0441"
-      ],
-      "choices": [
-        {
-          "label": "I need a clean low-noise voltage rail",
-          "technical_title": "Linear regulator and heat budget",
-          "distinguishing_question": "Can the pass device dissipate required voltage-drop power while maintaining headroom?",
-          "targets": [
-            "ELEC-LINEAR",
-            "ELEC-PDN"
-          ],
-          "term_ids": [
-            "elec-t-0419",
-            "elec-t-0046"
-          ],
-          "references": [
-            {
-              "source_id": "ART-3",
-              "ref": "9",
-              "level": "inspected",
-              "why": "Read Linear regulator and heat budget; source printed page 636"
-            }
-          ]
-        },
-        {
-          "label": "Battery runtime or efficiency matters more than simple output",
-          "technical_title": "Switching conversion and losses",
-          "distinguishing_question": "Can a real switch/inductor stage meet ripple, temperature and budget constraints?",
-          "targets": [
-            "ELEC-CONVERTER",
-            "ELEC-LOSSES"
-          ],
-          "term_ids": [
-            "elec-t-0422",
-            "elec-t-0444",
-            "elec-t-0441"
-          ],
-          "references": [
-            {
-              "source_id": "POWER-3",
-              "ref": "3",
-              "level": "toc_only",
-              "why": "Read Switching conversion and losses; source printed page 43"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "CONVERT",
-      "question": "CONVERT",
-      "term_ids": [
-        "elec-t-0405",
-        "elec-t-0406",
-        "elec-t-0430",
-        "elec-t-0435",
-        "elec-t-0480",
-        "elec-t-0429"
-      ],
-      "choices": [
-        {
-          "label": "I need a different DC voltage",
-          "technical_title": "Volt-second balance and topology",
-          "distinguishing_question": "What voltage/current/isolation constraints distinguish buck, boost and flyback?",
-          "targets": [
-            "ELEC-CONVERTER",
-            "ELEC-TOPOLOGY"
-          ],
-          "term_ids": [
-            "elec-t-0405",
-            "elec-t-0406",
-            "elec-t-0430"
-          ],
-          "references": [
-            {
-              "source_id": "POWER-3",
-              "ref": "2",
-              "level": "inspected",
-              "why": "Read Volt-second balance and topology; source printed page 18"
-            }
-          ]
-        },
-        {
-          "label": "Output changes with load or current suddenly stops flowing",
-          "technical_title": "Continuous versus discontinuous conduction",
-          "distinguishing_question": "Does the current return to zero within a switching cycle?",
-          "targets": [
-            "ELEC-DCM",
-            "ELEC-CONVERTER"
-          ],
-          "term_ids": [
-            "elec-t-0435",
-            "elec-t-0480",
-            "elec-t-0429"
-          ],
-          "references": [
-            {
-              "source_id": "POWER-3",
-              "ref": "5",
-              "level": "toc_only",
-              "why": "Read Continuous versus discontinuous conduction; source printed page 135"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "CONTROL",
-      "question": "CONTROL",
-      "term_ids": [
-        "elec-t-0123",
-        "elec-t-0128",
-        "elec-t-0170",
-        "elec-t-0554",
-        "elec-t-0556",
-        "elec-t-0558"
-      ],
-      "choices": [
-        {
-          "label": "Regulator oscillates or overshoots after a load step",
-          "technical_title": "Plant dynamics and compensator",
-          "distinguishing_question": "Which poles, zeros, sample delays and loop margins cause the transient?",
-          "targets": [
-            "ELEC-CTRL",
-            "ELEC-RHP"
-          ],
-          "term_ids": [
-            "elec-t-0123",
-            "elec-t-0128",
-            "elec-t-0170"
-          ],
-          "references": [
-            {
-              "source_id": "POWER-3",
-              "ref": "9",
-              "level": "toc_only",
-              "why": "Read Plant dynamics and compensator; source printed page 347"
-            }
-          ]
-        },
-        {
-          "label": "The controller has moved from analog to software",
-          "technical_title": "Sampled-data and quantization effects",
-          "distinguishing_question": "Does ADC/DPWM timing or computation delay change stability and resolution?",
-          "targets": [
-            "ELEC-DIGCTRL",
-            "ELEC-CTRL"
-          ],
-          "term_ids": [
-            "elec-t-0554",
-            "elec-t-0556",
-            "elec-t-0558"
-          ],
-          "references": [
-            {
-              "source_id": "POWER-3",
-              "ref": "19",
-              "level": "toc_only",
-              "why": "Read Sampled-data and quantization effects; source printed page 805"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "MAGNETICS",
-      "question": "MAGNETICS",
-      "term_ids": [
-        "elec-t-0488",
-        "elec-t-0492",
-        "elec-t-0036",
-        "elec-t-0051",
-        "elec-t-0481",
-        "elec-t-0052"
-      ],
-      "choices": [
-        {
-          "label": "Transformer overheats or stops transforming as expected",
-          "technical_title": "Core saturation versus copper/core loss",
-          "distinguishing_question": "What flux density, turns, switching period and winding geometry are being violated?",
-          "targets": [
-            "ELEC-MAGNETICS",
-            "ELEC-LOSSES"
-          ],
-          "term_ids": [
-            "elec-t-0488",
-            "elec-t-0492",
-            "elec-t-0036"
-          ],
-          "references": [
-            {
-              "source_id": "POWER-3",
-              "ref": "10",
-              "level": "toc_only",
-              "why": "Read Core saturation versus copper/core loss; source printed page 409"
-            }
-          ]
-        },
-        {
-          "label": "Isolated converter or mains stage",
-          "technical_title": "Isolation, transformer topology and safe implementation",
-          "distinguishing_question": "Which isolation/safety barrier and magnetic reset condition must be met?",
-          "targets": [
-            "ELEC-ISOLATION",
-            "ELEC-MAGNETICS",
-            "ELEC-SAFETY"
-          ],
-          "term_ids": [
-            "elec-t-0051",
-            "elec-t-0481",
-            "elec-t-0052"
-          ],
-          "references": [
-            {
-              "source_id": "POWER-3",
-              "ref": "6",
-              "level": "toc_only",
-              "why": "Read Isolation, transformer topology and safe implementation; source printed page 178"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "INTERCONNECT",
-      "question": "INTERCONNECT",
-      "term_ids": [
-        "elec-t-0256",
-        "elec-t-0329",
-        "elec-t-0258",
-        "elec-t-0330",
-        "elec-t-0337",
-        "elec-t-0335"
-      ],
-      "choices": [
-        {
-          "label": "A signal that is logically valid fails on a cable or PCB",
-          "technical_title": "Distributed edge versus lumped wire",
-          "distinguishing_question": "Is signal rise-time comparable to line propagation time?",
-          "targets": [
-            "ELEC-RISE",
-            "ELEC-TLINE"
-          ],
-          "term_ids": [
-            "elec-t-0256",
-            "elec-t-0329",
-            "elec-t-0258"
-          ],
-          "references": [
-            {
-              "source_id": "HSDD",
-              "ref": "1",
-              "level": "inspected",
-              "why": "Read Distributed edge versus lumped wire; source printed page 7"
-            }
-          ]
-        },
-        {
-          "label": "Ringing or reflections occur on a fast bus",
-          "technical_title": "Characteristic impedance and termination choice",
-          "distinguishing_question": "What happens at the source, far end and at intermediate taps?",
-          "targets": [
-            "ELEC-TERMINATION",
-            "ELEC-TLINE"
-          ],
-          "term_ids": [
-            "elec-t-0330",
-            "elec-t-0337",
-            "elec-t-0335"
-          ],
-          "references": [
-            {
-              "source_id": "HSDD",
-              "ref": "4",
-              "level": "inspected",
-              "why": "Read Characteristic impedance and termination choice; source printed page 160"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "RETURN",
-      "question": "RETURN",
-      "term_ids": [
-        "elec-t-0058",
-        "elec-t-0352",
-        "elec-t-0364",
-        "elec-t-0353",
-        "elec-t-0354",
-        "elec-t-0028"
-      ],
-      "choices": [
-        {
-          "label": "A trace over ground gap behaves differently from a similar trace",
-          "technical_title": "Fast return-current loop and interrupted plane",
-          "distinguishing_question": "Does the return current still have an uninterrupted low-inductance path?",
-          "targets": [
-            "ELEC-RETURN",
-            "ELEC-CROSSTALK"
-          ],
-          "term_ids": [
-            "elec-t-0058",
-            "elec-t-0352",
-            "elec-t-0364"
-          ],
-          "references": [
-            {
-              "source_id": "HSDD",
-              "ref": "5",
-              "level": "inspected",
-              "why": "Read Fast return-current loop and interrupted plane; source printed page 189"
-            }
-          ]
-        },
-        {
-          "label": "Chip switching disrupts neighboring logic",
-          "technical_title": "Ground bounce and shared inductance",
-          "distinguishing_question": "Which output current, package impedance or simultaneous transitions shift ground?",
-          "targets": [
-            "ELEC-GROUNDBOUNCE",
-            "ELEC-PDN"
-          ],
-          "term_ids": [
-            "elec-t-0353",
-            "elec-t-0354",
-            "elec-t-0028"
-          ],
-          "references": [
-            {
-              "source_id": "HSDD",
-              "ref": "2",
-              "level": "inspected",
-              "why": "Read Ground bounce and shared inductance; source printed page 66"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "CLOCK",
-      "question": "CLOCK",
-      "term_ids": [
-        "elec-t-0270",
-        "elec-t-0263",
-        "elec-t-0258",
-        "elec-t-0372",
-        "elec-t-0330",
-        "elec-t-0352"
-      ],
-      "choices": [
-        {
-          "label": "Two synchronous chips fail only at high speed",
-          "technical_title": "Clock skew and setup/hold margins",
-          "distinguishing_question": "Where is the real receiver setup/hold budget lost after flight time?",
-          "targets": [
-            "ELEC-CLOCK",
-            "ELEC-RISE"
-          ],
-          "term_ids": [
-            "elec-t-0270",
-            "elec-t-0263",
-            "elec-t-0258"
-          ],
-          "references": [
-            {
-              "source_id": "HSDD",
-              "ref": "11",
-              "level": "toc_only",
-              "why": "Read Clock skew and setup/hold margins; source printed page 341"
-            }
-          ]
-        },
-        {
-          "label": "Fast edges cross connectors or vias",
-          "technical_title": "Continuity and impedance discontinuity",
-          "distinguishing_question": "Where does the return path cross and where is edge energy reflected?",
-          "targets": [
-            "ELEC-VIA",
-            "ELEC-RETURN",
-            "ELEC-TLINE"
-          ],
-          "term_ids": [
-            "elec-t-0372",
-            "elec-t-0330",
-            "elec-t-0352"
-          ],
-          "references": [
-            {
-              "source_id": "HSDD",
-              "ref": "7",
-              "level": "toc_only",
-              "why": "Read Continuity and impedance discontinuity; source printed page 249"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "INTERFACE",
-      "question": "INTERFACE",
-      "term_ids": [
-        "elec-t-0293",
-        "elec-t-0298",
-        "elec-t-0224",
-        "elec-t-0285",
-        "elec-t-0313",
-        "elec-t-0283"
-      ],
-      "choices": [
-        {
-          "label": "Sensor reports implausible digital values",
-          "technical_title": "Analog front-end versus conversion errors",
-          "distinguishing_question": "Is the source noisy, aliased, mistimed, incorrectly referenced or misinterpreted?",
-          "targets": [
-            "ELEC-ADC",
-            "ELEC-NOISE",
-            "ELEC-INTERFACE"
-          ],
-          "term_ids": [
-            "elec-t-0293",
-            "elec-t-0298",
-            "elec-t-0224"
-          ],
-          "references": [
-            {
-              "source_id": "ART-3",
-              "ref": "13",
-              "level": "toc_only",
-              "why": "Read Analog front-end versus conversion errors; source printed page 879"
-            }
-          ]
-        },
-        {
-          "label": "I need an MCU to command a peripheral or FPGA",
-          "technical_title": "Physical level/protocol versus software",
-          "distinguishing_question": "Which data, voltage, timing and ownership contract crosses the interface?",
-          "targets": [
-            "ELEC-MCU",
-            "ELEC-INTERFACE",
-            "ELEC-PCB"
-          ],
-          "term_ids": [
-            "elec-t-0285",
-            "elec-t-0313",
-            "elec-t-0283"
-          ],
-          "references": [
-            {
-              "source_id": "ART-3",
-              "ref": "14",
-              "level": "toc_only",
-              "why": "Read Physical level/protocol versus software; source printed page 989"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "BOARD",
-      "question": "BOARD",
-      "term_ids": [
-        "elec-t-0585",
-        "elec-t-0388",
-        "elec-t-0364",
-        "elec-t-0244",
-        "elec-t-0622",
-        "elec-t-0611"
-      ],
-      "choices": [
-        {
-          "label": "Schematic works but physical board misbehaves",
-          "technical_title": "Placement, return, supply and connectors",
-          "distinguishing_question": "Are power and signal-current return paths physically intact and observable?",
-          "targets": [
-            "ELEC-PCB",
-            "ELEC-PDN",
-            "ELEC-RETURN"
-          ],
-          "term_ids": [
-            "elec-t-0585",
-            "elec-t-0388",
-            "elec-t-0364"
-          ],
-          "references": [
-            {
-              "source_id": "HSDD",
-              "ref": "5",
-              "level": "inspected",
-              "why": "Read Placement, return, supply and connectors; source printed page 189"
-            }
-          ]
-        },
-        {
-          "label": "Device works only on the bench",
-          "technical_title": "Operational margin, measurement and thermal/safety evidence",
-          "distinguishing_question": "Is real temperature/load/wiring fundamentally different from the prototype?",
-          "targets": [
-            "ELEC-VERIFY",
-            "ELEC-SAFETY",
-            "ELEC-MEASURE"
-          ],
-          "term_ids": [
-            "elec-t-0244",
-            "elec-t-0622",
-            "elec-t-0611"
-          ],
-          "references": [
-            {
-              "source_id": "ART-3",
-              "ref": "15",
-              "level": "toc_only",
-              "why": "Read Operational margin, measurement and thermal/safety evidence; source printed page 1053"
-            }
-          ]
-        }
-      ]
+    "entry_policy": "Curiosity questions can remain ordinary-language. The independently growing domain glossary is a vocabulary landscape, not a list whose terms must all be stuffed into the questions.",
+    "redirects": {
+      "ELEC-CURI-led:PHYS:0": "electronics-engineering:PHYS:0",
+      "ELEC-CURI-led:PHYS:1": "electronics-engineering:PHYS:1",
+      "ELEC-CURI-amplifier:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-CURI-amplifier:AMPLIFY:1": "electronics-engineering:AMPLIFY:1",
+      "ELEC-CURI-regulate:REGULATE:0": "electronics-engineering:REGULATE:0",
+      "ELEC-CURI-regulate:REGULATE:1": "electronics-engineering:REGULATE:1",
+      "ELEC-CURI-regulate:CONTROL:0": "electronics-engineering:CONTROL:0",
+      "ELEC-CURI-regulate:CONTROL:1": "electronics-engineering:CONTROL:1",
+      "ELEC-CURI-convert:CONVERT:0": "electronics-engineering:CONVERT:0",
+      "ELEC-CURI-convert:CONVERT:1": "electronics-engineering:CONVERT:1",
+      "ELEC-CURI-supply:MEASURE:0": "electronics-engineering:MEASURE:0",
+      "ELEC-CURI-supply:MEASURE:1": "electronics-engineering:MEASURE:1",
+      "ELEC-CURI-supply:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-supply:BOARD:1": "electronics-engineering:BOARD:1",
+      "ELEC-CURI-analog-compute:PHYS:0": "electronics-engineering:PHYS:0",
+      "ELEC-CURI-analog-compute:PHYS:1": "electronics-engineering:PHYS:1",
+      "ELEC-CURI-analog-compute:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-CURI-analog-compute:AMPLIFY:1": "electronics-engineering:AMPLIFY:1",
+      "ELEC-CURI-hot:REGULATE:0": "electronics-engineering:REGULATE:0",
+      "ELEC-CURI-hot:REGULATE:1": "electronics-engineering:REGULATE:1",
+      "ELEC-CURI-hot:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
+      "ELEC-CURI-hot:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
+      "ELEC-CURI-noisy:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-CURI-noisy:AMPLIFY:1": "electronics-engineering:AMPLIFY:1",
+      "ELEC-CURI-oscillates:CONTROL:0": "electronics-engineering:CONTROL:0",
+      "ELEC-CURI-oscillates:CONTROL:1": "electronics-engineering:CONTROL:1",
+      "ELEC-CURI-oscillates:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-CURI-oscillates:AMPLIFY:1": "electronics-engineering:AMPLIFY:1",
+      "ELEC-CURI-droops:MEASURE:0": "electronics-engineering:MEASURE:0",
+      "ELEC-CURI-droops:MEASURE:1": "electronics-engineering:MEASURE:1",
+      "ELEC-CURI-droops:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-droops:BOARD:1": "electronics-engineering:BOARD:1",
+      "ELEC-CURI-droops:REGULATE:0": "electronics-engineering:REGULATE:0",
+      "ELEC-CURI-droops:REGULATE:1": "electronics-engineering:REGULATE:1",
+      "ELEC-CURI-wrong-way:CONTROL:0": "electronics-engineering:CONTROL:0",
+      "ELEC-CURI-wrong-way:CONTROL:1": "electronics-engineering:CONTROL:1",
+      "ELEC-CURI-light-load:CONVERT:0": "electronics-engineering:CONVERT:0",
+      "ELEC-CURI-light-load:CONVERT:1": "electronics-engineering:CONVERT:1",
+      "ELEC-CURI-transformer:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
+      "ELEC-CURI-transformer:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
+      "ELEC-CURI-scope:MEASURE:0": "electronics-engineering:MEASURE:0",
+      "ELEC-CURI-scope:MEASURE:1": "electronics-engineering:MEASURE:1",
+      "ELEC-CURI-truth:MEASURE:0": "electronics-engineering:MEASURE:0",
+      "ELEC-CURI-truth:MEASURE:1": "electronics-engineering:MEASURE:1",
+      "ELEC-CURI-adc:INTERFACE:0": "electronics-engineering:INTERFACE:0",
+      "ELEC-CURI-adc:INTERFACE:1": "electronics-engineering:INTERFACE:1",
+      "ELEC-CURI-model:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-model:BOARD:1": "electronics-engineering:BOARD:1",
+      "ELEC-CURI-edge:INTERCONNECT:0": "electronics-engineering:INTERCONNECT:0",
+      "ELEC-CURI-edge:INTERCONNECT:1": "electronics-engineering:INTERCONNECT:1",
+      "ELEC-CURI-ringing:INTERCONNECT:0": "electronics-engineering:INTERCONNECT:0",
+      "ELEC-CURI-ringing:INTERCONNECT:1": "electronics-engineering:INTERCONNECT:1",
+      "ELEC-CURI-ground:RETURN:0": "electronics-engineering:RETURN:0",
+      "ELEC-CURI-ground:RETURN:1": "electronics-engineering:RETURN:1",
+      "ELEC-CURI-crosstalk:RETURN:0": "electronics-engineering:RETURN:0",
+      "ELEC-CURI-crosstalk:RETURN:1": "electronics-engineering:RETURN:1",
+      "ELEC-CURI-crosstalk:CLOCK:0": "electronics-engineering:CLOCK:0",
+      "ELEC-CURI-crosstalk:CLOCK:1": "electronics-engineering:CLOCK:1",
+      "ELEC-CURI-clock:CLOCK:0": "electronics-engineering:CLOCK:0",
+      "ELEC-CURI-clock:CLOCK:1": "electronics-engineering:CLOCK:1",
+      "ELEC-CURI-via:CLOCK:0": "electronics-engineering:CLOCK:0",
+      "ELEC-CURI-via:CLOCK:1": "electronics-engineering:CLOCK:1",
+      "ELEC-CURI-isolate:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
+      "ELEC-CURI-isolate:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
+      "ELEC-CURI-efficiency:CONVERT:0": "electronics-engineering:CONVERT:0",
+      "ELEC-CURI-efficiency:CONVERT:1": "electronics-engineering:CONVERT:1",
+      "ELEC-CURI-efficiency:REGULATE:0": "electronics-engineering:REGULATE:0",
+      "ELEC-CURI-efficiency:REGULATE:1": "electronics-engineering:REGULATE:1",
+      "ELEC-CURI-digital:CONTROL:0": "electronics-engineering:CONTROL:0",
+      "ELEC-CURI-digital:CONTROL:1": "electronics-engineering:CONTROL:1",
+      "ELEC-CURI-magnetic:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
+      "ELEC-CURI-magnetic:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
+      "ELEC-CURI-ac:CONVERT:0": "electronics-engineering:CONVERT:0",
+      "ELEC-CURI-ac:CONVERT:1": "electronics-engineering:CONVERT:1",
+      "ELEC-CURI-ac:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
+      "ELEC-CURI-ac:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
+      "ELEC-CURI-choose:PHYS:0": "electronics-engineering:PHYS:0",
+      "ELEC-CURI-choose:PHYS:1": "electronics-engineering:PHYS:1",
+      "ELEC-CURI-choose:INTERFACE:0": "electronics-engineering:INTERFACE:0",
+      "ELEC-CURI-choose:INTERFACE:1": "electronics-engineering:INTERFACE:1",
+      "ELEC-CURI-sensor:INTERFACE:0": "electronics-engineering:INTERFACE:0",
+      "ELEC-CURI-sensor:INTERFACE:1": "electronics-engineering:INTERFACE:1",
+      "ELEC-CURI-board:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-board:BOARD:1": "electronics-engineering:BOARD:1",
+      "ELEC-CURI-board:RETURN:0": "electronics-engineering:RETURN:0",
+      "ELEC-CURI-board:RETURN:1": "electronics-engineering:RETURN:1",
+      "ELEC-CURI-safe:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-safe:BOARD:1": "electronics-engineering:BOARD:1",
+      "ELEC-CURI-safe:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
+      "ELEC-CURI-safe:MAGNETICS:1": "electronics-engineering:MAGNETICS:1",
+      "ELEC-CURI-confidence:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-confidence:BOARD:1": "electronics-engineering:BOARD:1",
+      "ELEC-CURI-confidence:MEASURE:0": "electronics-engineering:MEASURE:0",
+      "ELEC-CURI-confidence:MEASURE:1": "electronics-engineering:MEASURE:1",
+      "ELEC-CURI-compatibility:INTERFACE:0": "electronics-engineering:INTERFACE:0",
+      "ELEC-CURI-compatibility:INTERFACE:1": "electronics-engineering:INTERFACE:1",
+      "ELEC-CURI-compatibility:BOARD:0": "electronics-engineering:BOARD:0",
+      "ELEC-CURI-compatibility:BOARD:1": "electronics-engineering:BOARD:1",
+      "ELEC-CAP-buck-calculation:CONVERT:0": "electronics-engineering:CONVERT:0:2",
+      "ELEC-CAP-buck-calculation:CONVERT:1": "electronics-engineering:CONVERT:1:2",
+      "ELEC-CAP-probe-loading:MEASURE:0": "electronics-engineering:MEASURE:0:2",
+      "ELEC-CAP-probe-loading:MEASURE:1": "electronics-engineering:MEASURE:1:2",
+      "ELEC-TACIT-sensor-filter:PHYS:0": "electronics-engineering:PHYS:0:2",
+      "ELEC-TACIT-sensor-filter:PHYS:1": "electronics-engineering:PHYS:1:2",
+      "ELEC-TACIT-sensor-filter:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-TACIT-sensor-filter:AMPLIFY:1": "electronics-engineering:AMPLIFY:1:2",
+      "ELEC-TACIT-sensor-filter:INTERFACE:0": "electronics-engineering:INTERFACE:0:2",
+      "ELEC-TACIT-power-transient:MEASURE:0": "electronics-engineering:MEASURE:0:2",
+      "ELEC-TACIT-power-transient:MEASURE:1": "electronics-engineering:MEASURE:1:3",
+      "ELEC-TACIT-power-transient:BOARD:0": "electronics-engineering:BOARD:0:2",
+      "ELEC-TACIT-power-transient:BOARD:1": "electronics-engineering:BOARD:1:2",
+      "ELEC-TACIT-power-transient:REGULATE:0": "electronics-engineering:REGULATE:0:2",
+      "ELEC-TACIT-power-transient:REGULATE:1": "electronics-engineering:REGULATE:1:2",
+      "ELEC-TACIT-power-transient:CONTROL:0": "electronics-engineering:CONTROL:0:2",
+      "ELEC-TACIT-power-transient:CONTROL:1": "electronics-engineering:CONTROL:1:2",
+      "ELEC-TACIT-sensor-chain:AMPLIFY:0": "electronics-engineering:AMPLIFY:0",
+      "ELEC-TACIT-sensor-chain:AMPLIFY:1": "electronics-engineering:AMPLIFY:1:2",
+      "ELEC-TACIT-sensor-chain:INTERFACE:0": "electronics-engineering:INTERFACE:0",
+      "ELEC-TACIT-sensor-chain:INTERFACE:1": "electronics-engineering:INTERFACE:1:2",
+      "ELEC-TACIT-buck-thermal:CONVERT:0": "electronics-engineering:CONVERT:0:2",
+      "ELEC-TACIT-buck-thermal:CONVERT:1": "electronics-engineering:CONVERT:1:2",
+      "ELEC-TACIT-buck-thermal:REGULATE:0": "electronics-engineering:REGULATE:0:3",
+      "ELEC-TACIT-buck-thermal:REGULATE:1": "electronics-engineering:REGULATE:1",
+      "ELEC-TACIT-buck-thermal:CONTROL:0": "electronics-engineering:CONTROL:0:2",
+      "ELEC-TACIT-buck-thermal:CONTROL:1": "electronics-engineering:CONTROL:1:2",
+      "ELEC-TACIT-buck-thermal:MAGNETICS:0": "electronics-engineering:MAGNETICS:0",
+      "ELEC-TACIT-buck-thermal:MAGNETICS:1": "electronics-engineering:MAGNETICS:1:2",
+      "ELEC-TACIT-buck-thermal:BOARD:0": "electronics-engineering:BOARD:0:3",
+      "set:fundamental-circuits": "electronics-engineering:question:fundamental-circuits",
+      "set:power-conversion": "electronics-engineering:question:power-conversion",
+      "set:fast-signals": "electronics-engineering:question:fast-signals",
+      "set:instruments-and-failures": "electronics-engineering:question:instruments-and-failures",
+      "set:devices-and-interfaces": "electronics-engineering:question:devices-and-interfaces",
+      "set:reliable-production": "electronics-engineering:question:reliable-production"
     }
-  ],
-  "landscape_views": [
+  },
+  "nodes": [
     {
-      "id": "fundamental-circuits",
-      "title": "What physical mechanisms produce useful circuit behavior?",
-      "short_label": "Basics",
-      "rationale": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
-      "root_id": "ELEC-ROOT",
-      "node_ids": [
-        "ELEC-ROOT",
+      "id": "electronics-engineering:question:fundamental-circuits",
+      "entry": true,
+      "question": "What physical mechanisms produce useful circuit behavior?",
+      "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
+      "target_ids": [
+        "ELEC-CURI-led",
+        "ELEC-CURI-amplifier",
+        "ELEC-CURI-supply",
+        "ELEC-CURI-analog-compute",
+        "ELEC-CURI-choose",
+        "ELEC-CURI-sensor",
+        "ELEC-CURI-confidence",
+        "ELEC-CURI-compatibility",
+        "ELEC-TACIT-sensor-filter",
+        "ELEC-TACIT-sensor-chain",
         "ELEC-PHYS",
         "ELEC-TRANSISTOR",
         "ELEC-OPAMP",
@@ -8094,23 +7537,26 @@
         "ELEC-ADC",
         "ELEC-MCU"
       ],
-      "family_ids": [
-        "build",
-        "systems"
-      ],
       "term_ids": [
         "elec-t-0118",
         "elec-t-0071"
+      ],
+      "aliases": [
+        "Basics"
       ]
     },
     {
-      "id": "power-conversion",
-      "title": "How can electrical power be transformed, regulated and made safe?",
-      "short_label": "Power",
-      "rationale": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
-      "root_id": "ELEC-ROOT",
-      "node_ids": [
-        "ELEC-ROOT",
+      "id": "electronics-engineering:question:power-conversion",
+      "entry": true,
+      "question": "How can electrical power be transformed, regulated and made safe?",
+      "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
+      "target_ids": [
+        "ELEC-CURI-isolate",
+        "ELEC-CURI-efficiency",
+        "ELEC-CURI-digital",
+        "ELEC-CURI-magnetic",
+        "ELEC-CURI-ac",
+        "ELEC-CAP-buck-calculation",
         "ELEC-LINEAR",
         "ELEC-CONVERTER",
         "ELEC-TOPOLOGY",
@@ -8123,23 +7569,29 @@
         "ELEC-ISOLATION",
         "ELEC-SAFETY"
       ],
-      "family_ids": [
-        "power"
-      ],
       "term_ids": [
         "elec-t-0400",
         "elec-t-0444",
         "elec-t-0120"
-      ]
+      ],
+      "aliases": [
+        "Power"
+      ],
+      "family_id": "power"
     },
     {
-      "id": "fast-signals",
-      "title": "What happens when circuits become physically fast?",
-      "short_label": "Signals",
-      "rationale": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
-      "root_id": "ELEC-ROOT",
-      "node_ids": [
-        "ELEC-ROOT",
+      "id": "electronics-engineering:question:fast-signals",
+      "entry": true,
+      "question": "What happens when circuits become physically fast?",
+      "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
+      "target_ids": [
+        "ELEC-CURI-droops",
+        "ELEC-CURI-edge",
+        "ELEC-CURI-ringing",
+        "ELEC-CURI-ground",
+        "ELEC-CURI-crosstalk",
+        "ELEC-CURI-clock",
+        "ELEC-CURI-via",
         "ELEC-RISE",
         "ELEC-TLINE",
         "ELEC-TERMINATION",
@@ -8149,24 +7601,33 @@
         "ELEC-CLOCK",
         "ELEC-VIA"
       ],
-      "family_ids": [
-        "fast",
-        "failures"
-      ],
       "term_ids": [
         "elec-t-0327",
         "elec-t-0329",
         "elec-t-0058"
+      ],
+      "aliases": [
+        "Signals"
       ]
     },
     {
-      "id": "instruments-and-failures",
-      "title": "How should we investigate a device failure with tools and evidence?",
-      "short_label": "Diagnose",
-      "rationale": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
-      "root_id": "ELEC-ROOT",
-      "node_ids": [
-        "ELEC-ROOT",
+      "id": "electronics-engineering:question:instruments-and-failures",
+      "entry": true,
+      "question": "How should we investigate a device failure with tools and evidence?",
+      "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
+      "target_ids": [
+        "ELEC-CURI-hot",
+        "ELEC-CURI-noisy",
+        "ELEC-CURI-oscillates",
+        "ELEC-CURI-droops",
+        "ELEC-CURI-wrong-way",
+        "ELEC-CURI-light-load",
+        "ELEC-CURI-scope",
+        "ELEC-CURI-truth",
+        "ELEC-CURI-adc",
+        "ELEC-CURI-model",
+        "ELEC-CAP-probe-loading",
+        "ELEC-TACIT-power-transient",
         "ELEC-NOISE",
         "ELEC-MEASURE",
         "ELEC-LINEAR",
@@ -8175,24 +7636,27 @@
         "ELEC-CTRL",
         "ELEC-VERIFY"
       ],
-      "family_ids": [
-        "measure",
-        "failures"
-      ],
       "term_ids": [
         "elec-t-0231",
         "elec-t-0244",
         "elec-t-0197"
+      ],
+      "aliases": [
+        "Diagnose"
       ]
     },
     {
-      "id": "devices-and-interfaces",
-      "title": "How do physical electronics connect to software, sensors and other hardware?",
-      "short_label": "Integrate",
-      "rationale": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
-      "root_id": "ELEC-ROOT",
-      "node_ids": [
-        "ELEC-ROOT",
+      "id": "electronics-engineering:question:devices-and-interfaces",
+      "entry": true,
+      "question": "How do physical electronics connect to software, sensors and other hardware?",
+      "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
+      "target_ids": [
+        "ELEC-CURI-choose",
+        "ELEC-CURI-sensor",
+        "ELEC-CURI-board",
+        "ELEC-CURI-safe",
+        "ELEC-CURI-confidence",
+        "ELEC-CURI-compatibility",
         "ELEC-INTERFACE",
         "ELEC-MCU",
         "ELEC-ADC",
@@ -8201,23 +7665,32 @@
         "ELEC-CLOCK",
         "ELEC-SAFETY"
       ],
-      "family_ids": [
-        "systems"
-      ],
       "term_ids": [
         "elec-t-0293",
         "elec-t-0285",
         "elec-t-0291"
-      ]
+      ],
+      "aliases": [
+        "Integrate"
+      ],
+      "family_id": "systems"
     },
     {
-      "id": "reliable-production",
-      "title": "What is needed after a successful schematic or simulation?",
-      "short_label": "Realization",
-      "rationale": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
-      "root_id": "ELEC-ROOT",
-      "node_ids": [
-        "ELEC-ROOT",
+      "id": "electronics-engineering:question:reliable-production",
+      "entry": true,
+      "question": "What is needed after a successful schematic or simulation?",
+      "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
+      "target_ids": [
+        "ELEC-CURI-scope",
+        "ELEC-CURI-truth",
+        "ELEC-CURI-adc",
+        "ELEC-CURI-model",
+        "ELEC-CURI-choose",
+        "ELEC-CURI-sensor",
+        "ELEC-CURI-board",
+        "ELEC-CURI-safe",
+        "ELEC-CURI-confidence",
+        "ELEC-CURI-compatibility",
         "ELEC-VERIFY",
         "ELEC-PCB",
         "ELEC-RETURN",
@@ -8226,18 +7699,15 @@
         "ELEC-LOSSES",
         "ELEC-MAGNETICS"
       ],
-      "family_ids": [
-        "systems",
-        "measure"
-      ],
       "term_ids": [
         "elec-t-0585",
         "elec-t-0625",
         "elec-t-0445"
+      ],
+      "aliases": [
+        "Realization"
       ]
-    }
-  ],
-  "nodes": [
+    },
     {
       "id": "ELEC-ROOT",
       "parent_id": null,
@@ -9270,9 +8740,6 @@
       "aliases": [
         "transistor switching"
       ],
-      "bridge_ids": [
-        "PHYS"
-      ],
       "term_ids": [
         "elec-t-0071",
         "elec-t-0078",
@@ -9284,7 +8751,11 @@
         "A MOSFET can use a voltage at its gate to alter the conductivity of a channel between source and drain. The small input signal does not supply the load's power; it controls how energy from a separate supply reaches the load. This is why a microcontroller pin can control a motor it cannot directly power.",
         "Choose the transistor for the available gate voltage, load current and switching conditions, not just its threshold voltage. An inductive load also stores energy that needs somewhere to go when current is interrupted. The same switch can be electrically correct and still fail because of heating or transient voltage."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:PHYS:0",
+        "electronics-engineering:PHYS:1"
+      ]
     },
     {
       "id": "ELEC-CURI-amplifier",
@@ -9292,9 +8763,6 @@
       "family_id": "build",
       "aliases": [
         "op-amp sensor amplification"
-      ],
-      "bridge_ids": [
-        "AMPLIFY"
       ],
       "term_ids": [
         "elec-t-0118",
@@ -9307,7 +8775,11 @@
         "A sensor may produce a few millivolts while an ADC needs a much larger signal. An amplifier can use negative feedback to establish a predictable gain: in the ideal noninverting circuit, G=1+Rf/Rg. The feedback makes the gain depend primarily on resistor ratios instead of the amplifier's enormous and variable open-loop gain.",
         "But amplification also magnifies unwanted signals, and the circuit has finite input range, bandwidth, offset and output swing. A differential amplifier can reject voltage common to both sensor leads. Start with the signal's range and bandwidth, the noise you can tolerate and the ADC's constraints; a higher gain is not necessarily a better measurement."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:AMPLIFY:0",
+        "electronics-engineering:AMPLIFY:1"
+      ]
     },
     {
       "id": "ELEC-CURI-regulate",
@@ -9316,10 +8788,6 @@
       "aliases": [
         "power supply",
         "voltage regulator"
-      ],
-      "bridge_ids": [
-        "REGULATE",
-        "CONTROL"
       ],
       "term_ids": [
         "elec-t-0419",
@@ -9332,7 +8800,13 @@
         "A regulator compares a scaled version of its output to a reference. When a load pulls the output down, the error increases and the regulator delivers more energy. The feedback loop seeks a balance at which the sensed voltage matches the reference.",
         "During a sudden load increase, the output capacitor initially supplies the missing current while the control loop responds. Its capacitance, series resistance and the regulator's bandwidth determine the transient. Regulation is therefore both a steady-state accuracy problem and a dynamic energy-delivery problem."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:REGULATE:0",
+        "electronics-engineering:REGULATE:1",
+        "electronics-engineering:CONTROL:0",
+        "electronics-engineering:CONTROL:1"
+      ]
     },
     {
       "id": "ELEC-CURI-convert",
@@ -9341,9 +8815,6 @@
       "aliases": [
         "voltage boost",
         "buck convert"
-      ],
-      "bridge_ids": [
-        "CONVERT"
       ],
       "term_ids": [
         "elec-t-0406",
@@ -9356,7 +8827,11 @@
         "A switching converter alternates between circuit configurations rather than dissipating the entire voltage difference in a pass transistor. An ideal buck converter alternately connects an inductor to the input and a lower-voltage path, so its average output is approximately D·Vin in continuous conduction. A boost converter stores energy in an inductor and then adds its voltage to the supply while releasing that energy to the output.",
         "For an ideal continuous-conduction boost, Vout=Vin/(1−D). These relations come from the inductor needing zero net change in current over a steady cycle. Real converters have switching losses, current limits, ripple and control constraints; duty cycle is only one variable in a viable power design."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:CONVERT:0",
+        "electronics-engineering:CONVERT:1"
+      ]
     },
     {
       "id": "ELEC-CURI-supply",
@@ -9364,10 +8839,6 @@
       "family_id": "build",
       "aliases": [
         "bypass capacitor"
-      ],
-      "bridge_ids": [
-        "MEASURE",
-        "BOARD"
       ],
       "term_ids": [
         "elec-t-0386",
@@ -9379,7 +8850,13 @@
         "A chip can change its current demand much faster than a distant supply can respond through wires and PCB traces. Even a small inductance creates a voltage drop L·di/dt during rapid current changes. A nearby capacitor supplies some of that current through a short local loop.",
         "Capacitance alone is not enough: mounting inductance, series resistance and the path through the ground plane determine how well the capacitor works at high frequency. A large capacitor farther away can supply slower changes, while smaller local capacitors and careful layout handle fast ones."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:MEASURE:0",
+        "electronics-engineering:MEASURE:1",
+        "electronics-engineering:BOARD:0",
+        "electronics-engineering:BOARD:1"
+      ]
     },
     {
       "id": "ELEC-CURI-analog-compute",
@@ -9388,10 +8865,6 @@
       "aliases": [
         "analog filter",
         "circuit computing"
-      ],
-      "bridge_ids": [
-        "PHYS",
-        "AMPLIFY"
       ],
       "term_ids": [
         "elec-t-0148",
@@ -9404,7 +8877,13 @@
         "A resistor feeding a capacitor performs a physical computation. The capacitor voltage changes at a rate proportional to the difference between input and output. Rapid variations have little time to move charge, while sustained input changes eventually pass through. No sampled instructions are required.",
         "The time constant RC connects frequency attenuation and step response. Increasing it rejects faster variations more strongly but slows legitimate changes. More elaborate networks shape several poles and zeros; the choice depends on required precision, speed, noise and power."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:PHYS:0",
+        "electronics-engineering:PHYS:1",
+        "electronics-engineering:AMPLIFY:0",
+        "electronics-engineering:AMPLIFY:1"
+      ]
     },
     {
       "id": "ELEC-CURI-hot",
@@ -9412,10 +8891,6 @@
       "family_id": "failures",
       "aliases": [
         "overheating regulator"
-      ],
-      "bridge_ids": [
-        "REGULATE",
-        "MAGNETICS"
       ],
       "term_ids": [
         "elec-t-0046",
@@ -9427,7 +8902,13 @@
         "A linear regulator converting 12 V to 5 V at 0.5 A dissipates roughly (12−5)·0.5=3.5 W. If the thermal resistance to ambient is 50 °C/W, the idealized temperature rise is 175 °C: the electrical specification can be satisfied while the thermal design is impossible.",
         "Measure the actual input, output and load current, estimate losses, and compare the package and board's thermal path with its limits. A switch-mode converter may remove most of the voltage-drop loss, but it introduces switching and layout constraints. Thermal shutdown is protection, not a normal operating mode."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:REGULATE:0",
+        "electronics-engineering:REGULATE:1",
+        "electronics-engineering:MAGNETICS:0",
+        "electronics-engineering:MAGNETICS:1"
+      ]
     },
     {
       "id": "ELEC-CURI-noisy",
@@ -9435,9 +8916,6 @@
       "family_id": "failures",
       "aliases": [
         "source impedance noise"
-      ],
-      "bridge_ids": [
-        "AMPLIFY"
       ],
       "term_ids": [
         "elec-t-0201",
@@ -9450,7 +8928,11 @@
         "Connecting a sensor can create a new current path, change the amplifier's source impedance or bring in interference through a long cable. The amplifier's input voltage noise, current noise acting on source resistance, and pickup in the wiring then contribute differently.",
         "Short the input locally with an appropriate impedance and compare it with the attached sensor. Change cable routing and inspect the frequency content. A peak at mains frequency suggests a different intervention than broad thermal noise or a narrow oscillation. Avoid treating all unwanted voltage as one noise source."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:AMPLIFY:0",
+        "electronics-engineering:AMPLIFY:1"
+      ]
     },
     {
       "id": "ELEC-CURI-oscillates",
@@ -9458,10 +8940,6 @@
       "family_id": "failures",
       "aliases": [
         "unstable control loop"
-      ],
-      "bridge_ids": [
-        "CONTROL",
-        "AMPLIFY"
       ],
       "term_ids": [
         "elec-t-0128",
@@ -9474,7 +8952,13 @@
         "Negative feedback subtracts an error at low frequency, but a real amplifier and load add phase lag. At some frequency the returned signal can be effectively in phase with the original disturbance; if loop gain is still sufficiently high, the disturbance grows rather than dies out.",
         "The loop's gain and phase margins describe this tendency in a linearized model. A capacitive load, slow sensing path or poorly chosen compensation can change them. Observe the response to a small step and compare oscillation with output saturation and supply behavior; increasing gain can make an otherwise accurate circuit unstable."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:CONTROL:0",
+        "electronics-engineering:CONTROL:1",
+        "electronics-engineering:AMPLIFY:0",
+        "electronics-engineering:AMPLIFY:1"
+      ]
     },
     {
       "id": "ELEC-CURI-droops",
@@ -9483,11 +8967,6 @@
       "aliases": [
         "load step",
         "brownout"
-      ],
-      "bridge_ids": [
-        "MEASURE",
-        "BOARD",
-        "REGULATE"
       ],
       "term_ids": [
         "elec-t-0568",
@@ -9500,7 +8979,15 @@
         "When a processor demands a step in current, an inductor cannot change current instantaneously. The local capacitance supplies the difference; ideally ΔV≈ΔI·Δt/C, with an additional immediate drop from series resistance. The power network must then replenish that energy.",
         "For a 1 A step lasting 10 µs before the supply catches up, 100 µF would lose about 0.1 V from charge alone. Real distributed capacitance and path inductance alter the waveform. A slow voltage measurement may completely miss the transient that resets the processor."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:MEASURE:0",
+        "electronics-engineering:MEASURE:1",
+        "electronics-engineering:BOARD:0",
+        "electronics-engineering:BOARD:1",
+        "electronics-engineering:REGULATE:0",
+        "electronics-engineering:REGULATE:1"
+      ]
     },
     {
       "id": "ELEC-CURI-wrong-way",
@@ -9508,9 +8995,6 @@
       "family_id": "failures",
       "aliases": [
         "boost transient inversion"
-      ],
-      "bridge_ids": [
-        "CONTROL"
       ],
       "term_ids": [
         "elec-t-0170",
@@ -9522,7 +9006,11 @@
         "In a continuous-conduction boost converter, increasing duty cycle initially keeps the switch on longer and delays energy delivery to the output. The inductor eventually builds more current, increasing the output, but at first the output capacitor supplies the load for longer.",
         "This inverse initial response appears as a right-half-plane zero in the small-signal duty-to-output transfer function. It limits achievable feedback bandwidth: demanding a very fast output correction can cause instability. Buck and boost converters can have very different dynamics even when their steady-state voltage equations look similarly simple."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:CONTROL:0",
+        "electronics-engineering:CONTROL:1"
+      ]
     },
     {
       "id": "ELEC-CURI-light-load",
@@ -9530,9 +9018,6 @@
       "family_id": "failures",
       "aliases": [
         "discontinuous current"
-      ],
-      "bridge_ids": [
-        "CONVERT"
       ],
       "term_ids": [
         "elec-t-0435",
@@ -9544,7 +9029,11 @@
         "A converter designed around continuous inductor current may reach zero current between switching cycles at light load. The topology then enters discontinuous conduction and its voltage relation depends on load and inductance as well as duty cycle.",
         "Many controllers also skip pulses or enter burst modes to reduce switching loss. This can improve efficiency but introduce larger low-frequency ripple or audible noise. Measure both light-load consumption and output waveform; a different mode is not automatically a malfunction."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:CONVERT:0",
+        "electronics-engineering:CONVERT:1"
+      ]
     },
     {
       "id": "ELEC-CURI-transformer",
@@ -9552,9 +9041,6 @@
       "family_id": "failures",
       "aliases": [
         "magnetic saturation"
-      ],
-      "bridge_ids": [
-        "MAGNETICS"
       ],
       "term_ids": [
         "elec-t-0488",
@@ -9567,7 +9053,11 @@
         "Magnetic flux changes in response to applied volt-seconds. In a simplified winding, ΔB≈VΔt/(NA), where N is turns and A is core area. Too much volt-second imbalance or too few turns can drive a core into saturation, causing a large magnetizing current.",
         "Increasing switching frequency can reduce flux excursion for fixed voltage and duty, yet increase core losses, switching losses and AC winding resistance. Diagnose heating by distinguishing saturation, copper loss, core loss and semiconductor loss. Frequency does not have a universally monotonic effect on temperature."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:MAGNETICS:0",
+        "electronics-engineering:MAGNETICS:1"
+      ]
     },
     {
       "id": "ELEC-CURI-scope",
@@ -9575,9 +9065,6 @@
       "family_id": "measure",
       "aliases": [
         "oscilloscope artifacts"
-      ],
-      "bridge_ids": [
-        "MEASURE"
       ],
       "term_ids": [
         "elec-t-0232",
@@ -9590,7 +9077,11 @@
         "An oscilloscope probe adds an electrical load, often modeled as resistance in parallel with capacitance. At high frequency even small capacitance can draw appreciable current. A long ground lead adds inductance and can create an artificial ringing circuit.",
         "Compare a short ground spring or appropriate differential probe against the original setup, staying within the probe's ratings. Observe whether the waveform changes when the probing method changes. The instrument is a component in the circuit during measurement, not an invisible observer."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:MEASURE:0",
+        "electronics-engineering:MEASURE:1"
+      ]
     },
     {
       "id": "ELEC-CURI-truth",
@@ -9598,9 +9089,6 @@
       "family_id": "measure",
       "aliases": [
         "waveform artifacts"
-      ],
-      "bridge_ids": [
-        "MEASURE"
       ],
       "term_ids": [
         "elec-t-0250",
@@ -9613,7 +9101,11 @@
         "A switching circuit can produce real ringing, but a probe loop can also intercept its magnetic field. A long ground lead and probe capacitance may generate a resonance that resembles a problem on the board.",
         "Use a controlled low-voltage setup: compare short and long probe-ground connections, probe a nearby reference point, and vary switching speed or load. If the ringing changes mainly with probe geometry, pickup is implicated; if it follows circuit conditions under independent measurement, the circuit is a stronger candidate. Neither observation alone proves the complete mechanism."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:MEASURE:0",
+        "electronics-engineering:MEASURE:1"
+      ]
     },
     {
       "id": "ELEC-CURI-adc",
@@ -9621,9 +9113,6 @@
       "family_id": "measure",
       "aliases": [
         "effective bits"
-      ],
-      "bridge_ids": [
-        "INTERFACE"
       ],
       "term_ids": [
         "elec-t-0296",
@@ -9636,7 +9125,11 @@
         "A 12-bit ADC can represent 4096 nominal levels, but resolution is not accuracy. Quantization, reference error, input noise, offset, nonlinearity and incomplete settling can make successive codes unreliable or systematically wrong.",
         "For a 3.3 V range, one nominal step is about 0.806 mV. If input noise is several millivolts, extra bits may mostly describe noise. Averaging independent zero-mean noise can improve precision, but cannot remove systematic gain or reference error. Test a stable input and a known varying input to distinguish these."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:INTERFACE:0",
+        "electronics-engineering:INTERFACE:1"
+      ]
     },
     {
       "id": "ELEC-CURI-model",
@@ -9644,9 +9137,6 @@
       "family_id": "measure",
       "aliases": [
         "simulation limitations"
-      ],
-      "bridge_ids": [
-        "BOARD"
       ],
       "term_ids": [
         "elec-t-0248",
@@ -9659,7 +9149,11 @@
         "SPICE solves the circuit model you supply, including its component models and assumptions. A simulation using an ideal voltage source, zero-inductance wiring and an ideal switch may miss exactly the physical mechanism that causes a board to fail.",
         "Ask which predictions matter and which parameters could reverse them. Add realistic source resistance, component tolerances, switch parasitics or thermal effects when relevant. Compare predicted and measured waveforms at accessible boundaries. A simulation is useful when it discriminates between designs or diagnoses, not merely when it runs."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:BOARD:0",
+        "electronics-engineering:BOARD:1"
+      ]
     },
     {
       "id": "ELEC-CURI-edge",
@@ -9667,9 +9161,6 @@
       "family_id": "fast",
       "aliases": [
         "edge speed vs clock"
-      ],
-      "bridge_ids": [
-        "INTERCONNECT"
       ],
       "term_ids": [
         "elec-t-0256",
@@ -9682,7 +9173,11 @@
         "A 1 MHz clock may have a 1 ns edge. Interconnect responds to that transition, not the one-microsecond interval between edges. If propagation delay is comparable to rise time, different parts of a trace do not share the same instantaneous voltage.",
         "Impedance discontinuities reflect traveling waves; ringing can cross receiver thresholds again. Controlled impedance, termination and continuous return paths address the physical mechanism. Lowering repetition frequency alone does not slow the edge."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:INTERCONNECT:0",
+        "electronics-engineering:INTERCONNECT:1"
+      ]
     },
     {
       "id": "ELEC-CURI-ringing",
@@ -9690,9 +9185,6 @@
       "family_id": "fast",
       "aliases": [
         "reflection"
-      ],
-      "bridge_ids": [
-        "INTERCONNECT"
       ],
       "term_ids": [
         "elec-t-0335",
@@ -9705,7 +9197,11 @@
         "A signal edge can travel as a wave along a cable or trace. When it encounters a different impedance, some energy reflects. For a load ZL on a line of impedance Z0, the reflection coefficient is (ZL−Z0)/(ZL+Z0). An open end reflects with coefficient +1; a matched load ideally does not reflect.",
         "Multiple reflections can create overshoot or repeated threshold crossings. Termination and controlled impedance address that mechanism, but inductive probing can mimic it. Compare the observed delay with the line's propagation time; ringing unrelated to that delay may have another cause."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:INTERCONNECT:0",
+        "electronics-engineering:INTERCONNECT:1"
+      ]
     },
     {
       "id": "ELEC-CURI-ground",
@@ -9713,9 +9209,6 @@
       "family_id": "fast",
       "aliases": [
         "split ground plane"
-      ],
-      "bridge_ids": [
-        "RETURN"
       ],
       "term_ids": [
         "elec-t-0352",
@@ -9727,7 +9220,11 @@
         "A high-frequency signal's return current tends to follow a low-impedance path near its trace. A slot in the reference plane can force it to detour, enlarging the current loop and increasing inductance and electromagnetic coupling.",
         "The trace may still connect electrically from pin to pin, while its return path has been badly disrupted. This is why moving a trace across a ground split can cause emissions or signal distortion without changing the schematic. Route signals over a continuous reference or provide an intentional return transition."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:RETURN:0",
+        "electronics-engineering:RETURN:1"
+      ]
     },
     {
       "id": "ELEC-CURI-crosstalk",
@@ -9736,10 +9233,6 @@
       "aliases": [
         "crosstalk",
         "ground bounce"
-      ],
-      "bridge_ids": [
-        "RETURN",
-        "CLOCK"
       ],
       "term_ids": [
         "elec-t-0211",
@@ -9751,7 +9244,13 @@
         "Changing voltage on one conductor creates an electric field that couples through mutual capacitance; changing current creates a magnetic field that couples through mutual inductance. A nearby high-impedance victim can therefore see a transient even though there is no intentional electrical connection.",
         "Coupling grows with edge rate and shared routing geometry. More spacing, shorter parallel runs, continuous reference planes and suitable termination can help. Compare victim behavior with the aggressor's transition timing; a glitch synchronized to that edge offers a more specific hypothesis than generic noise."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:RETURN:0",
+        "electronics-engineering:RETURN:1",
+        "electronics-engineering:CLOCK:0",
+        "electronics-engineering:CLOCK:1"
+      ]
     },
     {
       "id": "ELEC-CURI-clock",
@@ -9759,9 +9258,6 @@
       "family_id": "fast",
       "aliases": [
         "clock skew"
-      ],
-      "bridge_ids": [
-        "CLOCK"
       ],
       "term_ids": [
         "elec-t-0270",
@@ -9773,7 +9269,11 @@
         "A clock is a physical signal whose edges arrive at different locations at different times. Different path lengths, buffers, thresholds and loading introduce skew and jitter. Two chips that share a nominal frequency may therefore disagree about exactly when data is valid.",
         "A synchronous interface needs its data to meet setup and hold requirements at the receiver. Slowing the frequency may help setup but need not fix hold violations. Measure or constrain both clock and data paths; for independently timed domains use a protocol that handles uncertainty rather than assuming edges coincide."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:CLOCK:0",
+        "electronics-engineering:CLOCK:1"
+      ]
     },
     {
       "id": "ELEC-CURI-via",
@@ -9781,9 +9281,6 @@
       "family_id": "fast",
       "aliases": [
         "via parasitics"
-      ],
-      "bridge_ids": [
-        "CLOCK"
       ],
       "term_ids": [
         "elec-t-0372",
@@ -9796,7 +9293,11 @@
         "A via or connector changes the geometry of a signal and its return path. At sufficiently fast edge rates, that discontinuity introduces impedance changes, capacitance or inductance, and a via stub can resonate.",
         "A physically small feature can matter when its electrical delay is comparable to a transition time or when it interrupts a concentrated return path. Use the actual stackup and edge bandwidth to judge importance. A low-frequency schematic cannot express these spatial properties."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:CLOCK:0",
+        "electronics-engineering:CLOCK:1"
+      ]
     },
     {
       "id": "ELEC-CURI-isolate",
@@ -9804,9 +9305,6 @@
       "family_id": "power",
       "aliases": [
         "galvanic isolation"
-      ],
-      "bridge_ids": [
-        "MAGNETICS"
       ],
       "term_ids": [
         "elec-t-0051",
@@ -9818,7 +9316,11 @@
         "Isolation prevents a direct conductive connection between two electrical domains while permitting energy or information to cross through a transformer, optical link or other rated barrier. It can break ground loops and, in safety-critical equipment, prevent hazardous potentials from reaching accessible circuits.",
         "Functional isolation and certified safety isolation are different obligations. The latter depends on voltage, transient environment, insulation, creepage, clearance and applicable standards. Do not infer safety from the presence of a transformer alone; use a properly rated module or qualified design review for hazardous voltages."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:MAGNETICS:0",
+        "electronics-engineering:MAGNETICS:1"
+      ]
     },
     {
       "id": "ELEC-CURI-efficiency",
@@ -9826,10 +9328,6 @@
       "family_id": "power",
       "aliases": [
         "converter losses"
-      ],
-      "bridge_ids": [
-        "CONVERT",
-        "REGULATE"
       ],
       "term_ids": [
         "elec-t-0441",
@@ -9842,7 +9340,13 @@
         "Every conversion cycle moves energy through switches, magnetic components and capacitors. Conduction losses often scale with current squared; switching losses arise while voltage and current overlap during transitions; gate charging, core losses and controller consumption add other costs.",
         "A converter can become less efficient at heavy load because of resistive loss and at light load because fixed overhead dominates useful output. Comparing input and output power over load gives an efficiency curve, while thermal measurements help locate where the missing energy goes. One peak-efficiency figure hides the operating landscape."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:CONVERT:0",
+        "electronics-engineering:CONVERT:1",
+        "electronics-engineering:REGULATE:0",
+        "electronics-engineering:REGULATE:1"
+      ]
     },
     {
       "id": "ELEC-CURI-digital",
@@ -9850,9 +9354,6 @@
       "family_id": "power",
       "aliases": [
         "digital power control"
-      ],
-      "bridge_ids": [
-        "CONTROL"
       ],
       "term_ids": [
         "elec-t-0554",
@@ -9864,7 +9365,11 @@
         "A digital controller samples voltage or current, computes a control action and updates a PWM output. It can change algorithms, log behavior and implement nonlinear modes without redesigning analog compensation components.",
         "But sampling, ADC conversion, computation and PWM updates introduce quantization and delay. A continuous-time controller copied directly into software may be unstable if those delays are significant. Define the timing contract and use a model appropriate to the sampled system; hardware protection may still be needed for faults too fast for the software."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:CONTROL:0",
+        "electronics-engineering:CONTROL:1"
+      ]
     },
     {
       "id": "ELEC-CURI-magnetic",
@@ -9872,9 +9377,6 @@
       "family_id": "power",
       "aliases": [
         "magnetics"
-      ],
-      "bridge_ids": [
-        "MAGNETICS"
       ],
       "term_ids": [
         "elec-t-0481",
@@ -9887,7 +9389,11 @@
         "An inductor stores magnetic energy approximately ½LI². Handling large currents or volt-seconds requires enough magnetic material, winding area and thermal capacity. Digital logic can perform many switching operations in tiny transistors without storing comparable macroscopic energy.",
         "Higher switching frequency can reduce the inductance or core size required for a given ripple, but increases other losses. The size of magnetics is a consequence of power, field strength, allowable temperature and frequency—not an indication that the design has simply failed to miniaturize."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:MAGNETICS:0",
+        "electronics-engineering:MAGNETICS:1"
+      ]
     },
     {
       "id": "ELEC-CURI-ac",
@@ -9895,10 +9401,6 @@
       "family_id": "power",
       "aliases": [
         "AC-DC power"
-      ],
-      "bridge_ids": [
-        "CONVERT",
-        "MAGNETICS"
       ],
       "term_ids": [
         "elec-t-0423",
@@ -9911,7 +9413,13 @@
         "A diode bridge selects the polarity of the input so current through the load has one direction, but its output is still pulsating. A reservoir capacitor charges near the input peaks and supplies the load between them. Approximate ripple depends on current, capacitance and the interval between charging pulses.",
         "Charging pulses can produce large peak currents and poor power factor even when average output current is modest. Rectification, filtering, regulation and isolation are separate functions. For mains-powered systems use appropriately rated certified supplies rather than treating a simple bridge schematic as a safe complete design."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:CONVERT:0",
+        "electronics-engineering:CONVERT:1",
+        "electronics-engineering:MAGNETICS:0",
+        "electronics-engineering:MAGNETICS:1"
+      ]
     },
     {
       "id": "ELEC-CURI-choose",
@@ -9919,10 +9427,6 @@
       "family_id": "systems",
       "aliases": [
         "analog versus digital"
-      ],
-      "bridge_ids": [
-        "PHYS",
-        "INTERFACE"
       ],
       "term_ids": [
         "elec-t-0118",
@@ -9935,7 +9439,13 @@
         "An op-amp implements a relationship continuously in electrical signals; a microcontroller samples and computes in software; an FPGA can implement many concurrent precisely timed operations in logic. All three can realize some filters, but differ in latency, bandwidth, precision, power and ease of change.",
         "For a slowly changing sensor, an analog anti-alias filter and microcontroller may suffice. A multi-channel high-rate acquisition system may need FPGA timing and parallel processing, while analog circuitry still protects and conditions its inputs. Choose the boundary between mechanisms, not a favorite device for the entire system."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:PHYS:0",
+        "electronics-engineering:PHYS:1",
+        "electronics-engineering:INTERFACE:0",
+        "electronics-engineering:INTERFACE:1"
+      ]
     },
     {
       "id": "ELEC-CURI-sensor",
@@ -9943,9 +9453,6 @@
       "family_id": "systems",
       "aliases": [
         "sensor interfacing"
-      ],
-      "bridge_ids": [
-        "INTERFACE"
       ],
       "term_ids": [
         "elec-t-0293",
@@ -9958,7 +9465,11 @@
         "A sensor's output must match the receiving computer's electrical and timing contract. A voltage may need scaling, amplification, filtering and protection before reaching an ADC; a digital sensor may need a compatible voltage level and bus protocol.",
         "For an analog input, compare source impedance with the ADC's acquisition requirements. A sampling capacitor can draw brief current pulses and fail to settle even when the sensor's static voltage is correct. Test known input values across range and sample rate; a plausible displayed number is not evidence of accurate acquisition."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:INTERFACE:0",
+        "electronics-engineering:INTERFACE:1"
+      ]
     },
     {
       "id": "ELEC-CURI-board",
@@ -9966,10 +9477,6 @@
       "family_id": "systems",
       "aliases": [
         "PCB design"
-      ],
-      "bridge_ids": [
-        "BOARD",
-        "RETURN"
       ],
       "term_ids": [
         "elec-t-0585",
@@ -9982,7 +9489,13 @@
         "A breadboard demonstrates connectivity, but its wires, contacts and parasitics are part of the circuit. A PCB makes geometry repeatable and allows intentional return paths, local decoupling, thermal spreading and stable connectors.",
         "Begin by defining the actual power, signal and mechanical interfaces. Place components according to current loops and sensitive paths, then route and check electrical rules. On the first board, verify rails and current consumption before enabling expensive loads; compare real signals with the prototype. A PCB can improve repeatability while introducing a new layout-specific failure."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:BOARD:0",
+        "electronics-engineering:BOARD:1",
+        "electronics-engineering:RETURN:0",
+        "electronics-engineering:RETURN:1"
+      ]
     },
     {
       "id": "ELEC-CURI-safe",
@@ -9990,10 +9503,6 @@
       "family_id": "systems",
       "aliases": [
         "scope earth ground"
-      ],
-      "bridge_ids": [
-        "BOARD",
-        "MAGNETICS"
       ],
       "term_ids": [
         "elec-t-0612",
@@ -10006,7 +9515,13 @@
         "The ground clip on many bench oscilloscopes is connected to protective earth. Attaching it to a point that is not at earth potential can create an unintended short, damage equipment or expose the operator to hazardous energy.",
         "For live hazardous circuits, use qualified personnel and equipment explicitly rated for the voltage and measurement category; use suitable isolation or differential measurement where required. Never defeat protective earth to make a reading. Practice measurement diagnosis on a current-limited low-voltage circuit first."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:BOARD:0",
+        "electronics-engineering:BOARD:1",
+        "electronics-engineering:MAGNETICS:0",
+        "electronics-engineering:MAGNETICS:1"
+      ]
     },
     {
       "id": "ELEC-CURI-confidence",
@@ -10014,10 +9529,6 @@
       "family_id": "systems",
       "aliases": [
         "engineering verification"
-      ],
-      "bridge_ids": [
-        "BOARD",
-        "MEASURE"
       ],
       "term_ids": [
         "elec-t-0622",
@@ -10030,7 +9541,13 @@
         "A device works under a particular set of conditions, not universally. A power supply that starts with no load may fail at load transients; a communication interface that works with a short cable may fail with realistic wiring; a prototype may overheat only after several minutes.",
         "Define the use envelope, then test the conditions most likely to reveal consequential failures: load, supply, temperature, timing, tolerances and recovery. Observe internal quantities where they distinguish causes. A passing simulation, datasheet calculation and bench run support different parts of the claim."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:BOARD:0",
+        "electronics-engineering:BOARD:1",
+        "electronics-engineering:MEASURE:0",
+        "electronics-engineering:MEASURE:1"
+      ]
     },
     {
       "id": "ELEC-CURI-compatibility",
@@ -10038,10 +9555,6 @@
       "family_id": "systems",
       "aliases": [
         "system context"
-      ],
-      "bridge_ids": [
-        "INTERFACE",
-        "BOARD"
       ],
       "term_ids": [
         "elec-t-0617",
@@ -10054,7 +9567,13 @@
         "A datasheet describes a component under stated conditions. A part with adequate nominal voltage and current ratings may still fail because of transient energy, temperature, gate drive, package thermal path or a difference in pinout and control behavior.",
         "A replacement part should satisfy the interface and operating envelope, not just the headline rating. Compare the parameters that govern the actual circuit: for a MOSFET, for example, resistance at the available gate voltage, safe operating area and switching charge may matter more than the advertised threshold."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "electronics-engineering:INTERFACE:0",
+        "electronics-engineering:INTERFACE:1",
+        "electronics-engineering:BOARD:0",
+        "electronics-engineering:BOARD:1"
+      ]
     },
     {
       "id": "ELEC-CAP-buck-calculation",
@@ -10063,11 +9582,9 @@
       "aliases": [],
       "question_type": "execution",
       "task_scope": "capability_family",
-      "bridge_ids": [
-        "CONVERT"
-      ],
       "target_ids": [
-        "ELEC-CONVERTER"
+        "electronics-engineering:CONVERT:0:2",
+        "electronics-engineering:CONVERT:1:2"
       ],
       "success_criterion": "From voltage, current, frequency and inductance assumptions, calculate ideal conversion and ripple with consistent units and check operating-mode assumptions.",
       "term_ids": [
@@ -10084,11 +9601,9 @@
       "aliases": [],
       "question_type": "empirical_investigation",
       "task_scope": "capability_family",
-      "bridge_ids": [
-        "MEASURE"
-      ],
       "target_ids": [
-        "ELEC-MEASURE"
+        "electronics-engineering:MEASURE:0:2",
+        "electronics-engineering:MEASURE:1:2"
       ],
       "success_criterion": "Compare properly grounded measurements with alternative probe configurations and establish whether the observed ringing persists.",
       "term_ids": [
@@ -10103,11 +9618,6 @@
       "family_id": "build",
       "question": "Can I remove 1 kHz interference without making a sensor too slow to respond?",
       "aliases": [],
-      "bridge_ids": [
-        "PHYS",
-        "AMPLIFY",
-        "INTERFACE"
-      ],
       "term_ids": [
         "elec-t-0148",
         "elec-t-0188",
@@ -10124,10 +9634,11 @@
         "Choose 3.3 kΩ and 1 µF: RC=3.3 ms, about 4.8% residual interference and 0.23% step error. At 5 ms the upper bound is 1.09 ms, so no first-order RC meets both requirements. Consider a notch or higher-order filter; check loading, ADC sampling and tolerances. This is Operation2Bminor's model, not a tested circuit."
       ],
       "target_ids": [
-        "ELEC-PHYS",
-        "ELEC-OPAMP",
-        "ELEC-NOISE",
-        "ELEC-ADC"
+        "electronics-engineering:PHYS:0:2",
+        "electronics-engineering:PHYS:1:2",
+        "electronics-engineering:AMPLIFY:0",
+        "electronics-engineering:AMPLIFY:1:2",
+        "electronics-engineering:INTERFACE:0:2"
       ],
       "entry": true
     },
@@ -10136,12 +9647,6 @@
       "family_id": "failures",
       "question": "Can I stop a small processor board from resetting whenever its radio transmits?",
       "aliases": [],
-      "bridge_ids": [
-        "MEASURE",
-        "BOARD",
-        "REGULATE",
-        "CONTROL"
-      ],
       "term_ids": [
         "elec-t-0568",
         "elec-t-0386",
@@ -10159,10 +9664,14 @@
         "Check regulator stability with the chosen output capacitor, and repeat with representative burst patterns and source impedance. The calculation is a first-order energy bound, not a hardware-verified fix."
       ],
       "target_ids": [
-        "ELEC-MEASURE",
-        "ELEC-PDN",
-        "ELEC-CONVERTER",
-        "ELEC-CTRL"
+        "electronics-engineering:MEASURE:0:2",
+        "electronics-engineering:MEASURE:1:3",
+        "electronics-engineering:BOARD:0:2",
+        "electronics-engineering:BOARD:1:2",
+        "electronics-engineering:REGULATE:0:2",
+        "electronics-engineering:REGULATE:1:2",
+        "electronics-engineering:CONTROL:0:2",
+        "electronics-engineering:CONTROL:1:2"
       ],
       "entry": true
     },
@@ -10171,10 +9680,6 @@
       "family_id": "build",
       "question": "Can I turn a millivolt sensor into a useful digital measurement without throwing away its information?",
       "aliases": [],
-      "bridge_ids": [
-        "AMPLIFY",
-        "INTERFACE"
-      ],
       "term_ids": [
         "elec-t-0118",
         "elec-t-0138",
@@ -10192,10 +9697,10 @@
         "Test a stable input, small known steps and the endpoints using independent reference measurements. Compare noise distributions with and without the sensor attached. A successful ADC-code demonstration does not establish the sensor's physical accuracy."
       ],
       "target_ids": [
-        "ELEC-OPAMP",
-        "ELEC-NOISE",
-        "ELEC-ADC",
-        "ELEC-INTERFACE"
+        "electronics-engineering:AMPLIFY:0",
+        "electronics-engineering:AMPLIFY:1:2",
+        "electronics-engineering:INTERFACE:0",
+        "electronics-engineering:INTERFACE:1:2"
       ],
       "entry": true
     },
@@ -10204,13 +9709,6 @@
       "family_id": "build",
       "question": "Can I power a 5 V digital device from 12 V without overheating the regulator?",
       "aliases": [],
-      "bridge_ids": [
-        "CONVERT",
-        "REGULATE",
-        "CONTROL",
-        "MAGNETICS",
-        "BOARD"
-      ],
       "term_ids": [
         "elec-t-0406",
         "elec-t-0405",
@@ -10228,14 +9726,948 @@
         "Use a current-limited low-voltage source and an electronic load to verify startup, step response and thermal behavior. The assumed efficiency and ideal ripple formula do not certify component ratings or loop stability."
       ],
       "target_ids": [
-        "ELEC-CONVERTER",
-        "ELEC-LOSSES",
-        "ELEC-LINEAR",
-        "ELEC-MAGNETICS",
-        "ELEC-CTRL",
-        "ELEC-PCB"
+        "electronics-engineering:CONVERT:0:2",
+        "electronics-engineering:CONVERT:1:2",
+        "electronics-engineering:REGULATE:0:3",
+        "electronics-engineering:REGULATE:1",
+        "electronics-engineering:CONTROL:0:2",
+        "electronics-engineering:CONTROL:1:2",
+        "electronics-engineering:MAGNETICS:0",
+        "electronics-engineering:MAGNETICS:1:2",
+        "electronics-engineering:BOARD:0:3"
       ],
       "entry": true
+    },
+    {
+      "id": "electronics-engineering:PHYS:0",
+      "question": "Does the required behavior follow linear passive laws, a transistor operating range, or feedback?",
+      "context": "I want an everyday circuit from a physical component · Passive impedance and transistor operating points · PHYS",
+      "target_ids": [
+        "ELEC-PHYS",
+        "ELEC-TRANSISTOR"
+      ],
+      "term_ids": [
+        "elec-t-0003",
+        "elec-t-0079",
+        "elec-t-0071"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "1",
+          "level": "toc_only",
+          "why": "Read Passive impedance and transistor operating points; source printed page 1"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:PHYS:1",
+      "question": "Which operating-point or load change invalidates the idealized schematic?",
+      "context": "My circuit output is correct only under one operating condition · Device bias and nonideal loading · PHYS",
+      "target_ids": [
+        "ELEC-TRANSISTOR",
+        "ELEC-OPAMP"
+      ],
+      "term_ids": [
+        "elec-t-0018",
+        "elec-t-0078"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "3",
+          "level": "toc_only",
+          "why": "Read Device bias and nonideal loading; source printed page 131"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:AMPLIFY:0",
+      "question": "Which bandwidth, source resistance and temperature expose the failure?",
+      "context": "An amplifier is noisy or drifts · Source noise versus offset and feedback limitations · AMPLIFY",
+      "target_ids": [
+        "ELEC-NOISE",
+        "ELEC-OPAMP"
+      ],
+      "term_ids": [
+        "elec-t-0201",
+        "elec-t-0131",
+        "elec-t-0120"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "8",
+          "level": "inspected",
+          "why": "Read Source noise versus offset and feedback limitations; source printed page 473"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:AMPLIFY:1",
+      "question": "Is the failure stability, output/current limit or a dynamic range violation?",
+      "context": "An amplifier rings or clips · Loop response or slew/rail limitation · AMPLIFY",
+      "target_ids": [
+        "ELEC-OPAMP",
+        "ELEC-MEASURE"
+      ],
+      "term_ids": [
+        "elec-t-0130",
+        "elec-t-0128",
+        "elec-t-0194"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "4",
+          "level": "toc_only",
+          "why": "Read Loop response or slew/rail limitation; source printed page 223"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:REGULATE:0",
+      "question": "Can the pass device dissipate required voltage-drop power while maintaining headroom?",
+      "context": "I need a clean low-noise voltage rail · Linear regulator and heat budget · REGULATE",
+      "target_ids": [
+        "ELEC-LINEAR",
+        "ELEC-PDN"
+      ],
+      "term_ids": [
+        "elec-t-0419",
+        "elec-t-0046"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "9",
+          "level": "inspected",
+          "why": "Read Linear regulator and heat budget; source printed page 636"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:REGULATE:1",
+      "question": "Can a real switch/inductor stage meet ripple, temperature and budget constraints?",
+      "context": "Battery runtime or efficiency matters more than simple output · Switching conversion and losses · REGULATE",
+      "target_ids": [
+        "ELEC-CONVERTER",
+        "ELEC-LOSSES"
+      ],
+      "term_ids": [
+        "elec-t-0422",
+        "elec-t-0444",
+        "elec-t-0441"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "3",
+          "level": "toc_only",
+          "why": "Read Switching conversion and losses; source printed page 43"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:CONTROL:0",
+      "question": "Which poles, zeros, sample delays and loop margins cause the transient?",
+      "context": "Regulator oscillates or overshoots after a load step · Plant dynamics and compensator · CONTROL",
+      "target_ids": [
+        "ELEC-CTRL",
+        "ELEC-RHP"
+      ],
+      "term_ids": [
+        "elec-t-0123",
+        "elec-t-0128",
+        "elec-t-0170"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "Read Plant dynamics and compensator; source printed page 347"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:CONTROL:1",
+      "question": "Does ADC/DPWM timing or computation delay change stability and resolution?",
+      "context": "The controller has moved from analog to software · Sampled-data and quantization effects · CONTROL",
+      "target_ids": [
+        "ELEC-DIGCTRL",
+        "ELEC-CTRL"
+      ],
+      "term_ids": [
+        "elec-t-0554",
+        "elec-t-0556",
+        "elec-t-0558"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "19",
+          "level": "toc_only",
+          "why": "Read Sampled-data and quantization effects; source printed page 805"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:CONVERT:0",
+      "question": "What voltage/current/isolation constraints distinguish buck, boost and flyback?",
+      "context": "I need a different DC voltage · Volt-second balance and topology · CONVERT",
+      "target_ids": [
+        "ELEC-CONVERTER",
+        "ELEC-TOPOLOGY"
+      ],
+      "term_ids": [
+        "elec-t-0405",
+        "elec-t-0406",
+        "elec-t-0430"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Read Volt-second balance and topology; source printed page 18"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:CONVERT:1",
+      "question": "Does the current return to zero within a switching cycle?",
+      "context": "Output changes with load or current suddenly stops flowing · Continuous versus discontinuous conduction · CONVERT",
+      "target_ids": [
+        "ELEC-DCM",
+        "ELEC-CONVERTER"
+      ],
+      "term_ids": [
+        "elec-t-0435",
+        "elec-t-0480",
+        "elec-t-0429"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "5",
+          "level": "toc_only",
+          "why": "Read Continuous versus discontinuous conduction; source printed page 135"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:MEASURE:0",
+      "question": "Does changing probe return geometry change the waveform?",
+      "context": "Oscilloscope shows ringing only when it is connected · Probe ground lead or capacitive loading · MEASURE",
+      "target_ids": [
+        "ELEC-MEASURE",
+        "ELEC-TERMINATION"
+      ],
+      "term_ids": [
+        "elec-t-0232",
+        "elec-t-0233",
+        "elec-t-0395"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "3",
+          "level": "inspected",
+          "why": "Read Probe ground lead or capacitive loading; source printed page 83"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:MEASURE:1",
+      "question": "Can measurements separate true ripple, coupled signal and probing artifacts?",
+      "context": "Measured signal is noisy under load · Real supply noise versus instrumentation pickup · MEASURE",
+      "target_ids": [
+        "ELEC-NOISE",
+        "ELEC-PDN",
+        "ELEC-MEASURE"
+      ],
+      "term_ids": [
+        "elec-t-0250",
+        "elec-t-0386",
+        "elec-t-0439"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "15",
+          "level": "inspected",
+          "why": "Read Real supply noise versus instrumentation pickup; source printed page 1054"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:BOARD:0",
+      "question": "Are power and signal-current return paths physically intact and observable?",
+      "context": "Schematic works but physical board misbehaves · Placement, return, supply and connectors · BOARD",
+      "target_ids": [
+        "ELEC-PCB",
+        "ELEC-PDN",
+        "ELEC-RETURN"
+      ],
+      "term_ids": [
+        "elec-t-0585",
+        "elec-t-0388",
+        "elec-t-0364"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "5",
+          "level": "inspected",
+          "why": "Read Placement, return, supply and connectors; source printed page 189"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:BOARD:1",
+      "question": "Is real temperature/load/wiring fundamentally different from the prototype?",
+      "context": "Device works only on the bench · Operational margin, measurement and thermal/safety evidence · BOARD",
+      "target_ids": [
+        "ELEC-VERIFY",
+        "ELEC-SAFETY",
+        "ELEC-MEASURE"
+      ],
+      "term_ids": [
+        "elec-t-0244",
+        "elec-t-0622",
+        "elec-t-0611"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "15",
+          "level": "toc_only",
+          "why": "Read Operational margin, measurement and thermal/safety evidence; source printed page 1053"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:MAGNETICS:0",
+      "question": "What flux density, turns, switching period and winding geometry are being violated?",
+      "context": "Transformer overheats or stops transforming as expected · Core saturation versus copper/core loss · MAGNETICS",
+      "target_ids": [
+        "ELEC-MAGNETICS",
+        "ELEC-LOSSES"
+      ],
+      "term_ids": [
+        "elec-t-0488",
+        "elec-t-0492",
+        "elec-t-0036"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "10",
+          "level": "toc_only",
+          "why": "Read Core saturation versus copper/core loss; source printed page 409"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:MAGNETICS:1",
+      "question": "Which isolation/safety barrier and magnetic reset condition must be met?",
+      "context": "Isolated converter or mains stage · Isolation, transformer topology and safe implementation · MAGNETICS",
+      "target_ids": [
+        "ELEC-ISOLATION",
+        "ELEC-MAGNETICS",
+        "ELEC-SAFETY"
+      ],
+      "term_ids": [
+        "elec-t-0051",
+        "elec-t-0481",
+        "elec-t-0052"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "6",
+          "level": "toc_only",
+          "why": "Read Isolation, transformer topology and safe implementation; source printed page 178"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:INTERFACE:0",
+      "question": "Is the source noisy, aliased, mistimed, incorrectly referenced or misinterpreted?",
+      "context": "Sensor reports implausible digital values · Analog front-end versus conversion errors · INTERFACE",
+      "target_ids": [
+        "ELEC-ADC",
+        "ELEC-NOISE",
+        "ELEC-INTERFACE"
+      ],
+      "term_ids": [
+        "elec-t-0293",
+        "elec-t-0298",
+        "elec-t-0224"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "13",
+          "level": "toc_only",
+          "why": "Read Analog front-end versus conversion errors; source printed page 879"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:INTERFACE:1",
+      "question": "Which data, voltage, timing and ownership contract crosses the interface?",
+      "context": "I need an MCU to command a peripheral or FPGA · Physical level/protocol versus software · INTERFACE",
+      "target_ids": [
+        "ELEC-MCU",
+        "ELEC-INTERFACE",
+        "ELEC-PCB"
+      ],
+      "term_ids": [
+        "elec-t-0285",
+        "elec-t-0313",
+        "elec-t-0283"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "14",
+          "level": "toc_only",
+          "why": "Read Physical level/protocol versus software; source printed page 989"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:INTERCONNECT:0",
+      "question": "Is signal rise-time comparable to line propagation time?",
+      "context": "A signal that is logically valid fails on a cable or PCB · Distributed edge versus lumped wire · INTERCONNECT",
+      "target_ids": [
+        "ELEC-RISE",
+        "ELEC-TLINE"
+      ],
+      "term_ids": [
+        "elec-t-0256",
+        "elec-t-0329",
+        "elec-t-0258"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "1",
+          "level": "inspected",
+          "why": "Read Distributed edge versus lumped wire; source printed page 7"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:INTERCONNECT:1",
+      "question": "What happens at the source, far end and at intermediate taps?",
+      "context": "Ringing or reflections occur on a fast bus · Characteristic impedance and termination choice · INTERCONNECT",
+      "target_ids": [
+        "ELEC-TERMINATION",
+        "ELEC-TLINE"
+      ],
+      "term_ids": [
+        "elec-t-0330",
+        "elec-t-0337",
+        "elec-t-0335"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "4",
+          "level": "inspected",
+          "why": "Read Characteristic impedance and termination choice; source printed page 160"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:RETURN:0",
+      "question": "Does the return current still have an uninterrupted low-inductance path?",
+      "context": "A trace over ground gap behaves differently from a similar trace · Fast return-current loop and interrupted plane · RETURN",
+      "target_ids": [
+        "ELEC-RETURN",
+        "ELEC-CROSSTALK"
+      ],
+      "term_ids": [
+        "elec-t-0058",
+        "elec-t-0352",
+        "elec-t-0364"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "5",
+          "level": "inspected",
+          "why": "Read Fast return-current loop and interrupted plane; source printed page 189"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:RETURN:1",
+      "question": "Which output current, package impedance or simultaneous transitions shift ground?",
+      "context": "Chip switching disrupts neighboring logic · Ground bounce and shared inductance · RETURN",
+      "target_ids": [
+        "ELEC-GROUNDBOUNCE",
+        "ELEC-PDN"
+      ],
+      "term_ids": [
+        "elec-t-0353",
+        "elec-t-0354",
+        "elec-t-0028"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Read Ground bounce and shared inductance; source printed page 66"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:CLOCK:0",
+      "question": "Where is the real receiver setup/hold budget lost after flight time?",
+      "context": "Two synchronous chips fail only at high speed · Clock skew and setup/hold margins · CLOCK",
+      "target_ids": [
+        "ELEC-CLOCK",
+        "ELEC-RISE"
+      ],
+      "term_ids": [
+        "elec-t-0270",
+        "elec-t-0263",
+        "elec-t-0258"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "11",
+          "level": "toc_only",
+          "why": "Read Clock skew and setup/hold margins; source printed page 341"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:CLOCK:1",
+      "question": "Where does the return path cross and where is edge energy reflected?",
+      "context": "Fast edges cross connectors or vias · Continuity and impedance discontinuity · CLOCK",
+      "target_ids": [
+        "ELEC-VIA",
+        "ELEC-RETURN",
+        "ELEC-TLINE"
+      ],
+      "term_ids": [
+        "elec-t-0372",
+        "elec-t-0330",
+        "elec-t-0352"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "7",
+          "level": "toc_only",
+          "why": "Read Continuity and impedance discontinuity; source printed page 249"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:CONVERT:0:2",
+      "question": "What voltage/current/isolation constraints distinguish buck, boost and flyback?",
+      "context": "I need a different DC voltage · Volt-second balance and topology · CONVERT",
+      "target_ids": [
+        "ELEC-CONVERTER"
+      ],
+      "term_ids": [
+        "elec-t-0405",
+        "elec-t-0406",
+        "elec-t-0430"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Read Volt-second balance and topology; source printed page 18"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:CONVERT:1:2",
+      "question": "Does the current return to zero within a switching cycle?",
+      "context": "Output changes with load or current suddenly stops flowing · Continuous versus discontinuous conduction · CONVERT",
+      "target_ids": [
+        "ELEC-CONVERTER"
+      ],
+      "term_ids": [
+        "elec-t-0435",
+        "elec-t-0480",
+        "elec-t-0429"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "5",
+          "level": "toc_only",
+          "why": "Read Continuous versus discontinuous conduction; source printed page 135"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:MEASURE:0:2",
+      "question": "Does changing probe return geometry change the waveform?",
+      "context": "Oscilloscope shows ringing only when it is connected · Probe ground lead or capacitive loading · MEASURE",
+      "target_ids": [
+        "ELEC-MEASURE"
+      ],
+      "term_ids": [
+        "elec-t-0232",
+        "elec-t-0233",
+        "elec-t-0395"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "3",
+          "level": "inspected",
+          "why": "Read Probe ground lead or capacitive loading; source printed page 83"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:MEASURE:1:2",
+      "question": "Can measurements separate true ripple, coupled signal and probing artifacts?",
+      "context": "Measured signal is noisy under load · Real supply noise versus instrumentation pickup · MEASURE",
+      "target_ids": [
+        "ELEC-MEASURE"
+      ],
+      "term_ids": [
+        "elec-t-0250",
+        "elec-t-0386",
+        "elec-t-0439"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "15",
+          "level": "inspected",
+          "why": "Read Real supply noise versus instrumentation pickup; source printed page 1054"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:PHYS:0:2",
+      "question": "Does the required behavior follow linear passive laws, a transistor operating range, or feedback?",
+      "context": "I want an everyday circuit from a physical component · Passive impedance and transistor operating points · PHYS",
+      "target_ids": [
+        "ELEC-PHYS"
+      ],
+      "term_ids": [
+        "elec-t-0003",
+        "elec-t-0079",
+        "elec-t-0071"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "1",
+          "level": "toc_only",
+          "why": "Read Passive impedance and transistor operating points; source printed page 1"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:PHYS:1:2",
+      "question": "Which operating-point or load change invalidates the idealized schematic?",
+      "context": "My circuit output is correct only under one operating condition · Device bias and nonideal loading · PHYS",
+      "target_ids": [
+        "ELEC-OPAMP"
+      ],
+      "term_ids": [
+        "elec-t-0018",
+        "elec-t-0078"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "3",
+          "level": "toc_only",
+          "why": "Read Device bias and nonideal loading; source printed page 131"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:AMPLIFY:1:2",
+      "question": "Is the failure stability, output/current limit or a dynamic range violation?",
+      "context": "An amplifier rings or clips · Loop response or slew/rail limitation · AMPLIFY",
+      "target_ids": [
+        "ELEC-OPAMP"
+      ],
+      "term_ids": [
+        "elec-t-0130",
+        "elec-t-0128",
+        "elec-t-0194"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "4",
+          "level": "toc_only",
+          "why": "Read Loop response or slew/rail limitation; source printed page 223"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:INTERFACE:0:2",
+      "question": "Is the source noisy, aliased, mistimed, incorrectly referenced or misinterpreted?",
+      "context": "Sensor reports implausible digital values · Analog front-end versus conversion errors · INTERFACE",
+      "target_ids": [
+        "ELEC-ADC",
+        "ELEC-NOISE"
+      ],
+      "term_ids": [
+        "elec-t-0293",
+        "elec-t-0298",
+        "elec-t-0224"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "13",
+          "level": "toc_only",
+          "why": "Read Analog front-end versus conversion errors; source printed page 879"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:MEASURE:1:3",
+      "question": "Can measurements separate true ripple, coupled signal and probing artifacts?",
+      "context": "Measured signal is noisy under load · Real supply noise versus instrumentation pickup · MEASURE",
+      "target_ids": [
+        "ELEC-PDN",
+        "ELEC-MEASURE"
+      ],
+      "term_ids": [
+        "elec-t-0250",
+        "elec-t-0386",
+        "elec-t-0439"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "15",
+          "level": "inspected",
+          "why": "Read Real supply noise versus instrumentation pickup; source printed page 1054"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:BOARD:0:2",
+      "question": "Are power and signal-current return paths physically intact and observable?",
+      "context": "Schematic works but physical board misbehaves · Placement, return, supply and connectors · BOARD",
+      "target_ids": [
+        "ELEC-PDN"
+      ],
+      "term_ids": [
+        "elec-t-0585",
+        "elec-t-0388",
+        "elec-t-0364"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "5",
+          "level": "inspected",
+          "why": "Read Placement, return, supply and connectors; source printed page 189"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:BOARD:1:2",
+      "question": "Is real temperature/load/wiring fundamentally different from the prototype?",
+      "context": "Device works only on the bench · Operational margin, measurement and thermal/safety evidence · BOARD",
+      "target_ids": [
+        "ELEC-MEASURE"
+      ],
+      "term_ids": [
+        "elec-t-0244",
+        "elec-t-0622",
+        "elec-t-0611"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "15",
+          "level": "toc_only",
+          "why": "Read Operational margin, measurement and thermal/safety evidence; source printed page 1053"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:REGULATE:0:2",
+      "question": "Can the pass device dissipate required voltage-drop power while maintaining headroom?",
+      "context": "I need a clean low-noise voltage rail · Linear regulator and heat budget · REGULATE",
+      "target_ids": [
+        "ELEC-PDN"
+      ],
+      "term_ids": [
+        "elec-t-0419",
+        "elec-t-0046"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "9",
+          "level": "inspected",
+          "why": "Read Linear regulator and heat budget; source printed page 636"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:REGULATE:1:2",
+      "question": "Can a real switch/inductor stage meet ripple, temperature and budget constraints?",
+      "context": "Battery runtime or efficiency matters more than simple output · Switching conversion and losses · REGULATE",
+      "target_ids": [
+        "ELEC-CONVERTER"
+      ],
+      "term_ids": [
+        "elec-t-0422",
+        "elec-t-0444",
+        "elec-t-0441"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "3",
+          "level": "toc_only",
+          "why": "Read Switching conversion and losses; source printed page 43"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:CONTROL:0:2",
+      "question": "Which poles, zeros, sample delays and loop margins cause the transient?",
+      "context": "Regulator oscillates or overshoots after a load step · Plant dynamics and compensator · CONTROL",
+      "target_ids": [
+        "ELEC-CTRL"
+      ],
+      "term_ids": [
+        "elec-t-0123",
+        "elec-t-0128",
+        "elec-t-0170"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "Read Plant dynamics and compensator; source printed page 347"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:CONTROL:1:2",
+      "question": "Does ADC/DPWM timing or computation delay change stability and resolution?",
+      "context": "The controller has moved from analog to software · Sampled-data and quantization effects · CONTROL",
+      "target_ids": [
+        "ELEC-CTRL"
+      ],
+      "term_ids": [
+        "elec-t-0554",
+        "elec-t-0556",
+        "elec-t-0558"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "19",
+          "level": "toc_only",
+          "why": "Read Sampled-data and quantization effects; source printed page 805"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:INTERFACE:1:2",
+      "question": "Which data, voltage, timing and ownership contract crosses the interface?",
+      "context": "I need an MCU to command a peripheral or FPGA · Physical level/protocol versus software · INTERFACE",
+      "target_ids": [
+        "ELEC-INTERFACE"
+      ],
+      "term_ids": [
+        "elec-t-0285",
+        "elec-t-0313",
+        "elec-t-0283"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "14",
+          "level": "toc_only",
+          "why": "Read Physical level/protocol versus software; source printed page 989"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:REGULATE:0:3",
+      "question": "Can the pass device dissipate required voltage-drop power while maintaining headroom?",
+      "context": "I need a clean low-noise voltage rail · Linear regulator and heat budget · REGULATE",
+      "target_ids": [
+        "ELEC-LINEAR"
+      ],
+      "term_ids": [
+        "elec-t-0419",
+        "elec-t-0046"
+      ],
+      "references": [
+        {
+          "source_id": "ART-3",
+          "ref": "9",
+          "level": "inspected",
+          "why": "Read Linear regulator and heat budget; source printed page 636"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:MAGNETICS:1:2",
+      "question": "Which isolation/safety barrier and magnetic reset condition must be met?",
+      "context": "Isolated converter or mains stage · Isolation, transformer topology and safe implementation · MAGNETICS",
+      "target_ids": [
+        "ELEC-MAGNETICS"
+      ],
+      "term_ids": [
+        "elec-t-0051",
+        "elec-t-0481",
+        "elec-t-0052"
+      ],
+      "references": [
+        {
+          "source_id": "POWER-3",
+          "ref": "6",
+          "level": "toc_only",
+          "why": "Read Isolation, transformer topology and safe implementation; source printed page 178"
+        }
+      ]
+    },
+    {
+      "id": "electronics-engineering:BOARD:0:3",
+      "question": "Are power and signal-current return paths physically intact and observable?",
+      "context": "Schematic works but physical board misbehaves · Placement, return, supply and connectors · BOARD",
+      "target_ids": [
+        "ELEC-PCB"
+      ],
+      "term_ids": [
+        "elec-t-0585",
+        "elec-t-0388",
+        "elec-t-0364"
+      ],
+      "references": [
+        {
+          "source_id": "HSDD",
+          "ref": "5",
+          "level": "inspected",
+          "why": "Read Placement, return, supply and connectors; source printed page 189"
+        }
+      ]
     }
   ],
   "relations": [

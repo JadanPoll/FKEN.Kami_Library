@@ -71,6 +71,155 @@
   ],
   "nodes": [
     {
+      "id": "operating-systems:question:systems-as-experience",
+      "entry": true,
+      "question": "Why can very different devices feel like usable computers?",
+      "context": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
+      "target_ids": [
+        "OS-CURI-browser-os",
+        "OS-CURI-small-os",
+        "OS-CURI-robot",
+        "OS-CURI-boot",
+        "OS-01",
+        "OS-06",
+        "OS-07",
+        "OS-08"
+      ],
+      "term_ids": [
+        "os-t-0199",
+        "os-t-0001",
+        "os-t-0002",
+        "os-t-0005",
+        "os-t-0042",
+        "os-t-0043",
+        "os-t-0039",
+        "os-t-0124",
+        "os-t-0028",
+        "os-t-0029",
+        "os-t-0077",
+        "os-t-0126",
+        "os-t-0128",
+        "os-t-0142",
+        "os-t-0143",
+        "os-t-0144"
+      ],
+      "aliases": [
+        "Experiences"
+      ]
+    },
+    {
+      "id": "operating-systems:question:programs-and-resources",
+      "entry": true,
+      "question": "How can independent work safely share computation?",
+      "context": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
+      "target_ids": [
+        "OS-CURI-freeze",
+        "OS-CURI-memory",
+        "OS-CURI-same-address",
+        "OS-CURI-permission",
+        "OS-02",
+        "OS-03",
+        "OS-04",
+        "OS-07"
+      ],
+      "term_ids": [
+        "os-t-0199",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0019",
+        "os-t-0078",
+        "os-t-0012",
+        "os-t-0083",
+        "os-t-0086",
+        "os-t-0085",
+        "os-t-0089",
+        "os-t-0095",
+        "os-t-0046"
+      ],
+      "aliases": [
+        "Sharing"
+      ]
+    },
+    {
+      "id": "operating-systems:question:failures-and-recovery",
+      "entry": true,
+      "question": "What breaks, what survives and what can be restored?",
+      "context": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
+      "target_ids": [
+        "OS-CURI-save",
+        "OS-CURI-recovery",
+        "OS-CURI-remote",
+        "OS-CURI-restart",
+        "OS-02",
+        "OS-04",
+        "OS-05",
+        "OS-06",
+        "OS-07",
+        "OS-08"
+      ],
+      "term_ids": [
+        "os-t-0199",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0019",
+        "os-t-0046",
+        "os-t-0054",
+        "os-t-0050",
+        "os-t-0057",
+        "os-t-0058",
+        "os-t-0060",
+        "os-t-0025",
+        "os-t-0026"
+      ],
+      "aliases": [
+        "Recovery"
+      ]
+    },
+    {
+      "id": "operating-systems:question:connected-computers",
+      "entry": true,
+      "question": "How do local and distributed OS guarantees interact?",
+      "context": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
+      "target_ids": [
+        "OS-CURI-remote",
+        "OS-CURI-distributed",
+        "OS-CURI-restart",
+        "OS-02",
+        "OS-05",
+        "OS-07",
+        "OS-08"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0019",
+        "os-t-0199",
+        "os-t-0105",
+        "os-t-0119",
+        "os-t-0118",
+        "os-t-0114",
+        "os-t-0116",
+        "os-t-0113",
+        "os-t-0121",
+        "os-t-0142"
+      ],
+      "aliases": [
+        "Distribution"
+      ]
+    },
+    {
       "id": "OS-00",
       "parent_id": null,
       "question": "How can operating systems make computation usable, shareable, safe, persistent, and composable?",
@@ -860,10 +1009,6 @@
         "computer hangs"
       ],
       "context": "Distinguish a blocked process from global liveness loss.",
-      "bridge_ids": [
-        "OS-BRG-runtime",
-        "OS-BRG-coordination"
-      ],
       "related_question_ids": [
         "OS-Q17",
         "OS-Q06a"
@@ -892,7 +1037,13 @@
         "A frozen app can be a thread waiting for an event that never arrives, or a thread consuming all the CPU it can get. Neither need stop the processor from running other threads. Timer interrupts give the kernel a chance to preempt a running thread, and page tables normally prevent it from overwriting other processes' memory.",
         "But isolation is not absolute. If the frozen task holds a shared lock, consumes all available memory, or gets stuck in a kernel path needed by other programs, the failure can spread. A responsive mouse alongside a frozen window tells you something different from a system in which interrupts or storage requests no longer progress."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-runtime:0",
+        "operating-systems:OS-BRG-runtime:1",
+        "operating-systems:OS-BRG-coordination:0",
+        "operating-systems:OS-BRG-coordination:1"
+      ]
     },
     {
       "id": "OS-CURI-busy",
@@ -903,10 +1054,6 @@
         "high utilization low progress"
       ],
       "context": "CPU utilization is not a correctness or progress metric.",
-      "bridge_ids": [
-        "OS-BRG-runtime",
-        "OS-BRG-coordination"
-      ],
       "related_question_ids": [
         "OS-Q17"
       ],
@@ -934,7 +1081,13 @@
         "Imagine two threads repeatedly polling for each other's work. They can spend every available CPU cycle checking a flag without producing a result. A lock convoy can similarly wake many threads only for most to block again. CPU utilization measures scheduled activity, not useful progress.",
         "Distinguish runnable time, blocked time and completed work. A profile showing spinning in a lock suggests contention; many blocked threads with low CPU utilization suggest a different bottleneck. Replacing a poll with a blocking wait can free the core for real work, but an incorrect wakeup protocol can lose the event entirely."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-runtime:0",
+        "operating-systems:OS-BRG-runtime:1",
+        "operating-systems:OS-BRG-coordination:0",
+        "operating-systems:OS-BRG-coordination:1"
+      ]
     },
     {
       "id": "OS-CURI-memory",
@@ -946,10 +1099,6 @@
         "ram full"
       ],
       "context": "Differentiate address-space mappings, reclaim and process quotas.",
-      "bridge_ids": [
-        "OS-BRG-memory",
-        "OS-BRG-runtime"
-      ],
       "related_question_ids": [
         "OS-Q18",
         "OS-Q07"
@@ -978,7 +1127,13 @@
         "A computer can promise each process a large virtual address space without immediately supplying physical RAM for every page. When active pages exceed available memory, the system may reclaim file-cache pages or move anonymous pages to swap. If it repeatedly evicts pages that are needed again immediately, useful execution is replaced by page faults and storage traffic.",
         "This is why adding another small process can suddenly make the whole machine slow: the combined working sets cross a capacity boundary. If reclaim cannot satisfy allocations, the kernel may reject them or select a process to terminate. Free memory alone is a poor indicator; look at fault rates, reclaim activity and actual application latency."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-memory:0",
+        "operating-systems:OS-BRG-memory:1",
+        "operating-systems:OS-BRG-runtime:0",
+        "operating-systems:OS-BRG-runtime:1"
+      ]
     },
     {
       "id": "OS-CURI-same-address",
@@ -989,9 +1144,6 @@
         "address translation"
       ],
       "context": "Numeric addresses acquire meaning through their process mapping.",
-      "bridge_ids": [
-        "OS-BRG-memory"
-      ],
       "related_question_ids": [
         "OS-Q07a"
       ],
@@ -1016,7 +1168,11 @@
         "Two programs can both load virtual address 0x1000 because the number is interpreted through the current address space. Page tables map virtual pages to physical frames; the offset is preserved. Different processes can map the same virtual page to different frames or intentionally share a frame.",
         "The memory-management unit translates and enforces access permissions; the OS chooses mappings and keeps cached translations consistent. A valid-looking address can fault because it is unmapped, disallowed or not resident."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-memory:0",
+        "operating-systems:OS-BRG-memory:1"
+      ]
     },
     {
       "id": "OS-CURI-permission",
@@ -1028,9 +1184,6 @@
         "file permissions"
       ],
       "context": "Find the responsible authorization mechanism rather than treating permission as universal.",
-      "bridge_ids": [
-        "OS-BRG-boundary"
-      ],
       "related_question_ids": [
         "OS-Q21",
         "OS-Q10"
@@ -1059,7 +1212,11 @@
         "An address, pathname or device name identifies a resource; it does not grant the right to use it. Opening a file can require filesystem permissions, opening a camera can require a sandbox or user-consent decision, and accessing a remote service can require a credential recognized by another machine.",
         "A process can possess a file descriptor that grants a particular operation without being allowed to open arbitrary files. This makes delegation possible: give a helper access to one opened file rather than the entire directory. To diagnose a failure, identify the boundary that rejected the request instead of treating all denials as one generic permission problem."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-boundary:0",
+        "operating-systems:OS-BRG-boundary:1"
+      ]
     },
     {
       "id": "OS-CURI-device",
@@ -1071,10 +1228,6 @@
         "hardware"
       ],
       "context": "Hardware events, driver code and scheduling interact.",
-      "bridge_ids": [
-        "OS-BRG-runtime",
-        "OS-BRG-boundary"
-      ],
       "related_question_ids": [
         "OS-Q08",
         "OS-Q08a"
@@ -1103,7 +1256,13 @@
         "A USB device advertises identifiers and interfaces, but the host still needs software that knows how to configure it, submit transfers and interpret completions. A driver translates a generic OS operation into a device-specific protocol, often involving interrupts, DMA buffers and asynchronous requests.",
         "A driver bug can be more consequential than an ordinary app bug because it may execute with kernel authority or hold resources other devices need. A timeout, missing interrupt and incorrect DMA address can all look like a frozen device. Log submission and completion separately; do not assume successful enumeration proves data transfer works."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-runtime:0",
+        "operating-systems:OS-BRG-runtime:1",
+        "operating-systems:OS-BRG-boundary:0",
+        "operating-systems:OS-BRG-boundary:1"
+      ]
     },
     {
       "id": "OS-CURI-save",
@@ -1115,9 +1274,6 @@
         "data durability"
       ],
       "context": "A successful write may not be a durable commit.",
-      "bridge_ids": [
-        "OS-BRG-durability"
-      ],
       "related_question_ids": [
         "OS-Q09a"
       ],
@@ -1140,7 +1296,11 @@
       "answer": [
         "A successful write may mean bytes reached the OS page cache rather than durable storage. File bytes and the directory entry naming them have distinct persistence obligations. Atomic visibility and durability are different properties; killing a process and cutting power test different failures."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-durability:0",
+        "operating-systems:OS-BRG-durability:1"
+      ]
     },
     {
       "id": "OS-CURI-recovery",
@@ -1152,10 +1312,6 @@
         "restart supervision"
       ],
       "context": "Correct recovery preserves invariants and progress, not merely rebootability.",
-      "bridge_ids": [
-        "OS-BRG-durability",
-        "OS-BRG-lifetime"
-      ],
       "related_question_ids": [
         "OS-Q20",
         "OS-Q12"
@@ -1184,7 +1340,13 @@
         "Suppose a filesystem changes the directory entry and allocation bitmap for a new file, then loses power halfway through. Each individual write may be valid while the combination is inconsistent. Recovery needs a rule for deciding which sets of changes count as committed.",
         "A journal can record intended updates and a commit marker before applying them to their final locations; replay completed transactions and discard incomplete ones. Copy-on-write takes a different route: construct new metadata without overwriting old state, then publish a new root. Both require assumptions about write ordering and durability; neither guarantees that arbitrary application data was synchronized."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-durability:0",
+        "operating-systems:OS-BRG-durability:1",
+        "operating-systems:OS-BRG-lifetime:0",
+        "operating-systems:OS-BRG-lifetime:1"
+      ]
     },
     {
       "id": "OS-CURI-remote",
@@ -1196,10 +1358,6 @@
         "session"
       ],
       "context": "A client connection can disappear without ending the server-side process.",
-      "bridge_ids": [
-        "OS-BRG-lifetime",
-        "OS-BRG-distribution"
-      ],
       "related_question_ids": [
         "OS-Q16"
       ],
@@ -1227,7 +1385,13 @@
         "The program is executing on the remote machine, while your local device is receiving its display and transmitting input. Disconnecting the viewer may only remove that transport. The server can retain the session, processes, memory and open files, so a new connection attaches to the same state.",
         "Do not confuse a reconnecting viewer with a new login or a surviving machine. A server may log off idle users, restart the host, or attach the same profile to a different machine. To tell them apart, compare a running process identity, boot identity and a deliberately unsaved in-memory value before and after reconnecting."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-lifetime:0",
+        "operating-systems:OS-BRG-lifetime:1",
+        "operating-systems:OS-BRG-distribution:0",
+        "operating-systems:OS-BRG-distribution:1"
+      ]
     },
     {
       "id": "OS-CURI-restart",
@@ -1239,10 +1403,6 @@
         "volatile state"
       ],
       "context": "Identify which state owner each action destroys.",
-      "bridge_ids": [
-        "OS-BRG-lifetime",
-        "OS-BRG-durability"
-      ],
       "related_question_ids": [
         "OS-Q16",
         "OS-Q09"
@@ -1271,7 +1431,13 @@
         "Closing a window is usually a request to an application; it may leave its process or background service running. Logging out ends a user session and normally terminates its session processes. Restarting ends the running kernel and clears volatile machine state. The exact lifecycle depends on the OS and session manager.",
         "A file stored durably can survive all three, while an unsaved editor buffer may survive only a disconnected viewer. A process that appears again after reboot might have been started by a service manager, not preserved in RAM. Distinguish reconstruction from continuity."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-lifetime:0",
+        "operating-systems:OS-BRG-lifetime:1",
+        "operating-systems:OS-BRG-durability:0",
+        "operating-systems:OS-BRG-durability:1"
+      ]
     },
     {
       "id": "OS-CURI-boot",
@@ -1283,10 +1449,6 @@
         "bare metal"
       ],
       "context": "Identify firmware, loader, privileged runtime and their handoff contracts.",
-      "bridge_ids": [
-        "OS-BRG-platform",
-        "OS-BRG-boundary"
-      ],
       "related_question_ids": [
         "OS-Q04",
         "OS-Q04a"
@@ -1315,7 +1477,13 @@
         "At reset the processor begins executing at a defined address or firmware entry point, not inside the program you eventually want to run. Firmware establishes enough hardware state to locate a bootloader or kernel. The kernel configures memory, interrupts and devices, creates its first execution contexts, then starts user programs.",
         "A small board can bypass much of the desktop boot chain and run code directly from ROM or flash. Each stage exists because the next assumes services the previous stage establishes. To find a boot failure, put observable milestones before and after each transition; a black screen alone tells you little."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-platform:0",
+        "operating-systems:OS-BRG-platform:1",
+        "operating-systems:OS-BRG-boundary:0",
+        "operating-systems:OS-BRG-boundary:1"
+      ]
     },
     {
       "id": "OS-CURI-browser-os",
@@ -1327,9 +1495,6 @@
         "game console"
       ],
       "context": "Separate what users experience from what trusted system services supply.",
-      "bridge_ids": [
-        "OS-BRG-platform"
-      ],
       "related_question_ids": [
         "OS-Q19",
         "OS-Q13c"
@@ -1357,7 +1522,11 @@
         "If a browser is the only interface people see, it can act like an application shell: launch tools, manage documents and dispatch work to local or remote services. The browser still relies on another system for scheduling, storage, networking and devices. The interesting choice is which of those capabilities belong in your own layer.",
         "For a kiosk or robot, start with the workflows you actually want: select an application, resume its state, access a device, recover from a failure. A web interface plus a small privileged service can be enough. Building a new kernel is warranted only when the existing platform cannot meet a consequential requirement."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-platform:0",
+        "operating-systems:OS-BRG-platform:1"
+      ]
     },
     {
       "id": "OS-CURI-small-os",
@@ -1369,10 +1538,6 @@
         "borrow bootloader"
       ],
       "context": "Choose the minimal capability set and identify reusable infrastructure.",
-      "bridge_ids": [
-        "OS-BRG-platform",
-        "OS-BRG-coordination"
-      ],
       "related_question_ids": [
         "OS-Q02",
         "OS-Q15"
@@ -1401,7 +1566,13 @@
         "A useful minimal OS is defined by a workload, not by a checklist of textbook subsystems. A sensor logger might need a timer, serial I/O, storage and reliable recovery, but no graphical interface or separate address spaces. A machine that runs untrusted programs has much stronger isolation requirements.",
         "On a teaching board, start with a single known execution path, add interrupts and a driver, then give two tasks a scheduling and memory contract. Once you can run a meaningful workload, you can identify what must be added rather than copying every feature of Linux."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-platform:0",
+        "operating-systems:OS-BRG-platform:1",
+        "operating-systems:OS-BRG-coordination:0",
+        "operating-systems:OS-BRG-coordination:1"
+      ]
     },
     {
       "id": "OS-CURI-distributed",
@@ -1413,9 +1584,6 @@
         "shared storage"
       ],
       "context": "Shared experience does not imply shared failure, identity or consistency guarantees.",
-      "bridge_ids": [
-        "OS-BRG-distribution"
-      ],
       "related_question_ids": [
         "OS-Q11a",
         "OS-Q14b"
@@ -1444,7 +1612,11 @@
         "Several computers can present one namespace or service, but their independent memories and clocks do not magically become shared. A network request can be delayed, lost, duplicated, or completed just before its reply disappears. The caller cannot always tell whether the remote operation happened.",
         "For example, retrying an increment after a timeout can increment twice. Give operations identities and preserve their outcomes at the server if retries must be idempotent. Replication adds another question: which replicas may accept a write during a partition? A seamless interface must specify what it sacrifices when communication fails."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-distribution:0",
+        "operating-systems:OS-BRG-distribution:1"
+      ]
     },
     {
       "id": "OS-CURI-robot",
@@ -1456,10 +1628,6 @@
         "watchdog"
       ],
       "context": "Physical deadlines and safe failure states can matter more than general-purpose throughput.",
-      "bridge_ids": [
-        "OS-BRG-runtime",
-        "OS-BRG-platform"
-      ],
       "related_question_ids": [
         "OS-Q14a",
         "OS-Q12"
@@ -1488,7 +1656,13 @@
         "When a robot controller freezes, continuing its last motor command can be dangerous. Treat the absence of timely updates as a detectable event: a separate watchdog or motor controller can withdraw authority when valid commands stop arriving.",
         "But stopping is not always physically safe; an aircraft, suspended load or moving vehicle may require a controlled degraded mode. Design the safety behavior from the plant's actual dynamics. Test loss of communication and stalled computation in a bounded setup, before letting an unverified controller operate freely."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "operating-systems:OS-BRG-runtime:0",
+        "operating-systems:OS-BRG-runtime:1",
+        "operating-systems:OS-BRG-platform:0",
+        "operating-systems:OS-BRG-platform:1"
+      ]
     },
     {
       "id": "OS-CAP-page-translation",
@@ -1497,11 +1671,8 @@
       "aliases": [],
       "question_type": "execution",
       "task_scope": "capability_family",
-      "bridge_ids": [
-        "OS-BRG-page-walk"
-      ],
       "target_ids": [
-        "OS-03"
+        "operating-systems:OS-BRG-page-walk:0"
       ],
       "success_criterion": "Given a page-table layout and access type, compute the physical address or appropriate fault; verify index and permission checks.",
       "term_ids": [
@@ -1518,11 +1689,8 @@
       "aliases": [],
       "question_type": "execution",
       "task_scope": "capability_family",
-      "bridge_ids": [
-        "OS-BRG-scheduler-trace"
-      ],
       "target_ids": [
-        "OS-02"
+        "operating-systems:OS-BRG-scheduler-trace:0"
       ],
       "success_criterion": "Given arrival times, time quantum and process bursts, derive the execution timeline and verify waiting and response metrics.",
       "term_ids": [
@@ -1542,11 +1710,9 @@
         "locks semaphores condition variables"
       ],
       "context": "Distinguish exclusion and ordering from progress; compare locks, messages and event loops using the invariant each must preserve.",
-      "bridge_ids": [
-        "OS-BRG-coordination"
-      ],
       "target_ids": [
-        "OS-04"
+        "operating-systems:OS-BRG-coordination:0:2",
+        "operating-systems:OS-BRG-coordination:1:2"
       ],
       "related_question_ids": [
         "OS-Q06b"
@@ -1577,9 +1743,6 @@
       "family_id": "what-survives",
       "question": "Can I make an editor save a document so a crash leaves either the old or new version?",
       "aliases": [],
-      "bridge_ids": [
-        "OS-BRG-durability"
-      ],
       "term_ids": [
         "os-t-0101",
         "os-t-0118",
@@ -1601,8 +1764,8 @@
         "Inject failures at each stage while writing distinctive complete versions; after recovery require a complete old or new version. Distinguish process-kill tests from storage fault injection or controlled power loss. Check actual filesystem and device guarantees; this protocol is not a universal certificate."
       ],
       "target_ids": [
-        "OS-05",
-        "OS-07"
+        "operating-systems:OS-BRG-durability:0",
+        "operating-systems:OS-BRG-durability:1"
       ],
       "entry": true
     },
@@ -1611,10 +1774,6 @@
       "family_id": "what-survives",
       "question": "Can I tell whether a remote desktop reconnected to my running machine or silently started a new one?",
       "aliases": [],
-      "bridge_ids": [
-        "OS-BRG-lifetime",
-        "OS-BRG-distribution"
-      ],
       "term_ids": [
         "os-t-0007",
         "os-t-0154",
@@ -1645,9 +1804,10 @@
         "Use a disposable process, not unsaved important work. If access to boot or host identity is restricted, narrow the conclusion to what you can observe. A reappearing desktop screenshot is weak evidence because a profile manager can reconstruct it."
       ],
       "target_ids": [
-        "OS-02",
-        "OS-08",
-        "OS-05"
+        "operating-systems:OS-BRG-lifetime:0",
+        "operating-systems:OS-BRG-lifetime:1",
+        "operating-systems:OS-BRG-distribution:0",
+        "operating-systems:OS-BRG-distribution:1:2"
       ],
       "entry": true
     },
@@ -1656,9 +1816,6 @@
       "family_id": "unexpected-behavior",
       "question": "Can I build a producer–consumer pipeline that does not lose accepted jobs when the user closes it?",
       "aliases": [],
-      "bridge_ids": [
-        "OS-BRG-coordination"
-      ],
       "term_ids": [
         "os-t-0046",
         "os-t-0054",
@@ -1684,8 +1841,8 @@
         "Test with a small queue, delayed writer, simultaneous producers and shutdown at each boundary. Tag jobs uniquely and compare accepted IDs against written and failed IDs; require no duplication and a bounded termination time. This tests the real ownership and lifecycle contract, not merely whether threads can be started."
       ],
       "target_ids": [
-        "OS-04",
-        "OS-02"
+        "operating-systems:OS-BRG-coordination:0",
+        "operating-systems:OS-BRG-coordination:1"
       ],
       "entry": true
     },
@@ -1694,10 +1851,6 @@
       "family_id": "devices-and-interfaces",
       "question": "Can I keep a motor-control device responsive when its host program becomes stuck?",
       "aliases": [],
-      "bridge_ids": [
-        "OS-BRG-runtime",
-        "OS-BRG-platform"
-      ],
       "term_ids": [
         "os-t-0023",
         "os-t-0045",
@@ -1728,12 +1881,761 @@
         "Inject dropped messages, a frozen host, repeated old packets and restart. Record the output and timeout timing. A successful test on an unloaded rig is not certification for a mobile vehicle, but establishes whether the protocol's failure response matches its intended contract."
       ],
       "target_ids": [
-        "OS-02",
-        "OS-04",
-        "OS-06",
-        "OS-08"
+        "operating-systems:OS-BRG-runtime:0",
+        "operating-systems:OS-BRG-runtime:1:2",
+        "operating-systems:OS-BRG-platform:0:2",
+        "operating-systems:OS-BRG-platform:1:2"
       ],
       "entry": true
+    },
+    {
+      "id": "operating-systems:OS-BRG-runtime:0",
+      "question": "Can the kernel still schedule other work, and what is the blocked task waiting for?",
+      "context": "A program is blocked, spinning, or starved · Scheduling, wait states and fairness · Which part of the system is still making progress?",
+      "answer": [
+        "An unresponsive window can coexist with a healthy scheduler. CPU saturation, sleeping on I/O and starvation require different observations."
+      ],
+      "target_ids": [
+        "OS-02",
+        "OS-04"
+      ],
+      "term_ids": [
+        "os-t-0002",
+        "os-t-0009",
+        "os-t-0010",
+        "os-t-0018",
+        "os-t-0199",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "LKD"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-runtime:1",
+      "question": "Is time being spent reclaiming memory, faulting pages, or servicing a device?",
+      "context": "Devices or memory pressure stall the whole system · Page faults, reclaim, interrupt and device paths · Which part of the system is still making progress?",
+      "answer": [
+        "A fast CPU cannot hide a bottleneck that forces most progress to wait on memory or device completion."
+      ],
+      "target_ids": [
+        "OS-03",
+        "OS-06"
+      ],
+      "term_ids": [
+        "os-t-0028",
+        "os-t-0082",
+        "os-t-0078",
+        "os-t-0012",
+        "os-t-0083",
+        "os-t-0086",
+        "os-t-0085",
+        "os-t-0089",
+        "os-t-0095",
+        "os-t-0199",
+        "os-t-0124"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "LKD"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-coordination:0",
+      "question": "Which shared invariant becomes false under a particular interleaving?",
+      "context": "Tasks interleave and corrupt shared state · Atomicity and synchronization contracts · What actually prevents concurrent work from finishing?",
+      "answer": [
+        "Mutual exclusion protects a critical invariant, not arbitrary application correctness. A reproducible interleaving reveals the missing synchronization."
+      ],
+      "target_ids": [
+        "OS-04",
+        "OS-02"
+      ],
+      "term_ids": [
+        "os-t-0115",
+        "os-t-0046",
+        "os-t-0054",
+        "os-t-0050",
+        "os-t-0057",
+        "os-t-0058",
+        "os-t-0019",
+        "os-t-0060",
+        "os-t-0025",
+        "os-t-0026",
+        "os-t-0049"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "ref": "28",
+          "level": "toc_only",
+          "why": "Locks · printed pp. 315–336"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "29",
+          "level": "toc_only",
+          "why": "Lock-based Concurrent Data Structures · printed pp. 337–350"
+        }
+      ],
+      "source_ids": [
+        "OSTEP",
+        "LKD"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-coordination:1",
+      "question": "Is there a cycle of dependencies, repeated unproductive retry, or systematic unfairness?",
+      "context": "Tasks wait forever or starve · Deadlock, livelock and scheduling fairness · What actually prevents concurrent work from finishing?",
+      "answer": [
+        "Deadlock, livelock and starvation can all look like a freeze but require different interventions."
+      ],
+      "target_ids": [
+        "OS-04",
+        "OS-02"
+      ],
+      "term_ids": [
+        "os-t-0018",
+        "os-t-0057",
+        "os-t-0058",
+        "os-t-0182",
+        "os-t-0046",
+        "os-t-0054",
+        "os-t-0050",
+        "os-t-0019",
+        "os-t-0060",
+        "os-t-0025",
+        "os-t-0026"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "ref": "30",
+          "level": "toc_only",
+          "why": "Condition Variables · printed pp. 351–366"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "32",
+          "level": "toc_only",
+          "why": "Common Concurrency Problems · printed pp. 385–400"
+        }
+      ],
+      "source_ids": [
+        "OSTEP",
+        "LKD"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-memory:0",
+      "question": "Do equal virtual addresses resolve to the same physical page or two different mappings?",
+      "context": "Addresses appear identical across processes · Per-process virtual address translation · Which resource or address-space contract failed?",
+      "answer": [
+        "An address is meaningful only relative to its address-space mapping; equality of numeric addresses does not imply aliasing."
+      ],
+      "target_ids": [
+        "OS-03",
+        "OS-07"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0080",
+        "os-t-0082",
+        "os-t-0078",
+        "os-t-0012",
+        "os-t-0083",
+        "os-t-0086",
+        "os-t-0085",
+        "os-t-0089",
+        "os-t-0095",
+        "os-t-0199"
+      ],
+      "source_ids": [
+        "OSTEP"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-memory:1",
+      "question": "Is failure caused by virtual-space limits, resident-memory pressure, reclaim, or explicit process quotas?",
+      "context": "Memory is exhausted or slow · Allocation limits, paging and replacement · Which resource or address-space contract failed?",
+      "answer": [
+        "Allocated, mapped, committed and resident bytes are not interchangeable. Repeated page faults can dominate elapsed time."
+      ],
+      "target_ids": [
+        "OS-03",
+        "OS-02"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0092",
+        "os-t-0078",
+        "os-t-0012",
+        "os-t-0083",
+        "os-t-0086",
+        "os-t-0085",
+        "os-t-0089",
+        "os-t-0095",
+        "os-t-0199",
+        "os-t-0008"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "LKD"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-boundary:0",
+      "question": "Is access blocked by page permissions, process credentials, device driver policy or application sandbox?",
+      "context": "An app cannot access memory or a device · Address spaces, privilege modes, mediated I/O · Where is the actual trust or ownership boundary?",
+      "answer": [
+        "Isolation and authorization are implemented at multiple layers; kernel privilege by itself does not explain who is allowed to use a camera or file."
+      ],
+      "target_ids": [
+        "OS-03",
+        "OS-06",
+        "OS-07"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0082",
+        "os-t-0124",
+        "os-t-0143",
+        "os-t-0232",
+        "os-t-0078",
+        "os-t-0012",
+        "os-t-0083",
+        "os-t-0086",
+        "os-t-0085",
+        "os-t-0089"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "TLPI",
+        "LKD"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-boundary:1",
+      "question": "Who authenticates the requester and where is the authority for the resource located?",
+      "context": "A request fails across computers · Remote identity, authentication and failure boundaries · Where is the actual trust or ownership boundary?",
+      "answer": [
+        "Local permissions do not automatically grant remote access; the other machine has its own identities, policies and failure modes."
+      ],
+      "target_ids": [
+        "OS-07",
+        "OS-08"
+      ],
+      "term_ids": [
+        "os-t-0139",
+        "os-t-0141",
+        "os-t-0142",
+        "os-t-0143",
+        "os-t-0144",
+        "os-t-0140",
+        "os-t-0137",
+        "os-t-0153",
+        "os-t-0156",
+        "os-t-0160",
+        "os-t-0162"
+      ],
+      "source_ids": [
+        "TLPI"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-durability:0",
+      "question": "Did the write reach a durable medium, or only the OS or device cache?",
+      "context": "A write returned but the machine lost power · Write visibility versus stable storage · What exactly was made durable?",
+      "answer": [
+        "A successful write call may establish availability in a cache without guaranteeing survival of sudden power loss."
+      ],
+      "target_ids": [
+        "OS-05"
+      ],
+      "term_ids": [
+        "os-t-0101",
+        "os-t-0105",
+        "os-t-0119",
+        "os-t-0118",
+        "os-t-0114",
+        "os-t-0116",
+        "os-t-0113",
+        "os-t-0121",
+        "os-t-0199"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "TLPI"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-durability:1",
+      "question": "Was the data written atomically, ordered, journaled or recoverable after a torn update?",
+      "context": "After reboot, a file is partially updated or missing · Crash consistency and recovery invariants · What exactly was made durable?",
+      "answer": [
+        "Protecting individual writes is different from preserving filesystem-wide invariants through a crash."
+      ],
+      "target_ids": [
+        "OS-05",
+        "OS-07"
+      ],
+      "term_ids": [
+        "os-t-0114",
+        "os-t-0277",
+        "os-t-0105",
+        "os-t-0119",
+        "os-t-0118",
+        "os-t-0116",
+        "os-t-0113",
+        "os-t-0121",
+        "os-t-0199",
+        "os-t-0142",
+        "os-t-0143"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "LKD"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-lifetime:0",
+      "question": "Did the application process exit, the login session end, or only its presentation transport disconnect?",
+      "context": "Closing a window or disconnecting a client · Display, connection, session and process lifetime · What survived the event?",
+      "answer": [
+        "The visible client is not necessarily the owner of the running application, and remote display transport can disappear while computation continues."
+      ],
+      "target_ids": [
+        "OS-02",
+        "OS-08"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0157",
+        "os-t-0174",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0019",
+        "os-t-0199",
+        "os-t-0153"
+      ],
+      "source_ids": [
+        "TLPI",
+        "OSTEP"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-lifetime:1",
+      "question": "Which state lives only in memory, which belongs to an authenticated session, and which is stored persistently?",
+      "context": "Logging out, killing a process or restarting · Process ownership, persistence and restart · What survived the event?",
+      "answer": [
+        "A session teardown may terminate processes without affecting saved files; a machine restart removes volatile state even when durable profiles remain."
+      ],
+      "target_ids": [
+        "OS-02",
+        "OS-05",
+        "OS-08"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013",
+        "os-t-0017",
+        "os-t-0022",
+        "os-t-0019",
+        "os-t-0199",
+        "os-t-0105",
+        "os-t-0119",
+        "os-t-0118"
+      ],
+      "source_ids": [
+        "TLPI",
+        "OSTEP"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-distribution:0",
+      "question": "Is the application running here or elsewhere, and what remains alive if the connection drops?",
+      "context": "Two machines share a user experience · Remote execution, identity and session transport · Where is shared state actually located?",
+      "answer": [
+        "A remote screen can look local without sharing its process, filesystem or failure domain."
+      ],
+      "target_ids": [
+        "OS-08",
+        "OS-02",
+        "OS-05"
+      ],
+      "term_ids": [
+        "os-t-0141",
+        "os-t-0155",
+        "os-t-0153",
+        "os-t-0156",
+        "os-t-0160",
+        "os-t-0162",
+        "os-t-0159",
+        "os-t-0167",
+        "os-t-0063",
+        "os-t-0007",
+        "os-t-0008"
+      ],
+      "source_ids": [
+        "TLPI",
+        "OSTEP"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-distribution:1",
+      "question": "How do retries, duplicated requests and inconsistent views of state affect correctness?",
+      "context": "Several machines cooperate on one result · Distributed coordination and partial failure · Where is shared state actually located?",
+      "answer": [
+        "A crashed remote task and a lost reply are observationally similar; retrying without idempotency can execute an operation twice."
+      ],
+      "target_ids": [
+        "OS-08",
+        "OS-04",
+        "OS-05"
+      ],
+      "term_ids": [
+        "os-t-0160",
+        "os-t-0170",
+        "os-t-0153",
+        "os-t-0156",
+        "os-t-0162",
+        "os-t-0159",
+        "os-t-0167",
+        "os-t-0063",
+        "os-t-0046",
+        "os-t-0054",
+        "os-t-0050"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "TLPI"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-platform:0",
+      "question": "Can an existing kernel and drivers already provide the safety, storage and device services needed?",
+      "context": "I want a new interface or application environment · Kernel contract versus shell and application platform · Which computing experience do I actually need to own?",
+      "answer": [
+        "Replacing the user experience is often possible without rewriting the kernel; the motivation determines the minimal useful system boundary."
+      ],
+      "target_ids": [
+        "OS-01",
+        "OS-07",
+        "OS-08"
+      ],
+      "term_ids": [
+        "os-t-0002",
+        "os-t-0199",
+        "os-t-0001",
+        "os-t-0005",
+        "os-t-0042",
+        "os-t-0043",
+        "os-t-0039",
+        "os-t-0142",
+        "os-t-0143",
+        "os-t-0144",
+        "os-t-0139"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "TLPI"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-platform:1",
+      "question": "Which hardware guarantees, latency constraints and fault models cannot be satisfied by reused components?",
+      "context": "I need unusual timing, devices or isolation · Embedded runtime versus general-purpose OS · Which computing experience do I actually need to own?",
+      "answer": [
+        "A single-function device may simplify process and storage requirements while making deadlines and physical recovery more stringent."
+      ],
+      "target_ids": [
+        "OS-01",
+        "OS-02",
+        "OS-06",
+        "OS-07"
+      ],
+      "term_ids": [
+        "os-t-0024",
+        "os-t-0001",
+        "os-t-0002",
+        "os-t-0005",
+        "os-t-0042",
+        "os-t-0043",
+        "os-t-0039",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013"
+      ],
+      "source_ids": [
+        "MES",
+        "COD-RV",
+        "COD-ARM"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-page-walk:0",
+      "question": "Which virtual page is selected, which entry is valid, and what access is allowed?",
+      "context": "Translate a virtual page through its mapping · Page-table walk and access permission check · How do page tables translate an address and enforce access?",
+      "answer": [
+        "Use the supplied architecture's page-table format, split the address into indices and offset, follow the mappings, and distinguish an invalid or denied access from a successful translation. OSTEP chapters are conceptual leads, not a target-specific ISA specification."
+      ],
+      "target_ids": [
+        "OS-03"
+      ],
+      "term_ids": [
+        "os-t-0078",
+        "os-t-0012",
+        "os-t-0083"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "ref": "18",
+          "level": "toc_only",
+          "why": "Paging: Introduction · printed pp. 185–198"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "20",
+          "level": "toc_only",
+          "why": "Paging: Smaller Tables · printed pp. 215–230"
+        }
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-scheduler-trace:0",
+      "question": "When does each job arrive, become runnable, first execute, and finish?",
+      "context": "Trace the ready queue and time quantum · Round-robin scheduling and response metrics · How do scheduling policies determine execution order and latency?",
+      "answer": [
+        "Track ready-queue changes and quantum expiry; derive response and waiting times under declared arrival and tie-breaking rules."
+      ],
+      "target_ids": [
+        "OS-02"
+      ],
+      "term_ids": [
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "ref": "7",
+          "level": "toc_only",
+          "why": "Scheduling: Introduction · printed pp. 65–76"
+        }
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-coordination:0:2",
+      "question": "Which shared invariant becomes false under a particular interleaving?",
+      "context": "Tasks interleave and corrupt shared state · Atomicity and synchronization contracts · What actually prevents concurrent work from finishing?",
+      "answer": [
+        "Mutual exclusion protects a critical invariant, not arbitrary application correctness. A reproducible interleaving reveals the missing synchronization."
+      ],
+      "target_ids": [
+        "OS-04"
+      ],
+      "term_ids": [
+        "os-t-0115",
+        "os-t-0046",
+        "os-t-0054",
+        "os-t-0050",
+        "os-t-0057",
+        "os-t-0058",
+        "os-t-0019",
+        "os-t-0060",
+        "os-t-0025",
+        "os-t-0026",
+        "os-t-0049"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "ref": "28",
+          "level": "toc_only",
+          "why": "Locks · printed pp. 315–336"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "29",
+          "level": "toc_only",
+          "why": "Lock-based Concurrent Data Structures · printed pp. 337–350"
+        }
+      ],
+      "source_ids": [
+        "OSTEP",
+        "LKD"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-coordination:1:2",
+      "question": "Is there a cycle of dependencies, repeated unproductive retry, or systematic unfairness?",
+      "context": "Tasks wait forever or starve · Deadlock, livelock and scheduling fairness · What actually prevents concurrent work from finishing?",
+      "answer": [
+        "Deadlock, livelock and starvation can all look like a freeze but require different interventions."
+      ],
+      "target_ids": [
+        "OS-04"
+      ],
+      "term_ids": [
+        "os-t-0018",
+        "os-t-0057",
+        "os-t-0058",
+        "os-t-0182",
+        "os-t-0046",
+        "os-t-0054",
+        "os-t-0050",
+        "os-t-0019",
+        "os-t-0060",
+        "os-t-0025",
+        "os-t-0026"
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "ref": "30",
+          "level": "toc_only",
+          "why": "Condition Variables · printed pp. 351–366"
+        },
+        {
+          "source_id": "OSTEP",
+          "ref": "32",
+          "level": "toc_only",
+          "why": "Common Concurrency Problems · printed pp. 385–400"
+        }
+      ],
+      "source_ids": [
+        "OSTEP",
+        "LKD"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-distribution:1:2",
+      "question": "How do retries, duplicated requests and inconsistent views of state affect correctness?",
+      "context": "Several machines cooperate on one result · Distributed coordination and partial failure · Where is shared state actually located?",
+      "answer": [
+        "A crashed remote task and a lost reply are observationally similar; retrying without idempotency can execute an operation twice."
+      ],
+      "target_ids": [
+        "OS-08",
+        "OS-05"
+      ],
+      "term_ids": [
+        "os-t-0160",
+        "os-t-0170",
+        "os-t-0153",
+        "os-t-0156",
+        "os-t-0162",
+        "os-t-0159",
+        "os-t-0167",
+        "os-t-0063",
+        "os-t-0046",
+        "os-t-0054",
+        "os-t-0050"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "TLPI"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-runtime:1:2",
+      "question": "Is time being spent reclaiming memory, faulting pages, or servicing a device?",
+      "context": "Devices or memory pressure stall the whole system · Page faults, reclaim, interrupt and device paths · Which part of the system is still making progress?",
+      "answer": [
+        "A fast CPU cannot hide a bottleneck that forces most progress to wait on memory or device completion."
+      ],
+      "target_ids": [
+        "OS-06"
+      ],
+      "term_ids": [
+        "os-t-0028",
+        "os-t-0082",
+        "os-t-0078",
+        "os-t-0012",
+        "os-t-0083",
+        "os-t-0086",
+        "os-t-0085",
+        "os-t-0089",
+        "os-t-0095",
+        "os-t-0199",
+        "os-t-0124"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "LKD"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-platform:0:2",
+      "question": "Can an existing kernel and drivers already provide the safety, storage and device services needed?",
+      "context": "I want a new interface or application environment · Kernel contract versus shell and application platform · Which computing experience do I actually need to own?",
+      "answer": [
+        "Replacing the user experience is often possible without rewriting the kernel; the motivation determines the minimal useful system boundary."
+      ],
+      "target_ids": [
+        "OS-08"
+      ],
+      "term_ids": [
+        "os-t-0002",
+        "os-t-0199",
+        "os-t-0001",
+        "os-t-0005",
+        "os-t-0042",
+        "os-t-0043",
+        "os-t-0039",
+        "os-t-0142",
+        "os-t-0143",
+        "os-t-0144",
+        "os-t-0139"
+      ],
+      "source_ids": [
+        "OSTEP",
+        "TLPI"
+      ]
+    },
+    {
+      "id": "operating-systems:OS-BRG-platform:1:2",
+      "question": "Which hardware guarantees, latency constraints and fault models cannot be satisfied by reused components?",
+      "context": "I need unusual timing, devices or isolation · Embedded runtime versus general-purpose OS · Which computing experience do I actually need to own?",
+      "answer": [
+        "A single-function device may simplify process and storage requirements while making deadlines and physical recovery more stringent."
+      ],
+      "target_ids": [
+        "OS-02",
+        "OS-06"
+      ],
+      "term_ids": [
+        "os-t-0024",
+        "os-t-0001",
+        "os-t-0002",
+        "os-t-0005",
+        "os-t-0042",
+        "os-t-0043",
+        "os-t-0039",
+        "os-t-0007",
+        "os-t-0008",
+        "os-t-0014",
+        "os-t-0013"
+      ],
+      "source_ids": [
+        "MES",
+        "COD-RV",
+        "COD-ARM"
+      ]
     }
   ],
   "relations": [
@@ -1772,161 +2674,6 @@
     "OSTEP and TLPI are the primary conceptual/interface sources; LKD is a 2010 snapshot, not a current-Linux implementation oracle."
   ],
   "updated": "2026-11-27",
-  "landscape_views": [
-    {
-      "id": "systems-as-experience",
-      "title": "Why can very different devices feel like usable computers?",
-      "short_label": "Experiences",
-      "root_id": "OS-00",
-      "node_ids": [
-        "OS-00",
-        "OS-01",
-        "OS-06",
-        "OS-07",
-        "OS-08"
-      ],
-      "entry_ids": [
-        "OS-CURI-browser-os",
-        "OS-CURI-small-os",
-        "OS-CURI-robot",
-        "OS-CURI-boot"
-      ],
-      "rationale": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
-      "term_ids": [
-        "os-t-0199",
-        "os-t-0001",
-        "os-t-0002",
-        "os-t-0005",
-        "os-t-0042",
-        "os-t-0043",
-        "os-t-0039",
-        "os-t-0124",
-        "os-t-0028",
-        "os-t-0029",
-        "os-t-0077",
-        "os-t-0126",
-        "os-t-0128",
-        "os-t-0142",
-        "os-t-0143",
-        "os-t-0144"
-      ]
-    },
-    {
-      "id": "programs-and-resources",
-      "title": "How can independent work safely share computation?",
-      "short_label": "Sharing",
-      "root_id": "OS-00",
-      "node_ids": [
-        "OS-00",
-        "OS-02",
-        "OS-03",
-        "OS-04",
-        "OS-07"
-      ],
-      "entry_ids": [
-        "OS-CURI-freeze",
-        "OS-CURI-memory",
-        "OS-CURI-same-address",
-        "OS-CURI-permission"
-      ],
-      "rationale": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
-      "term_ids": [
-        "os-t-0199",
-        "os-t-0007",
-        "os-t-0008",
-        "os-t-0014",
-        "os-t-0013",
-        "os-t-0017",
-        "os-t-0022",
-        "os-t-0019",
-        "os-t-0078",
-        "os-t-0012",
-        "os-t-0083",
-        "os-t-0086",
-        "os-t-0085",
-        "os-t-0089",
-        "os-t-0095",
-        "os-t-0046"
-      ]
-    },
-    {
-      "id": "failures-and-recovery",
-      "title": "What breaks, what survives and what can be restored?",
-      "short_label": "Recovery",
-      "root_id": "OS-00",
-      "node_ids": [
-        "OS-00",
-        "OS-02",
-        "OS-04",
-        "OS-05",
-        "OS-06",
-        "OS-07",
-        "OS-08"
-      ],
-      "entry_ids": [
-        "OS-CURI-save",
-        "OS-CURI-recovery",
-        "OS-CURI-remote",
-        "OS-CURI-restart"
-      ],
-      "rationale": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
-      "term_ids": [
-        "os-t-0199",
-        "os-t-0007",
-        "os-t-0008",
-        "os-t-0014",
-        "os-t-0013",
-        "os-t-0017",
-        "os-t-0022",
-        "os-t-0019",
-        "os-t-0046",
-        "os-t-0054",
-        "os-t-0050",
-        "os-t-0057",
-        "os-t-0058",
-        "os-t-0060",
-        "os-t-0025",
-        "os-t-0026"
-      ]
-    },
-    {
-      "id": "connected-computers",
-      "title": "How do local and distributed OS guarantees interact?",
-      "short_label": "Distribution",
-      "root_id": "OS-00",
-      "node_ids": [
-        "OS-00",
-        "OS-02",
-        "OS-05",
-        "OS-07",
-        "OS-08"
-      ],
-      "entry_ids": [
-        "OS-CURI-remote",
-        "OS-CURI-distributed",
-        "OS-CURI-restart"
-      ],
-      "rationale": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
-      "term_ids": [
-        "os-t-0007",
-        "os-t-0008",
-        "os-t-0014",
-        "os-t-0013",
-        "os-t-0017",
-        "os-t-0022",
-        "os-t-0019",
-        "os-t-0199",
-        "os-t-0105",
-        "os-t-0119",
-        "os-t-0118",
-        "os-t-0114",
-        "os-t-0116",
-        "os-t-0113",
-        "os-t-0121",
-        "os-t-0142"
-      ]
-    }
-  ],
   "kind": "canonical_research_corpus",
   "original_curiosity": "I want to build an OS!",
   "parent_purpose_questions": [
@@ -1969,722 +2716,80 @@
         "label": "Can several computers behave like one?",
         "description": "Remote execution, resource ownership and the limits of a single system abstraction."
       }
-    ]
-  },
-  "navigation_bridges": [
-    {
-      "id": "OS-BRG-runtime",
-      "question": "Which part of the system is still making progress?",
-      "choices": [
-        {
-          "label": "A program is blocked, spinning, or starved",
-          "technical_title": "Scheduling, wait states and fairness",
-          "distinguishing_question": "Can the kernel still schedule other work, and what is the blocked task waiting for?",
-          "why": "An unresponsive window can coexist with a healthy scheduler. CPU saturation, sleeping on I/O and starvation require different observations.",
-          "targets": [
-            "OS-02",
-            "OS-04"
-          ],
-          "candidate_source_ids": [
-            "OSTEP",
-            "LKD"
-          ],
-          "term_ids": [
-            "os-t-0002",
-            "os-t-0009",
-            "os-t-0010",
-            "os-t-0018",
-            "os-t-0199",
-            "os-t-0007",
-            "os-t-0008",
-            "os-t-0014",
-            "os-t-0013",
-            "os-t-0017",
-            "os-t-0022"
-          ]
-        },
-        {
-          "label": "Devices or memory pressure stall the whole system",
-          "technical_title": "Page faults, reclaim, interrupt and device paths",
-          "distinguishing_question": "Is time being spent reclaiming memory, faulting pages, or servicing a device?",
-          "why": "A fast CPU cannot hide a bottleneck that forces most progress to wait on memory or device completion.",
-          "targets": [
-            "OS-03",
-            "OS-06"
-          ],
-          "candidate_source_ids": [
-            "OSTEP",
-            "LKD"
-          ],
-          "term_ids": [
-            "os-t-0028",
-            "os-t-0082",
-            "os-t-0078",
-            "os-t-0012",
-            "os-t-0083",
-            "os-t-0086",
-            "os-t-0085",
-            "os-t-0089",
-            "os-t-0095",
-            "os-t-0199",
-            "os-t-0124"
-          ]
-        }
-      ],
-      "term_ids": [
-        "os-t-0026",
-        "os-t-0002",
-        "os-t-0009",
-        "os-t-0010",
-        "os-t-0018",
-        "os-t-0199",
-        "os-t-0007",
-        "os-t-0008",
-        "os-t-0014",
-        "os-t-0013",
-        "os-t-0017",
-        "os-t-0022",
-        "os-t-0028",
-        "os-t-0082",
-        "os-t-0078"
-      ]
-    },
-    {
-      "id": "OS-BRG-memory",
-      "question": "Which resource or address-space contract failed?",
-      "choices": [
-        {
-          "label": "Addresses appear identical across processes",
-          "technical_title": "Per-process virtual address translation",
-          "distinguishing_question": "Do equal virtual addresses resolve to the same physical page or two different mappings?",
-          "why": "An address is meaningful only relative to its address-space mapping; equality of numeric addresses does not imply aliasing.",
-          "targets": [
-            "OS-03",
-            "OS-07"
-          ],
-          "candidate_source_ids": [
-            "OSTEP"
-          ],
-          "term_ids": [
-            "os-t-0007",
-            "os-t-0080",
-            "os-t-0082",
-            "os-t-0078",
-            "os-t-0012",
-            "os-t-0083",
-            "os-t-0086",
-            "os-t-0085",
-            "os-t-0089",
-            "os-t-0095",
-            "os-t-0199"
-          ]
-        },
-        {
-          "label": "Memory is exhausted or slow",
-          "technical_title": "Allocation limits, paging and replacement",
-          "distinguishing_question": "Is failure caused by virtual-space limits, resident-memory pressure, reclaim, or explicit process quotas?",
-          "why": "Allocated, mapped, committed and resident bytes are not interchangeable. Repeated page faults can dominate elapsed time.",
-          "targets": [
-            "OS-03",
-            "OS-02"
-          ],
-          "candidate_source_ids": [
-            "OSTEP",
-            "LKD"
-          ],
-          "term_ids": [
-            "os-t-0007",
-            "os-t-0092",
-            "os-t-0078",
-            "os-t-0012",
-            "os-t-0083",
-            "os-t-0086",
-            "os-t-0085",
-            "os-t-0089",
-            "os-t-0095",
-            "os-t-0199",
-            "os-t-0008"
-          ]
-        }
-      ],
-      "term_ids": [
-        "os-t-0012",
-        "os-t-0007",
-        "os-t-0080",
-        "os-t-0082",
-        "os-t-0078",
-        "os-t-0083",
-        "os-t-0086",
-        "os-t-0085",
-        "os-t-0089",
-        "os-t-0095",
-        "os-t-0199",
-        "os-t-0092",
-        "os-t-0008"
-      ]
-    },
-    {
-      "id": "OS-BRG-durability",
-      "question": "What exactly was made durable?",
-      "choices": [
-        {
-          "label": "A write returned but the machine lost power",
-          "technical_title": "Write visibility versus stable storage",
-          "distinguishing_question": "Did the write reach a durable medium, or only the OS or device cache?",
-          "why": "A successful write call may establish availability in a cache without guaranteeing survival of sudden power loss.",
-          "targets": [
-            "OS-05"
-          ],
-          "candidate_source_ids": [
-            "OSTEP",
-            "TLPI"
-          ],
-          "term_ids": [
-            "os-t-0101",
-            "os-t-0105",
-            "os-t-0119",
-            "os-t-0118",
-            "os-t-0114",
-            "os-t-0116",
-            "os-t-0113",
-            "os-t-0121",
-            "os-t-0199"
-          ]
-        },
-        {
-          "label": "After reboot, a file is partially updated or missing",
-          "technical_title": "Crash consistency and recovery invariants",
-          "distinguishing_question": "Was the data written atomically, ordered, journaled or recoverable after a torn update?",
-          "why": "Protecting individual writes is different from preserving filesystem-wide invariants through a crash.",
-          "targets": [
-            "OS-05",
-            "OS-07"
-          ],
-          "candidate_source_ids": [
-            "OSTEP",
-            "LKD"
-          ],
-          "term_ids": [
-            "os-t-0114",
-            "os-t-0277",
-            "os-t-0105",
-            "os-t-0119",
-            "os-t-0118",
-            "os-t-0116",
-            "os-t-0113",
-            "os-t-0121",
-            "os-t-0199",
-            "os-t-0142",
-            "os-t-0143"
-          ]
-        }
-      ],
-      "term_ids": [
-        "os-t-0101",
-        "os-t-0105",
-        "os-t-0119",
-        "os-t-0118",
-        "os-t-0114",
-        "os-t-0116",
-        "os-t-0113",
-        "os-t-0121",
-        "os-t-0199",
-        "os-t-0277",
-        "os-t-0142",
-        "os-t-0143"
-      ]
-    },
-    {
-      "id": "OS-BRG-lifetime",
-      "question": "What survived the event?",
-      "choices": [
-        {
-          "label": "Closing a window or disconnecting a client",
-          "technical_title": "Display, connection, session and process lifetime",
-          "distinguishing_question": "Did the application process exit, the login session end, or only its presentation transport disconnect?",
-          "why": "The visible client is not necessarily the owner of the running application, and remote display transport can disappear while computation continues.",
-          "targets": [
-            "OS-02",
-            "OS-08"
-          ],
-          "candidate_source_ids": [
-            "TLPI",
-            "OSTEP"
-          ],
-          "term_ids": [
-            "os-t-0007",
-            "os-t-0157",
-            "os-t-0174",
-            "os-t-0008",
-            "os-t-0014",
-            "os-t-0013",
-            "os-t-0017",
-            "os-t-0022",
-            "os-t-0019",
-            "os-t-0199",
-            "os-t-0153"
-          ]
-        },
-        {
-          "label": "Logging out, killing a process or restarting",
-          "technical_title": "Process ownership, persistence and restart",
-          "distinguishing_question": "Which state lives only in memory, which belongs to an authenticated session, and which is stored persistently?",
-          "why": "A session teardown may terminate processes without affecting saved files; a machine restart removes volatile state even when durable profiles remain.",
-          "targets": [
-            "OS-02",
-            "OS-05",
-            "OS-08"
-          ],
-          "candidate_source_ids": [
-            "TLPI",
-            "OSTEP"
-          ],
-          "term_ids": [
-            "os-t-0007",
-            "os-t-0008",
-            "os-t-0014",
-            "os-t-0013",
-            "os-t-0017",
-            "os-t-0022",
-            "os-t-0019",
-            "os-t-0199",
-            "os-t-0105",
-            "os-t-0119",
-            "os-t-0118"
-          ]
-        }
-      ],
-      "term_ids": [
-        "os-t-0007",
-        "os-t-0157",
-        "os-t-0174",
-        "os-t-0008",
-        "os-t-0014",
-        "os-t-0013",
-        "os-t-0017",
-        "os-t-0022",
-        "os-t-0019",
-        "os-t-0199",
-        "os-t-0153",
-        "os-t-0105",
-        "os-t-0119",
-        "os-t-0118"
-      ]
-    },
-    {
-      "id": "OS-BRG-boundary",
-      "question": "Where is the actual trust or ownership boundary?",
-      "choices": [
-        {
-          "label": "An app cannot access memory or a device",
-          "technical_title": "Address spaces, privilege modes, mediated I/O",
-          "distinguishing_question": "Is access blocked by page permissions, process credentials, device driver policy or application sandbox?",
-          "why": "Isolation and authorization are implemented at multiple layers; kernel privilege by itself does not explain who is allowed to use a camera or file.",
-          "targets": [
-            "OS-03",
-            "OS-06",
-            "OS-07"
-          ],
-          "candidate_source_ids": [
-            "OSTEP",
-            "TLPI",
-            "LKD"
-          ],
-          "term_ids": [
-            "os-t-0007",
-            "os-t-0082",
-            "os-t-0124",
-            "os-t-0143",
-            "os-t-0232",
-            "os-t-0078",
-            "os-t-0012",
-            "os-t-0083",
-            "os-t-0086",
-            "os-t-0085",
-            "os-t-0089"
-          ]
-        },
-        {
-          "label": "A request fails across computers",
-          "technical_title": "Remote identity, authentication and failure boundaries",
-          "distinguishing_question": "Who authenticates the requester and where is the authority for the resource located?",
-          "why": "Local permissions do not automatically grant remote access; the other machine has its own identities, policies and failure modes.",
-          "targets": [
-            "OS-07",
-            "OS-08"
-          ],
-          "candidate_source_ids": [
-            "TLPI"
-          ],
-          "term_ids": [
-            "os-t-0139",
-            "os-t-0141",
-            "os-t-0142",
-            "os-t-0143",
-            "os-t-0144",
-            "os-t-0140",
-            "os-t-0137",
-            "os-t-0153",
-            "os-t-0156",
-            "os-t-0160",
-            "os-t-0162"
-          ]
-        }
-      ],
-      "term_ids": [
-        "os-t-0007",
-        "os-t-0082",
-        "os-t-0124",
-        "os-t-0143",
-        "os-t-0232",
-        "os-t-0078",
-        "os-t-0012",
-        "os-t-0083",
-        "os-t-0086",
-        "os-t-0085",
-        "os-t-0089",
-        "os-t-0139",
-        "os-t-0141",
-        "os-t-0142",
-        "os-t-0144"
-      ]
-    },
-    {
-      "id": "OS-BRG-platform",
-      "question": "Which computing experience do I actually need to own?",
-      "choices": [
-        {
-          "label": "I want a new interface or application environment",
-          "technical_title": "Kernel contract versus shell and application platform",
-          "distinguishing_question": "Can an existing kernel and drivers already provide the safety, storage and device services needed?",
-          "why": "Replacing the user experience is often possible without rewriting the kernel; the motivation determines the minimal useful system boundary.",
-          "targets": [
-            "OS-01",
-            "OS-07",
-            "OS-08"
-          ],
-          "candidate_source_ids": [
-            "OSTEP",
-            "TLPI"
-          ],
-          "term_ids": [
-            "os-t-0002",
-            "os-t-0199",
-            "os-t-0001",
-            "os-t-0005",
-            "os-t-0042",
-            "os-t-0043",
-            "os-t-0039",
-            "os-t-0142",
-            "os-t-0143",
-            "os-t-0144",
-            "os-t-0139"
-          ]
-        },
-        {
-          "label": "I need unusual timing, devices or isolation",
-          "technical_title": "Embedded runtime versus general-purpose OS",
-          "distinguishing_question": "Which hardware guarantees, latency constraints and fault models cannot be satisfied by reused components?",
-          "why": "A single-function device may simplify process and storage requirements while making deadlines and physical recovery more stringent.",
-          "targets": [
-            "OS-01",
-            "OS-02",
-            "OS-06",
-            "OS-07"
-          ],
-          "candidate_source_ids": [
-            "MES",
-            "COD-RV",
-            "COD-ARM"
-          ],
-          "term_ids": [
-            "os-t-0024",
-            "os-t-0001",
-            "os-t-0002",
-            "os-t-0005",
-            "os-t-0042",
-            "os-t-0043",
-            "os-t-0039",
-            "os-t-0007",
-            "os-t-0008",
-            "os-t-0014",
-            "os-t-0013"
-          ]
-        }
-      ],
-      "term_ids": [
-        "os-t-0002",
-        "os-t-0199",
-        "os-t-0001",
-        "os-t-0005",
-        "os-t-0042",
-        "os-t-0043",
-        "os-t-0039",
-        "os-t-0142",
-        "os-t-0143",
-        "os-t-0144",
-        "os-t-0139",
-        "os-t-0024",
-        "os-t-0007",
-        "os-t-0008",
-        "os-t-0014"
-      ]
-    },
-    {
-      "id": "OS-BRG-coordination",
-      "question": "What actually prevents concurrent work from finishing?",
-      "choices": [
-        {
-          "label": "Tasks interleave and corrupt shared state",
-          "technical_title": "Atomicity and synchronization contracts",
-          "distinguishing_question": "Which shared invariant becomes false under a particular interleaving?",
-          "why": "Mutual exclusion protects a critical invariant, not arbitrary application correctness. A reproducible interleaving reveals the missing synchronization.",
-          "targets": [
-            "OS-04",
-            "OS-02"
-          ],
-          "candidate_source_ids": [
-            "OSTEP",
-            "LKD"
-          ],
-          "term_ids": [
-            "os-t-0115",
-            "os-t-0046",
-            "os-t-0054",
-            "os-t-0050",
-            "os-t-0057",
-            "os-t-0058",
-            "os-t-0019",
-            "os-t-0060",
-            "os-t-0025",
-            "os-t-0026",
-            "os-t-0049"
-          ],
-          "references": [
-            {
-              "source_id": "OSTEP",
-              "ref": "28",
-              "level": "toc_only",
-              "why": "Locks · printed pp. 315–336"
-            },
-            {
-              "source_id": "OSTEP",
-              "ref": "29",
-              "level": "toc_only",
-              "why": "Lock-based Concurrent Data Structures · printed pp. 337–350"
-            }
-          ]
-        },
-        {
-          "label": "Tasks wait forever or starve",
-          "technical_title": "Deadlock, livelock and scheduling fairness",
-          "distinguishing_question": "Is there a cycle of dependencies, repeated unproductive retry, or systematic unfairness?",
-          "why": "Deadlock, livelock and starvation can all look like a freeze but require different interventions.",
-          "targets": [
-            "OS-04",
-            "OS-02"
-          ],
-          "candidate_source_ids": [
-            "OSTEP",
-            "LKD"
-          ],
-          "term_ids": [
-            "os-t-0018",
-            "os-t-0057",
-            "os-t-0058",
-            "os-t-0182",
-            "os-t-0046",
-            "os-t-0054",
-            "os-t-0050",
-            "os-t-0019",
-            "os-t-0060",
-            "os-t-0025",
-            "os-t-0026"
-          ],
-          "references": [
-            {
-              "source_id": "OSTEP",
-              "ref": "30",
-              "level": "toc_only",
-              "why": "Condition Variables · printed pp. 351–366"
-            },
-            {
-              "source_id": "OSTEP",
-              "ref": "32",
-              "level": "toc_only",
-              "why": "Common Concurrency Problems · printed pp. 385–400"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "os-t-0115",
-        "os-t-0046",
-        "os-t-0054",
-        "os-t-0050",
-        "os-t-0057",
-        "os-t-0058",
-        "os-t-0019",
-        "os-t-0060",
-        "os-t-0025",
-        "os-t-0026",
-        "os-t-0049",
-        "os-t-0018",
-        "os-t-0182"
-      ]
-    },
-    {
-      "id": "OS-BRG-distribution",
-      "question": "Where is shared state actually located?",
-      "choices": [
-        {
-          "label": "Two machines share a user experience",
-          "technical_title": "Remote execution, identity and session transport",
-          "distinguishing_question": "Is the application running here or elsewhere, and what remains alive if the connection drops?",
-          "why": "A remote screen can look local without sharing its process, filesystem or failure domain.",
-          "targets": [
-            "OS-08",
-            "OS-02",
-            "OS-05"
-          ],
-          "candidate_source_ids": [
-            "TLPI",
-            "OSTEP"
-          ],
-          "term_ids": [
-            "os-t-0141",
-            "os-t-0155",
-            "os-t-0153",
-            "os-t-0156",
-            "os-t-0160",
-            "os-t-0162",
-            "os-t-0159",
-            "os-t-0167",
-            "os-t-0063",
-            "os-t-0007",
-            "os-t-0008"
-          ]
-        },
-        {
-          "label": "Several machines cooperate on one result",
-          "technical_title": "Distributed coordination and partial failure",
-          "distinguishing_question": "How do retries, duplicated requests and inconsistent views of state affect correctness?",
-          "why": "A crashed remote task and a lost reply are observationally similar; retrying without idempotency can execute an operation twice.",
-          "targets": [
-            "OS-08",
-            "OS-04",
-            "OS-05"
-          ],
-          "candidate_source_ids": [
-            "OSTEP",
-            "TLPI"
-          ],
-          "term_ids": [
-            "os-t-0160",
-            "os-t-0170",
-            "os-t-0153",
-            "os-t-0156",
-            "os-t-0162",
-            "os-t-0159",
-            "os-t-0167",
-            "os-t-0063",
-            "os-t-0046",
-            "os-t-0054",
-            "os-t-0050"
-          ]
-        }
-      ],
-      "term_ids": [
-        "os-t-0141",
-        "os-t-0155",
-        "os-t-0153",
-        "os-t-0156",
-        "os-t-0160",
-        "os-t-0162",
-        "os-t-0159",
-        "os-t-0167",
-        "os-t-0063",
-        "os-t-0007",
-        "os-t-0008",
-        "os-t-0170",
-        "os-t-0046",
-        "os-t-0054",
-        "os-t-0050"
-      ]
-    },
-    {
-      "id": "OS-BRG-page-walk",
-      "question": "How do page tables translate an address and enforce access?",
-      "choices": [
-        {
-          "label": "Translate a virtual page through its mapping",
-          "technical_title": "Page-table walk and access permission check",
-          "distinguishing_question": "Which virtual page is selected, which entry is valid, and what access is allowed?",
-          "why": "Use the supplied architecture's page-table format, split the address into indices and offset, follow the mappings, and distinguish an invalid or denied access from a successful translation. OSTEP chapters are conceptual leads, not a target-specific ISA specification.",
-          "targets": [
-            "OS-03"
-          ],
-          "term_ids": [
-            "os-t-0078",
-            "os-t-0012",
-            "os-t-0083"
-          ],
-          "references": [
-            {
-              "source_id": "OSTEP",
-              "ref": "18",
-              "level": "toc_only",
-              "why": "Paging: Introduction · printed pp. 185–198"
-            },
-            {
-              "source_id": "OSTEP",
-              "ref": "20",
-              "level": "toc_only",
-              "why": "Paging: Smaller Tables · printed pp. 215–230"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "os-t-0078",
-        "os-t-0012",
-        "os-t-0083"
-      ]
-    },
-    {
-      "id": "OS-BRG-scheduler-trace",
-      "question": "How do scheduling policies determine execution order and latency?",
-      "choices": [
-        {
-          "label": "Trace the ready queue and time quantum",
-          "technical_title": "Round-robin scheduling and response metrics",
-          "distinguishing_question": "When does each job arrive, become runnable, first execute, and finish?",
-          "why": "Track ready-queue changes and quantum expiry; derive response and waiting times under declared arrival and tie-breaking rules.",
-          "targets": [
-            "OS-02"
-          ],
-          "term_ids": [
-            "os-t-0007",
-            "os-t-0008",
-            "os-t-0014"
-          ],
-          "references": [
-            {
-              "source_id": "OSTEP",
-              "ref": "7",
-              "level": "toc_only",
-              "why": "Scheduling: Introduction · printed pp. 65–76"
-            }
-          ]
-        }
-      ],
-      "term_ids": [
-        "os-t-0007",
-        "os-t-0008",
-        "os-t-0014"
-      ]
+    ],
+    "redirects": {
+      "OS-CURI-freeze:OS-BRG-runtime:0": "operating-systems:OS-BRG-runtime:0",
+      "OS-CURI-freeze:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+      "OS-CURI-freeze:OS-BRG-coordination:0": "operating-systems:OS-BRG-coordination:0",
+      "OS-CURI-freeze:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+      "OS-CURI-busy:OS-BRG-runtime:0": "operating-systems:OS-BRG-runtime:0",
+      "OS-CURI-busy:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+      "OS-CURI-busy:OS-BRG-coordination:0": "operating-systems:OS-BRG-coordination:0",
+      "OS-CURI-busy:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+      "OS-CURI-memory:OS-BRG-memory:0": "operating-systems:OS-BRG-memory:0",
+      "OS-CURI-memory:OS-BRG-memory:1": "operating-systems:OS-BRG-memory:1",
+      "OS-CURI-memory:OS-BRG-runtime:0": "operating-systems:OS-BRG-runtime:0",
+      "OS-CURI-memory:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+      "OS-CURI-same-address:OS-BRG-memory:0": "operating-systems:OS-BRG-memory:0",
+      "OS-CURI-same-address:OS-BRG-memory:1": "operating-systems:OS-BRG-memory:1",
+      "OS-CURI-permission:OS-BRG-boundary:0": "operating-systems:OS-BRG-boundary:0",
+      "OS-CURI-permission:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
+      "OS-CURI-device:OS-BRG-runtime:0": "operating-systems:OS-BRG-runtime:0",
+      "OS-CURI-device:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+      "OS-CURI-device:OS-BRG-boundary:0": "operating-systems:OS-BRG-boundary:0",
+      "OS-CURI-device:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
+      "OS-CURI-save:OS-BRG-durability:0": "operating-systems:OS-BRG-durability:0",
+      "OS-CURI-save:OS-BRG-durability:1": "operating-systems:OS-BRG-durability:1",
+      "OS-CURI-recovery:OS-BRG-durability:0": "operating-systems:OS-BRG-durability:0",
+      "OS-CURI-recovery:OS-BRG-durability:1": "operating-systems:OS-BRG-durability:1",
+      "OS-CURI-recovery:OS-BRG-lifetime:0": "operating-systems:OS-BRG-lifetime:0",
+      "OS-CURI-recovery:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+      "OS-CURI-remote:OS-BRG-lifetime:0": "operating-systems:OS-BRG-lifetime:0",
+      "OS-CURI-remote:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+      "OS-CURI-remote:OS-BRG-distribution:0": "operating-systems:OS-BRG-distribution:0",
+      "OS-CURI-remote:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1",
+      "OS-CURI-restart:OS-BRG-lifetime:0": "operating-systems:OS-BRG-lifetime:0",
+      "OS-CURI-restart:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+      "OS-CURI-restart:OS-BRG-durability:0": "operating-systems:OS-BRG-durability:0",
+      "OS-CURI-restart:OS-BRG-durability:1": "operating-systems:OS-BRG-durability:1",
+      "OS-CURI-boot:OS-BRG-platform:0": "operating-systems:OS-BRG-platform:0",
+      "OS-CURI-boot:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+      "OS-CURI-boot:OS-BRG-boundary:0": "operating-systems:OS-BRG-boundary:0",
+      "OS-CURI-boot:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
+      "OS-CURI-browser-os:OS-BRG-platform:0": "operating-systems:OS-BRG-platform:0",
+      "OS-CURI-browser-os:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+      "OS-CURI-small-os:OS-BRG-platform:0": "operating-systems:OS-BRG-platform:0",
+      "OS-CURI-small-os:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+      "OS-CURI-small-os:OS-BRG-coordination:0": "operating-systems:OS-BRG-coordination:0",
+      "OS-CURI-small-os:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+      "OS-CURI-distributed:OS-BRG-distribution:0": "operating-systems:OS-BRG-distribution:0",
+      "OS-CURI-distributed:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1",
+      "OS-CURI-robot:OS-BRG-runtime:0": "operating-systems:OS-BRG-runtime:0",
+      "OS-CURI-robot:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+      "OS-CURI-robot:OS-BRG-platform:0": "operating-systems:OS-BRG-platform:0",
+      "OS-CURI-robot:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+      "OS-CAP-page-translation:OS-BRG-page-walk:0": "operating-systems:OS-BRG-page-walk:0",
+      "OS-CAP-round-robin-scheduling:OS-BRG-scheduler-trace:0": "operating-systems:OS-BRG-scheduler-trace:0",
+      "OS-CURI-concurrency-correctness:OS-BRG-coordination:0": "operating-systems:OS-BRG-coordination:0:2",
+      "OS-CURI-concurrency-correctness:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1:2",
+      "OS-TACIT-crash-safe-save:OS-BRG-durability:0": "operating-systems:OS-BRG-durability:0",
+      "OS-TACIT-crash-safe-save:OS-BRG-durability:1": "operating-systems:OS-BRG-durability:1",
+      "OS-TACIT-session-continuity:OS-BRG-lifetime:0": "operating-systems:OS-BRG-lifetime:0",
+      "OS-TACIT-session-continuity:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+      "OS-TACIT-session-continuity:OS-BRG-distribution:0": "operating-systems:OS-BRG-distribution:0",
+      "OS-TACIT-session-continuity:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1:2",
+      "OS-TACIT-buffer-shutdown:OS-BRG-coordination:0": "operating-systems:OS-BRG-coordination:0",
+      "OS-TACIT-buffer-shutdown:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+      "OS-TACIT-device-liveness:OS-BRG-runtime:0": "operating-systems:OS-BRG-runtime:0",
+      "OS-TACIT-device-liveness:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1:2",
+      "OS-TACIT-device-liveness:OS-BRG-platform:0": "operating-systems:OS-BRG-platform:0:2",
+      "OS-TACIT-device-liveness:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1:2",
+      "set:systems-as-experience": "operating-systems:question:systems-as-experience",
+      "set:programs-and-resources": "operating-systems:question:programs-and-resources",
+      "set:failures-and-recovery": "operating-systems:question:failures-and-recovery",
+      "set:connected-computers": "operating-systems:question:connected-computers"
     }
-  ],
+  },
   "question_nodes": [
     {
       "id": "OS-00",

@@ -32,6 +32,196 @@
   ],
   "nodes": [
     {
+      "id": "human-ai-symbiosis:question:daily-use",
+      "entry": true,
+      "question": "What is actually useful or unreliable about everyday AI help?",
+      "context": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
+      "target_ids": [
+        "HAI-CURI-confidence",
+        "HAI-CURI-failed-code",
+        "HAI-CURI-learn",
+        "HAI-CURI-beginner",
+        "HAI-I03",
+        "HAI-I04",
+        "HAI-I05",
+        "HAI-I10"
+      ],
+      "term_ids": [
+        "hai-t-0035",
+        "hai-t-0032",
+        "hai-t-0039",
+        "hai-t-0099",
+        "hai-t-0126",
+        "hai-t-0127",
+        "hai-t-0128",
+        "hai-t-0129",
+        "hai-t-0106",
+        "hai-t-0107",
+        "hai-t-0081",
+        "hai-t-0084",
+        "hai-t-0043",
+        "hai-t-0134",
+        "hai-t-0118",
+        "hai-t-0116"
+      ],
+      "aliases": [
+        "Everyday use"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:question:durable-work",
+      "entry": true,
+      "question": "How can AI collaborations build and maintain useful work?",
+      "context": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
+      "target_ids": [
+        "HAI-CURI-maintain",
+        "HAI-CURI-handoff",
+        "HAI-CURI-failed-edits",
+        "HAI-I03",
+        "HAI-I04",
+        "HAI-I07",
+        "HAI-I10",
+        "HAI-I11",
+        "HAI-I12"
+      ],
+      "term_ids": [
+        "hai-t-0035",
+        "hai-t-0032",
+        "hai-t-0039",
+        "hai-t-0099",
+        "hai-t-0126",
+        "hai-t-0127",
+        "hai-t-0128",
+        "hai-t-0129",
+        "hai-t-0106",
+        "hai-t-0107",
+        "hai-t-0081",
+        "hai-t-0084",
+        "hai-t-0043",
+        "hai-t-0101",
+        "hai-t-0102",
+        "hai-t-0100"
+      ],
+      "aliases": [
+        "Durable projects"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:question:agency-and-evaluation",
+      "entry": true,
+      "question": "How should judgment, evaluators and multiple agents compose?",
+      "context": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
+      "target_ids": [
+        "HAI-CURI-approval",
+        "HAI-CURI-many-agents",
+        "HAI-CURI-new-tests",
+        "HAI-I02",
+        "HAI-I03",
+        "HAI-I04",
+        "HAI-I07",
+        "HAI-I11"
+      ],
+      "term_ids": [
+        "hai-t-0035",
+        "hai-t-0032",
+        "hai-t-0039",
+        "hai-t-0099",
+        "hai-t-0137",
+        "hai-t-0086",
+        "hai-t-0089",
+        "hai-t-0138",
+        "hai-t-0087",
+        "hai-t-0126",
+        "hai-t-0127",
+        "hai-t-0128",
+        "hai-t-0129",
+        "hai-t-0106",
+        "hai-t-0107",
+        "hai-t-0081"
+      ],
+      "aliases": [
+        "Coordination"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:question:exceptional-workflows",
+      "entry": true,
+      "question": "What mechanisms explain apparently extraordinary collaboration?",
+      "context": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
+      "target_ids": [
+        "HAI-CURI-human",
+        "HAI-CURI-legend",
+        "HAI-CURI-verify",
+        "HAI-CURI-cheaper",
+        "HAI-I01",
+        "HAI-I02",
+        "HAI-I08",
+        "HAI-I09",
+        "HAI-I10",
+        "HAI-I11",
+        "HAI-I12"
+      ],
+      "term_ids": [
+        "hai-t-0035",
+        "hai-t-0032",
+        "hai-t-0039",
+        "hai-t-0099",
+        "hai-t-0142",
+        "hai-t-0056",
+        "hai-t-0059",
+        "hai-t-0050",
+        "hai-t-0052",
+        "hai-t-0061",
+        "hai-t-0137",
+        "hai-t-0086",
+        "hai-t-0089",
+        "hai-t-0138",
+        "hai-t-0087",
+        "hai-t-0146"
+      ],
+      "aliases": [
+        "Demystification"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:question:population-and-transfer",
+      "entry": true,
+      "question": "How can we compare populations and build transferable competence?",
+      "context": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
+      "target_ids": [
+        "HAI-CURI-unequal",
+        "HAI-CURI-learn",
+        "HAI-CURI-speed",
+        "HAI-I03",
+        "HAI-I04",
+        "HAI-I05",
+        "HAI-I06",
+        "HAI-I08",
+        "HAI-I10"
+      ],
+      "term_ids": [
+        "hai-t-0035",
+        "hai-t-0032",
+        "hai-t-0039",
+        "hai-t-0099",
+        "hai-t-0126",
+        "hai-t-0127",
+        "hai-t-0128",
+        "hai-t-0129",
+        "hai-t-0106",
+        "hai-t-0107",
+        "hai-t-0081",
+        "hai-t-0084",
+        "hai-t-0043",
+        "hai-t-0134",
+        "hai-t-0118",
+        "hai-t-0116"
+      ],
+      "aliases": [
+        "Transfer"
+      ]
+    },
+    {
       "id": "HAI-I00",
       "parent_id": null,
       "question": "What accounts for observed differences in human–AI accomplishments?",
@@ -403,9 +593,6 @@
         "convincing answer"
       ],
       "context": "Distinguish fluent generation, grounded sources and independently checked truth.",
-      "bridge_ids": [
-        "HAI-BRG-trust"
-      ],
       "related_question_ids": [
         "HAI-Q07D",
         "HAI-Q01B"
@@ -434,7 +621,11 @@
         "A language model can produce a sentence that looks exactly like an expert's answer even when the chain of evidence behind it is missing. Its training rewards prediction of plausible text; confident wording is a property of the output, not a calibrated measurement of whether a particular proposition is true.",
         "Imagine asking for a paper that would support a very plausible claim. The title, authors and venue can all fit familiar patterns without corresponding to a real paper. Separate generating a candidate, retrieving a real source, checking the specific passage, and independently testing the claim. A citation can be real and still fail the third step."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-trust:0",
+        "human-ai-symbiosis:HAI-BRG-trust:1"
+      ]
     },
     {
       "id": "HAI-CURI-failed-code",
@@ -446,10 +637,6 @@
         "integration bugs"
       ],
       "context": "Generated source, execution and accepted end-to-end behavior are different results.",
-      "bridge_ids": [
-        "HAI-BRG-evaluation",
-        "HAI-BRG-economics"
-      ],
       "related_question_ids": [
         "HAI-Q07D",
         "HAI-Q05D"
@@ -477,7 +664,13 @@
       "answer": [
         "Plausible code and system-level correctness are different. A function can compile while a real workflow fails because of incompatible payloads, authentication expiry, browser restrictions or lost state. Exercise the actual workflow and identify the first boundary where behavior diverges; isolate it with a smaller discriminating probe. More generated code is not evidence of progress."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-evaluation:0",
+        "human-ai-symbiosis:HAI-BRG-evaluation:1",
+        "human-ai-symbiosis:HAI-BRG-economics:0",
+        "human-ai-symbiosis:HAI-BRG-economics:1"
+      ]
     },
     {
       "id": "HAI-CURI-forget",
@@ -489,9 +682,6 @@
         "context window"
       ],
       "context": "Separate context availability from persistent project state and continuity.",
-      "bridge_ids": [
-        "HAI-BRG-continuity"
-      ],
       "related_question_ids": [
         "HAI-Q07E",
         "HAI-Q03E"
@@ -520,7 +710,11 @@
         "A chat's apparent memory is assembled from the text and other state made available at the time of a request. Earlier decisions can be absent, compressed into a summary, or present but overwhelmed by more recent instructions. This is different from a conventional database lookup in which a key retrieves an exact record.",
         "For a software project, store decisions with their rationale, affected files, and acceptance conditions in the project itself. A new agent should be able to inspect the current implementation and recover why a behavior exists. An enormous transcript is less useful than a short decision record plus the actual artifact."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-continuity:0",
+        "human-ai-symbiosis:HAI-BRG-continuity:1"
+      ]
     },
     {
       "id": "HAI-CURI-trust",
@@ -532,10 +726,6 @@
         "proof"
       ],
       "context": "A source can establish what was claimed without verifying the actual result.",
-      "bridge_ids": [
-        "HAI-BRG-trust",
-        "HAI-BRG-demystify"
-      ],
       "related_question_ids": [
         "HAI-Q01B",
         "HAI-Q07D"
@@ -565,7 +755,13 @@
         "Take an AI claim that a paper shows a tool doubles productivity. First resolve the paper's title and authors to a real publication; then locate the result, sample, task and outcome metric. Twice as many generated lines is not twice as much completed work. A headline can preserve the number and change the proposition.",
         "For code or proofs, go farther: replay the artifact against the actual specification. A proof checker verifies the formal statement and assumptions, not whether that statement means what the news article claims. Retrieval, entailment and reproduction are three different checks."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-trust:0",
+        "human-ai-symbiosis:HAI-BRG-trust:1",
+        "human-ai-symbiosis:HAI-BRG-demystify:0",
+        "human-ai-symbiosis:HAI-BRG-demystify:1"
+      ]
     },
     {
       "id": "HAI-CURI-learn",
@@ -577,9 +773,6 @@
         "understanding"
       ],
       "context": "Task completion, independent competence and transfer to a new task require different observations.",
-      "bridge_ids": [
-        "HAI-BRG-learning"
-      ],
       "related_question_ids": [
         "HAI-Q05B",
         "HAI-Q03D"
@@ -608,7 +801,11 @@
         "A useful distinction is between recognizing a solution while reading it and selecting the machinery yourself when a different problem appears. If AI writes a UART receiver for you, you may understand each line and still be unable to diagnose why bytes fail only at a higher baud rate.",
         "Try a new problem before seeing the answer. Ask the AI for an observation or counterexample rather than a solution; explain your current model, predict what a change will do, then test it. Finally try a related problem without the conversation. The transfer attempt reveals whether the capability belongs to you or to the assistance."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-learning:0",
+        "human-ai-symbiosis:HAI-BRG-learning:1"
+      ]
     },
     {
       "id": "HAI-CURI-beginner",
@@ -620,10 +817,6 @@
         "first project"
       ],
       "context": "Real scope and reliable integration determine feasibility more than a persuasive first demo.",
-      "bridge_ids": [
-        "HAI-BRG-learning",
-        "HAI-BRG-evaluation"
-      ],
       "related_question_ids": [
         "HAI-Q07B",
         "HAI-Q03B"
@@ -652,7 +845,13 @@
         "A restaurant owner may know exactly which inventory workflow wastes time without knowing how to implement a database. The saved pizza-shop case is useful because operational knowledge supplies requirements a generic coding prompt would miss. A small useful interface can be built by turning that knowledge into examples and observable acceptance conditions.",
         "But the first successful demo is not the same as an independent ability to maintain software. Start with a workflow that can be tested on real but noncritical data, preserve the original records, and make errors recoverable. The user can judge the outcome even before learning the implementation; repeated changes are an opportunity to learn which technical distinctions actually matter."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-learning:0",
+        "human-ai-symbiosis:HAI-BRG-learning:1",
+        "human-ai-symbiosis:HAI-BRG-evaluation:0",
+        "human-ai-symbiosis:HAI-BRG-evaluation:1"
+      ]
     },
     {
       "id": "HAI-CURI-maintain",
@@ -664,10 +863,6 @@
         "future usefulness"
       ],
       "context": "Usability, regression resistance and recoverability require more than immediate output.",
-      "bridge_ids": [
-        "HAI-BRG-evaluation",
-        "HAI-BRG-continuity"
-      ],
       "related_question_ids": [
         "HAI-Q05D"
       ],
@@ -696,7 +891,13 @@
         "Imagine a tool that works today because it relies on an authenticated browser tab, an undocumented DOM selector and a particular API response. A month later any one can change. The code did not necessarily get worse; its assumptions stopped holding.",
         "Record the dependencies that actually cross a boundary, make failure visible, and preserve a small repeatable real workflow. Can the user export data, recover after a restart, and distinguish authentication failure from a changed page? A maintainable tool is one whose inevitable failures can be localized and repaired, not merely one with many tests."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-evaluation:0",
+        "human-ai-symbiosis:HAI-BRG-evaluation:1",
+        "human-ai-symbiosis:HAI-BRG-continuity:0",
+        "human-ai-symbiosis:HAI-BRG-continuity:1"
+      ]
     },
     {
       "id": "HAI-CURI-handoff",
@@ -708,9 +909,6 @@
         "project memory"
       ],
       "context": "Stable intent, working artifacts, evidence and unresolved choices need explicit handoff boundaries.",
-      "bridge_ids": [
-        "HAI-BRG-continuity"
-      ],
       "related_question_ids": [
         "HAI-Q03E",
         "HAI-Q09D"
@@ -738,7 +936,11 @@
         "A handoff should transfer the state of the project, not reproduce the emotional and chronological experience of developing it. A new collaborator needs the current goal, invariants, actual files, reproducible entry point and unresolved obstruction. The reason a previous approach failed is often more valuable than its entire conversation.",
         "For example, record that a browser background request reaches the target tab but microphone activation waits until focus. Preserve the observation, the smallest reproducer, and the competing explanations. A new investigator can start at that boundary instead of rediscovering the whole messaging system."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-continuity:0",
+        "human-ai-symbiosis:HAI-BRG-continuity:1"
+      ]
     },
     {
       "id": "HAI-CURI-human",
@@ -750,10 +952,6 @@
         "expertise"
       ],
       "context": "Problem choice, representation, domain judgment and evaluation are separately testable contributions.",
-      "bridge_ids": [
-        "HAI-BRG-agency",
-        "HAI-BRG-demystify"
-      ],
       "related_question_ids": [
         "HAI-Q10A",
         "HAI-Q02C"
@@ -783,7 +981,13 @@
         "The saved cases illustrate different contributions: the reported pizza-shop tool depends on the owner's workflow knowledge; the compiler case uses controlled compilation to break a shared failure into smaller ones; the Alpöge account describes mathematical direction and analogy selection alongside model-generated steps, with independent verification unresolved. These are distinct sources of leverage: purpose, representation, domain judgment and evaluation.",
         "To distinguish contribution from participation, compare what changes when one intervention is removed while holding the task and resources as constant as possible. A spectacular outcome alone does not establish that every human intervention was necessary, or that the model could have produced it independently."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-agency:0",
+        "human-ai-symbiosis:HAI-BRG-agency:1",
+        "human-ai-symbiosis:HAI-BRG-demystify:0",
+        "human-ai-symbiosis:HAI-BRG-demystify:1"
+      ]
     },
     {
       "id": "HAI-CURI-approval",
@@ -795,9 +999,6 @@
         "irreversible action"
       ],
       "context": "Escalation depends on uncertainty, stakes, reversibility and available validators.",
-      "bridge_ids": [
-        "HAI-BRG-agency"
-      ],
       "related_question_ids": [
         "HAI-Q04D"
       ],
@@ -825,7 +1026,11 @@
         "Permission should be a function of consequences, not a fixed number of actions. An agent can explore a disposable branch, run read-only probes and compare designs without repeatedly asking. Changing a production database, deleting original material or making an irreversible external commitment is different even if the command is short.",
         "A useful policy asks whether the action is reversible, whether its intended effect is independently checkable, and whether the unresolved choice is about the user's goal rather than implementation. Give the agent autonomy over cheap, recoverable experiments; escalate when an assumption changes the goal or the cost of being wrong becomes substantial."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-agency:0",
+        "human-ai-symbiosis:HAI-BRG-agency:1"
+      ]
     },
     {
       "id": "HAI-CURI-many-agents",
@@ -837,10 +1042,6 @@
         "coordination overhead"
       ],
       "context": "Parallelism is valuable only when task factorization and validation outweigh shared-state costs.",
-      "bridge_ids": [
-        "HAI-BRG-parallel",
-        "HAI-BRG-economics"
-      ],
       "related_question_ids": [
         "HAI-Q04B",
         "HAI-Q10E"
@@ -868,7 +1069,13 @@
       "answer": [
         "Parallelism helps when tasks are independent and interfaces explicit. If agents change the same state model, duplicate research or make incompatible assumptions, reconciliation can dominate the time saved. Compare one agent and several on the same goal, total compute and acceptance test; distinguish independent work from shared critical-path decisions."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-parallel:0",
+        "human-ai-symbiosis:HAI-BRG-parallel:1",
+        "human-ai-symbiosis:HAI-BRG-economics:0",
+        "human-ai-symbiosis:HAI-BRG-economics:1"
+      ]
     },
     {
       "id": "HAI-CURI-failed-edits",
@@ -880,10 +1087,6 @@
         "causal debugging"
       ],
       "context": "Recovering a known-good state and isolating a changed failure is different from adding retries.",
-      "bridge_ids": [
-        "HAI-BRG-continuity",
-        "HAI-BRG-evaluation"
-      ],
       "related_question_ids": [
         "HAI-Q09D"
       ],
@@ -911,7 +1114,13 @@
         "When ten changes are made at once, a regression provides little information about which change caused it. Recover the last working behavior first, then reproduce one failing flow with the smallest observable boundary: a request, state transition, stored record or rendered result.",
         "Git history can bisect a reproducible regression, but only if your success criterion matches what actually matters. An API responding 200 is not proof that the user sees the right result. Preserve useful independent changes, isolate the cause, and stop adding mechanisms until a discriminating observation justifies one."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-continuity:0",
+        "human-ai-symbiosis:HAI-BRG-continuity:1",
+        "human-ai-symbiosis:HAI-BRG-evaluation:0",
+        "human-ai-symbiosis:HAI-BRG-evaluation:1"
+      ]
     },
     {
       "id": "HAI-CURI-speed",
@@ -923,9 +1132,6 @@
         "developer"
       ],
       "context": "End-to-end accepted work includes verification and correction rather than only time spent generating code.",
-      "bridge_ids": [
-        "HAI-BRG-economics"
-      ],
       "related_question_ids": [
         "HAI-Q05A",
         "HAI-Q07D"
@@ -954,7 +1160,11 @@
         "An AI can accelerate writing a local function while slowing the whole project through review, speculative edits, waiting, context reconstruction and reconciliation. The repository's METR case documents a bounded early-2025 setting in which experienced developers took longer with AI available; that does not establish the same effect for every task or tool.",
         "Measure time to a verified working outcome, including the human's review and recovery work. Compare tasks with a known implementation pattern against unfamiliar or tightly coupled ones. The important variable may be the quality of the feedback loop, rather than typing speed or model capability alone."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-economics:0",
+        "human-ai-symbiosis:HAI-BRG-economics:1"
+      ]
     },
     {
       "id": "HAI-CURI-legend",
@@ -966,9 +1176,6 @@
         "legend"
       ],
       "context": "Reconstruct the action sequence, prior expertise, tests and resources before attributing the outcome to any one cause.",
-      "bridge_ids": [
-        "HAI-BRG-demystify"
-      ],
       "related_question_ids": [
         "HAI-Q10",
         "HAI-Q10E"
@@ -997,7 +1204,11 @@
         "A surprising achievement becomes less mysterious if we reconstruct its causal sequence. What was the initial representation of the problem? What could be checked cheaply? Which failed attempts changed the search? Which interventions were essential rather than merely present?",
         "The compiler fieldwork describes agents converging on a kernel compilation problem, then using controlled compilation with a known compiler to isolate smaller failures. That is a transferable mechanism: change the evaluator so it produces local, independently actionable information. It is not evidence that an arbitrary sixteen-agent team can solve any difficult task."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-demystify:0",
+        "human-ai-symbiosis:HAI-BRG-demystify:1"
+      ]
     },
     {
       "id": "HAI-CURI-verify",
@@ -1009,10 +1220,6 @@
         "independent verification"
       ],
       "context": "Formal artifacts, specification matching, reproducibility and external review have distinct evidentiary roles.",
-      "bridge_ids": [
-        "HAI-BRG-trust",
-        "HAI-BRG-demystify"
-      ],
       "related_question_ids": [
         "HAI-Q01B",
         "HAI-Q10C"
@@ -1042,7 +1249,13 @@
         "Split a spectacular claim into the artifact, the proposition and the comparison. Does the artifact run or replay? Does the success condition match the stated result? Is the baseline given comparable resources and assumptions? A formal derivation can be correct for the wrong statement, and an algorithm can improve an evaluator while failing its intended application.",
         "The saved proof and algorithm-search cases make different verification obligations visible. A proof needs a matching statement and checked derivation; a performance claim needs reproducible workloads and measurement. An investigator should preserve what can actually be checked rather than inherit the original author's confidence."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-trust:0",
+        "human-ai-symbiosis:HAI-BRG-trust:1",
+        "human-ai-symbiosis:HAI-BRG-demystify:0",
+        "human-ai-symbiosis:HAI-BRG-demystify:1"
+      ]
     },
     {
       "id": "HAI-CURI-cheaper",
@@ -1054,10 +1267,6 @@
         "learn from research"
       ],
       "context": "Separate the transferable mechanism from scale, tools, unusual expertise and hidden preparation.",
-      "bridge_ids": [
-        "HAI-BRG-demystify",
-        "HAI-BRG-learning"
-      ],
       "related_question_ids": [
         "HAI-Q10B",
         "HAI-Q03"
@@ -1086,7 +1295,13 @@
         "A large result often contains a small generative mechanism that can be isolated. Instead of reproducing an entire compiler, implement a tiny language with arithmetic, branches and functions; use a reference interpreter to generate expected outputs and compare candidate compilers.",
         "A useful reduction retains the relationship being investigated. If the claim concerns independent agents coordinating through tests, a single trivial function is not representative; retain several independently failing components and a shared integration boundary. Cheap reproduction is about reducing cost while preserving the causal question."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-demystify:0",
+        "human-ai-symbiosis:HAI-BRG-demystify:1",
+        "human-ai-symbiosis:HAI-BRG-learning:0",
+        "human-ai-symbiosis:HAI-BRG-learning:1"
+      ]
     },
     {
       "id": "HAI-CURI-unequal",
@@ -1098,10 +1313,6 @@
         "expert users"
       ],
       "context": "Sampling, task difficulty, expertise, tools, compute and evaluators are confounders rather than a single ranking.",
-      "bridge_ids": [
-        "HAI-BRG-population",
-        "HAI-BRG-economics"
-      ],
       "related_question_ids": [
         "HAI-Q08",
         "HAI-Q08D"
@@ -1130,7 +1341,13 @@
         "Two people using the same model may differ in what they notice, which problems they formulate, how they represent state, what tools they can access, and whether they can judge outputs. A user who knows how to construct a discriminating experiment can obtain a much better next observation from the same model.",
         "Avoid explaining the difference by a single trait such as prompt skill. Compare users on the same task with recorded decisions and artifacts; change one support at a time, such as access to a reference implementation or an executable evaluator. The outcome may depend on a composition of human and system capabilities."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-population:0",
+        "human-ai-symbiosis:HAI-BRG-population:1",
+        "human-ai-symbiosis:HAI-BRG-economics:0",
+        "human-ai-symbiosis:HAI-BRG-economics:1"
+      ]
     },
     {
       "id": "HAI-CURI-new-tests",
@@ -1142,10 +1359,6 @@
         "new capability"
       ],
       "context": "Turning outcomes into reliable signals can alter which search and optimization procedures are effective.",
-      "bridge_ids": [
-        "HAI-BRG-evaluation",
-        "HAI-BRG-demystify"
-      ],
       "related_question_ids": [
         "HAI-Q06C",
         "HAI-Q04A"
@@ -1174,7 +1387,13 @@
         "A test can do more than certify a finished artifact: it can make an otherwise opaque search navigable. If a compiler fails to build a large program, the failure may expose almost nothing. Replacing selected components with known-good versions can isolate one subset whose behavior is wrong.",
         "AlphaEvolve's documented mechanism uses an executable evaluator to rank candidate programs and retain useful variants. A richer test can reshape what is searchable, but only for what the evaluator actually measures. If the evaluator rewards an accidental shortcut, improving its score can take us away from the original goal."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-evaluation:0",
+        "human-ai-symbiosis:HAI-BRG-evaluation:1",
+        "human-ai-symbiosis:HAI-BRG-demystify:0",
+        "human-ai-symbiosis:HAI-BRG-demystify:1"
+      ]
     },
     {
       "id": "HAI-CURI-measure-populations",
@@ -1185,9 +1404,6 @@
         "How would we measure 90th or 99th percentile AI users?"
       ],
       "context": "Define the cohort and task, measure independently checked outcomes, and distinguish population sampling from exceptional demonstrations. Usage frequency is not competence.",
-      "bridge_ids": [
-        "HAI-BRG-population"
-      ],
       "related_question_ids": [
         "HAI-Q08D"
       ],
@@ -1214,17 +1430,17 @@
         "A usage taxonomy tells us what people ask about; it cannot by itself measure what they can accomplish. A user who completes one large project and a user who repeatedly fails at the same task might produce similar-looking conversations.",
         "Define a cohort and a population of realistic tasks, measure outcomes and resources, and preserve failure modes rather than only success rates. Sample across difficulty and domains before assigning percentile labels. A percentile belongs to a specified population and measurement protocol, not to a universal ranking of humans."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-population:0",
+        "human-ai-symbiosis:HAI-BRG-population:1"
+      ]
     },
     {
       "id": "HAI-TACIT-stale-search",
       "family_id": "ordinary-experience",
       "question": "Can I stop an older search request from overwriting a newer one, and prove the fix?",
       "aliases": [],
-      "bridge_ids": [
-        "HAI-BRG-evaluation",
-        "HAI-BRG-economics"
-      ],
       "term_ids": [
         "hai-t-0106",
         "hai-t-0107",
@@ -1248,16 +1464,19 @@
         },
         "Force the first response to resolve after the second, and clear the input while a request is pending. Old results must not return. Error and loading indicators need the same guard. This isolates the mechanism but does not establish the whole app works."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-evaluation:0",
+        "human-ai-symbiosis:HAI-BRG-evaluation:1",
+        "human-ai-symbiosis:HAI-BRG-economics:0",
+        "human-ai-symbiosis:HAI-BRG-economics:1"
+      ]
     },
     {
       "id": "HAI-TACIT-recover-project",
       "family_id": "learning-and-building",
       "question": "Can I make an AI-built tool recoverable when the original chat and developer disappear?",
       "aliases": [],
-      "bridge_ids": [
-        "HAI-BRG-continuity"
-      ],
       "term_ids": [
         "hai-t-0100",
         "hai-t-0101",
@@ -1286,17 +1505,17 @@
         "Make failure legible at boundaries: compare raw CSV → parsed rows → persisted record → rendered values. If the parser handles quoted commas incorrectly, a UI redesign is irrelevant. Add a fixture with quoted text, preserve the failed observation and repair the parser. Re-run the full import and reload, not just the parser test.",
         "Give a new collaborator only the repository and these artifacts. Record whether they can reach the original failure and repair it without the old transcript. The experiment measures handoff recoverability, not the number of documentation pages. If they need the original developer to explain a decision, identify exactly which missing invariant or rationale blocked them."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-continuity:0",
+        "human-ai-symbiosis:HAI-BRG-continuity:1"
+      ]
     },
     {
       "id": "HAI-TACIT-search-evaluator",
       "family_id": "outliers-and-frontiers",
       "question": "Can I turn a vague 'make this faster' AI task into a search that actually finds useful improvements?",
       "aliases": [],
-      "bridge_ids": [
-        "HAI-BRG-evaluation",
-        "HAI-BRG-demystify"
-      ],
       "term_ids": [
         "hai-t-0052",
         "hai-t-0106",
@@ -1326,16 +1545,19 @@
         "Profile before searching. If parsing takes 1 second and repeated database calls take 10, eliminating parse time can save at most 1 second. Batch writes first while preserving transactional semantics; compare representative inputs and a deliberately invalid record. Retain only candidates that meet the full output contract.",
         "Give the AI the executable evaluator and a budget, log attempted variants and their observations. Compare this against unstructured prompting on the same goal and compute. This is a small proposed experiment, not a claimed speedup; a changing data distribution or device could reverse the choice."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-evaluation:0",
+        "human-ai-symbiosis:HAI-BRG-evaluation:1",
+        "human-ai-symbiosis:HAI-BRG-demystify:0",
+        "human-ai-symbiosis:HAI-BRG-demystify:1"
+      ]
     },
     {
       "id": "HAI-TACIT-delegation-policy",
       "family_id": "agency-and-teams",
       "question": "How can I let AI work independently on a project without letting a mistaken assumption destroy useful work?",
       "aliases": [],
-      "bridge_ids": [
-        "HAI-BRG-agency"
-      ],
       "term_ids": [
         "hai-t-0044",
         "hai-t-0062",
@@ -1365,7 +1587,493 @@
         "Have the agent demonstrate the migration on a representative copy, including a record with a missing optional field and a duplicate identity. Compare before/after identities and content, then exercise the real read/write flow. A successful schema parser is insufficient. The human decides whether a semantic change is acceptable; the agent can independently work out safe implementation details.",
         "Inject a failed migration mid-operation and verify recovery. Escalate only when the next operation crosses the actual boundary or when the acceptance conditions conflict. Measure how often the policy interrupts inexpensive reversible work versus how many risky actions it catches."
       ],
-      "entry": true
+      "entry": true,
+      "target_ids": [
+        "human-ai-symbiosis:HAI-BRG-agency:0",
+        "human-ai-symbiosis:HAI-BRG-agency:1"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-trust:0",
+      "question": "Does the cited source support the precise proposition, and can a separate check falsify it?",
+      "context": "An answer or citation sounds plausible · Grounding and independent validity · Which claim or result is actually supported?",
+      "answer": [
+        "Generating a convincing assertion is distinct from retrieving a source, interpreting it correctly and verifying the intended claim."
+      ],
+      "target_ids": [
+        "HAI-I03",
+        "HAI-I05",
+        "FW-OPENAI",
+        "FW-METR"
+      ],
+      "term_ids": [
+        "hai-t-0126",
+        "hai-t-0127",
+        "hai-t-0128",
+        "hai-t-0129",
+        "hai-t-0134",
+        "hai-t-0118",
+        "hai-t-0116",
+        "hai-t-0105"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-trust:1",
+      "question": "Can the artifact be independently replayed, and does its formal statement match the claimed mathematical theorem?",
+      "context": "A claimed theorem or scientific result is formalized · Formal artifact versus correct specification · Which claim or result is actually supported?",
+      "answer": [
+        "A proof checker can validate derivations relative to formal assumptions while leaving specification equivalence as an independent obligation."
+      ],
+      "target_ids": [
+        "HAI-I01",
+        "HAI-I08",
+        "FW-ALPOGE"
+      ],
+      "term_ids": [
+        "hai-t-0103",
+        "hai-t-0142",
+        "hai-t-0056",
+        "hai-t-0059",
+        "hai-t-0099",
+        "hai-t-0050",
+        "hai-t-0052",
+        "hai-t-0061",
+        "hai-t-0146",
+        "hai-t-0097",
+        "hai-t-0049"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-evaluation:0",
+      "question": "Does a representative task succeed under real input, integration boundaries and failure/restart conditions?",
+      "context": "A generated app compiles or a demo looks good · Syntactic success versus end-to-end acceptance · What would establish useful, correct behavior?",
+      "answer": [
+        "Compilation, unit checks, screenshots and sustained practical utility certify different claims. Tests must attack the uncertainty that matters."
+      ],
+      "target_ids": [
+        "HAI-I04",
+        "HAI-I07",
+        "FW-OWN",
+        "FW-SIMON"
+      ],
+      "term_ids": [
+        "hai-t-0106",
+        "hai-t-0107",
+        "hai-t-0081",
+        "hai-t-0084",
+        "hai-t-0043",
+        "hai-t-0101",
+        "hai-t-0102",
+        "hai-t-0100",
+        "hai-t-0098",
+        "hai-t-0079",
+        "hai-t-0092"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+      "question": "Can the score be gamed or diverge from actual human intent?",
+      "context": "An evaluator can choose among AI candidates · Feedback-guided search and evaluator validity · What would establish useful, correct behavior?",
+      "answer": [
+        "A cheap, faithful evaluator turns generation into iterative search; a misaligned oracle can efficiently optimize the wrong objective."
+      ],
+      "target_ids": [
+        "HAI-I02",
+        "HAI-I11",
+        "FW-ALPHA",
+        "FW-CARLINI"
+      ],
+      "term_ids": [
+        "hai-t-0085",
+        "hai-t-0137",
+        "hai-t-0086",
+        "hai-t-0089",
+        "hai-t-0138",
+        "hai-t-0087",
+        "hai-t-0068",
+        "hai-t-0071",
+        "hai-t-0065",
+        "hai-t-0084",
+        "hai-t-0094"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-economics:0",
+      "question": "How much time elapsed from understanding the task through accepted integration and later correction?",
+      "context": "Generation was quick but reviewing was expensive · End-to-end time and correctness accounting · Did the tool reduce real work?",
+      "answer": [
+        "Model speed cannot substitute for total task cost; review burden and rework can exceed generation gains."
+      ],
+      "target_ids": [
+        "HAI-I03",
+        "HAI-I04",
+        "FW-METR",
+        "FW-SIMON"
+      ],
+      "term_ids": [
+        "hai-t-0126",
+        "hai-t-0127",
+        "hai-t-0128",
+        "hai-t-0129",
+        "hai-t-0106",
+        "hai-t-0107",
+        "hai-t-0081",
+        "hai-t-0084",
+        "hai-t-0043"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-economics:1",
+      "question": "Does an additional agent improve net correct progress after counting integration, duplicated work and retries?",
+      "context": "More agents or compute appear to increase capability · Marginal output versus coordination and inference budget · Did the tool reduce real work?",
+      "answer": [
+        "The optimal number of agents depends on task independence, evaluator quality, compute and human attention."
+      ],
+      "target_ids": [
+        "HAI-I11",
+        "HAI-I06",
+        "FW-CARLINI",
+        "FW-CLAX"
+      ],
+      "term_ids": [
+        "hai-t-0008",
+        "hai-t-0064",
+        "hai-t-0068",
+        "hai-t-0071",
+        "hai-t-0065",
+        "hai-t-0084",
+        "hai-t-0094",
+        "hai-t-0120",
+        "hai-t-0133",
+        "hai-t-0134",
+        "hai-t-0122"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-continuity:0",
+      "question": "Can a new participant recover the goal, current working state and unresolved decisions from durable artifacts?",
+      "context": "A new conversation cannot reconstruct project intent · Persisted functional contract versus transient conversation · What state makes the work recoverable?",
+      "answer": [
+        "Message history, source code, evaluated behavior and intentional requirements are not interchangeable stores of project knowledge."
+      ],
+      "target_ids": [
+        "HAI-I07",
+        "HAI-I04",
+        "FW-OWN"
+      ],
+      "term_ids": [
+        "hai-t-0070",
+        "hai-t-0101",
+        "hai-t-0102",
+        "hai-t-0100",
+        "hai-t-0098",
+        "hai-t-0079",
+        "hai-t-0092",
+        "hai-t-0076",
+        "hai-t-0106",
+        "hai-t-0107",
+        "hai-t-0081"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-continuity:1",
+      "question": "Which change first violated a representative requirement and can it be reverted independently?",
+      "context": "A large mistaken edit set must be repaired · Known-good baselines, diffs and causal fault localization · What state makes the work recoverable?",
+      "answer": [
+        "Recovery uses inspectable changes and real failure evidence; blind retries add states without explaining the break."
+      ],
+      "target_ids": [
+        "HAI-I07",
+        "HAI-I11",
+        "FW-OWN",
+        "FW-ARMIN"
+      ],
+      "term_ids": [
+        "hai-t-0101",
+        "hai-t-0102",
+        "hai-t-0100",
+        "hai-t-0098",
+        "hai-t-0079",
+        "hai-t-0092",
+        "hai-t-0076",
+        "hai-t-0068",
+        "hai-t-0071",
+        "hai-t-0065",
+        "hai-t-0084"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-demystify:0",
+      "question": "Which hidden dependencies, failed attempts, expert interventions and external tools were necessary?",
+      "context": "An achievement seems far beyond ordinary users · Reconstructable action trace and skill/resource factoring · What made the extraordinary result possible?",
+      "answer": [
+        "A claim becomes learnable when observable decisions and causal mechanisms replace prestige labels, without pretending expertise disappears."
+      ],
+      "target_ids": [
+        "HAI-I08",
+        "HAI-I10",
+        "HAI-I12",
+        "FW-CARLINI",
+        "FW-CLAX",
+        "FW-ALPOGE"
+      ],
+      "term_ids": [
+        "hai-t-0146",
+        "hai-t-0099",
+        "hai-t-0097",
+        "hai-t-0049",
+        "hai-t-0130",
+        "hai-t-0063",
+        "hai-t-0069",
+        "hai-t-0037",
+        "hai-t-0095",
+        "hai-t-0064",
+        "hai-t-0147"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-demystify:1",
+      "question": "What observable score or test made a candidate meaningfully better, and how was that score validated?",
+      "context": "The project improved through iterative generation · Objective evaluators and composable search · What made the extraordinary result possible?",
+      "answer": [
+        "Evaluation can amplify search but only where the objective represents the real goal; uncaptured expertise and invalid benchmarks remain limits."
+      ],
+      "target_ids": [
+        "HAI-I02",
+        "HAI-I11",
+        "FW-ALPHA",
+        "FW-SIMON"
+      ],
+      "term_ids": [
+        "hai-t-0137",
+        "hai-t-0086",
+        "hai-t-0089",
+        "hai-t-0138",
+        "hai-t-0087",
+        "hai-t-0068",
+        "hai-t-0071",
+        "hai-t-0065",
+        "hai-t-0084",
+        "hai-t-0094",
+        "hai-t-0064"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-learning:0",
+      "question": "Can the person solve a meaningfully different task without identical AI scaffolding?",
+      "context": "AI helped complete today's task · Assisted performance versus independent transfer · Did the user acquire transferable capability?",
+      "answer": [
+        "Task completion is not proof of retained competence; discriminate assistance, operational understanding and reusable tacit skill."
+      ],
+      "target_ids": [
+        "HAI-I04",
+        "HAI-I05",
+        "FW-STUDENTS",
+        "FW-SMALLBUS"
+      ],
+      "term_ids": [
+        "hai-t-0105",
+        "hai-t-0112",
+        "hai-t-0106",
+        "hai-t-0107",
+        "hai-t-0081",
+        "hai-t-0084",
+        "hai-t-0043",
+        "hai-t-0134",
+        "hai-t-0118",
+        "hai-t-0116"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-learning:1",
+      "question": "What smaller project preserves the essential causal mechanism while removing unrelated scale?",
+      "context": "A famous system used unusual resources · Minimal transferable mechanism · Did the user acquire transferable capability?",
+      "answer": [
+        "Copying an entire system can be less informative than reproducing its evaluator, coordination contract or domain-specific insight."
+      ],
+      "target_ids": [
+        "HAI-I08",
+        "HAI-I12",
+        "FW-SIMON",
+        "FW-CLAX",
+        "FW-CARLINI"
+      ],
+      "term_ids": [
+        "hai-t-0146",
+        "hai-t-0099",
+        "hai-t-0097",
+        "hai-t-0049",
+        "hai-t-0130",
+        "hai-t-0147",
+        "hai-t-0114",
+        "hai-t-0113",
+        "hai-t-0108"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-agency:0",
+      "question": "Are decisions reversible, independently checkable and consistent with the user's functional intent?",
+      "context": "The agent could continue, but the consequences matter · Delegation and escalation as a control policy · Which decisions require human authority or expertise?",
+      "answer": [
+        "More autonomy is not automatically more useful; escalation can be the correct behavior at consequential uncertainty."
+      ],
+      "target_ids": [
+        "HAI-I04",
+        "HAI-I11",
+        "FW-MOLLICK",
+        "FW-OWN"
+      ],
+      "term_ids": [
+        "hai-t-0040",
+        "hai-t-0041",
+        "hai-t-0064",
+        "hai-t-0176",
+        "hai-t-0106",
+        "hai-t-0107",
+        "hai-t-0081",
+        "hai-t-0084",
+        "hai-t-0043",
+        "hai-t-0068",
+        "hai-t-0071"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-agency:1",
+      "question": "Which problem choices, analogies, rejections and corrections materially changed the trajectory?",
+      "context": "A result depended on expert intervention · Human causal contribution versus model generation · Which decisions require human authority or expertise?",
+      "answer": [
+        "The final artifact alone cannot identify who supplied each decisive constraint or whether another person could reproduce it."
+      ],
+      "target_ids": [
+        "HAI-I08",
+        "HAI-I10",
+        "FW-ALPOGE",
+        "FW-CLAX"
+      ],
+      "term_ids": [
+        "hai-t-0146",
+        "hai-t-0099",
+        "hai-t-0097",
+        "hai-t-0049",
+        "hai-t-0130",
+        "hai-t-0063",
+        "hai-t-0069",
+        "hai-t-0037",
+        "hai-t-0095",
+        "hai-t-0064"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-parallel:0",
+      "question": "Can results be developed and evaluated independently, then integrated without ambiguous ownership?",
+      "context": "Tasks have separable contracts and cheap tests · Parallel search and integration boundaries · Can agents work independently without destructive interference?",
+      "answer": [
+        "Parallel work pays off when dependency edges are sparse enough and the verification cost is controlled."
+      ],
+      "target_ids": [
+        "HAI-I11",
+        "HAI-I04",
+        "FW-CARLINI",
+        "FW-ALPHA"
+      ],
+      "term_ids": [
+        "hai-t-0068",
+        "hai-t-0071",
+        "hai-t-0065",
+        "hai-t-0084",
+        "hai-t-0094",
+        "hai-t-0064",
+        "hai-t-0106",
+        "hai-t-0107",
+        "hai-t-0081",
+        "hai-t-0043"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-parallel:1",
+      "question": "Does changing one part invalidate assumptions and observations elsewhere?",
+      "context": "Errors share state and need one causal explanation · Sequential debugging of coupled systems · Can agents work independently without destructive interference?",
+      "answer": [
+        "Strongly coupled faults require a coherent evolving model; spawning agents can multiply inconsistent local fixes."
+      ],
+      "target_ids": [
+        "HAI-I11",
+        "HAI-I07",
+        "FW-CLAX",
+        "FW-CARLINI"
+      ],
+      "term_ids": [
+        "hai-t-0068",
+        "hai-t-0071",
+        "hai-t-0065",
+        "hai-t-0084",
+        "hai-t-0094",
+        "hai-t-0064",
+        "hai-t-0101",
+        "hai-t-0102",
+        "hai-t-0100",
+        "hai-t-0098",
+        "hai-t-0079"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-population:0",
+      "question": "Does the evidence count conversations, self-reported activity, completed tasks or independently verified outcomes?",
+      "context": "Many people use AI but few outcomes are measured · Usage population versus independently measured performance · Who is being compared, on what task, with what measurement?",
+      "answer": [
+        "Aggregate message proportions cannot establish an individual's ability or rank in real engineering performance."
+      ],
+      "target_ids": [
+        "HAI-I05",
+        "HAI-I06",
+        "FW-OPENAI",
+        "FW-CLAUDE"
+      ],
+      "term_ids": [
+        "hai-t-0134",
+        "hai-t-0118",
+        "hai-t-0116",
+        "hai-t-0105",
+        "hai-t-0120",
+        "hai-t-0133",
+        "hai-t-0122"
+      ],
+      "source_ids": [
+        "OPENAI_SIGNALS",
+        "ANTH_ECON"
+      ]
+    },
+    {
+      "id": "human-ai-symbiosis:HAI-BRG-population:1",
+      "question": "What would the result be with equal task difficulty, compute, prior expertise and verification?",
+      "context": "Exceptional examples dominate the discussion · Selection bias and resource-confounded comparisons · Who is being compared, on what task, with what measurement?",
+      "answer": [
+        "Visible frontier accomplishments are selected samples; apparent percentiles have no meaning without a defined cohort and metric."
+      ],
+      "target_ids": [
+        "HAI-I06",
+        "HAI-I08",
+        "HAI-I09",
+        "FW-CARLINI",
+        "FW-ALPOGE",
+        "FW-METR"
+      ],
+      "term_ids": [
+        "hai-t-0052",
+        "hai-t-0120",
+        "hai-t-0135",
+        "hai-t-0133",
+        "hai-t-0134",
+        "hai-t-0122",
+        "hai-t-0146",
+        "hai-t-0099",
+        "hai-t-0097",
+        "hai-t-0049",
+        "hai-t-0130"
+      ],
+      "source_ids": [
+        "METR"
+      ]
     }
   ],
   "evidence_notes": [
@@ -1707,203 +2415,6 @@
     "what_changed": "First comparative investigation through documentary samples, not speculative ranking. Each case records observed workflow, competing mechanism hypotheses, remaining uncertainty and cheap reconstruction probes.",
     "relevance": "Cases inform multiple questions without turning the question tree into a celebrity list."
   },
-  "landscape_views": [
-    {
-      "id": "daily-use",
-      "title": "What is actually useful or unreliable about everyday AI help?",
-      "short_label": "Everyday use",
-      "root_id": "HAI-I00",
-      "node_ids": [
-        "HAI-I00",
-        "HAI-I03",
-        "HAI-I04",
-        "HAI-I05",
-        "HAI-I10"
-      ],
-      "entry_ids": [
-        "HAI-CURI-confidence",
-        "HAI-CURI-failed-code",
-        "HAI-CURI-learn",
-        "HAI-CURI-beginner"
-      ],
-      "rationale": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
-      "term_ids": [
-        "hai-t-0035",
-        "hai-t-0032",
-        "hai-t-0039",
-        "hai-t-0099",
-        "hai-t-0126",
-        "hai-t-0127",
-        "hai-t-0128",
-        "hai-t-0129",
-        "hai-t-0106",
-        "hai-t-0107",
-        "hai-t-0081",
-        "hai-t-0084",
-        "hai-t-0043",
-        "hai-t-0134",
-        "hai-t-0118",
-        "hai-t-0116"
-      ]
-    },
-    {
-      "id": "durable-work",
-      "title": "How can AI collaborations build and maintain useful work?",
-      "short_label": "Durable projects",
-      "root_id": "HAI-I00",
-      "node_ids": [
-        "HAI-I00",
-        "HAI-I03",
-        "HAI-I04",
-        "HAI-I07",
-        "HAI-I10",
-        "HAI-I11",
-        "HAI-I12"
-      ],
-      "entry_ids": [
-        "HAI-CURI-maintain",
-        "HAI-CURI-handoff",
-        "HAI-CURI-failed-edits"
-      ],
-      "rationale": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
-      "term_ids": [
-        "hai-t-0035",
-        "hai-t-0032",
-        "hai-t-0039",
-        "hai-t-0099",
-        "hai-t-0126",
-        "hai-t-0127",
-        "hai-t-0128",
-        "hai-t-0129",
-        "hai-t-0106",
-        "hai-t-0107",
-        "hai-t-0081",
-        "hai-t-0084",
-        "hai-t-0043",
-        "hai-t-0101",
-        "hai-t-0102",
-        "hai-t-0100"
-      ]
-    },
-    {
-      "id": "agency-and-evaluation",
-      "title": "How should judgment, evaluators and multiple agents compose?",
-      "short_label": "Coordination",
-      "root_id": "HAI-I00",
-      "node_ids": [
-        "HAI-I00",
-        "HAI-I02",
-        "HAI-I03",
-        "HAI-I04",
-        "HAI-I07",
-        "HAI-I11"
-      ],
-      "entry_ids": [
-        "HAI-CURI-approval",
-        "HAI-CURI-many-agents",
-        "HAI-CURI-new-tests"
-      ],
-      "rationale": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
-      "term_ids": [
-        "hai-t-0035",
-        "hai-t-0032",
-        "hai-t-0039",
-        "hai-t-0099",
-        "hai-t-0137",
-        "hai-t-0086",
-        "hai-t-0089",
-        "hai-t-0138",
-        "hai-t-0087",
-        "hai-t-0126",
-        "hai-t-0127",
-        "hai-t-0128",
-        "hai-t-0129",
-        "hai-t-0106",
-        "hai-t-0107",
-        "hai-t-0081"
-      ]
-    },
-    {
-      "id": "exceptional-workflows",
-      "title": "What mechanisms explain apparently extraordinary collaboration?",
-      "short_label": "Demystification",
-      "root_id": "HAI-I00",
-      "node_ids": [
-        "HAI-I00",
-        "HAI-I01",
-        "HAI-I02",
-        "HAI-I08",
-        "HAI-I09",
-        "HAI-I10",
-        "HAI-I11",
-        "HAI-I12"
-      ],
-      "entry_ids": [
-        "HAI-CURI-human",
-        "HAI-CURI-legend",
-        "HAI-CURI-verify",
-        "HAI-CURI-cheaper"
-      ],
-      "rationale": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
-      "term_ids": [
-        "hai-t-0035",
-        "hai-t-0032",
-        "hai-t-0039",
-        "hai-t-0099",
-        "hai-t-0142",
-        "hai-t-0056",
-        "hai-t-0059",
-        "hai-t-0050",
-        "hai-t-0052",
-        "hai-t-0061",
-        "hai-t-0137",
-        "hai-t-0086",
-        "hai-t-0089",
-        "hai-t-0138",
-        "hai-t-0087",
-        "hai-t-0146"
-      ]
-    },
-    {
-      "id": "population-and-transfer",
-      "title": "How can we compare populations and build transferable competence?",
-      "short_label": "Transfer",
-      "root_id": "HAI-I00",
-      "node_ids": [
-        "HAI-I00",
-        "HAI-I03",
-        "HAI-I04",
-        "HAI-I05",
-        "HAI-I06",
-        "HAI-I08",
-        "HAI-I10"
-      ],
-      "entry_ids": [
-        "HAI-CURI-unequal",
-        "HAI-CURI-learn",
-        "HAI-CURI-speed"
-      ],
-      "rationale": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
-      "term_ids": [
-        "hai-t-0035",
-        "hai-t-0032",
-        "hai-t-0039",
-        "hai-t-0099",
-        "hai-t-0126",
-        "hai-t-0127",
-        "hai-t-0128",
-        "hai-t-0129",
-        "hai-t-0106",
-        "hai-t-0107",
-        "hai-t-0081",
-        "hai-t-0084",
-        "hai-t-0043",
-        "hai-t-0134",
-        "hai-t-0118",
-        "hai-t-0116"
-      ]
-    }
-  ],
   "kind": "canonical_research_corpus",
   "original_curiosity": "I want to investigate the landscape of human–AI intellectual symbiosis, from ordinary users through the 90th, 99th, 99.9th percentiles, and eventually what we might call alien-level intelligence or capability.",
   "original_prompt": "I want to investigate the landscape of human–AI intellectual symbiosis, from ordinary users through the 90th, 99th, 99.9th percentiles, and eventually what we might call alien-level intelligence or capability. I'm interested in how the most capable people use AI to accomplish extraordinary intellectual and engineering work. For example, consider Levent Alpöge's reported use of Claude in pursuing a proof of the Riemann hypothesis. Following RSM and FKEN, let's develop a rich question landscape and investigation tree. I want to discover the people, techniques, workflows, projects, tools, communities, and constituent capabilities that distinguish these levels. Importantly, don't just admire extraordinary outcomes or reduce everything to prompting. Investigate how the capabilities compose, what makes them effective, and how we could progressively reproduce, acquire, and surpass them. The investigations should completely demystify what they did and soften the idea of the 'untouchable legend', while studying average users, percentile tiers, and people using AI in ways similar to mine.",
@@ -1939,698 +2450,87 @@
         "label": "What explains the most extraordinary outcomes?",
         "description": "Credible evidence, human expertise, resources, reproduction and new capabilities"
       }
-    ]
-  },
-  "navigation_bridges": [
-    {
-      "id": "HAI-BRG-trust",
-      "question": "Which claim or result is actually supported?",
-      "choices": [
-        {
-          "label": "An answer or citation sounds plausible",
-          "technical_title": "Grounding and independent validity",
-          "distinguishing_question": "Does the cited source support the precise proposition, and can a separate check falsify it?",
-          "why": "Generating a convincing assertion is distinct from retrieving a source, interpreting it correctly and verifying the intended claim.",
-          "targets": [
-            "HAI-I03",
-            "HAI-I05"
-          ],
-          "case_ids": [
-            "FW-OPENAI",
-            "FW-METR"
-          ],
-          "term_ids": [
-            "hai-t-0126",
-            "hai-t-0127",
-            "hai-t-0128",
-            "hai-t-0129",
-            "hai-t-0134",
-            "hai-t-0118",
-            "hai-t-0116",
-            "hai-t-0105"
-          ]
-        },
-        {
-          "label": "A claimed theorem or scientific result is formalized",
-          "technical_title": "Formal artifact versus correct specification",
-          "distinguishing_question": "Can the artifact be independently replayed, and does its formal statement match the claimed mathematical theorem?",
-          "why": "A proof checker can validate derivations relative to formal assumptions while leaving specification equivalence as an independent obligation.",
-          "targets": [
-            "HAI-I01",
-            "HAI-I08"
-          ],
-          "case_ids": [
-            "FW-ALPOGE"
-          ],
-          "term_ids": [
-            "hai-t-0103",
-            "hai-t-0142",
-            "hai-t-0056",
-            "hai-t-0059",
-            "hai-t-0099",
-            "hai-t-0050",
-            "hai-t-0052",
-            "hai-t-0061",
-            "hai-t-0146",
-            "hai-t-0097",
-            "hai-t-0049"
-          ]
-        }
-      ],
-      "term_ids": [
-        "hai-t-0126",
-        "hai-t-0127",
-        "hai-t-0128",
-        "hai-t-0129",
-        "hai-t-0134",
-        "hai-t-0118",
-        "hai-t-0116",
-        "hai-t-0105",
-        "hai-t-0103",
-        "hai-t-0142",
-        "hai-t-0056",
-        "hai-t-0059",
-        "hai-t-0099",
-        "hai-t-0050",
-        "hai-t-0052"
-      ]
-    },
-    {
-      "id": "HAI-BRG-evaluation",
-      "question": "What would establish useful, correct behavior?",
-      "choices": [
-        {
-          "label": "A generated app compiles or a demo looks good",
-          "technical_title": "Syntactic success versus end-to-end acceptance",
-          "distinguishing_question": "Does a representative task succeed under real input, integration boundaries and failure/restart conditions?",
-          "why": "Compilation, unit checks, screenshots and sustained practical utility certify different claims. Tests must attack the uncertainty that matters.",
-          "targets": [
-            "HAI-I04",
-            "HAI-I07"
-          ],
-          "case_ids": [
-            "FW-OWN",
-            "FW-SIMON"
-          ],
-          "term_ids": [
-            "hai-t-0106",
-            "hai-t-0107",
-            "hai-t-0081",
-            "hai-t-0084",
-            "hai-t-0043",
-            "hai-t-0101",
-            "hai-t-0102",
-            "hai-t-0100",
-            "hai-t-0098",
-            "hai-t-0079",
-            "hai-t-0092"
-          ]
-        },
-        {
-          "label": "An evaluator can choose among AI candidates",
-          "technical_title": "Feedback-guided search and evaluator validity",
-          "distinguishing_question": "Can the score be gamed or diverge from actual human intent?",
-          "why": "A cheap, faithful evaluator turns generation into iterative search; a misaligned oracle can efficiently optimize the wrong objective.",
-          "targets": [
-            "HAI-I02",
-            "HAI-I11"
-          ],
-          "case_ids": [
-            "FW-ALPHA",
-            "FW-CARLINI"
-          ],
-          "term_ids": [
-            "hai-t-0085",
-            "hai-t-0137",
-            "hai-t-0086",
-            "hai-t-0089",
-            "hai-t-0138",
-            "hai-t-0087",
-            "hai-t-0068",
-            "hai-t-0071",
-            "hai-t-0065",
-            "hai-t-0084",
-            "hai-t-0094"
-          ]
-        }
-      ],
-      "term_ids": [
-        "hai-t-0106",
-        "hai-t-0107",
-        "hai-t-0081",
-        "hai-t-0084",
-        "hai-t-0043",
-        "hai-t-0101",
-        "hai-t-0102",
-        "hai-t-0100",
-        "hai-t-0098",
-        "hai-t-0079",
-        "hai-t-0092",
-        "hai-t-0085",
-        "hai-t-0137",
-        "hai-t-0086",
-        "hai-t-0089"
-      ]
-    },
-    {
-      "id": "HAI-BRG-continuity",
-      "question": "What state makes the work recoverable?",
-      "choices": [
-        {
-          "label": "A new conversation cannot reconstruct project intent",
-          "technical_title": "Persisted functional contract versus transient conversation",
-          "distinguishing_question": "Can a new participant recover the goal, current working state and unresolved decisions from durable artifacts?",
-          "why": "Message history, source code, evaluated behavior and intentional requirements are not interchangeable stores of project knowledge.",
-          "targets": [
-            "HAI-I07",
-            "HAI-I04"
-          ],
-          "case_ids": [
-            "FW-OWN"
-          ],
-          "term_ids": [
-            "hai-t-0070",
-            "hai-t-0101",
-            "hai-t-0102",
-            "hai-t-0100",
-            "hai-t-0098",
-            "hai-t-0079",
-            "hai-t-0092",
-            "hai-t-0076",
-            "hai-t-0106",
-            "hai-t-0107",
-            "hai-t-0081"
-          ]
-        },
-        {
-          "label": "A large mistaken edit set must be repaired",
-          "technical_title": "Known-good baselines, diffs and causal fault localization",
-          "distinguishing_question": "Which change first violated a representative requirement and can it be reverted independently?",
-          "why": "Recovery uses inspectable changes and real failure evidence; blind retries add states without explaining the break.",
-          "targets": [
-            "HAI-I07",
-            "HAI-I11"
-          ],
-          "case_ids": [
-            "FW-OWN",
-            "FW-ARMIN"
-          ],
-          "term_ids": [
-            "hai-t-0101",
-            "hai-t-0102",
-            "hai-t-0100",
-            "hai-t-0098",
-            "hai-t-0079",
-            "hai-t-0092",
-            "hai-t-0076",
-            "hai-t-0068",
-            "hai-t-0071",
-            "hai-t-0065",
-            "hai-t-0084"
-          ]
-        }
-      ],
-      "term_ids": [
-        "hai-t-0070",
-        "hai-t-0101",
-        "hai-t-0102",
-        "hai-t-0100",
-        "hai-t-0098",
-        "hai-t-0079",
-        "hai-t-0092",
-        "hai-t-0076",
-        "hai-t-0106",
-        "hai-t-0107",
-        "hai-t-0081",
-        "hai-t-0068",
-        "hai-t-0071",
-        "hai-t-0065",
-        "hai-t-0084"
-      ]
-    },
-    {
-      "id": "HAI-BRG-learning",
-      "question": "Did the user acquire transferable capability?",
-      "choices": [
-        {
-          "label": "AI helped complete today's task",
-          "technical_title": "Assisted performance versus independent transfer",
-          "distinguishing_question": "Can the person solve a meaningfully different task without identical AI scaffolding?",
-          "why": "Task completion is not proof of retained competence; discriminate assistance, operational understanding and reusable tacit skill.",
-          "targets": [
-            "HAI-I04",
-            "HAI-I05"
-          ],
-          "case_ids": [
-            "FW-STUDENTS",
-            "FW-SMALLBUS"
-          ],
-          "term_ids": [
-            "hai-t-0105",
-            "hai-t-0112",
-            "hai-t-0106",
-            "hai-t-0107",
-            "hai-t-0081",
-            "hai-t-0084",
-            "hai-t-0043",
-            "hai-t-0134",
-            "hai-t-0118",
-            "hai-t-0116"
-          ]
-        },
-        {
-          "label": "A famous system used unusual resources",
-          "technical_title": "Minimal transferable mechanism",
-          "distinguishing_question": "What smaller project preserves the essential causal mechanism while removing unrelated scale?",
-          "why": "Copying an entire system can be less informative than reproducing its evaluator, coordination contract or domain-specific insight.",
-          "targets": [
-            "HAI-I08",
-            "HAI-I12"
-          ],
-          "case_ids": [
-            "FW-SIMON",
-            "FW-CLAX",
-            "FW-CARLINI"
-          ],
-          "term_ids": [
-            "hai-t-0146",
-            "hai-t-0099",
-            "hai-t-0097",
-            "hai-t-0049",
-            "hai-t-0130",
-            "hai-t-0147",
-            "hai-t-0114",
-            "hai-t-0113",
-            "hai-t-0108"
-          ]
-        }
-      ],
-      "term_ids": [
-        "hai-t-0105",
-        "hai-t-0112",
-        "hai-t-0106",
-        "hai-t-0107",
-        "hai-t-0081",
-        "hai-t-0084",
-        "hai-t-0043",
-        "hai-t-0134",
-        "hai-t-0118",
-        "hai-t-0116",
-        "hai-t-0146",
-        "hai-t-0099",
-        "hai-t-0097",
-        "hai-t-0049",
-        "hai-t-0130"
-      ]
-    },
-    {
-      "id": "HAI-BRG-agency",
-      "question": "Which decisions require human authority or expertise?",
-      "choices": [
-        {
-          "label": "The agent could continue, but the consequences matter",
-          "technical_title": "Delegation and escalation as a control policy",
-          "distinguishing_question": "Are decisions reversible, independently checkable and consistent with the user's functional intent?",
-          "why": "More autonomy is not automatically more useful; escalation can be the correct behavior at consequential uncertainty.",
-          "targets": [
-            "HAI-I04",
-            "HAI-I11"
-          ],
-          "case_ids": [
-            "FW-MOLLICK",
-            "FW-OWN"
-          ],
-          "term_ids": [
-            "hai-t-0040",
-            "hai-t-0041",
-            "hai-t-0064",
-            "hai-t-0176",
-            "hai-t-0106",
-            "hai-t-0107",
-            "hai-t-0081",
-            "hai-t-0084",
-            "hai-t-0043",
-            "hai-t-0068",
-            "hai-t-0071"
-          ]
-        },
-        {
-          "label": "A result depended on expert intervention",
-          "technical_title": "Human causal contribution versus model generation",
-          "distinguishing_question": "Which problem choices, analogies, rejections and corrections materially changed the trajectory?",
-          "why": "The final artifact alone cannot identify who supplied each decisive constraint or whether another person could reproduce it.",
-          "targets": [
-            "HAI-I08",
-            "HAI-I10"
-          ],
-          "case_ids": [
-            "FW-ALPOGE",
-            "FW-CLAX"
-          ],
-          "term_ids": [
-            "hai-t-0146",
-            "hai-t-0099",
-            "hai-t-0097",
-            "hai-t-0049",
-            "hai-t-0130",
-            "hai-t-0063",
-            "hai-t-0069",
-            "hai-t-0037",
-            "hai-t-0095",
-            "hai-t-0064"
-          ]
-        }
-      ],
-      "term_ids": [
-        "hai-t-0135",
-        "hai-t-0040",
-        "hai-t-0041",
-        "hai-t-0064",
-        "hai-t-0176",
-        "hai-t-0106",
-        "hai-t-0107",
-        "hai-t-0081",
-        "hai-t-0084",
-        "hai-t-0043",
-        "hai-t-0068",
-        "hai-t-0071",
-        "hai-t-0146",
-        "hai-t-0099",
-        "hai-t-0097"
-      ]
-    },
-    {
-      "id": "HAI-BRG-parallel",
-      "question": "Can agents work independently without destructive interference?",
-      "choices": [
-        {
-          "label": "Tasks have separable contracts and cheap tests",
-          "technical_title": "Parallel search and integration boundaries",
-          "distinguishing_question": "Can results be developed and evaluated independently, then integrated without ambiguous ownership?",
-          "why": "Parallel work pays off when dependency edges are sparse enough and the verification cost is controlled.",
-          "targets": [
-            "HAI-I11",
-            "HAI-I04"
-          ],
-          "case_ids": [
-            "FW-CARLINI",
-            "FW-ALPHA"
-          ],
-          "term_ids": [
-            "hai-t-0068",
-            "hai-t-0071",
-            "hai-t-0065",
-            "hai-t-0084",
-            "hai-t-0094",
-            "hai-t-0064",
-            "hai-t-0106",
-            "hai-t-0107",
-            "hai-t-0081",
-            "hai-t-0043"
-          ]
-        },
-        {
-          "label": "Errors share state and need one causal explanation",
-          "technical_title": "Sequential debugging of coupled systems",
-          "distinguishing_question": "Does changing one part invalidate assumptions and observations elsewhere?",
-          "why": "Strongly coupled faults require a coherent evolving model; spawning agents can multiply inconsistent local fixes.",
-          "targets": [
-            "HAI-I11",
-            "HAI-I07"
-          ],
-          "case_ids": [
-            "FW-CLAX",
-            "FW-CARLINI"
-          ],
-          "term_ids": [
-            "hai-t-0068",
-            "hai-t-0071",
-            "hai-t-0065",
-            "hai-t-0084",
-            "hai-t-0094",
-            "hai-t-0064",
-            "hai-t-0101",
-            "hai-t-0102",
-            "hai-t-0100",
-            "hai-t-0098",
-            "hai-t-0079"
-          ]
-        }
-      ],
-      "term_ids": [
-        "hai-t-0068",
-        "hai-t-0071",
-        "hai-t-0065",
-        "hai-t-0084",
-        "hai-t-0094",
-        "hai-t-0064",
-        "hai-t-0106",
-        "hai-t-0107",
-        "hai-t-0081",
-        "hai-t-0043",
-        "hai-t-0101",
-        "hai-t-0102",
-        "hai-t-0100",
-        "hai-t-0098",
-        "hai-t-0079"
-      ]
-    },
-    {
-      "id": "HAI-BRG-demystify",
-      "question": "What made the extraordinary result possible?",
-      "choices": [
-        {
-          "label": "An achievement seems far beyond ordinary users",
-          "technical_title": "Reconstructable action trace and skill/resource factoring",
-          "distinguishing_question": "Which hidden dependencies, failed attempts, expert interventions and external tools were necessary?",
-          "why": "A claim becomes learnable when observable decisions and causal mechanisms replace prestige labels, without pretending expertise disappears.",
-          "targets": [
-            "HAI-I08",
-            "HAI-I10",
-            "HAI-I12"
-          ],
-          "case_ids": [
-            "FW-CARLINI",
-            "FW-CLAX",
-            "FW-ALPOGE"
-          ],
-          "term_ids": [
-            "hai-t-0146",
-            "hai-t-0099",
-            "hai-t-0097",
-            "hai-t-0049",
-            "hai-t-0130",
-            "hai-t-0063",
-            "hai-t-0069",
-            "hai-t-0037",
-            "hai-t-0095",
-            "hai-t-0064",
-            "hai-t-0147"
-          ]
-        },
-        {
-          "label": "The project improved through iterative generation",
-          "technical_title": "Objective evaluators and composable search",
-          "distinguishing_question": "What observable score or test made a candidate meaningfully better, and how was that score validated?",
-          "why": "Evaluation can amplify search but only where the objective represents the real goal; uncaptured expertise and invalid benchmarks remain limits.",
-          "targets": [
-            "HAI-I02",
-            "HAI-I11"
-          ],
-          "case_ids": [
-            "FW-ALPHA",
-            "FW-SIMON"
-          ],
-          "term_ids": [
-            "hai-t-0137",
-            "hai-t-0086",
-            "hai-t-0089",
-            "hai-t-0138",
-            "hai-t-0087",
-            "hai-t-0068",
-            "hai-t-0071",
-            "hai-t-0065",
-            "hai-t-0084",
-            "hai-t-0094",
-            "hai-t-0064"
-          ]
-        }
-      ],
-      "term_ids": [
-        "hai-t-0146",
-        "hai-t-0099",
-        "hai-t-0097",
-        "hai-t-0049",
-        "hai-t-0130",
-        "hai-t-0063",
-        "hai-t-0069",
-        "hai-t-0037",
-        "hai-t-0095",
-        "hai-t-0064",
-        "hai-t-0147",
-        "hai-t-0137",
-        "hai-t-0086",
-        "hai-t-0089",
-        "hai-t-0138"
-      ]
-    },
-    {
-      "id": "HAI-BRG-population",
-      "question": "Who is being compared, on what task, with what measurement?",
-      "choices": [
-        {
-          "label": "Many people use AI but few outcomes are measured",
-          "technical_title": "Usage population versus independently measured performance",
-          "distinguishing_question": "Does the evidence count conversations, self-reported activity, completed tasks or independently verified outcomes?",
-          "why": "Aggregate message proportions cannot establish an individual's ability or rank in real engineering performance.",
-          "targets": [
-            "HAI-I05",
-            "HAI-I06"
-          ],
-          "case_ids": [
-            "FW-OPENAI",
-            "FW-CLAUDE"
-          ],
-          "term_ids": [
-            "hai-t-0134",
-            "hai-t-0118",
-            "hai-t-0116",
-            "hai-t-0105",
-            "hai-t-0120",
-            "hai-t-0133",
-            "hai-t-0122"
-          ],
-          "candidate_source_ids": [
-            "OPENAI_SIGNALS",
-            "ANTH_ECON"
-          ]
-        },
-        {
-          "label": "Exceptional examples dominate the discussion",
-          "technical_title": "Selection bias and resource-confounded comparisons",
-          "distinguishing_question": "What would the result be with equal task difficulty, compute, prior expertise and verification?",
-          "why": "Visible frontier accomplishments are selected samples; apparent percentiles have no meaning without a defined cohort and metric.",
-          "targets": [
-            "HAI-I06",
-            "HAI-I08",
-            "HAI-I09"
-          ],
-          "case_ids": [
-            "FW-CARLINI",
-            "FW-ALPOGE",
-            "FW-METR"
-          ],
-          "term_ids": [
-            "hai-t-0052",
-            "hai-t-0120",
-            "hai-t-0135",
-            "hai-t-0133",
-            "hai-t-0134",
-            "hai-t-0122",
-            "hai-t-0146",
-            "hai-t-0099",
-            "hai-t-0097",
-            "hai-t-0049",
-            "hai-t-0130"
-          ],
-          "candidate_source_ids": [
-            "METR"
-          ]
-        }
-      ],
-      "term_ids": [
-        "hai-t-0134",
-        "hai-t-0118",
-        "hai-t-0116",
-        "hai-t-0105",
-        "hai-t-0120",
-        "hai-t-0133",
-        "hai-t-0122",
-        "hai-t-0052",
-        "hai-t-0135",
-        "hai-t-0146",
-        "hai-t-0099",
-        "hai-t-0097",
-        "hai-t-0049",
-        "hai-t-0130"
-      ]
-    },
-    {
-      "id": "HAI-BRG-economics",
-      "question": "Did the tool reduce real work?",
-      "choices": [
-        {
-          "label": "Generation was quick but reviewing was expensive",
-          "technical_title": "End-to-end time and correctness accounting",
-          "distinguishing_question": "How much time elapsed from understanding the task through accepted integration and later correction?",
-          "why": "Model speed cannot substitute for total task cost; review burden and rework can exceed generation gains.",
-          "targets": [
-            "HAI-I03",
-            "HAI-I04"
-          ],
-          "case_ids": [
-            "FW-METR",
-            "FW-SIMON"
-          ],
-          "term_ids": [
-            "hai-t-0126",
-            "hai-t-0127",
-            "hai-t-0128",
-            "hai-t-0129",
-            "hai-t-0106",
-            "hai-t-0107",
-            "hai-t-0081",
-            "hai-t-0084",
-            "hai-t-0043"
-          ]
-        },
-        {
-          "label": "More agents or compute appear to increase capability",
-          "technical_title": "Marginal output versus coordination and inference budget",
-          "distinguishing_question": "Does an additional agent improve net correct progress after counting integration, duplicated work and retries?",
-          "why": "The optimal number of agents depends on task independence, evaluator quality, compute and human attention.",
-          "targets": [
-            "HAI-I11",
-            "HAI-I06"
-          ],
-          "case_ids": [
-            "FW-CARLINI",
-            "FW-CLAX"
-          ],
-          "term_ids": [
-            "hai-t-0008",
-            "hai-t-0064",
-            "hai-t-0068",
-            "hai-t-0071",
-            "hai-t-0065",
-            "hai-t-0084",
-            "hai-t-0094",
-            "hai-t-0120",
-            "hai-t-0133",
-            "hai-t-0134",
-            "hai-t-0122"
-          ]
-        }
-      ],
-      "term_ids": [
-        "hai-t-0126",
-        "hai-t-0127",
-        "hai-t-0128",
-        "hai-t-0129",
-        "hai-t-0106",
-        "hai-t-0107",
-        "hai-t-0081",
-        "hai-t-0084",
-        "hai-t-0043",
-        "hai-t-0008",
-        "hai-t-0064",
-        "hai-t-0068",
-        "hai-t-0071",
-        "hai-t-0065",
-        "hai-t-0094"
-      ]
+    ],
+    "redirects": {
+      "HAI-CURI-confidence:HAI-BRG-trust:0": "human-ai-symbiosis:HAI-BRG-trust:0",
+      "HAI-CURI-confidence:HAI-BRG-trust:1": "human-ai-symbiosis:HAI-BRG-trust:1",
+      "HAI-CURI-failed-code:HAI-BRG-evaluation:0": "human-ai-symbiosis:HAI-BRG-evaluation:0",
+      "HAI-CURI-failed-code:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+      "HAI-CURI-failed-code:HAI-BRG-economics:0": "human-ai-symbiosis:HAI-BRG-economics:0",
+      "HAI-CURI-failed-code:HAI-BRG-economics:1": "human-ai-symbiosis:HAI-BRG-economics:1",
+      "HAI-CURI-forget:HAI-BRG-continuity:0": "human-ai-symbiosis:HAI-BRG-continuity:0",
+      "HAI-CURI-forget:HAI-BRG-continuity:1": "human-ai-symbiosis:HAI-BRG-continuity:1",
+      "HAI-CURI-trust:HAI-BRG-trust:0": "human-ai-symbiosis:HAI-BRG-trust:0",
+      "HAI-CURI-trust:HAI-BRG-trust:1": "human-ai-symbiosis:HAI-BRG-trust:1",
+      "HAI-CURI-trust:HAI-BRG-demystify:0": "human-ai-symbiosis:HAI-BRG-demystify:0",
+      "HAI-CURI-trust:HAI-BRG-demystify:1": "human-ai-symbiosis:HAI-BRG-demystify:1",
+      "HAI-CURI-learn:HAI-BRG-learning:0": "human-ai-symbiosis:HAI-BRG-learning:0",
+      "HAI-CURI-learn:HAI-BRG-learning:1": "human-ai-symbiosis:HAI-BRG-learning:1",
+      "HAI-CURI-beginner:HAI-BRG-learning:0": "human-ai-symbiosis:HAI-BRG-learning:0",
+      "HAI-CURI-beginner:HAI-BRG-learning:1": "human-ai-symbiosis:HAI-BRG-learning:1",
+      "HAI-CURI-beginner:HAI-BRG-evaluation:0": "human-ai-symbiosis:HAI-BRG-evaluation:0",
+      "HAI-CURI-beginner:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+      "HAI-CURI-maintain:HAI-BRG-evaluation:0": "human-ai-symbiosis:HAI-BRG-evaluation:0",
+      "HAI-CURI-maintain:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+      "HAI-CURI-maintain:HAI-BRG-continuity:0": "human-ai-symbiosis:HAI-BRG-continuity:0",
+      "HAI-CURI-maintain:HAI-BRG-continuity:1": "human-ai-symbiosis:HAI-BRG-continuity:1",
+      "HAI-CURI-handoff:HAI-BRG-continuity:0": "human-ai-symbiosis:HAI-BRG-continuity:0",
+      "HAI-CURI-handoff:HAI-BRG-continuity:1": "human-ai-symbiosis:HAI-BRG-continuity:1",
+      "HAI-CURI-human:HAI-BRG-agency:0": "human-ai-symbiosis:HAI-BRG-agency:0",
+      "HAI-CURI-human:HAI-BRG-agency:1": "human-ai-symbiosis:HAI-BRG-agency:1",
+      "HAI-CURI-human:HAI-BRG-demystify:0": "human-ai-symbiosis:HAI-BRG-demystify:0",
+      "HAI-CURI-human:HAI-BRG-demystify:1": "human-ai-symbiosis:HAI-BRG-demystify:1",
+      "HAI-CURI-approval:HAI-BRG-agency:0": "human-ai-symbiosis:HAI-BRG-agency:0",
+      "HAI-CURI-approval:HAI-BRG-agency:1": "human-ai-symbiosis:HAI-BRG-agency:1",
+      "HAI-CURI-many-agents:HAI-BRG-parallel:0": "human-ai-symbiosis:HAI-BRG-parallel:0",
+      "HAI-CURI-many-agents:HAI-BRG-parallel:1": "human-ai-symbiosis:HAI-BRG-parallel:1",
+      "HAI-CURI-many-agents:HAI-BRG-economics:0": "human-ai-symbiosis:HAI-BRG-economics:0",
+      "HAI-CURI-many-agents:HAI-BRG-economics:1": "human-ai-symbiosis:HAI-BRG-economics:1",
+      "HAI-CURI-failed-edits:HAI-BRG-continuity:0": "human-ai-symbiosis:HAI-BRG-continuity:0",
+      "HAI-CURI-failed-edits:HAI-BRG-continuity:1": "human-ai-symbiosis:HAI-BRG-continuity:1",
+      "HAI-CURI-failed-edits:HAI-BRG-evaluation:0": "human-ai-symbiosis:HAI-BRG-evaluation:0",
+      "HAI-CURI-failed-edits:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+      "HAI-CURI-speed:HAI-BRG-economics:0": "human-ai-symbiosis:HAI-BRG-economics:0",
+      "HAI-CURI-speed:HAI-BRG-economics:1": "human-ai-symbiosis:HAI-BRG-economics:1",
+      "HAI-CURI-legend:HAI-BRG-demystify:0": "human-ai-symbiosis:HAI-BRG-demystify:0",
+      "HAI-CURI-legend:HAI-BRG-demystify:1": "human-ai-symbiosis:HAI-BRG-demystify:1",
+      "HAI-CURI-verify:HAI-BRG-trust:0": "human-ai-symbiosis:HAI-BRG-trust:0",
+      "HAI-CURI-verify:HAI-BRG-trust:1": "human-ai-symbiosis:HAI-BRG-trust:1",
+      "HAI-CURI-verify:HAI-BRG-demystify:0": "human-ai-symbiosis:HAI-BRG-demystify:0",
+      "HAI-CURI-verify:HAI-BRG-demystify:1": "human-ai-symbiosis:HAI-BRG-demystify:1",
+      "HAI-CURI-cheaper:HAI-BRG-demystify:0": "human-ai-symbiosis:HAI-BRG-demystify:0",
+      "HAI-CURI-cheaper:HAI-BRG-demystify:1": "human-ai-symbiosis:HAI-BRG-demystify:1",
+      "HAI-CURI-cheaper:HAI-BRG-learning:0": "human-ai-symbiosis:HAI-BRG-learning:0",
+      "HAI-CURI-cheaper:HAI-BRG-learning:1": "human-ai-symbiosis:HAI-BRG-learning:1",
+      "HAI-CURI-unequal:HAI-BRG-population:0": "human-ai-symbiosis:HAI-BRG-population:0",
+      "HAI-CURI-unequal:HAI-BRG-population:1": "human-ai-symbiosis:HAI-BRG-population:1",
+      "HAI-CURI-unequal:HAI-BRG-economics:0": "human-ai-symbiosis:HAI-BRG-economics:0",
+      "HAI-CURI-unequal:HAI-BRG-economics:1": "human-ai-symbiosis:HAI-BRG-economics:1",
+      "HAI-CURI-new-tests:HAI-BRG-evaluation:0": "human-ai-symbiosis:HAI-BRG-evaluation:0",
+      "HAI-CURI-new-tests:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+      "HAI-CURI-new-tests:HAI-BRG-demystify:0": "human-ai-symbiosis:HAI-BRG-demystify:0",
+      "HAI-CURI-new-tests:HAI-BRG-demystify:1": "human-ai-symbiosis:HAI-BRG-demystify:1",
+      "HAI-CURI-measure-populations:HAI-BRG-population:0": "human-ai-symbiosis:HAI-BRG-population:0",
+      "HAI-CURI-measure-populations:HAI-BRG-population:1": "human-ai-symbiosis:HAI-BRG-population:1",
+      "HAI-TACIT-stale-search:HAI-BRG-evaluation:0": "human-ai-symbiosis:HAI-BRG-evaluation:0",
+      "HAI-TACIT-stale-search:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+      "HAI-TACIT-stale-search:HAI-BRG-economics:0": "human-ai-symbiosis:HAI-BRG-economics:0",
+      "HAI-TACIT-stale-search:HAI-BRG-economics:1": "human-ai-symbiosis:HAI-BRG-economics:1",
+      "HAI-TACIT-recover-project:HAI-BRG-continuity:0": "human-ai-symbiosis:HAI-BRG-continuity:0",
+      "HAI-TACIT-recover-project:HAI-BRG-continuity:1": "human-ai-symbiosis:HAI-BRG-continuity:1",
+      "HAI-TACIT-search-evaluator:HAI-BRG-evaluation:0": "human-ai-symbiosis:HAI-BRG-evaluation:0",
+      "HAI-TACIT-search-evaluator:HAI-BRG-evaluation:1": "human-ai-symbiosis:HAI-BRG-evaluation:1",
+      "HAI-TACIT-search-evaluator:HAI-BRG-demystify:0": "human-ai-symbiosis:HAI-BRG-demystify:0",
+      "HAI-TACIT-search-evaluator:HAI-BRG-demystify:1": "human-ai-symbiosis:HAI-BRG-demystify:1",
+      "HAI-TACIT-delegation-policy:HAI-BRG-agency:0": "human-ai-symbiosis:HAI-BRG-agency:0",
+      "HAI-TACIT-delegation-policy:HAI-BRG-agency:1": "human-ai-symbiosis:HAI-BRG-agency:1",
+      "set:daily-use": "human-ai-symbiosis:question:daily-use",
+      "set:durable-work": "human-ai-symbiosis:question:durable-work",
+      "set:agency-and-evaluation": "human-ai-symbiosis:question:agency-and-evaluation",
+      "set:exceptional-workflows": "human-ai-symbiosis:question:exceptional-workflows",
+      "set:population-and-transfer": "human-ai-symbiosis:question:population-and-transfer"
     }
-  ],
+  },
   "question_nodes": [
     {
       "id": "HAI-00",
