@@ -22,11 +22,11 @@ def scan():
     reports, problems = [], []
     for path in sorted((ROOT / "Investigations").glob("*/investigation.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
-        if "curiosity_atlas" not in data:
+        atlas = data.get("curiosity_atlas", {})
+        entries = [n for n in data.get("nodes", []) if n.get("entry") is True] or atlas.get("entries", [])
+        if not entries and "curiosity_atlas" not in data:
             continue
         domain = path.parent.name
-        entries = [n for n in data.get("nodes", []) if n.get("entry") is True] or data["curiosity_atlas"].get("entries", [])
-        atlas = data["curiosity_atlas"]
         families = {f["id"] for f in atlas.get("families", [])}
         redirects = atlas.get("redirects", {})
         entry_ids = {q.get("id") for q in entries}
