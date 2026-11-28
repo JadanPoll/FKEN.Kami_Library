@@ -25,7 +25,7 @@ def scan():
         if "curiosity_atlas" not in data:
             continue
         domain = path.parent.name
-        entries = data["curiosity_atlas"].get("entries", [])
+        entries = [n for n in data.get("nodes", []) if n.get("entry") is True] or data["curiosity_atlas"].get("entries", [])
         atlas = data["curiosity_atlas"]
         families = {f["id"] for f in atlas.get("families", [])}
         redirects = atlas.get("redirects", {})

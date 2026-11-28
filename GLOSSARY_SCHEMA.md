@@ -16,8 +16,7 @@ A `glossary.json` owns the following properties:
 
 A canonical `investigation.json` references these IDs with optional `term_ids: ["dhw-t-0082", "dhw-t-0080"]` on:
 
-- `curiosity_atlas.entries` (ordinary-language entry questions)
-- `nodes` (technical mechanism and evidence records)
+- `nodes` (all questions, mechanisms and evidence records; `entry:true` exposes a question in the browser)
 - `navigation_bridges` and their `choices` (conditional mechanism options)
 - `landscape_views` (larger question sets)
 - `question_nodes` and `fieldwork_nodes` where present (legacy question indexes and independently sourced cases)
