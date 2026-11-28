@@ -25,3893 +25,2374 @@
     {
       "source_id": "PTX-9.2",
       "page_scheme": "Printed page starts from the PDF contents",
-      "source_navigation_status": "Parsed chapter and numbered subsection headings, including multiline entries, from the contents before the list of tables. Selected body passages examined separately.",
+      "source_navigation_status": "All indexed headings are printed table-of-contents section starts, not verified PDF viewer offsets. References on questions or technical nodes own the actual reading routes and distinguish inspected passages from TOC leads.",
       "sections": [
         {
           "ref": "1",
           "title": "Introduction",
-          "printed_page_start": 9,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 9
         },
         {
           "ref": "2",
           "title": "Programming Model",
-          "printed_page_start": 13,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 13
         },
         {
           "ref": "3",
           "title": "PTX Machine Model",
-          "printed_page_start": 19,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 19
         },
         {
           "ref": "4",
           "title": "Syntax",
-          "printed_page_start": 23,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 23
         },
         {
           "ref": "5",
           "title": "State Spaces, Types, and Variables",
-          "printed_page_start": 33,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 33
         },
         {
           "ref": "6",
           "title": "Instruction Operands",
-          "printed_page_start": 91,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 91
         },
         {
           "ref": "7",
           "title": "Abstracting the ABI",
-          "printed_page_start": 99,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 99
         },
         {
           "ref": "8",
           "title": "Memory Consistency Model",
-          "printed_page_start": 103,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 103
         },
         {
           "ref": "9",
           "title": "Instruction Set",
-          "printed_page_start": 121,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 121
         },
         {
           "ref": "10",
           "title": "Special Registers",
-          "printed_page_start": 775,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 775
         },
         {
           "ref": "11",
           "title": "Directives",
-          "printed_page_start": 807,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 807
         },
         {
           "ref": "12",
           "title": "Descriptions of .pragma Strings",
-          "printed_page_start": 849,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 849
         },
         {
           "ref": "13",
           "title": "Release Notes",
-          "printed_page_start": 855,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 855
         },
         {
           "ref": "14",
           "title": "Notices",
-          "printed_page_start": 889,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
+          "printed_page_start": 889
         }
       ],
       "subsections": [
         {
           "ref": "1.1",
           "title": "Scalable Data-Parallel Computing using GPUs",
-          "printed_page_start": 9,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "1"
+          "printed_page_start": 9
         },
         {
           "ref": "1.2",
           "title": "Goals of PTX",
-          "printed_page_start": 10,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-PORT"
-          ],
-          "chapter": "1"
+          "printed_page_start": 10
         },
         {
           "ref": "1.3",
           "title": "PTX ISA Version 9.2",
-          "printed_page_start": 10,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "1"
+          "printed_page_start": 10
         },
         {
           "ref": "1.4",
           "title": "Document Structure",
-          "printed_page_start": 10,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "1"
+          "printed_page_start": 10
         },
         {
           "ref": "2.1",
           "title": "A Highly Multithreaded Coprocessor",
-          "printed_page_start": 13,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "2"
+          "printed_page_start": 13
         },
         {
           "ref": "2.2",
           "title": "Thread Hierarchy",
-          "printed_page_start": 13,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-THREAD"
-          ],
-          "chapter": "2"
+          "printed_page_start": 13
         },
         {
           "ref": "2.2.1",
           "title": "Cooperative Thread Arrays",
-          "printed_page_start": 13,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-THREAD"
-          ],
-          "chapter": "2"
+          "printed_page_start": 13
         },
         {
           "ref": "2.2.2",
           "title": "Cluster of Cooperative Thread Arrays",
-          "printed_page_start": 14,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-THREAD"
-          ],
-          "chapter": "2"
+          "printed_page_start": 14
         },
         {
           "ref": "2.2.3",
           "title": "Grid of Clusters",
-          "printed_page_start": 14,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "2"
+          "printed_page_start": 14
         },
         {
           "ref": "2.3",
           "title": "Memory Hierarchy",
-          "printed_page_start": 15,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-LAYOUT"
-          ],
-          "chapter": "2"
+          "printed_page_start": 15
         },
         {
           "ref": "3.1",
           "title": "A Set of SIMT Multiprocessors",
-          "printed_page_start": 19,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-DIVERGE"
-          ],
-          "chapter": "3"
+          "printed_page_start": 19
         },
         {
           "ref": "3.2",
           "title": "Independent Thread Scheduling",
-          "printed_page_start": 21,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-DIVERGE"
-          ],
-          "chapter": "3"
+          "printed_page_start": 21
         },
         {
           "ref": "3.3",
           "title": "On-chip Shared Memory",
-          "printed_page_start": 21,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-LAYOUT"
-          ],
-          "chapter": "3"
+          "printed_page_start": 21
         },
         {
           "ref": "4.1",
           "title": "Source Format",
-          "printed_page_start": 23,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 23
         },
         {
           "ref": "4.2",
           "title": "Comments",
-          "printed_page_start": 23,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 23
         },
         {
           "ref": "4.3",
           "title": "Statements",
-          "printed_page_start": 24,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 24
         },
         {
           "ref": "4.3.1",
           "title": "Directive Statements",
-          "printed_page_start": 24,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 24
         },
         {
           "ref": "4.3.2",
           "title": "Instruction Statements",
-          "printed_page_start": 24,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 24
         },
         {
           "ref": "4.4",
           "title": "Identifiers",
-          "printed_page_start": 26,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 26
         },
         {
           "ref": "4.5",
           "title": "Constants",
-          "printed_page_start": 27,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 27
         },
         {
           "ref": "4.5.1",
           "title": "Integer Constants",
-          "printed_page_start": 27,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 27
         },
         {
           "ref": "4.5.2",
           "title": "Floating-Point Constants",
-          "printed_page_start": 27,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 27
         },
         {
           "ref": "4.5.3",
           "title": "Predicate Constants",
-          "printed_page_start": 28,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 28
         },
         {
           "ref": "4.5.4",
           "title": "Constant Expressions",
-          "printed_page_start": 28,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 28
         },
         {
           "ref": "4.5.5",
           "title": "Integer Constant Expression Evaluation",
-          "printed_page_start": 29,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 29
         },
         {
           "ref": "4.5.6",
           "title": "Summary of Constant Expression Evaluation Rules",
-          "printed_page_start": 30,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "4"
+          "printed_page_start": 30
         },
         {
           "ref": "5.1",
           "title": "State Spaces",
-          "printed_page_start": 33,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-ADDR"
-          ],
-          "chapter": "5"
+          "printed_page_start": 33
         },
         {
           "ref": "5.1.1",
           "title": "Register State Space",
-          "printed_page_start": 34,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-REG"
-          ],
-          "chapter": "5"
+          "printed_page_start": 34
         },
         {
           "ref": "5.1.2",
           "title": "Special Register State Space",
-          "printed_page_start": 35,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 35
         },
         {
           "ref": "5.1.3",
           "title": "Constant State Space",
-          "printed_page_start": 35,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 35
         },
         {
           "ref": "5.1.3.1",
           "title": "Banked Constant State Space (deprecated)",
-          "printed_page_start": 35,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 35
         },
         {
           "ref": "5.1.4",
           "title": "Global State Space",
-          "printed_page_start": 36,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 36
         },
         {
           "ref": "5.1.5",
           "title": "Local State Space",
-          "printed_page_start": 36,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-REG"
-          ],
-          "chapter": "5"
+          "printed_page_start": 36
         },
         {
           "ref": "5.1.6",
           "title": "Parameter State Space",
-          "printed_page_start": 36,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 36
         },
         {
           "ref": "5.1.6.1",
           "title": "Kernel Function Parameters",
-          "printed_page_start": 37,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 37
         },
         {
           "ref": "5.1.6.2",
           "title": "Kernel Function Parameter Attributes",
-          "printed_page_start": 37,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 37
         },
         {
           "ref": "5.1.6.3",
           "title": "Kernel Parameter Attribute: .ptr",
-          "printed_page_start": 38,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 38
         },
         {
           "ref": "5.1.6.4",
           "title": "Device Function Parameters",
-          "printed_page_start": 39,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 39
         },
         {
           "ref": "5.1.7",
           "title": "Shared State Space",
-          "printed_page_start": 40,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 40
         },
         {
           "ref": "5.1.8",
           "title": "Texture State Space (deprecated)",
-          "printed_page_start": 40,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 40
         },
         {
           "ref": "5.2",
           "title": "Types",
-          "printed_page_start": 41,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 41
         },
         {
           "ref": "5.2.1",
           "title": "Fundamental Types",
-          "printed_page_start": 41,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 41
         },
         {
           "ref": "5.2.2",
           "title": "Restricted Use of Sub-Word Sizes",
-          "printed_page_start": 42,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 42
         },
         {
           "ref": "5.2.3",
           "title": "Alternate Floating-Point Data Formats",
-          "printed_page_start": 42,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-NUM"
-          ],
-          "chapter": "5"
+          "printed_page_start": 42
         },
         {
           "ref": "5.2.4",
           "title": "Fixed-point Data format",
-          "printed_page_start": 43,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 43
         },
         {
           "ref": "5.2.5",
           "title": "Packed Data Types",
-          "printed_page_start": 43,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 43
         },
         {
           "ref": "5.2.5.1",
           "title": "Packed Floating Point Data Types",
-          "printed_page_start": 44,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 44
         },
         {
           "ref": "5.2.5.2",
           "title": "Packed Integer Data Types",
-          "printed_page_start": 44,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 44
         },
         {
           "ref": "5.2.5.3",
           "title": "Packed Fixed-Point Data Types",
-          "printed_page_start": 45,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 45
         },
         {
           "ref": "5.3",
           "title": "Texture Sampler and Surface Types",
-          "printed_page_start": 45,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 45
         },
         {
           "ref": "5.3.1",
           "title": "Texture and Surface Properties",
-          "printed_page_start": 46,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 46
         },
         {
           "ref": "5.3.2",
           "title": "Sampler Properties",
-          "printed_page_start": 46,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 46
         },
         {
           "ref": "5.3.3",
           "title": "Channel Data Type and Channel Order Fields",
-          "printed_page_start": 48,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 48
         },
         {
           "ref": "5.4",
           "title": "Variables",
-          "printed_page_start": 49,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 49
         },
         {
           "ref": "5.4.1",
           "title": "Variable Declarations",
-          "printed_page_start": 49,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 49
         },
         {
           "ref": "5.4.2",
           "title": "Vectors",
-          "printed_page_start": 50,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 50
         },
         {
           "ref": "5.4.3",
           "title": "Array Declarations",
-          "printed_page_start": 50,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 50
         },
         {
           "ref": "5.4.4",
           "title": "Initializers",
-          "printed_page_start": 51,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 51
         },
         {
           "ref": "5.4.5",
           "title": "Alignment",
-          "printed_page_start": 53,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-LAYOUT"
-          ],
-          "chapter": "5"
+          "printed_page_start": 53
         },
         {
           "ref": "5.4.6",
           "title": "Parameterized Variable Names",
-          "printed_page_start": 53,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 53
         },
         {
           "ref": "5.4.7",
           "title": "Variable Attributes",
-          "printed_page_start": 53,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 53
         },
         {
           "ref": "5.4.8",
           "title": "Variable and Function Attribute Directive: .attribute",
-          "printed_page_start": 54,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 54
         },
         {
           "ref": "5.5",
           "title": "Tensors",
-          "printed_page_start": 55,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 55
         },
         {
           "ref": "5.5.1",
           "title": "Tensor Dimension, size and format",
-          "printed_page_start": 55,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 55
         },
         {
           "ref": "5.5.1.1",
           "title": "Sub-byte Types",
-          "printed_page_start": 55,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 55
         },
         {
           "ref": "5.5.2",
           "title": "Tensor Access Modes",
-          "printed_page_start": 58,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 58
         },
         {
           "ref": "5.5.3",
           "title": "Tiled Mode",
-          "printed_page_start": 58,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-TENSOR"
-          ],
-          "chapter": "5"
+          "printed_page_start": 58
         },
         {
           "ref": "5.5.3.1",
           "title": "Bounding Box",
-          "printed_page_start": 58,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 58
         },
         {
           "ref": "5.5.3.2",
           "title": "Traversal-Stride",
-          "printed_page_start": 58,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 58
         },
         {
           "ref": "5.5.3.3",
           "title": "Out of Boundary Access",
-          "printed_page_start": 60,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 60
         },
         {
           "ref": "5.5.3.4",
           "title": ".tile::scatter4 and .tile::gather4 modes",
-          "printed_page_start": 61,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 61
         },
         {
           "ref": "5.5.4",
           "title": "im2col mode",
-          "printed_page_start": 62,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-TENSOR"
-          ],
-          "chapter": "5"
+          "printed_page_start": 62
         },
         {
           "ref": "5.5.4.1",
           "title": "Bounding Box",
-          "printed_page_start": 62,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 62
         },
         {
           "ref": "5.5.4.2",
           "title": "Traversal Stride",
-          "printed_page_start": 68,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 68
         },
         {
           "ref": "5.5.4.3",
           "title": "Out of Boundary Access",
-          "printed_page_start": 69,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 69
         },
         {
           "ref": "5.5.5",
           "title": "im2col::w and im2col::w::128 modes",
-          "printed_page_start": 69,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 69
         },
         {
           "ref": "5.5.5.1",
           "title": "Bounding Box",
-          "printed_page_start": 69,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 69
         },
         {
           "ref": "5.5.5.2",
           "title": "Traversal Stride",
-          "printed_page_start": 69,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 69
         },
         {
           "ref": "5.5.5.3",
           "title": "wHalo",
-          "printed_page_start": 71,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 71
         },
         {
           "ref": "5.5.5.4",
           "title": "wOffset",
-          "printed_page_start": 71,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 71
         },
         {
           "ref": "5.5.6",
           "title": "Interleave layout",
-          "printed_page_start": 77,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "5"
+          "printed_page_start": 77
         },
         {
           "ref": "5.5.7",
           "title": "Swizzling Modes",
-          "printed_page_start": 78,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-LAYOUT",
-            "PTX-TENSOR"
-          ],
-          "chapter": "5"
+          "printed_page_start": 78
         },
         {
           "ref": "5.5.8",
           "title": "Tensor-map",
-          "printed_page_start": 89,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-TENSOR"
-          ],
-          "chapter": "5"
+          "printed_page_start": 89
         },
         {
           "ref": "6.1",
           "title": "Operand Type Information",
-          "printed_page_start": 91,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "6"
+          "printed_page_start": 91
         },
         {
           "ref": "6.2",
           "title": "Source Operands",
-          "printed_page_start": 91,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "6"
+          "printed_page_start": 91
         },
         {
           "ref": "6.3",
           "title": "Destination Operands",
-          "printed_page_start": 91,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "6"
+          "printed_page_start": 91
         },
         {
           "ref": "6.4",
           "title": "Using Addresses, Arrays, and Vectors",
-          "printed_page_start": 92,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "6"
+          "printed_page_start": 92
         },
         {
           "ref": "6.4.1",
           "title": "Addresses as Operands",
-          "printed_page_start": 92,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "6"
+          "printed_page_start": 92
         },
         {
           "ref": "6.4.1.1",
           "title": "Generic Addressing",
-          "printed_page_start": 93,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-ADDR"
-          ],
-          "chapter": "6"
+          "printed_page_start": 93
         },
         {
           "ref": "6.4.2",
           "title": "Arrays as Operands",
-          "printed_page_start": 93,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "6"
+          "printed_page_start": 93
         },
         {
           "ref": "6.4.3",
           "title": "Vectors as Operands",
-          "printed_page_start": 93,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "6"
+          "printed_page_start": 93
         },
         {
           "ref": "6.4.4",
           "title": "Labels and Function Names as Operands",
-          "printed_page_start": 94,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "6"
+          "printed_page_start": 94
         },
         {
           "ref": "6.5",
           "title": "Type Conversion",
-          "printed_page_start": 94,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "6"
+          "printed_page_start": 94
         },
         {
           "ref": "6.5.1",
           "title": "Scalar Conversions",
-          "printed_page_start": 94,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "6"
+          "printed_page_start": 94
         },
         {
           "ref": "6.5.2",
           "title": "Rounding Modifiers",
-          "printed_page_start": 96,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-NUM"
-          ],
-          "chapter": "6"
+          "printed_page_start": 96
         },
         {
           "ref": "6.6",
           "title": "Operand Costs",
-          "printed_page_start": 96,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-REG"
-          ],
-          "chapter": "6"
+          "printed_page_start": 96
         },
         {
           "ref": "7.1",
           "title": "Function Declarations and Definitions",
-          "printed_page_start": 99,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "7"
+          "printed_page_start": 99
         },
         {
           "ref": "7.1.1",
           "title": "Changes from PTX ISA Version 1.x",
-          "printed_page_start": 102,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "7"
+          "printed_page_start": 102
         },
         {
           "ref": "7.2",
           "title": "Variadic Functions",
-          "printed_page_start": 102,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "7"
+          "printed_page_start": 102
         },
         {
           "ref": "7.3",
           "title": "Alloca",
-          "printed_page_start": 102,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "7"
+          "printed_page_start": 102
         },
         {
           "ref": "8.1",
           "title": "Scope and applicability of the model",
-          "printed_page_start": 103,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 103
         },
         {
           "ref": "8.1.1",
           "title": "Limitations on atomicity at system scope",
-          "printed_page_start": 103,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 103
         },
         {
           "ref": "8.2",
           "title": "Memory operations",
-          "printed_page_start": 103,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 103
         },
         {
           "ref": "8.2.1",
           "title": "Overlap",
-          "printed_page_start": 104,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 104
         },
         {
           "ref": "8.2.2",
           "title": "Aliases",
-          "printed_page_start": 104,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 104
         },
         {
           "ref": "8.2.3",
           "title": "Multimem Addresses",
-          "printed_page_start": 104,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 104
         },
         {
           "ref": "8.2.4",
           "title": "Memory Operations on Vector Data Types",
-          "printed_page_start": 104,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 104
         },
         {
           "ref": "8.2.5",
           "title": "Memory Operations on Packed Data Types",
-          "printed_page_start": 104,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 104
         },
         {
           "ref": "8.2.6",
           "title": "Initialization",
-          "printed_page_start": 105,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 105
         },
         {
           "ref": "8.3",
           "title": "State spaces",
-          "printed_page_start": 105,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 105
         },
         {
           "ref": "8.4",
           "title": "Operation types",
-          "printed_page_start": 105,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 105
         },
         {
           "ref": "8.4.1",
           "title": "mmio Operation",
-          "printed_page_start": 106,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 106
         },
         {
           "ref": "8.4.2",
           "title": "volatile Operation",
-          "printed_page_start": 107,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 107
         },
         {
           "ref": "8.5",
           "title": "Scope",
-          "printed_page_start": 107,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-ORDER"
-          ],
-          "chapter": "8"
+          "printed_page_start": 107
         },
         {
           "ref": "8.6",
           "title": "Proxies",
-          "printed_page_start": 108,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-ORDER"
-          ],
-          "chapter": "8"
+          "printed_page_start": 108
         },
         {
           "ref": "8.7",
           "title": "Morally strong operations",
-          "printed_page_start": 108,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 108
         },
         {
           "ref": "8.7.1",
           "title": "Conflict and Data-races",
-          "printed_page_start": 108,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 108
         },
         {
           "ref": "8.7.2",
           "title": "Limitations on Mixed-size Data-races",
-          "printed_page_start": 108,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 108
         },
         {
           "ref": "8.8",
           "title": "Release and Acquire Patterns",
-          "printed_page_start": 109,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-CACHE",
-            "PTX-ORDER"
-          ],
-          "chapter": "8"
+          "printed_page_start": 109
         },
         {
           "ref": "8.9",
           "title": "Ordering of memory operations",
-          "printed_page_start": 110,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 110
         },
         {
           "ref": "8.9.1",
           "title": "Program Order",
-          "printed_page_start": 110,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 110
         },
         {
           "ref": "8.9.1.1",
           "title": "Asynchronous Operations",
-          "printed_page_start": 110,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 110
         },
         {
           "ref": "8.9.2",
           "title": "Observation Order",
-          "printed_page_start": 110,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 110
         },
         {
           "ref": "8.9.3",
           "title": "Fence-SC Order",
-          "printed_page_start": 111,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 111
         },
         {
           "ref": "8.9.4",
           "title": "Memory synchronization",
-          "printed_page_start": 111,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-CACHE",
-            "PTX-ORDER"
-          ],
-          "chapter": "8"
+          "printed_page_start": 111
         },
         {
           "ref": "8.9.5",
           "title": "Causality Order",
-          "printed_page_start": 112,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 112
         },
         {
           "ref": "8.9.6",
           "title": "Coherence Order",
-          "printed_page_start": 113,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 113
         },
         {
           "ref": "8.9.7",
           "title": "Communication Order",
-          "printed_page_start": 113,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 113
         },
         {
           "ref": "8.10",
           "title": "Axioms",
-          "printed_page_start": 113,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 113
         },
         {
           "ref": "8.10.1",
           "title": "Coherence",
-          "printed_page_start": 113,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 113
         },
         {
           "ref": "8.10.2",
           "title": "Fence-SC",
-          "printed_page_start": 113,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 113
         },
         {
           "ref": "8.10.3",
           "title": "Atomicity",
-          "printed_page_start": 114,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 114
         },
         {
           "ref": "8.10.4",
           "title": "No Thin Air",
-          "printed_page_start": 115,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 115
         },
         {
           "ref": "8.10.5",
           "title": "Sequential Consistency Per Location",
-          "printed_page_start": 116,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 116
         },
         {
           "ref": "8.10.6",
           "title": "Causality",
-          "printed_page_start": 117,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 117
         },
         {
           "ref": "8.11",
           "title": "Special Cases",
-          "printed_page_start": 119,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 119
         },
         {
           "ref": "8.11.1",
           "title": "Reductions do not form Acquire Patterns",
-          "printed_page_start": 119,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "8"
+          "printed_page_start": 119
         },
         {
           "ref": "9.1",
           "title": "Format and Semantics of Instruction Descriptions",
-          "printed_page_start": 121,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 121
         },
         {
           "ref": "9.2",
           "title": "PTX Instructions",
-          "printed_page_start": 121,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 121
         },
         {
           "ref": "9.3",
           "title": "Predicated Execution",
-          "printed_page_start": 122,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-DIVERGE"
-          ],
-          "chapter": "9"
+          "printed_page_start": 122
         },
         {
           "ref": "9.3.1",
           "title": "Comparisons",
-          "printed_page_start": 122,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 122
         },
         {
           "ref": "9.3.1.1",
           "title": "Integer and Bit-Size Comparisons",
-          "printed_page_start": 122,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 122
         },
         {
           "ref": "9.3.1.2",
           "title": "Floating Point Comparisons",
-          "printed_page_start": 123,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 123
         },
         {
           "ref": "9.3.2",
           "title": "Manipulating Predicates",
-          "printed_page_start": 124,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 124
         },
         {
           "ref": "9.4",
           "title": "Type Information for Instructions and Operands",
-          "printed_page_start": 124,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 124
         },
         {
           "ref": "9.4.1",
           "title": "Operand Size Exceeding Instruction-Type Size",
-          "printed_page_start": 125,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 125
         },
         {
           "ref": "9.5",
           "title": "Divergence of Threads in Control Constructs",
-          "printed_page_start": 128,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-DIVERGE"
-          ],
-          "chapter": "9"
+          "printed_page_start": 128
         },
         {
           "ref": "9.6",
           "title": "Semantics",
-          "printed_page_start": 128,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 128
         },
         {
           "ref": "9.6.1",
           "title": "Machine-Specific Semantics of 16-bit Code",
-          "printed_page_start": 128,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 128
         },
         {
           "ref": "9.7",
           "title": "Instructions",
-          "printed_page_start": 129,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 129
         },
         {
           "ref": "9.7.1",
           "title": "Integer Arithmetic Instructions",
-          "printed_page_start": 129,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 129
         },
         {
           "ref": "9.7.1.1",
           "title": "Integer Arithmetic Instructions: add",
-          "printed_page_start": 130,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 130
         },
         {
           "ref": "9.7.1.2",
           "title": "Integer Arithmetic Instructions: sub",
-          "printed_page_start": 131,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 131
         },
         {
           "ref": "9.7.1.3",
           "title": "Integer Arithmetic Instructions: mul",
-          "printed_page_start": 133,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 133
         },
         {
           "ref": "9.7.1.4",
           "title": "Integer Arithmetic Instructions: mad",
-          "printed_page_start": 134,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 134
         },
         {
           "ref": "9.7.1.5",
           "title": "Integer Arithmetic Instructions: mul24",
-          "printed_page_start": 136,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 136
         },
         {
           "ref": "9.7.1.6",
           "title": "Integer Arithmetic Instructions: mad24",
-          "printed_page_start": 137,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 137
         },
         {
           "ref": "9.7.1.7",
           "title": "Integer Arithmetic Instructions: sad",
-          "printed_page_start": 138,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 138
         },
         {
           "ref": "9.7.1.8",
           "title": "Integer Arithmetic Instructions: div",
-          "printed_page_start": 139,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 139
         },
         {
           "ref": "9.7.1.9",
           "title": "Integer Arithmetic Instructions: rem",
-          "printed_page_start": 140,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 140
         },
         {
           "ref": "9.7.1.10",
           "title": "Integer Arithmetic Instructions: abs",
-          "printed_page_start": 141,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 141
         },
         {
           "ref": "9.7.1.11",
           "title": "Integer Arithmetic Instructions: neg",
-          "printed_page_start": 142,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 142
         },
         {
           "ref": "9.7.1.12",
           "title": "Integer Arithmetic Instructions: min",
-          "printed_page_start": 143,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 143
         },
         {
           "ref": "9.7.1.13",
           "title": "Integer Arithmetic Instructions: max",
-          "printed_page_start": 145,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 145
         },
         {
           "ref": "9.7.1.14",
           "title": "Integer Arithmetic Instructions: popc",
-          "printed_page_start": 147,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 147
         },
         {
           "ref": "9.7.1.15",
           "title": "Integer Arithmetic Instructions: clz",
-          "printed_page_start": 148,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 148
         },
         {
           "ref": "9.7.1.16",
           "title": "Integer Arithmetic Instructions: bfind",
-          "printed_page_start": 149,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 149
         },
         {
           "ref": "9.7.1.17",
           "title": "Integer Arithmetic Instructions: fns",
-          "printed_page_start": 150,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 150
         },
         {
           "ref": "9.7.1.18",
           "title": "Integer Arithmetic Instructions: brev",
-          "printed_page_start": 151,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 151
         },
         {
           "ref": "9.7.1.19",
           "title": "Integer Arithmetic Instructions: bfe",
-          "printed_page_start": 152,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 152
         },
         {
           "ref": "9.7.1.20",
           "title": "Integer Arithmetic Instructions: bfi",
-          "printed_page_start": 154,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 154
         },
         {
           "ref": "9.7.1.21",
           "title": "Integer Arithmetic Instructions: szext",
-          "printed_page_start": 155,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 155
         },
         {
           "ref": "9.7.1.22",
           "title": "Integer Arithmetic Instructions: bmsk",
-          "printed_page_start": 156,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 156
         },
         {
           "ref": "9.7.1.23",
           "title": "Integer Arithmetic Instructions: dp4a",
-          "printed_page_start": 157,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 157
         },
         {
           "ref": "9.7.1.24",
           "title": "Integer Arithmetic Instructions: dp2a",
-          "printed_page_start": 159,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 159
         },
         {
           "ref": "9.7.2",
           "title": "Extended-Precision Integer Arithmetic Instructions",
-          "printed_page_start": 160,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 160
         },
         {
           "ref": "9.7.2.1",
           "title": "Extended-Precision Arithmetic Instructions: add.cc",
-          "printed_page_start": 160,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 160
         },
         {
           "ref": "9.7.2.2",
           "title": "Extended-Precision Arithmetic Instructions: addc",
-          "printed_page_start": 161,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 161
         },
         {
           "ref": "9.7.2.3",
           "title": "Extended-Precision Arithmetic Instructions: sub.cc",
-          "printed_page_start": 163,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 163
         },
         {
           "ref": "9.7.2.4",
           "title": "Extended-Precision Arithmetic Instructions: subc",
-          "printed_page_start": 164,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 164
         },
         {
           "ref": "9.7.2.5",
           "title": "Extended-Precision Arithmetic Instructions: mad.cc",
-          "printed_page_start": 165,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 165
         },
         {
           "ref": "9.7.2.6",
           "title": "Extended-Precision Arithmetic Instructions: madc",
-          "printed_page_start": 166,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 166
         },
         {
           "ref": "9.7.3",
           "title": "Floating-Point Instructions",
-          "printed_page_start": 167,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 167
         },
         {
           "ref": "9.7.3.1",
           "title": "Floating Point Instructions: testp",
-          "printed_page_start": 170,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 170
         },
         {
           "ref": "9.7.3.2",
           "title": "Floating Point Instructions: copysign",
-          "printed_page_start": 171,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 171
         },
         {
           "ref": "9.7.3.3",
           "title": "Floating Point Instructions: add",
-          "printed_page_start": 172,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 172
         },
         {
           "ref": "9.7.3.4",
           "title": "Floating Point Instructions: sub",
-          "printed_page_start": 174,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 174
         },
         {
           "ref": "9.7.3.5",
           "title": "Floating Point Instructions: mul",
-          "printed_page_start": 176,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 176
         },
         {
           "ref": "9.7.3.6",
           "title": "Floating Point Instructions: fma",
-          "printed_page_start": 178,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-NUM"
-          ],
-          "chapter": "9"
+          "printed_page_start": 178
         },
         {
           "ref": "9.7.3.7",
           "title": "Floating Point Instructions: mad",
-          "printed_page_start": 180,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 180
         },
         {
           "ref": "9.7.3.8",
           "title": "Floating Point Instructions: div",
-          "printed_page_start": 182,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 182
         },
         {
           "ref": "9.7.3.9",
           "title": "Floating Point Instructions: abs",
-          "printed_page_start": 184,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 184
         },
         {
           "ref": "9.7.3.10",
           "title": "Floating Point Instructions: neg",
-          "printed_page_start": 185,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 185
         },
         {
           "ref": "9.7.3.11",
           "title": "Floating Point Instructions: min",
-          "printed_page_start": 186,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 186
         },
         {
           "ref": "9.7.3.12",
           "title": "Floating Point Instructions: max",
-          "printed_page_start": 189,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 189
         },
         {
           "ref": "9.7.3.13",
           "title": "Floating Point Instructions: rcp",
-          "printed_page_start": 191,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 191
         },
         {
           "ref": "9.7.3.14",
           "title": "Floating Point Instructions: rcp.approx.ftz.f64",
-          "printed_page_start": 193,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 193
         },
         {
           "ref": "9.7.3.15",
           "title": "Floating Point Instructions: sqrt",
-          "printed_page_start": 194,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 194
         },
         {
           "ref": "9.7.3.16",
           "title": "Floating Point Instructions: rsqrt",
-          "printed_page_start": 196,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 196
         },
         {
           "ref": "9.7.3.17",
           "title": "Floating Point Instructions: rsqrt.approx.ftz.f64",
-          "printed_page_start": 198,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 198
         },
         {
           "ref": "9.7.3.18",
           "title": "Floating Point Instructions: sin",
-          "printed_page_start": 199,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 199
         },
         {
           "ref": "9.7.3.19",
           "title": "Floating Point Instructions: cos",
-          "printed_page_start": 201,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 201
         },
         {
           "ref": "9.7.3.20",
           "title": "Floating Point Instructions: lg2",
-          "printed_page_start": 202,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 202
         },
         {
           "ref": "9.7.3.21",
           "title": "Floating Point Instructions: ex2",
-          "printed_page_start": 204,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 204
         },
         {
           "ref": "9.7.3.22",
           "title": "Floating Point Instructions: tanh",
-          "printed_page_start": 205,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 205
         },
         {
           "ref": "9.7.4",
           "title": "Half Precision Floating-Point Instructions",
-          "printed_page_start": 206,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-NUM"
-          ],
-          "chapter": "9"
+          "printed_page_start": 206
         },
         {
           "ref": "9.7.4.1",
           "title": "Half Precision Floating Point Instructions: add",
-          "printed_page_start": 207,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 207
         },
         {
           "ref": "9.7.4.2",
           "title": "Half Precision Floating Point Instructions: sub",
-          "printed_page_start": 209,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 209
         },
         {
           "ref": "9.7.4.3",
           "title": "Half Precision Floating Point Instructions: mul",
-          "printed_page_start": 211,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 211
         },
         {
           "ref": "9.7.4.4",
           "title": "Half Precision Floating Point Instructions: fma",
-          "printed_page_start": 213,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 213
         },
         {
           "ref": "9.7.4.5",
           "title": "Half Precision Floating Point Instructions: neg",
-          "printed_page_start": 215,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 215
         },
         {
           "ref": "9.7.4.6",
           "title": "Half Precision Floating Point Instructions: abs",
-          "printed_page_start": 217,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 217
         },
         {
           "ref": "9.7.4.7",
           "title": "Half Precision Floating Point Instructions: min",
-          "printed_page_start": 218,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 218
         },
         {
           "ref": "9.7.4.8",
           "title": "Half Precision Floating Point Instructions: max",
-          "printed_page_start": 221,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 221
         },
         {
           "ref": "9.7.4.9",
           "title": "Half Precision Floating Point Instructions: tanh",
-          "printed_page_start": 223,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 223
         },
         {
           "ref": "9.7.4.10",
           "title": "Half Precision Floating Point Instructions: ex2",
-          "printed_page_start": 224,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 224
         },
         {
           "ref": "9.7.5",
           "title": "Mixed Precision Floating-Point Instructions",
-          "printed_page_start": 226,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-NUM"
-          ],
-          "chapter": "9"
+          "printed_page_start": 226
         },
         {
           "ref": "9.7.5.1",
           "title": "Mixed Precision Floating Point Instructions: add",
-          "printed_page_start": 227,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 227
         },
         {
           "ref": "9.7.5.2",
           "title": "Mixed Precision Floating Point Instructions: sub",
-          "printed_page_start": 228,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 228
         },
         {
           "ref": "9.7.5.3",
           "title": "Mixed Precision Floating Point Instructions: fma",
-          "printed_page_start": 229,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 229
         },
         {
           "ref": "9.7.6",
           "title": "Comparison and Selection Instructions",
-          "printed_page_start": 231,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 231
         },
         {
           "ref": "9.7.6.1",
           "title": "Comparison and Selection Instructions: set",
-          "printed_page_start": 231,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 231
         },
         {
           "ref": "9.7.6.2",
           "title": "Comparison and Selection Instructions: setp",
-          "printed_page_start": 233,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 233
         },
         {
           "ref": "9.7.6.3",
           "title": "Comparison and Selection Instructions: selp",
-          "printed_page_start": 235,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 235
         },
         {
           "ref": "9.7.6.4",
           "title": "Comparison and Selection Instructions: slct",
-          "printed_page_start": 236,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 236
         },
         {
           "ref": "9.7.7",
           "title": "Half Precision Comparison Instructions",
-          "printed_page_start": 237,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 237
         },
         {
           "ref": "9.7.7.1",
           "title": "Half Precision Comparison Instructions: set",
-          "printed_page_start": 237,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 237
         },
         {
           "ref": "9.7.7.2",
           "title": "Half Precision Comparison Instructions: setp",
-          "printed_page_start": 240,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 240
         },
         {
           "ref": "9.7.8",
           "title": "Logic and Shift Instructions",
-          "printed_page_start": 242,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 242
         },
         {
           "ref": "9.7.8.1",
           "title": "Logic and Shift Instructions: and",
-          "printed_page_start": 242,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 242
         },
         {
           "ref": "9.7.8.2",
           "title": "Logic and Shift Instructions: or",
-          "printed_page_start": 243,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 243
         },
         {
           "ref": "9.7.8.3",
           "title": "Logic and Shift Instructions: xor",
-          "printed_page_start": 244,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 244
         },
         {
           "ref": "9.7.8.4",
           "title": "Logic and Shift Instructions: not",
-          "printed_page_start": 245,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 245
         },
         {
           "ref": "9.7.8.5",
           "title": "Logic and Shift Instructions: cnot",
-          "printed_page_start": 246,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 246
         },
         {
           "ref": "9.7.8.6",
           "title": "Logic and Shift Instructions: lop3",
-          "printed_page_start": 247,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 247
         },
         {
           "ref": "9.7.8.7",
           "title": "Logic and Shift Instructions: shf",
-          "printed_page_start": 249,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 249
         },
         {
           "ref": "9.7.8.8",
           "title": "Logic and Shift Instructions: shl",
-          "printed_page_start": 251,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 251
         },
         {
           "ref": "9.7.8.9",
           "title": "Logic and Shift Instructions: shr",
-          "printed_page_start": 252,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 252
         },
         {
           "ref": "9.7.9",
           "title": "Data Movement and Conversion Instructions",
-          "printed_page_start": 253,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 253
         },
         {
           "ref": "9.7.9.1",
           "title": "Cache Operators",
-          "printed_page_start": 254,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-CACHE"
-          ],
-          "chapter": "9"
+          "printed_page_start": 254
         },
         {
           "ref": "9.7.9.2",
           "title": "Cache Eviction Priority Hints",
-          "printed_page_start": 256,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 256
         },
         {
           "ref": "9.7.9.3",
           "title": "Data Movement and Conversion Instructions: mov",
-          "printed_page_start": 257,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 257
         },
         {
           "ref": "9.7.9.4",
           "title": "Data Movement and Conversion Instructions: mov",
-          "printed_page_start": 258,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 258
         },
         {
           "ref": "9.7.9.5",
           "title": "Data Movement and Conversion Instructions: shfl (deprecated)",
-          "printed_page_start": 260,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 260
         },
         {
           "ref": "9.7.9.6",
           "title": "Data Movement and Conversion Instructions: shfl.sync",
-          "printed_page_start": 263,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-SHUFFLE"
-          ],
-          "chapter": "9"
+          "printed_page_start": 263
         },
         {
           "ref": "9.7.9.7",
           "title": "Data Movement and Conversion Instructions: prmt",
-          "printed_page_start": 265,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 265
         },
         {
           "ref": "9.7.9.8",
           "title": "Data Movement and Conversion Instructions: ld",
-          "printed_page_start": 267,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-ORDER"
-          ],
-          "chapter": "9"
+          "printed_page_start": 267
         },
         {
           "ref": "9.7.9.9",
           "title": "Data Movement and Conversion Instructions: ld.global.nc",
-          "printed_page_start": 272,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 272
         },
         {
           "ref": "9.7.9.10",
           "title": "Data Movement and Conversion Instructions: ldu",
-          "printed_page_start": 275,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 275
         },
         {
           "ref": "9.7.9.11",
           "title": "Data Movement and Conversion Instructions: st",
-          "printed_page_start": 276,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-ORDER"
-          ],
-          "chapter": "9"
+          "printed_page_start": 276
         },
         {
           "ref": "9.7.9.12",
           "title": "Data Movement and Conversion Instructions: st.async",
-          "printed_page_start": 281,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 281
         },
         {
           "ref": "9.7.9.13",
           "title": "Data Movement and Conversion Instructions: st.bulk",
-          "printed_page_start": 283,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 283
         },
         {
           "ref": "9.7.9.14",
           "title": "Data Movement and Conversion Instructions: multimem.ld_reduce, multimem.st, multimem.red",
-          "printed_page_start": 284,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 284
         },
         {
           "ref": "9.7.9.15",
           "title": "Data Movement and Conversion Instructions: prefetch, prefetchu",
-          "printed_page_start": 288,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 288
         },
         {
           "ref": "9.7.9.16",
           "title": "Data Movement and Conversion Instructions: applypriority",
-          "printed_page_start": 290,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 290
         },
         {
           "ref": "9.7.9.17",
           "title": "Data Movement and Conversion Instructions: discard",
-          "printed_page_start": 291,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 291
         },
         {
           "ref": "9.7.9.18",
           "title": "Data Movement and Conversion Instructions: createpolicy",
-          "printed_page_start": 292,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 292
         },
         {
           "ref": "9.7.9.19",
           "title": "Data Movement and Conversion Instructions: isspacep",
-          "printed_page_start": 294,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 294
         },
         {
           "ref": "9.7.9.20",
           "title": "Data Movement and Conversion Instructions: cvta",
-          "printed_page_start": 295,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-ADDR"
-          ],
-          "chapter": "9"
+          "printed_page_start": 295
         },
         {
           "ref": "9.7.9.21",
           "title": "Data Movement and Conversion Instructions: cvt",
-          "printed_page_start": 297,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 297
         },
         {
           "ref": "9.7.9.22",
           "title": "Data Movement and Conversion Instructions: cvt.pack",
-          "printed_page_start": 309,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 309
         },
         {
           "ref": "9.7.9.23",
           "title": "Data Movement and Conversion Instructions: mapa",
-          "printed_page_start": 311,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 311
         },
         {
           "ref": "9.7.9.24",
           "title": "Data Movement and Conversion Instructions: getctarank",
-          "printed_page_start": 312,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 312
         },
         {
           "ref": "9.7.9.25",
           "title": "Data Movement and Conversion Instructions: Asynchronous copy",
-          "printed_page_start": 313,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-TENSOR",
-            "PTX-PIPE"
-          ],
-          "chapter": "9"
+          "printed_page_start": 313
         },
         {
           "ref": "9.7.9.26",
           "title": "Data Movement and Conversion Instructions: tensormap.replace",
-          "printed_page_start": 345,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 345
         },
         {
           "ref": "9.7.10",
           "title": "Texture Instructions",
-          "printed_page_start": 348,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 348
         },
         {
           "ref": "9.7.10.1",
           "title": "Texturing Modes",
-          "printed_page_start": 348,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 348
         },
         {
           "ref": "9.7.10.2",
           "title": "Mipmaps",
-          "printed_page_start": 349,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 349
         },
         {
           "ref": "9.7.10.3",
           "title": "Texture Instructions: tex",
-          "printed_page_start": 350,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 350
         },
         {
           "ref": "9.7.10.4",
           "title": "Texture Instructions: tld4",
-          "printed_page_start": 356,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 356
         },
         {
           "ref": "9.7.10.5",
           "title": "Texture Instructions: txq",
-          "printed_page_start": 359,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 359
         },
         {
           "ref": "9.7.10.6",
           "title": "Texture Instructions: istypep",
-          "printed_page_start": 361,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 361
         },
         {
           "ref": "9.7.11",
           "title": "Surface Instructions",
-          "printed_page_start": 362,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 362
         },
         {
           "ref": "9.7.11.1",
           "title": "Surface Instructions: suld",
-          "printed_page_start": 362,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 362
         },
         {
           "ref": "9.7.11.2",
           "title": "Surface Instructions: sust",
-          "printed_page_start": 364,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 364
         },
         {
           "ref": "9.7.11.3",
           "title": "Surface Instructions: sured",
-          "printed_page_start": 366,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 366
         },
         {
           "ref": "9.7.11.4",
           "title": "Surface Instructions: suq",
-          "printed_page_start": 368,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 368
         },
         {
           "ref": "9.7.12",
           "title": "Control Flow Instructions",
-          "printed_page_start": 370,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 370
         },
         {
           "ref": "9.7.12.1",
           "title": "Control Flow Instructions: {}",
-          "printed_page_start": 370,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 370
         },
         {
           "ref": "9.7.12.2",
           "title": "Control Flow Instructions: @",
-          "printed_page_start": 371,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 371
         },
         {
           "ref": "9.7.12.3",
           "title": "Control Flow Instructions: bra",
-          "printed_page_start": 372,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 372
         },
         {
           "ref": "9.7.12.4",
           "title": "Control Flow Instructions: brx.idx",
-          "printed_page_start": 373,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 373
         },
         {
           "ref": "9.7.12.5",
           "title": "Control Flow Instructions: call",
-          "printed_page_start": 374,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 374
         },
         {
           "ref": "9.7.12.6",
           "title": "Control Flow Instructions: ret",
-          "printed_page_start": 376,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 376
         },
         {
           "ref": "9.7.12.7",
           "title": "Control Flow Instructions: exit",
-          "printed_page_start": 377,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 377
         },
         {
           "ref": "9.7.13",
           "title": "Parallel Synchronization and Communication Instructions",
-          "printed_page_start": 378,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 378
         },
         {
           "ref": "9.7.13.1",
           "title": "Parallel Synchronization and Communication Instructions: bar, barrier",
-          "printed_page_start": 379,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-LAYOUT",
-            "PTX-SHUFFLE",
-            "PTX-HIST"
-          ],
-          "chapter": "9"
+          "printed_page_start": 379
         },
         {
           "ref": "9.7.13.2",
           "title": "Parallel Synchronization and Communication Instructions: bar.warp.sync",
-          "printed_page_start": 382,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 382
         },
         {
           "ref": "9.7.13.4",
           "title": "Parallel Synchronization and Communication Instructions: membar / fence",
-          "printed_page_start": 385,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-ORDER"
-          ],
-          "chapter": "9"
+          "printed_page_start": 385
         },
         {
           "ref": "9.7.13.5",
           "title": "Parallel Synchronization and Communication Instructions: atom",
-          "printed_page_start": 388,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-HIST"
-          ],
-          "chapter": "9"
+          "printed_page_start": 388
         },
         {
           "ref": "9.7.13.6",
           "title": "Parallel Synchronization and Communication Instructions: red",
-          "printed_page_start": 393,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-HIST"
-          ],
-          "chapter": "9"
+          "printed_page_start": 393
         },
         {
           "ref": "9.7.13.7",
           "title": "Parallel Synchronization and Communication Instructions: red.async",
-          "printed_page_start": 397,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 397
         },
         {
           "ref": "9.7.13.9",
           "title": "Parallel Synchronization and Communication Instructions: vote.sync",
-          "printed_page_start": 402,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 402
         },
         {
           "ref": "9.7.13.10",
           "title": "Parallel Synchronization and Communication Instructions: match.sync",
-          "printed_page_start": 403,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-HIST"
-          ],
-          "chapter": "9"
+          "printed_page_start": 403
         },
         {
           "ref": "9.7.13.11",
           "title": "Parallel Synchronization and Communication Instructions: activemask",
-          "printed_page_start": 404,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 404
         },
         {
           "ref": "9.7.13.12",
           "title": "Parallel Synchronization and Communication Instructions: redux.sync",
-          "printed_page_start": 405,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 405
         },
         {
           "ref": "9.7.13.14",
           "title": "Parallel Synchronization and Communication Instructions: elect.sync",
-          "printed_page_start": 408,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 408
         },
         {
           "ref": "9.7.13.15",
           "title": "Parallel Synchronization and Communication Instructions: mbarrier",
-          "printed_page_start": 408,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-PIPE"
-          ],
-          "chapter": "9"
+          "printed_page_start": 408
         },
         {
           "ref": "9.7.13.16",
           "title": "Parallel Synchronization and Communication Instructions: tensormap. cp_fenceproxy",
-          "printed_page_start": 429,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 429
         },
         {
           "ref": "9.7.13.17",
           "title": "Parallel Synchronization and Communication Instructions: clusterlaunchcontrol.try_cancel",
-          "printed_page_start": 430,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 430
         },
         {
           "ref": "9.7.13.18",
           "title": "Parallel Synchronization and Communication Instructions: clusterlaunchcontrol.query_cancel",
-          "printed_page_start": 433,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 433
         },
         {
           "ref": "9.7.14",
           "title": "Warp Level Matrix Multiply-Accumulate Instructions",
-          "printed_page_start": 434,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 434
         },
         {
           "ref": "9.7.14.1",
           "title": "Matrix Shape",
-          "printed_page_start": 435,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 435
         },
         {
           "ref": "9.7.14.2",
           "title": "Matrix Data-types",
-          "printed_page_start": 438,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 438
         },
         {
           "ref": "9.7.14.3",
           "title": "Block Scaling for mma.sync",
-          "printed_page_start": 439,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 439
         },
         {
           "ref": "9.7.14.4",
           "title": "Matrix multiply-accumulate operation using wmma instructions",
-          "printed_page_start": 443,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 443
         },
         {
           "ref": "9.7.14.5",
           "title": "Matrix multiply-accumulate operation using mma instruction",
-          "printed_page_start": 456,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-MMA"
-          ],
-          "chapter": "9"
+          "printed_page_start": 456
         },
         {
           "ref": "9.7.14.6",
           "title": "Matrix multiply-accumulate operation using mma.sp instruction with sparse matrix A",
-          "printed_page_start": 538,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-SPARSE"
-          ],
-          "chapter": "9"
+          "printed_page_start": 538
         },
         {
           "ref": "9.7.15",
           "title": "Asynchronous Warpgroup Level Matrix Multiply-Accumulate Instructions",
-          "printed_page_start": 574,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 574
         },
         {
           "ref": "9.7.15.1",
           "title": "Warpgroup",
-          "printed_page_start": 575,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-MMA"
-          ],
-          "chapter": "9"
+          "printed_page_start": 575
         },
         {
           "ref": "9.7.15.2",
           "title": "Matrix Shape",
-          "printed_page_start": 575,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 575
         },
         {
           "ref": "9.7.15.3",
           "title": "Matrix Data-types",
-          "printed_page_start": 576,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 576
         },
         {
           "ref": "9.7.15.4",
           "title": "Async Proxy",
-          "printed_page_start": 577,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 577
         },
         {
           "ref": "9.7.15.5",
           "title": "Asynchronous Warpgroup Level Matrix Multiply-Accumulate Operation using wgmma.mma_async instruction",
-          "printed_page_start": 577,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-MMA"
-          ],
-          "chapter": "9"
+          "printed_page_start": 577
         },
         {
           "ref": "9.7.15.6",
           "title": "Asynchronous Warpgroup Level Multiply-and-Accumulate Operation using wgmma.mma_async.sp instruction",
-          "printed_page_start": 609,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-SPARSE"
-          ],
-          "chapter": "9"
+          "printed_page_start": 609
         },
         {
           "ref": "9.7.15.7",
           "title": "Asynchronous wgmma Proxy Operations",
-          "printed_page_start": 624,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-PIPE"
-          ],
-          "chapter": "9"
+          "printed_page_start": 624
         },
         {
           "ref": "9.7.16",
           "title": "TensorCore 5th Generation Family Instructions",
-          "printed_page_start": 628,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 628
         },
         {
           "ref": "9.7.16.1",
           "title": "Tensor Memory",
-          "printed_page_start": 628,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-MMA"
-          ],
-          "chapter": "9"
+          "printed_page_start": 628
         },
         {
           "ref": "9.7.16.2",
           "title": "Matrix and Data Movement Shape",
-          "printed_page_start": 628,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 628
         },
         {
           "ref": "9.7.16.3",
           "title": "Major-ness supported by Strides",
-          "printed_page_start": 636,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 636
         },
         {
           "ref": "9.7.16.4",
           "title": "Matrix Descriptors",
-          "printed_page_start": 646,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 646
         },
         {
           "ref": "9.7.16.5",
           "title": "Issue Granularity",
-          "printed_page_start": 655,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 655
         },
         {
           "ref": "9.7.16.6",
           "title": "Memory Consistency Model for 5th generation of TensorCore operations",
-          "printed_page_start": 657,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 657
         },
         {
           "ref": "9.7.16.7",
           "title": "Tensor Memory Allocation and Management Instructions",
-          "printed_page_start": 663,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 663
         },
         {
           "ref": "9.7.16.8",
           "title": "Tensor Memory and Register Load/Store Instructions",
-          "printed_page_start": 665,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 665
         },
         {
           "ref": "9.7.16.9",
           "title": "Tensor Memory Data Movement Instructions",
-          "printed_page_start": 672,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 672
         },
         {
           "ref": "9.7.16.10",
           "title": "TensorCore 5th Generation Matrix Multiply and accumulate Operations",
-          "printed_page_start": 677,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 677
         },
         {
           "ref": "9.7.16.11",
           "title": "TensorCore 5th Generation Specialized Synchronization Operations",
-          "printed_page_start": 743,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 743
         },
         {
           "ref": "9.7.16.12",
           "title": "TensorCore 5th Generation Async Synchronization Operations",
-          "printed_page_start": 744,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 744
         },
         {
           "ref": "9.7.17",
           "title": "Stack Manipulation Instructions",
-          "printed_page_start": 746,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 746
         },
         {
           "ref": "9.7.17.1",
           "title": "Stack Manipulation Instructions: stacksave",
-          "printed_page_start": 746,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 746
         },
         {
           "ref": "9.7.17.2",
           "title": "Stack Manipulation Instructions: stackrestore",
-          "printed_page_start": 747,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 747
         },
         {
           "ref": "9.7.17.3",
           "title": "Stack Manipulation Instructions: alloca",
-          "printed_page_start": 748,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 748
         },
         {
           "ref": "9.7.18",
           "title": "Video Instructions",
-          "printed_page_start": 750,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 750
         },
         {
           "ref": "9.7.18.1",
           "title": "Scalar Video Instructions",
-          "printed_page_start": 750,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 750
         },
         {
           "ref": "9.7.18.2",
           "title": "SIMD Video Instructions",
-          "printed_page_start": 758,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 758
         },
         {
           "ref": "9.7.19",
           "title": "Miscellaneous Instructions",
-          "printed_page_start": 767,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 767
         },
         {
           "ref": "9.7.19.1",
           "title": "Miscellaneous Instructions: brkpt",
-          "printed_page_start": 768,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 768
         },
         {
           "ref": "9.7.19.2",
           "title": "Miscellaneous Instructions: nanosleep",
-          "printed_page_start": 768,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 768
         },
         {
           "ref": "9.7.19.3",
           "title": "Miscellaneous Instructions: pmevent",
-          "printed_page_start": 769,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 769
         },
         {
           "ref": "9.7.19.4",
           "title": "Miscellaneous Instructions: trap",
-          "printed_page_start": 770,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 770
         },
         {
           "ref": "9.7.19.5",
           "title": "Miscellaneous Instructions: setmaxnreg",
-          "printed_page_start": 771,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "9"
+          "printed_page_start": 771
         },
         {
           "ref": "10.1",
           "title": "Special Registers: %tid",
-          "printed_page_start": 776,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-THREAD"
-          ],
-          "chapter": "10"
+          "printed_page_start": 776
         },
         {
           "ref": "10.2",
           "title": "Special Registers: %ntid",
-          "printed_page_start": 777,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-THREAD"
-          ],
-          "chapter": "10"
+          "printed_page_start": 777
         },
         {
           "ref": "10.3",
           "title": "Special Registers: %laneid",
-          "printed_page_start": 778,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 778
         },
         {
           "ref": "10.4",
           "title": "Special Registers: %warpid",
-          "printed_page_start": 779,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 779
         },
         {
           "ref": "10.5",
           "title": "Special Registers: %nwarpid",
-          "printed_page_start": 780,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 780
         },
         {
           "ref": "10.6",
           "title": "Special Registers: %ctaid",
-          "printed_page_start": 780,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-THREAD"
-          ],
-          "chapter": "10"
+          "printed_page_start": 780
         },
         {
           "ref": "10.7",
           "title": "Special Registers: %nctaid",
-          "printed_page_start": 781,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 781
         },
         {
           "ref": "10.8",
           "title": "Special Registers: %smid",
-          "printed_page_start": 782,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 782
         },
         {
           "ref": "10.9",
           "title": "Special Registers: %nsmid",
-          "printed_page_start": 783,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 783
         },
         {
           "ref": "10.10",
           "title": "Special Registers: %gridid",
-          "printed_page_start": 784,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 784
         },
         {
           "ref": "10.11",
           "title": "Special Registers: %is_explicit_cluster",
-          "printed_page_start": 785,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 785
         },
         {
           "ref": "10.12",
           "title": "Special Registers: %clusterid",
-          "printed_page_start": 786,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 786
         },
         {
           "ref": "10.13",
           "title": "Special Registers: %nclusterid",
-          "printed_page_start": 787,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 787
         },
         {
           "ref": "10.14",
           "title": "Special Registers: %cluster_ctaid",
-          "printed_page_start": 788,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 788
         },
         {
           "ref": "10.15",
           "title": "Special Registers: %cluster_nctaid",
-          "printed_page_start": 789,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 789
         },
         {
           "ref": "10.16",
           "title": "Special Registers: %cluster_ctarank",
-          "printed_page_start": 790,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 790
         },
         {
           "ref": "10.17",
           "title": "Special Registers: %cluster_nctarank",
-          "printed_page_start": 791,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 791
         },
         {
           "ref": "10.18",
           "title": "Special Registers: %lanemask_eq",
-          "printed_page_start": 792,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 792
         },
         {
           "ref": "10.19",
           "title": "Special Registers: %lanemask_le",
-          "printed_page_start": 792,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 792
         },
         {
           "ref": "10.20",
           "title": "Special Registers: %lanemask_lt",
-          "printed_page_start": 793,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 793
         },
         {
           "ref": "10.21",
           "title": "Special Registers: %lanemask_ge",
-          "printed_page_start": 794,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 794
         },
         {
           "ref": "10.22",
           "title": "Special Registers: %lanemask_gt",
-          "printed_page_start": 795,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 795
         },
         {
           "ref": "10.23",
           "title": "Special Registers: %clock, %clock_hi",
-          "printed_page_start": 795,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 795
         },
         {
           "ref": "10.24",
           "title": "Special Registers: %clock64",
-          "printed_page_start": 796,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 796
         },
         {
           "ref": "10.25",
           "title": "Special Registers: %pm0 … %pm7",
-          "printed_page_start": 797,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 797
         },
         {
           "ref": "10.26",
           "title": "Special Registers: %pm0_64 … %pm7_64",
-          "printed_page_start": 798,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 798
         },
         {
           "ref": "10.27",
           "title": "Special Registers: %envreg<32>",
-          "printed_page_start": 799,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 799
         },
         {
           "ref": "10.28",
           "title": "Special Registers: %globaltimer, %globaltimer_lo, %globaltimer_hi",
-          "printed_page_start": 800,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 800
         },
         {
           "ref": "10.29",
           "title": "Special Registers: %reserved_smem_offset_begin, %re\u0002served_smem_offset_end, %reserved_smem_offset_cap, %re\u0002served_smem_offset_<2>",
-          "printed_page_start": 801,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 801
         },
         {
           "ref": "10.30",
           "title": "Special Registers: %total_smem_size",
-          "printed_page_start": 802,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 802
         },
         {
           "ref": "10.31",
           "title": "Special Registers: %aggr_smem_size",
-          "printed_page_start": 803,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 803
         },
         {
           "ref": "10.32",
           "title": "Special Registers: %dynamic_smem_size",
-          "printed_page_start": 804,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 804
         },
         {
           "ref": "10.33",
           "title": "Special Registers: %current_graph_exec",
-          "printed_page_start": 805,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "10"
+          "printed_page_start": 805
         },
         {
           "ref": "11.1",
           "title": "PTX Module Directives",
-          "printed_page_start": 807,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 807
         },
         {
           "ref": "11.1.1",
           "title": "PTX Module Directives: .version",
-          "printed_page_start": 807,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-PORT"
-          ],
-          "chapter": "11"
+          "printed_page_start": 807
         },
         {
           "ref": "11.1.2",
           "title": "PTX Module Directives: .target",
-          "printed_page_start": 808,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-PORT"
-          ],
-          "chapter": "11"
+          "printed_page_start": 808
         },
         {
           "ref": "11.1.3",
           "title": "PTX Module Directives: .address_size",
-          "printed_page_start": 814,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 814
         },
         {
           "ref": "11.2",
           "title": "Specifying Kernel Entry Points and Functions",
-          "printed_page_start": 815,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 815
         },
         {
           "ref": "11.2.1",
           "title": "Kernel and Function Directives: .entry",
-          "printed_page_start": 815,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 815
         },
         {
           "ref": "11.2.2",
           "title": "Kernel and Function Directives: .func",
-          "printed_page_start": 817,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 817
         },
         {
           "ref": "11.2.3",
           "title": "Kernel and Function Directives: .alias",
-          "printed_page_start": 820,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 820
         },
         {
           "ref": "11.3",
           "title": "Control Flow Directives",
-          "printed_page_start": 821,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 821
         },
         {
           "ref": "11.3.1",
           "title": "Control Flow Directives: .branchtargets",
-          "printed_page_start": 821,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 821
         },
         {
           "ref": "11.3.2",
           "title": "Control Flow Directives: .calltargets",
-          "printed_page_start": 822,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 822
         },
         {
           "ref": "11.3.3",
           "title": "Control Flow Directives: .callprototype",
-          "printed_page_start": 823,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 823
         },
         {
           "ref": "11.4",
           "title": "Performance-Tuning Directives",
-          "printed_page_start": 825,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 825
         },
         {
           "ref": "11.4.1",
           "title": "Performance-Tuning Directives: .maxnreg",
-          "printed_page_start": 826,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [
-            "PTX-REG"
-          ],
-          "chapter": "11"
+          "printed_page_start": 826
         },
         {
           "ref": "11.4.2",
           "title": "Performance-Tuning Directives: .maxntid",
-          "printed_page_start": 826,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 826
         },
         {
           "ref": "11.4.3",
           "title": "Performance-Tuning Directives: .reqntid",
-          "printed_page_start": 827,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 827
         },
         {
           "ref": "11.4.4",
           "title": "Performance-Tuning Directives: .minnctapersm",
-          "printed_page_start": 828,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 828
         },
         {
           "ref": "11.4.5",
           "title": "Performance-Tuning Directives: .maxnctapersm (deprecated)",
-          "printed_page_start": 829,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 829
         },
         {
           "ref": "11.4.6",
           "title": "Performance-Tuning Directives: .noreturn",
-          "printed_page_start": 830,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 830
         },
         {
           "ref": "11.4.7",
           "title": "Performance-Tuning Directives: .pragma",
-          "printed_page_start": 831,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 831
         },
         {
           "ref": "11.4.8",
           "title": "Performance-Tuning Directives: .abi_preserve",
-          "printed_page_start": 832,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 832
         },
         {
           "ref": "11.4.9",
           "title": "Performance-Tuning Directives: .abi_preserve_control",
-          "printed_page_start": 833,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 833
         },
         {
           "ref": "11.5",
           "title": "Debugging Directives",
-          "printed_page_start": 835,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 835
         },
         {
           "ref": "11.5.1",
           "title": "Debugging Directives: @@dwarf",
-          "printed_page_start": 835,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 835
         },
         {
           "ref": "11.5.2",
           "title": "Debugging Directives: .section",
-          "printed_page_start": 836,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 836
         },
         {
           "ref": "11.5.3",
           "title": "Debugging Directives: .file",
-          "printed_page_start": 838,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 838
         },
         {
           "ref": "11.5.4",
           "title": "Debugging Directives: .loc",
-          "printed_page_start": 839,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 839
         },
         {
           "ref": "11.6",
           "title": "Linking Directives",
-          "printed_page_start": 841,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 841
         },
         {
           "ref": "11.6.1",
           "title": "Linking Directives: .extern",
-          "printed_page_start": 841,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 841
         },
         {
           "ref": "11.6.2",
           "title": "Linking Directives: .visible",
-          "printed_page_start": 842,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 842
         },
         {
           "ref": "11.6.3",
           "title": "Linking Directives: .weak",
-          "printed_page_start": 842,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 842
         },
         {
           "ref": "11.6.4",
           "title": "Linking Directives: .common",
-          "printed_page_start": 843,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 843
         },
         {
           "ref": "11.7",
           "title": "Cluster Dimension Directives",
-          "printed_page_start": 844,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 844
         },
         {
           "ref": "11.7.1",
           "title": "Cluster Dimension Directives: .reqnctapercluster",
-          "printed_page_start": 844,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 844
         },
         {
           "ref": "11.7.2",
           "title": "Cluster Dimension Directives: .explicitcluster",
-          "printed_page_start": 845,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 845
         },
         {
           "ref": "11.7.3",
           "title": "Cluster Dimension Directives: .maxclusterrank",
-          "printed_page_start": 846,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 846
         },
         {
           "ref": "11.8",
           "title": "Miscellaneous Directives",
-          "printed_page_start": 847,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 847
         },
         {
           "ref": "11.8.1",
           "title": "Miscellaneous Directives: .blocksareclusters",
-          "printed_page_start": 847,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "11"
+          "printed_page_start": 847
         },
         {
           "ref": "12.1",
           "title": "Pragma Strings: \"nounroll\"",
-          "printed_page_start": 849,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "12"
+          "printed_page_start": 849
         },
         {
           "ref": "12.2",
           "title": "Pragma Strings: \"used_bytes_mask\"",
-          "printed_page_start": 850,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "12"
+          "printed_page_start": 850
         },
         {
           "ref": "12.3",
           "title": "Pragma Strings: \"enable_smem_spilling\"",
-          "printed_page_start": 851,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "12"
+          "printed_page_start": 851
         },
         {
           "ref": "12.4",
           "title": "Pragma Strings: \"frequency\"",
-          "printed_page_start": 853,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "12"
+          "printed_page_start": 853
         },
         {
           "ref": "13.1",
           "title": "Changes in PTX ISA Version 9.2",
-          "printed_page_start": 863,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 863
         },
         {
           "ref": "13.2",
           "title": "Changes in PTX ISA Version 9.1",
-          "printed_page_start": 863,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 863
         },
         {
           "ref": "13.3",
           "title": "Changes in PTX ISA Version 9.0",
-          "printed_page_start": 864,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 864
         },
         {
           "ref": "13.4",
           "title": "Changes in PTX ISA Version 8.8",
-          "printed_page_start": 865,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 865
         },
         {
           "ref": "13.5",
           "title": "Changes in PTX ISA Version 8.7",
-          "printed_page_start": 867,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 867
         },
         {
           "ref": "13.6",
           "title": "Changes in PTX ISA Version 8.6",
-          "printed_page_start": 867,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 867
         },
         {
           "ref": "13.7",
           "title": "Changes in PTX ISA Version 8.5",
-          "printed_page_start": 869,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 869
         },
         {
           "ref": "13.8",
           "title": "Changes in PTX ISA Version 8.4",
-          "printed_page_start": 869,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 869
         },
         {
           "ref": "13.9",
           "title": "Changes in PTX ISA Version 8.3",
-          "printed_page_start": 869,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 869
         },
         {
           "ref": "13.10",
           "title": "Changes in PTX ISA Version 8.2",
-          "printed_page_start": 870,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 870
         },
         {
           "ref": "13.11",
           "title": "Changes in PTX ISA Version 8.1",
-          "printed_page_start": 870,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 870
         },
         {
           "ref": "13.12",
           "title": "Changes in PTX ISA Version 8.0",
-          "printed_page_start": 871,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 871
         },
         {
           "ref": "13.13",
           "title": "Changes in PTX ISA Version 7.8",
-          "printed_page_start": 872,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 872
         },
         {
           "ref": "13.14",
           "title": "Changes in PTX ISA Version 7.7",
-          "printed_page_start": 873,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 873
         },
         {
           "ref": "13.15",
           "title": "Changes in PTX ISA Version 7.6",
-          "printed_page_start": 873,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 873
         },
         {
           "ref": "13.16",
           "title": "Changes in PTX ISA Version 7.5",
-          "printed_page_start": 874,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 874
         },
         {
           "ref": "13.17",
           "title": "Changes in PTX ISA Version 7.4",
-          "printed_page_start": 874,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 874
         },
         {
           "ref": "13.18",
           "title": "Changes in PTX ISA Version 7.3",
-          "printed_page_start": 875,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 875
         },
         {
           "ref": "13.19",
           "title": "Changes in PTX ISA Version 7.2",
-          "printed_page_start": 875,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 875
         },
         {
           "ref": "13.20",
           "title": "Changes in PTX ISA Version 7.1",
-          "printed_page_start": 875,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 875
         },
         {
           "ref": "13.21",
           "title": "Changes in PTX ISA Version 7.0",
-          "printed_page_start": 876,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 876
         },
         {
           "ref": "13.22",
           "title": "Changes in PTX ISA Version 6.5",
-          "printed_page_start": 877,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 877
         },
         {
           "ref": "13.23",
           "title": "Changes in PTX ISA Version 6.4",
-          "printed_page_start": 877,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 877
         },
         {
           "ref": "13.24",
           "title": "Changes in PTX ISA Version 6.3",
-          "printed_page_start": 878,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 878
         },
         {
           "ref": "13.25",
           "title": "Changes in PTX ISA Version 6.2",
-          "printed_page_start": 879,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 879
         },
         {
           "ref": "13.26",
           "title": "Changes in PTX ISA Version 6.1",
-          "printed_page_start": 879,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 879
         },
         {
           "ref": "13.27",
           "title": "Changes in PTX ISA Version 6.0",
-          "printed_page_start": 880,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 880
         },
         {
           "ref": "13.28",
           "title": "Changes in PTX ISA Version 5.0",
-          "printed_page_start": 881,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 881
         },
         {
           "ref": "13.29",
           "title": "Changes in PTX ISA Version 4.3",
-          "printed_page_start": 881,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 881
         },
         {
           "ref": "13.30",
           "title": "Changes in PTX ISA Version 4.2",
-          "printed_page_start": 882,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 882
         },
         {
           "ref": "13.31",
           "title": "Changes in PTX ISA Version 4.1",
-          "printed_page_start": 882,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 882
         },
         {
           "ref": "13.32",
           "title": "Changes in PTX ISA Version 4.0",
-          "printed_page_start": 883,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 883
         },
         {
           "ref": "13.33",
           "title": "Changes in PTX ISA Version 3.2",
-          "printed_page_start": 883,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 883
         },
         {
           "ref": "13.34",
           "title": "Changes in PTX ISA Version 3.1",
-          "printed_page_start": 884,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 884
         },
         {
           "ref": "13.35",
           "title": "Changes in PTX ISA Version 3.0",
-          "printed_page_start": 884,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 884
         },
         {
           "ref": "13.36",
           "title": "Changes in PTX ISA Version 2.3",
-          "printed_page_start": 885,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 885
         },
         {
           "ref": "13.37",
           "title": "Changes in PTX ISA Version 2.2",
-          "printed_page_start": 886,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 886
         },
         {
           "ref": "13.38",
           "title": "Changes in PTX ISA Version 2.1",
-          "printed_page_start": 886,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 886
         },
         {
           "ref": "13.39",
           "title": "Changes in PTX ISA Version 2.0",
-          "printed_page_start": 887,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "13"
+          "printed_page_start": 887
         },
         {
           "ref": "14.1",
           "title": "Notice",
-          "printed_page_start": 889,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "14"
+          "printed_page_start": 889
         },
         {
           "ref": "14.2",
           "title": "OpenCL",
-          "printed_page_start": 890,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "14"
+          "printed_page_start": 890
         },
         {
           "ref": "14.3",
           "title": "Trademarks",
-          "printed_page_start": 890,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": [],
-          "chapter": "14"
+          "printed_page_start": 890
         }
       ]
     }
@@ -4484,30 +2965,24 @@
           "ref": "1.2",
           "section": "§1.2 · Goals of PTX",
           "printed_page_start": 10,
-          "pages": "Printed p. 10 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "11.1.1",
           "section": "§11.1.1 · PTX Module Directives: .version",
           "printed_page_start": 807,
-          "pages": "Printed p. 807 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "11.1.2",
           "section": "§11.1.2 · PTX Module Directives: .target",
           "printed_page_start": 808,
-          "pages": "Printed p. 808 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         }
       ]
     },
@@ -4532,60 +3007,48 @@
           "ref": "2.2",
           "section": "§2.2 · Thread Hierarchy",
           "printed_page_start": 13,
-          "pages": "Printed p. 13 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "2.2.1",
           "section": "§2.2.1 · Cooperative Thread Arrays",
           "printed_page_start": 13,
-          "pages": "Printed p. 13 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "2.2.2",
           "section": "§2.2.2 · Cluster of Cooperative Thread Arrays",
           "printed_page_start": 14,
-          "pages": "Printed p. 14 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "10.1",
           "section": "§10.1 · Special Registers: %tid",
           "printed_page_start": 776,
-          "pages": "Printed p. 776 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "10.2",
           "section": "§10.2 · Special Registers: %ntid",
           "printed_page_start": 777,
-          "pages": "Printed p. 777 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "10.6",
           "section": "§10.6 · Special Registers: %ctaid",
           "printed_page_start": 780,
-          "pages": "Printed p. 780 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         }
       ]
     },
@@ -4610,40 +3073,32 @@
           "ref": "3.1",
           "section": "§3.1 · A Set of SIMT Multiprocessors",
           "printed_page_start": 19,
-          "pages": "Printed p. 19 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "3.2",
           "section": "§3.2 · Independent Thread Scheduling",
           "printed_page_start": 21,
-          "pages": "Printed p. 21 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.3",
           "section": "§9.3 · Predicated Execution",
           "printed_page_start": 122,
-          "pages": "Printed p. 122 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.5",
           "section": "§9.5 · Divergence of Threads in Control Constructs",
           "printed_page_start": 128,
-          "pages": "Printed p. 128 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         }
       ]
     },
@@ -4667,40 +3122,32 @@
           "ref": "5.1.1",
           "section": "§5.1.1 · Register State Space",
           "printed_page_start": 34,
-          "pages": "Printed p. 34 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.1.5",
           "section": "§5.1.5 · Local State Space",
           "printed_page_start": 36,
-          "pages": "Printed p. 36 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "6.6",
           "section": "§6.6 · Operand Costs",
           "printed_page_start": 96,
-          "pages": "Printed p. 96 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "11.4.1",
           "section": "§11.4.1 · Performance-Tuning Directives: .maxnreg",
           "printed_page_start": 826,
-          "pages": "Printed p. 826 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         }
       ]
     },
@@ -4726,30 +3173,24 @@
           "ref": "5.1",
           "section": "§5.1 · State Spaces",
           "printed_page_start": 33,
-          "pages": "Printed p. 33 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "6.4.1.1",
           "section": "§6.4.1.1 · Generic Addressing",
           "printed_page_start": 93,
-          "pages": "Printed p. 93 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.20",
           "section": "§9.7.9.20 · Data Movement and Conversion Instructions: cvta",
           "printed_page_start": 295,
-          "pages": "Printed p. 295 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         }
       ]
     },
@@ -4774,50 +3215,40 @@
           "ref": "2.3",
           "section": "§2.3 · Memory Hierarchy",
           "printed_page_start": 15,
-          "pages": "Printed p. 15 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "3.3",
           "section": "§3.3 · On-chip Shared Memory",
           "printed_page_start": 21,
-          "pages": "Printed p. 21 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.4.5",
           "section": "§5.4.5 · Alignment",
           "printed_page_start": 53,
-          "pages": "Printed p. 53 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.5.7",
           "section": "§5.5.7 · Swizzling Modes",
           "printed_page_start": 78,
-          "pages": "Printed p. 78 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.1",
           "section": "§9.7.13.1 · Parallel Synchronization and Communication Instructions: bar, barrier",
           "printed_page_start": 379,
-          "pages": "Printed p. 379 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         }
       ]
     },
@@ -4841,30 +3272,24 @@
           "ref": "9.7.9.1",
           "section": "§9.7.9.1 · Cache Operators",
           "printed_page_start": 254,
-          "pages": "Printed p. 254 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "8.8",
           "section": "§8.8 · Release and Acquire Patterns",
           "printed_page_start": 109,
-          "pages": "Printed p. 109 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "8.9.4",
           "section": "§8.9.4 · Memory synchronization",
           "printed_page_start": 111,
-          "pages": "Printed p. 111 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         }
       ]
     },
@@ -4890,50 +3315,40 @@
           "ref": "5.5.3",
           "section": "§5.5.3 · Tiled Mode",
           "printed_page_start": 58,
-          "pages": "Printed p. 58 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.5.4",
           "section": "§5.5.4 · im2col mode",
           "printed_page_start": 62,
-          "pages": "Printed p. 62 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.5.7",
           "section": "§5.5.7 · Swizzling Modes",
           "printed_page_start": 78,
-          "pages": "Printed p. 78 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "5.5.8",
           "section": "§5.5.8 · Tensor-map",
           "printed_page_start": 89,
-          "pages": "Printed p. 89 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.25",
           "section": "§9.7.9.25 · Data Movement and Conversion Instructions: Asynchronous copy",
           "printed_page_start": 313,
-          "pages": "Printed p. 313 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         }
       ]
     },
@@ -4957,20 +3372,16 @@
           "ref": "9.7.9.6",
           "section": "§9.7.9.6 · Data Movement and Conversion Instructions: shfl.sync",
           "printed_page_start": 263,
-          "pages": "Printed p. 263 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.1",
           "section": "§9.7.13.1 · Parallel Synchronization and Communication Instructions: bar, barrier",
           "printed_page_start": 379,
-          "pages": "Printed p. 379 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         }
       ]
     },
@@ -4994,40 +3405,32 @@
           "ref": "9.7.13.5",
           "section": "§9.7.13.5 · Parallel Synchronization and Communication Instructions: atom",
           "printed_page_start": 388,
-          "pages": "Printed p. 388 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.6",
           "section": "§9.7.13.6 · Parallel Synchronization and Communication Instructions: red",
           "printed_page_start": 393,
-          "pages": "Printed p. 393 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.10",
           "section": "§9.7.13.10 · Parallel Synchronization and Communication Instructions: match.sync",
           "printed_page_start": 403,
-          "pages": "Printed p. 403 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.1",
           "section": "§9.7.13.1 · Parallel Synchronization and Communication Instructions: bar, barrier",
           "printed_page_start": 379,
-          "pages": "Printed p. 379 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         }
       ]
     },
@@ -5053,70 +3456,56 @@
           "ref": "8.5",
           "section": "§8.5 · Scope",
           "printed_page_start": 107,
-          "pages": "Printed p. 107 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "8.6",
           "section": "§8.6 · Proxies",
           "printed_page_start": 108,
-          "pages": "Printed p. 108 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "8.8",
           "section": "§8.8 · Release and Acquire Patterns",
           "printed_page_start": 109,
-          "pages": "Printed p. 109 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "8.9.4",
           "section": "§8.9.4 · Memory synchronization",
           "printed_page_start": 111,
-          "pages": "Printed p. 111 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.4",
           "section": "§9.7.13.4 · Parallel Synchronization and Communication Instructions: membar / fence",
           "printed_page_start": 385,
-          "pages": "Printed p. 385 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.8",
           "section": "§9.7.9.8 · Data Movement and Conversion Instructions: ld",
           "printed_page_start": 267,
-          "pages": "Printed p. 267 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.11",
           "section": "§9.7.9.11 · Data Movement and Conversion Instructions: st",
           "printed_page_start": 276,
-          "pages": "Printed p. 276 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         }
       ]
     },
@@ -5142,50 +3531,40 @@
           "ref": "5.2.3",
           "section": "§5.2.3 · Alternate Floating-Point Data Formats",
           "printed_page_start": 42,
-          "pages": "Printed p. 42 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "6.5.2",
           "section": "§6.5.2 · Rounding Modifiers",
           "printed_page_start": 96,
-          "pages": "Printed p. 96 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.3.6",
           "section": "§9.7.3.6 · Floating Point Instructions: fma",
           "printed_page_start": 178,
-          "pages": "Printed p. 178 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.4",
           "section": "§9.7.4 · Half Precision Floating-Point Instructions",
           "printed_page_start": 206,
-          "pages": "Printed p. 206 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.5",
           "section": "§9.7.5 · Mixed Precision Floating-Point Instructions",
           "printed_page_start": 226,
-          "pages": "Printed p. 226 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         }
       ]
     },
@@ -5210,30 +3589,24 @@
           "ref": "9.7.9.25",
           "section": "§9.7.9.25 · Data Movement and Conversion Instructions: Asynchronous copy",
           "printed_page_start": 313,
-          "pages": "Printed p. 313 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.15",
           "section": "§9.7.13.15 · Parallel Synchronization and Communication Instructions: mbarrier",
           "printed_page_start": 408,
-          "pages": "Printed p. 408 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.15.7",
           "section": "§9.7.15.7 · Asynchronous wgmma Proxy Operations",
           "printed_page_start": 624,
-          "pages": "Printed p. 624 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         }
       ]
     },
@@ -5260,40 +3633,32 @@
           "ref": "9.7.14.5",
           "section": "§9.7.14.5 · Matrix multiply-accumulate operation using mma instruction",
           "printed_page_start": 456,
-          "pages": "Printed p. 456 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.15.1",
           "section": "§9.7.15.1 · Warpgroup",
           "printed_page_start": 575,
-          "pages": "Printed p. 575 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.15.5",
           "section": "§9.7.15.5 · Asynchronous Warpgroup Level Matrix Multiply-Accumulate Operation using wgmma.mma_async instruction",
           "printed_page_start": 577,
-          "pages": "Printed p. 577 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.16.1",
           "section": "§9.7.16.1 · Tensor Memory",
           "printed_page_start": 628,
-          "pages": "Printed p. 628 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         }
       ]
     },
@@ -5317,20 +3682,16 @@
           "ref": "9.7.14.6",
           "section": "§9.7.14.6 · Matrix multiply-accumulate operation using mma.sp instruction with sparse matrix A",
           "printed_page_start": 538,
-          "pages": "Printed p. 538 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "inspected",
-          "locator_level": "inspected"
+          "level": "inspected"
         },
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.15.6",
           "section": "§9.7.15.6 · Asynchronous Warpgroup Level Multiply-and-Accumulate Operation using wgmma.mma_async.sp instruction",
           "printed_page_start": 609,
-          "pages": "Printed p. 609 (section start)",
           "page_scheme": "Printed book pages; not PDF viewer offsets",
-          "level": "toc_only",
-          "locator_level": "toc_only"
+          "level": "toc_only"
         }
       ]
     }
