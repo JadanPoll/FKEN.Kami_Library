@@ -73,7 +73,7 @@
     {
       "id": "operating-systems:question:systems-as-experience",
       "entry": true,
-      "question": "Why can very different devices feel like usable computers?",
+      "question": "How much operating system do I need to turn a piece of hardware into a usable computer?",
       "target_ids": [
         "OS-CURI-browser-os",
         "OS-CURI-small-os",
@@ -109,7 +109,7 @@
     {
       "id": "operating-systems:question:programs-and-resources",
       "entry": true,
-      "question": "How can independent work safely share computation?",
+      "question": "How can several programs share one computer without bringing each other down?",
       "target_ids": [
         "OS-CURI-freeze",
         "OS-CURI-memory",
@@ -236,7 +236,7 @@
     {
       "id": "operating-systems:question:failures-and-recovery",
       "entry": true,
-      "question": "What breaks, what survives and what can be restored?",
+      "question": "What can a computer lose when it crashes, and what can it recover?",
       "target_ids": [
         "OS-CURI-save",
         "OS-CURI-recovery",
@@ -274,7 +274,7 @@
     {
       "id": "operating-systems:question:connected-computers",
       "entry": true,
-      "question": "How do local and distributed OS guarantees interact?",
+      "question": "Why can I close a remote desktop and return later to find everything still running?",
       "target_ids": [
         "OS-CURI-remote",
         "OS-CURI-distributed",
@@ -1977,7 +1977,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-runtime:0",
-      "question": "Can the kernel still schedule other work, and what is the blocked task waiting for?",
+      "question": "Why can an app stop responding while the rest of my computer keeps working?",
       "context": "A program is blocked, spinning, or starved · Scheduling, wait states and fairness · Which part of the system is still making progress?",
       "answer": [
         "An unresponsive window can coexist with a healthy scheduler. CPU saturation, sleeping on I/O and starvation require different observations."
@@ -2006,7 +2006,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-runtime:1",
-      "question": "Is time being spent reclaiming memory, faulting pages, or servicing a device?",
+      "question": "Why might a computer become slow even when its CPU is not busy?",
       "context": "Devices or memory pressure stall the whole system · Page faults, reclaim, interrupt and device paths · Which part of the system is still making progress?",
       "answer": [
         "A fast CPU cannot hide a bottleneck that forces most progress to wait on memory or device completion."
@@ -2035,7 +2035,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-coordination:0",
-      "question": "Which shared invariant becomes false under a particular interleaving?",
+      "question": "How can two correct-looking pieces of code corrupt shared data when they run together?",
       "context": "Tasks interleave and corrupt shared state · Atomicity and synchronization contracts · What actually prevents concurrent work from finishing?",
       "answer": [
         "Mutual exclusion protects a critical invariant, not arbitrary application correctness. A reproducible interleaving reveals the missing synchronization."
@@ -2078,7 +2078,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-coordination:1",
-      "question": "Is there a cycle of dependencies, repeated unproductive retry, or systematic unfairness?",
+      "question": "Why can several running programs all stop making useful progress?",
       "context": "Tasks wait forever or starve · Deadlock, livelock and scheduling fairness · What actually prevents concurrent work from finishing?",
       "answer": [
         "Deadlock, livelock and starvation can all look like a freeze but require different interventions."
@@ -2121,7 +2121,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-memory:0",
-      "question": "Do equal virtual addresses resolve to the same physical page or two different mappings?",
+      "question": "How can two programs use the same memory address without touching the same physical memory?",
       "context": "Addresses appear identical across processes · Per-process virtual address translation · Which resource or address-space contract failed?",
       "answer": [
         "An address is meaningful only relative to its address-space mapping; equality of numeric addresses does not imply aliasing."
@@ -2149,7 +2149,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-memory:1",
-      "question": "Is failure caused by virtual-space limits, resident-memory pressure, reclaim, or explicit process quotas?",
+      "question": "Why can a program run out of memory even when the computer seems to have memory left?",
       "context": "Memory is exhausted or slow · Allocation limits, paging and replacement · Which resource or address-space contract failed?",
       "answer": [
         "Allocated, mapped, committed and resident bytes are not interchangeable. Repeated page faults can dominate elapsed time."
@@ -2178,7 +2178,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-boundary:0",
-      "question": "Is access blocked by page permissions, process credentials, device driver policy or application sandbox?",
+      "question": "Why can a program read one file or device but be denied access to another?",
       "context": "An app cannot access memory or a device · Address spaces, privilege modes, mediated I/O · Where is the actual trust or ownership boundary?",
       "answer": [
         "Isolation and authorization are implemented at multiple layers; kernel privilege by itself does not explain who is allowed to use a camera or file."
@@ -2209,7 +2209,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-boundary:1",
-      "question": "Who authenticates the requester and where is the authority for the resource located?",
+      "question": "Who decides whether a program can use a resource on another computer?",
       "context": "A request fails across computers · Remote identity, authentication and failure boundaries · Where is the actual trust or ownership boundary?",
       "answer": [
         "Local permissions do not automatically grant remote access; the other machine has its own identities, policies and failure modes."
@@ -2237,7 +2237,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-durability:0",
-      "question": "Did the write reach a durable medium, or only the OS or device cache?",
+      "question": "Why can a saved file disappear after the power goes out?",
       "context": "A write returned but the machine lost power · Write visibility versus stable storage · What exactly was made durable?",
       "answer": [
         "A successful write call may establish availability in a cache without guaranteeing survival of sudden power loss."
@@ -2263,7 +2263,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-durability:1",
-      "question": "Was the data written atomically, ordered, journaled or recoverable after a torn update?",
+      "question": "How can a file remain recoverable if power fails halfway through an update?",
       "context": "After reboot, a file is partially updated or missing · Crash consistency and recovery invariants · What exactly was made durable?",
       "answer": [
         "Protecting individual writes is different from preserving filesystem-wide invariants through a crash."
@@ -2292,7 +2292,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-lifetime:0",
-      "question": "Did the application process exit, the login session end, or only its presentation transport disconnect?",
+      "question": "Why are closing a window, logging out and restarting not the same thing?",
       "context": "Closing a window or disconnecting a client · Display, connection, session and process lifetime · What survived the event?",
       "answer": [
         "The visible client is not necessarily the owner of the running application, and remote display transport can disappear while computation continues."
@@ -2321,7 +2321,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-lifetime:1",
-      "question": "Which state lives only in memory, which belongs to an authenticated session, and which is stored persistently?",
+      "question": "Which parts of my work survive if a program exits or a login session ends?",
       "context": "Logging out, killing a process or restarting · Process ownership, persistence and restart · What survived the event?",
       "answer": [
         "A session teardown may terminate processes without affecting saved files; a machine restart removes volatile state even when durable profiles remain."
@@ -2351,7 +2351,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-distribution:0",
-      "question": "Is the application running here or elsewhere, and what remains alive if the connection drops?",
+      "question": "What keeps running when my remote desktop loses its connection?",
       "context": "Two machines share a user experience · Remote execution, identity and session transport · Where is shared state actually located?",
       "answer": [
         "A remote screen can look local without sharing its process, filesystem or failure domain."
@@ -2381,7 +2381,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-distribution:1",
-      "question": "How do retries, duplicated requests and inconsistent views of state affect correctness?",
+      "question": "How can retrying a network request accidentally do the same work twice?",
       "context": "Several machines cooperate on one result · Distributed coordination and partial failure · Where is shared state actually located?",
       "answer": [
         "A crashed remote task and a lost reply are observationally similar; retrying without idempotency can execute an operation twice."
@@ -2411,7 +2411,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-platform:0",
-      "question": "Can an existing kernel and drivers already provide the safety, storage and device services needed?",
+      "question": "When can I build my own computer interface without writing a new kernel?",
       "context": "I want a new interface or application environment · Kernel contract versus shell and application platform · Which computing experience do I actually need to own?",
       "answer": [
         "Replacing the user experience is often possible without rewriting the kernel; the motivation determines the minimal useful system boundary."
@@ -2441,7 +2441,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-platform:1",
-      "question": "Which hardware guarantees, latency constraints and fault models cannot be satisfied by reused components?",
+      "question": "When would reusing an existing OS prevent a device from meeting its timing or safety requirements?",
       "context": "I need unusual timing, devices or isolation · Embedded runtime versus general-purpose OS · Which computing experience do I actually need to own?",
       "answer": [
         "A single-function device may simplify process and storage requirements while making deadlines and physical recovery more stringent."
@@ -2473,7 +2473,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-page-walk:0",
-      "question": "Which virtual page is selected, which entry is valid, and what access is allowed?",
+      "question": "How does a processor turn a virtual address into a permitted physical memory access?",
       "context": "Translate a virtual page through its mapping · Page-table walk and access permission check · How do page tables translate an address and enforce access?",
       "answer": [
         "Use the supplied architecture's page-table format, split the address into indices and offset, follow the mappings, and distinguish an invalid or denied access from a successful translation. OSTEP chapters are conceptual leads, not a target-specific ISA specification."
@@ -2503,7 +2503,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-scheduler-trace:0",
-      "question": "When does each job arrive, become runnable, first execute, and finish?",
+      "question": "How can a schedule reveal why one job waits longer than another?",
       "context": "Trace the ready queue and time quantum · Round-robin scheduling and response metrics · How do scheduling policies determine execution order and latency?",
       "answer": [
         "Track ready-queue changes and quantum expiry; derive response and waiting times under declared arrival and tie-breaking rules."
@@ -2527,7 +2527,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-coordination:0:2",
-      "question": "Which shared invariant becomes false under a particular interleaving?",
+      "question": "How can two correct-looking pieces of code corrupt shared data when they run together?",
       "context": "Tasks interleave and corrupt shared state · Atomicity and synchronization contracts · What actually prevents concurrent work from finishing?",
       "answer": [
         "Mutual exclusion protects a critical invariant, not arbitrary application correctness. A reproducible interleaving reveals the missing synchronization."
@@ -2569,7 +2569,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-coordination:1:2",
-      "question": "Is there a cycle of dependencies, repeated unproductive retry, or systematic unfairness?",
+      "question": "Why can several running programs all stop making useful progress?",
       "context": "Tasks wait forever or starve · Deadlock, livelock and scheduling fairness · What actually prevents concurrent work from finishing?",
       "answer": [
         "Deadlock, livelock and starvation can all look like a freeze but require different interventions."
@@ -2611,7 +2611,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-distribution:1:2",
-      "question": "How do retries, duplicated requests and inconsistent views of state affect correctness?",
+      "question": "How can retrying a network request accidentally do the same work twice?",
       "context": "Several machines cooperate on one result · Distributed coordination and partial failure · Where is shared state actually located?",
       "answer": [
         "A crashed remote task and a lost reply are observationally similar; retrying without idempotency can execute an operation twice."
@@ -2640,7 +2640,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-runtime:1:2",
-      "question": "Is time being spent reclaiming memory, faulting pages, or servicing a device?",
+      "question": "Why might a computer become slow even when its CPU is not busy?",
       "context": "Devices or memory pressure stall the whole system · Page faults, reclaim, interrupt and device paths · Which part of the system is still making progress?",
       "answer": [
         "A fast CPU cannot hide a bottleneck that forces most progress to wait on memory or device completion."
@@ -2668,7 +2668,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-platform:0:2",
-      "question": "Can an existing kernel and drivers already provide the safety, storage and device services needed?",
+      "question": "When can I build my own computer interface without writing a new kernel?",
       "context": "I want a new interface or application environment · Kernel contract versus shell and application platform · Which computing experience do I actually need to own?",
       "answer": [
         "Replacing the user experience is often possible without rewriting the kernel; the motivation determines the minimal useful system boundary."
@@ -2696,7 +2696,7 @@
     },
     {
       "id": "operating-systems:OS-BRG-platform:1:2",
-      "question": "Which hardware guarantees, latency constraints and fault models cannot be satisfied by reused components?",
+      "question": "When would reusing an existing OS prevent a device from meeting its timing or safety requirements?",
       "context": "I need unusual timing, devices or isolation · Embedded runtime versus general-purpose OS · Which computing experience do I actually need to own?",
       "answer": [
         "A single-function device may simplify process and storage requirements while making deadlines and physical recovery more stringent."
