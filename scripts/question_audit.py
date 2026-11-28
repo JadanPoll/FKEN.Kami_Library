@@ -30,10 +30,6 @@ def scan():
         families = {f["id"] for f in atlas.get("families", [])}
         redirects = atlas.get("redirects", {})
         entry_ids = {q.get("id") for q in entries}
-        for old_id, new_id in redirects.items():
-            if old_id in entry_ids or new_id not in entry_ids:
-                problems.append(f"{domain}: invalid question redirect {old_id!r} -> {new_id!r}")
-        bridges = {b["id"]: b for b in data.get("navigation_bridges", [])}
         technical = {n["id"] for n in data.get("nodes", []) + data.get("fieldwork_nodes", [])}
         source_ids = {src["id"] for src in data.get("sources", [])}
         for included in data.get("include_files", []):
@@ -43,8 +39,15 @@ def scan():
             for qid in sub.get("question_ids", []):
                 if qid not in entry_ids:
                     problems.append(f"{domain}/{included}: noncanonical family question ID {qid}")
+        for old_id, new_id in redirects.items():
+            if old_id in technical or new_id not in technical:
+                problems.append(f"{domain}: invalid record redirect {old_id!r} -> {new_id!r}")
+        for n in data.get("nodes", []):
+            missing = set(n.get("target_ids", [])) - technical
+            if missing:
+                problems.append(f"{domain}/{n['id']}: unresolved linked records: {sorted(missing)}")
         types, scopes, seen = Counter(), Counter(), set()
-        criteria = targets = resolved_bridges = 0
+        criteria = targets = 0
         for q in entries:
             qid = q.get("id")
             if not qid or qid in seen:
@@ -66,16 +69,8 @@ def scan():
                 criteria += 1
             if scope == "capability_family" and not q.get("success_criterion"):
                 problems.append(f"{domain}/{qid}: capability family missing success_criterion")
-            ids = q.get("bridge_ids", [])
-            if ids and all(b in bridges for b in ids):
-                resolved_bridges += 1
-            elif ids:
-                problems.append(f"{domain}/{qid}: unresolved navigation bridge")
             if q.get("target_ids"):
                 targets += 1
-                missing = set(q["target_ids"]) - technical
-                if missing:
-                    problems.append(f"{domain}/{qid}: unresolved technical targets: {sorted(missing)}")
             for ref in q.get("references", []):
                 if ref.get("source_id") not in source_ids:
                     problems.append(f"{domain}/{qid}: unresolved source {ref.get('source_id')!r}")
@@ -84,7 +79,6 @@ def scan():
             "typed": len(entries) - types["UNTAGGED"],
             "types": dict(types), "scopes": dict(scopes),
             "capability_criteria": criteria,
-            "resolved_bridges": resolved_bridges,
             "with_technical_targets": targets,
             "separate_question_index_nodes": len(data.get("question_nodes", []))
         })
@@ -94,7 +88,6 @@ def scan():
         "types": dict(sum((Counter(x["types"]) for x in reports), Counter())),
         "scopes": dict(sum((Counter(x["scopes"]) for x in reports), Counter())),
         "capability_criteria": sum(x["capability_criteria"] for x in reports),
-        "resolved_bridges": sum(x["resolved_bridges"] for x in reports),
         "separate_question_index_nodes": sum(x["separate_question_index_nodes"] for x in reports)
     }
     return {"total": total, "domains": reports, "problems": problems}
@@ -104,11 +97,11 @@ def markdown(report):
     rows = report["domains"]
     print("# Canonical entry-question coverage")
     print()
-    print("| Domain | Tagged / total | Conceptual | Open goal | Capability | Criterion | Bridges | Separate question-index nodes |")
+    print("| Domain | Tagged / total | Conceptual | Open goal | Capability | Criterion | Linked questions | Separate question-index nodes |")
     print("| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |")
     for r in rows:
         s = r["scopes"]
-        print(f"| {r['domain']} | {r['typed']}/{r['entries']} | {s.get('conceptual',0)} | {s.get('open_goal',0)} | {s.get('capability_family',0)} | {r['capability_criteria']} | {r['resolved_bridges']} | {r['separate_question_index_nodes']} |")
+        print(f"| {r['domain']} | {r['typed']}/{r['entries']} | {s.get('conceptual',0)} | {s.get('open_goal',0)} | {s.get('capability_family',0)} | {r['capability_criteria']} | {r['with_technical_targets']} | {r['separate_question_index_nodes']} |")
     print()
     print("| Domain | " + " | ".join(TYPES) + " |")
     print("| --- | " + " | ".join("---:" for _ in TYPES) + " |")
@@ -117,7 +110,7 @@ def markdown(report):
     t = report["total"]
     print(f"\nTotals: {t['typed']}/{t['entries']} entries classified, "
           f"{t['capability_criteria']} capability contracts, "
-          f"{t['resolved_bridges']} entry-to-bridge references resolved.")
+          "ordinary record links checked.")
     print(f"Separate question-index nodes (NOT added to these totals): {t['separate_question_index_nodes']}.")
     print("These are navigation/metadata diagnostics, not evidence of answer quality or verified book passages.")
     if report["problems"]:
