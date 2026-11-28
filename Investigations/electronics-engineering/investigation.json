@@ -7517,7 +7517,7 @@
     {
       "id": "electronics-engineering:question:fundamental-circuits",
       "entry": true,
-      "question": "What physical mechanisms produce useful circuit behavior?",
+      "question": "How can a few physical components amplify, filter and even calculate without software?",
       "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
       "target_ids": [
         "ELEC-CURI-led",
@@ -7548,7 +7548,7 @@
     {
       "id": "electronics-engineering:question:power-conversion",
       "entry": true,
-      "question": "How can electrical power be transformed, regulated and made safe?",
+      "question": "How can I turn the power from a battery or supply into the power my circuit actually needs?",
       "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
       "target_ids": [
         "ELEC-CURI-isolate",
@@ -7582,7 +7582,7 @@
     {
       "id": "electronics-engineering:question:fast-signals",
       "entry": true,
-      "question": "What happens when circuits become physically fast?",
+      "question": "Why can wires and circuit boards behave like unexpected components when signals change quickly?",
       "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
       "target_ids": [
         "ELEC-CURI-droops",
@@ -7613,7 +7613,7 @@
     {
       "id": "electronics-engineering:question:instruments-and-failures",
       "entry": true,
-      "question": "How should we investigate a device failure with tools and evidence?",
+      "question": "Why can a circuit behave differently on the workbench than in its schematic?",
       "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
       "target_ids": [
         "ELEC-CURI-hot",
@@ -7648,7 +7648,7 @@
     {
       "id": "electronics-engineering:question:devices-and-interfaces",
       "entry": true,
-      "question": "How do physical electronics connect to software, sensors and other hardware?",
+      "question": "How can a computer sense and control the physical world through electronic circuits?",
       "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
       "target_ids": [
         "ELEC-CURI-choose",
@@ -7678,7 +7678,7 @@
     {
       "id": "electronics-engineering:question:reliable-production",
       "entry": true,
-      "question": "What is needed after a successful schematic or simulation?",
+      "question": "What could make a circuit that worked on my workbench fail when someone else builds or uses it?",
       "context": "A decision-oriented view over shared canonical evidence records; not a duplicate tree.",
       "target_ids": [
         "ELEC-CURI-scope",
@@ -9740,7 +9740,7 @@
     },
     {
       "id": "electronics-engineering:PHYS:0",
-      "question": "Does the required behavior follow linear passive laws, a transistor operating range, or feedback?",
+      "question": "How can ordinary electrical components produce a desired behavior without executing instructions?",
       "context": "I want an everyday circuit from a physical component · Passive impedance and transistor operating points · PHYS",
       "target_ids": [
         "ELEC-PHYS",
@@ -9762,7 +9762,7 @@
     },
     {
       "id": "electronics-engineering:PHYS:1",
-      "question": "Which operating-point or load change invalidates the idealized schematic?",
+      "question": "Why can a circuit give the expected output with one load but not another?",
       "context": "My circuit output is correct only under one operating condition · Device bias and nonideal loading · PHYS",
       "target_ids": [
         "ELEC-TRANSISTOR",
@@ -9783,7 +9783,7 @@
     },
     {
       "id": "electronics-engineering:AMPLIFY:0",
-      "question": "Which bandwidth, source resistance and temperature expose the failure?",
+      "question": "Why can amplifying a tiny sensor signal also amplify noise or introduce a drifting error?",
       "context": "An amplifier is noisy or drifts · Source noise versus offset and feedback limitations · AMPLIFY",
       "target_ids": [
         "ELEC-NOISE",
@@ -9805,7 +9805,7 @@
     },
     {
       "id": "electronics-engineering:AMPLIFY:1",
-      "question": "Is the failure stability, output/current limit or a dynamic range violation?",
+      "question": "Why might an amplifier ring, clip or distort even when its gain is correct?",
       "context": "An amplifier rings or clips · Loop response or slew/rail limitation · AMPLIFY",
       "target_ids": [
         "ELEC-OPAMP",
@@ -9827,7 +9827,7 @@
     },
     {
       "id": "electronics-engineering:REGULATE:0",
-      "question": "Can the pass device dissipate required voltage-drop power while maintaining headroom?",
+      "question": "Why can a voltage regulator overheat while delivering exactly the right voltage?",
       "context": "I need a clean low-noise voltage rail · Linear regulator and heat budget · REGULATE",
       "target_ids": [
         "ELEC-LINEAR",
@@ -9848,7 +9848,7 @@
     },
     {
       "id": "electronics-engineering:REGULATE:1",
-      "question": "Can a real switch/inductor stage meet ripple, temperature and budget constraints?",
+      "question": "How can I waste less battery energy when changing one DC voltage to another?",
       "context": "Battery runtime or efficiency matters more than simple output · Switching conversion and losses · REGULATE",
       "target_ids": [
         "ELEC-CONVERTER",
@@ -9870,7 +9870,7 @@
     },
     {
       "id": "electronics-engineering:CONTROL:0",
-      "question": "Which poles, zeros, sample delays and loop margins cause the transient?",
+      "question": "Why does a regulated power supply sometimes oscillate after its load changes?",
       "context": "Regulator oscillates or overshoots after a load step · Plant dynamics and compensator · CONTROL",
       "target_ids": [
         "ELEC-CTRL",
@@ -9892,7 +9892,7 @@
     },
     {
       "id": "electronics-engineering:CONTROL:1",
-      "question": "Does ADC/DPWM timing or computation delay change stability and resolution?",
+      "question": "What changes if I replace an analog feedback controller with software?",
       "context": "The controller has moved from analog to software · Sampled-data and quantization effects · CONTROL",
       "target_ids": [
         "ELEC-DIGCTRL",
@@ -9914,7 +9914,7 @@
     },
     {
       "id": "electronics-engineering:CONVERT:0",
-      "question": "What voltage/current/isolation constraints distinguish buck, boost and flyback?",
+      "question": "How can a circuit produce a DC voltage higher or lower than its input?",
       "context": "I need a different DC voltage · Volt-second balance and topology · CONVERT",
       "target_ids": [
         "ELEC-CONVERTER",
@@ -9936,7 +9936,7 @@
     },
     {
       "id": "electronics-engineering:CONVERT:1",
-      "question": "Does the current return to zero within a switching cycle?",
+      "question": "Why can a switching converter behave differently when its load becomes very small?",
       "context": "Output changes with load or current suddenly stops flowing · Continuous versus discontinuous conduction · CONVERT",
       "target_ids": [
         "ELEC-DCM",
@@ -9958,7 +9958,7 @@
     },
     {
       "id": "electronics-engineering:MEASURE:0",
-      "question": "Does changing probe return geometry change the waveform?",
+      "question": "Can connecting an oscilloscope create ringing that was not there before?",
       "context": "Oscilloscope shows ringing only when it is connected · Probe ground lead or capacitive loading · MEASURE",
       "target_ids": [
         "ELEC-MEASURE",
@@ -9980,7 +9980,7 @@
     },
     {
       "id": "electronics-engineering:MEASURE:1",
-      "question": "Can measurements separate true ripple, coupled signal and probing artifacts?",
+      "question": "How can I tell whether the noise on my oscilloscope is really in the circuit?",
       "context": "Measured signal is noisy under load · Real supply noise versus instrumentation pickup · MEASURE",
       "target_ids": [
         "ELEC-NOISE",
@@ -10003,7 +10003,7 @@
     },
     {
       "id": "electronics-engineering:BOARD:0",
-      "question": "Are power and signal-current return paths physically intact and observable?",
+      "question": "Why might a circuit fail on a PCB even though its schematic is correct?",
       "context": "Schematic works but physical board misbehaves · Placement, return, supply and connectors · BOARD",
       "target_ids": [
         "ELEC-PCB",
@@ -10026,7 +10026,7 @@
     },
     {
       "id": "electronics-engineering:BOARD:1",
-      "question": "Is real temperature/load/wiring fundamentally different from the prototype?",
+      "question": "Why might a device work on the bench but fail inside its enclosure or under load?",
       "context": "Device works only on the bench · Operational margin, measurement and thermal/safety evidence · BOARD",
       "target_ids": [
         "ELEC-VERIFY",
@@ -10049,7 +10049,7 @@
     },
     {
       "id": "electronics-engineering:MAGNETICS:0",
-      "question": "What flux density, turns, switching period and winding geometry are being violated?",
+      "question": "Why can a transformer overheat or stop behaving as expected when driven too hard?",
       "context": "Transformer overheats or stops transforming as expected · Core saturation versus copper/core loss · MAGNETICS",
       "target_ids": [
         "ELEC-MAGNETICS",
@@ -10071,7 +10071,7 @@
     },
     {
       "id": "electronics-engineering:MAGNETICS:1",
-      "question": "Which isolation/safety barrier and magnetic reset condition must be met?",
+      "question": "How can power cross from one circuit to another without an electrical connection between them?",
       "context": "Isolated converter or mains stage · Isolation, transformer topology and safe implementation · MAGNETICS",
       "target_ids": [
         "ELEC-ISOLATION",
@@ -10094,7 +10094,7 @@
     },
     {
       "id": "electronics-engineering:INTERFACE:0",
-      "question": "Is the source noisy, aliased, mistimed, incorrectly referenced or misinterpreted?",
+      "question": "Why might a digital reading disagree with the actual voltage at a sensor?",
       "context": "Sensor reports implausible digital values · Analog front-end versus conversion errors · INTERFACE",
       "target_ids": [
         "ELEC-ADC",
@@ -10117,7 +10117,7 @@
     },
     {
       "id": "electronics-engineering:INTERFACE:1",
-      "question": "Which data, voltage, timing and ownership contract crosses the interface?",
+      "question": "What has to happen electrically and logically for a microcontroller to command another chip?",
       "context": "I need an MCU to command a peripheral or FPGA · Physical level/protocol versus software · INTERFACE",
       "target_ids": [
         "ELEC-MCU",
@@ -10140,7 +10140,7 @@
     },
     {
       "id": "electronics-engineering:INTERCONNECT:0",
-      "question": "Is signal rise-time comparable to line propagation time?",
+      "question": "When does a wire stop behaving like an ideal connection?",
       "context": "A signal that is logically valid fails on a cable or PCB · Distributed edge versus lumped wire · INTERCONNECT",
       "target_ids": [
         "ELEC-RISE",
@@ -10162,7 +10162,7 @@
     },
     {
       "id": "electronics-engineering:INTERCONNECT:1",
-      "question": "What happens at the source, far end and at intermediate taps?",
+      "question": "Why can a digital pulse bounce back and forth on a wire?",
       "context": "Ringing or reflections occur on a fast bus · Characteristic impedance and termination choice · INTERCONNECT",
       "target_ids": [
         "ELEC-TERMINATION",
@@ -10184,7 +10184,7 @@
     },
     {
       "id": "electronics-engineering:RETURN:0",
-      "question": "Does the return current still have an uninterrupted low-inductance path?",
+      "question": "Why can cutting a slot in a ground plane disturb signals traveling above it?",
       "context": "A trace over ground gap behaves differently from a similar trace · Fast return-current loop and interrupted plane · RETURN",
       "target_ids": [
         "ELEC-RETURN",
@@ -10206,7 +10206,7 @@
     },
     {
       "id": "electronics-engineering:RETURN:1",
-      "question": "Which output current, package impedance or simultaneous transitions shift ground?",
+      "question": "Why can several outputs switching together disturb a nearby input?",
       "context": "Chip switching disrupts neighboring logic · Ground bounce and shared inductance · RETURN",
       "target_ids": [
         "ELEC-GROUNDBOUNCE",
@@ -10228,7 +10228,7 @@
     },
     {
       "id": "electronics-engineering:CLOCK:0",
-      "question": "Where is the real receiver setup/hold budget lost after flight time?",
+      "question": "Why can two chips share a clock and still fail to exchange data at high speed?",
       "context": "Two synchronous chips fail only at high speed · Clock skew and setup/hold margins · CLOCK",
       "target_ids": [
         "ELEC-CLOCK",
@@ -10250,7 +10250,7 @@
     },
     {
       "id": "electronics-engineering:CLOCK:1",
-      "question": "Where does the return path cross and where is edge energy reflected?",
+      "question": "Why can a connector or a via distort a fast signal even when its connections are correct?",
       "context": "Fast edges cross connectors or vias · Continuity and impedance discontinuity · CLOCK",
       "target_ids": [
         "ELEC-VIA",
@@ -10273,7 +10273,7 @@
     },
     {
       "id": "electronics-engineering:CONVERT:0:2",
-      "question": "What voltage/current/isolation constraints distinguish buck, boost and flyback?",
+      "question": "How can a circuit produce a DC voltage higher or lower than its input?",
       "context": "I need a different DC voltage · Volt-second balance and topology · CONVERT",
       "target_ids": [
         "ELEC-CONVERTER"
@@ -10294,7 +10294,7 @@
     },
     {
       "id": "electronics-engineering:CONVERT:1:2",
-      "question": "Does the current return to zero within a switching cycle?",
+      "question": "Why can a switching converter behave differently when its load becomes very small?",
       "context": "Output changes with load or current suddenly stops flowing · Continuous versus discontinuous conduction · CONVERT",
       "target_ids": [
         "ELEC-CONVERTER"
@@ -10315,7 +10315,7 @@
     },
     {
       "id": "electronics-engineering:MEASURE:0:2",
-      "question": "Does changing probe return geometry change the waveform?",
+      "question": "Can connecting an oscilloscope create ringing that was not there before?",
       "context": "Oscilloscope shows ringing only when it is connected · Probe ground lead or capacitive loading · MEASURE",
       "target_ids": [
         "ELEC-MEASURE"
@@ -10336,7 +10336,7 @@
     },
     {
       "id": "electronics-engineering:MEASURE:1:2",
-      "question": "Can measurements separate true ripple, coupled signal and probing artifacts?",
+      "question": "How can I tell whether the noise on my oscilloscope is really in the circuit?",
       "context": "Measured signal is noisy under load · Real supply noise versus instrumentation pickup · MEASURE",
       "target_ids": [
         "ELEC-MEASURE"
@@ -10357,7 +10357,7 @@
     },
     {
       "id": "electronics-engineering:PHYS:0:2",
-      "question": "Does the required behavior follow linear passive laws, a transistor operating range, or feedback?",
+      "question": "How can ordinary electrical components produce a desired behavior without executing instructions?",
       "context": "I want an everyday circuit from a physical component · Passive impedance and transistor operating points · PHYS",
       "target_ids": [
         "ELEC-PHYS"
@@ -10378,7 +10378,7 @@
     },
     {
       "id": "electronics-engineering:PHYS:1:2",
-      "question": "Which operating-point or load change invalidates the idealized schematic?",
+      "question": "Why can a circuit give the expected output with one load but not another?",
       "context": "My circuit output is correct only under one operating condition · Device bias and nonideal loading · PHYS",
       "target_ids": [
         "ELEC-OPAMP"
@@ -10398,7 +10398,7 @@
     },
     {
       "id": "electronics-engineering:AMPLIFY:1:2",
-      "question": "Is the failure stability, output/current limit or a dynamic range violation?",
+      "question": "Why might an amplifier ring, clip or distort even when its gain is correct?",
       "context": "An amplifier rings or clips · Loop response or slew/rail limitation · AMPLIFY",
       "target_ids": [
         "ELEC-OPAMP"
@@ -10419,7 +10419,7 @@
     },
     {
       "id": "electronics-engineering:INTERFACE:0:2",
-      "question": "Is the source noisy, aliased, mistimed, incorrectly referenced or misinterpreted?",
+      "question": "Why might a digital reading disagree with the actual voltage at a sensor?",
       "context": "Sensor reports implausible digital values · Analog front-end versus conversion errors · INTERFACE",
       "target_ids": [
         "ELEC-ADC",
@@ -10441,7 +10441,7 @@
     },
     {
       "id": "electronics-engineering:MEASURE:1:3",
-      "question": "Can measurements separate true ripple, coupled signal and probing artifacts?",
+      "question": "How can I tell whether the noise on my oscilloscope is really in the circuit?",
       "context": "Measured signal is noisy under load · Real supply noise versus instrumentation pickup · MEASURE",
       "target_ids": [
         "ELEC-PDN",
@@ -10463,7 +10463,7 @@
     },
     {
       "id": "electronics-engineering:BOARD:0:2",
-      "question": "Are power and signal-current return paths physically intact and observable?",
+      "question": "Why might a circuit fail on a PCB even though its schematic is correct?",
       "context": "Schematic works but physical board misbehaves · Placement, return, supply and connectors · BOARD",
       "target_ids": [
         "ELEC-PDN"
@@ -10484,7 +10484,7 @@
     },
     {
       "id": "electronics-engineering:BOARD:1:2",
-      "question": "Is real temperature/load/wiring fundamentally different from the prototype?",
+      "question": "Why might a device work on the bench but fail inside its enclosure or under load?",
       "context": "Device works only on the bench · Operational margin, measurement and thermal/safety evidence · BOARD",
       "target_ids": [
         "ELEC-MEASURE"
@@ -10505,7 +10505,7 @@
     },
     {
       "id": "electronics-engineering:REGULATE:0:2",
-      "question": "Can the pass device dissipate required voltage-drop power while maintaining headroom?",
+      "question": "Why can a voltage regulator overheat while delivering exactly the right voltage?",
       "context": "I need a clean low-noise voltage rail · Linear regulator and heat budget · REGULATE",
       "target_ids": [
         "ELEC-PDN"
@@ -10525,7 +10525,7 @@
     },
     {
       "id": "electronics-engineering:REGULATE:1:2",
-      "question": "Can a real switch/inductor stage meet ripple, temperature and budget constraints?",
+      "question": "How can I waste less battery energy when changing one DC voltage to another?",
       "context": "Battery runtime or efficiency matters more than simple output · Switching conversion and losses · REGULATE",
       "target_ids": [
         "ELEC-CONVERTER"
@@ -10546,7 +10546,7 @@
     },
     {
       "id": "electronics-engineering:CONTROL:0:2",
-      "question": "Which poles, zeros, sample delays and loop margins cause the transient?",
+      "question": "Why does a regulated power supply sometimes oscillate after its load changes?",
       "context": "Regulator oscillates or overshoots after a load step · Plant dynamics and compensator · CONTROL",
       "target_ids": [
         "ELEC-CTRL"
@@ -10567,7 +10567,7 @@
     },
     {
       "id": "electronics-engineering:CONTROL:1:2",
-      "question": "Does ADC/DPWM timing or computation delay change stability and resolution?",
+      "question": "What changes if I replace an analog feedback controller with software?",
       "context": "The controller has moved from analog to software · Sampled-data and quantization effects · CONTROL",
       "target_ids": [
         "ELEC-CTRL"
@@ -10588,7 +10588,7 @@
     },
     {
       "id": "electronics-engineering:INTERFACE:1:2",
-      "question": "Which data, voltage, timing and ownership contract crosses the interface?",
+      "question": "What has to happen electrically and logically for a microcontroller to command another chip?",
       "context": "I need an MCU to command a peripheral or FPGA · Physical level/protocol versus software · INTERFACE",
       "target_ids": [
         "ELEC-INTERFACE"
@@ -10609,7 +10609,7 @@
     },
     {
       "id": "electronics-engineering:REGULATE:0:3",
-      "question": "Can the pass device dissipate required voltage-drop power while maintaining headroom?",
+      "question": "Why can a voltage regulator overheat while delivering exactly the right voltage?",
       "context": "I need a clean low-noise voltage rail · Linear regulator and heat budget · REGULATE",
       "target_ids": [
         "ELEC-LINEAR"
@@ -10629,7 +10629,7 @@
     },
     {
       "id": "electronics-engineering:MAGNETICS:1:2",
-      "question": "Which isolation/safety barrier and magnetic reset condition must be met?",
+      "question": "How can power cross from one circuit to another without an electrical connection between them?",
       "context": "Isolated converter or mains stage · Isolation, transformer topology and safe implementation · MAGNETICS",
       "target_ids": [
         "ELEC-MAGNETICS"
@@ -10650,7 +10650,7 @@
     },
     {
       "id": "electronics-engineering:BOARD:0:3",
-      "question": "Are power and signal-current return paths physically intact and observable?",
+      "question": "Why might a circuit fail on a PCB even though its schematic is correct?",
       "context": "Schematic works but physical board misbehaves · Placement, return, supply and connectors · BOARD",
       "target_ids": [
         "ELEC-PCB"
