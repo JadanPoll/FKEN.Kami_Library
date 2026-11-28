@@ -429,7 +429,21 @@
       "mechanism_explanation": "Open sets and their inverse images define continuity; homeomorphism is a reversible topology-preserving relationship. Metrics are additional structure, not the definition of all topology.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0355",
+        "math-t-0365",
+        "math-t-0366"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "A continuous bijection can fail to be homeomorphic; topological equivalence ignores many geometric lengths.",
+          "mechanism": "Open sets and their inverse images define continuity; homeomorphism is a reversible topology-preserving relationship. Metrics are additional structure, not the definition of all topology.",
+          "discriminating_observation": "Create two distinct topologies on the same set and see which functions remain continuous."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "MUNKRES",
           "ref": "2",
@@ -460,21 +474,7 @@
           "locator_level": "toc_only",
           "why": "2: Basic Topology · printed p. 22"
         }
-      ],
-      "term_ids": [
-        "math-t-0355",
-        "math-t-0365",
-        "math-t-0366"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "A continuous bijection can fail to be homeomorphic; topological equivalence ignores many geometric lengths.",
-          "mechanism": "Open sets and their inverse images define continuity; homeomorphism is a reversible topology-preserving relationship. Metrics are additional structure, not the definition of all topology.",
-          "discriminating_observation": "Create two distinct topologies on the same set and see which functions remain continuous."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-COMPACT",
@@ -485,7 +485,21 @@
       "mechanism_explanation": "Compactness gives finite subcovers and powers many extrema/subsequence principles. Heine–Borel closed-and-bounded criteria are specific to finite-dimensional Euclidean settings.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0379",
+        "math-t-0381",
+        "math-t-0498"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "The infinite-dimensional unit ball invalidates naive closed-and-bounded compactness.",
+          "mechanism": "Compactness gives finite subcovers and powers many extrema/subsequence principles. Heine–Borel closed-and-bounded criteria are specific to finite-dimensional Euclidean settings.",
+          "discriminating_observation": "Compare bounded sequences in R^n and l2 for convergent subsequences."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "MUNKRES",
           "ref": "3",
@@ -516,21 +530,7 @@
           "locator_level": "toc_only",
           "why": "2: Basic Topology · printed p. 22"
         }
-      ],
-      "term_ids": [
-        "math-t-0379",
-        "math-t-0381",
-        "math-t-0498"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "The infinite-dimensional unit ball invalidates naive closed-and-bounded compactness.",
-          "mechanism": "Compactness gives finite subcovers and powers many extrema/subsequence principles. Heine–Borel closed-and-bounded criteria are specific to finite-dimensional Euclidean settings.",
-          "discriminating_observation": "Compare bounded sequences in R^n and l2 for convergent subsequences."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-LOOPS",
@@ -541,7 +541,21 @@
       "mechanism_explanation": "Homotopy classes of loops define the fundamental group; coverings and van Kampen assemble global topology from local pieces under overlap conditions.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0401",
+        "math-t-0399",
+        "math-t-0402"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "The fundamental group detects some but not all non-homeomorphism distinctions.",
+          "mechanism": "Homotopy classes of loops define the fundamental group; coverings and van Kampen assemble global topology from local pieces under overlap conditions.",
+          "discriminating_observation": "Contract a loop on a disk, then explain why its analogue cannot shrink around an annular hole."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "MUNKRES",
           "ref": "9",
@@ -572,21 +586,7 @@
           "locator_level": "toc_only",
           "why": "13: Classification of Covering Spaces · printed p. 443"
         }
-      ],
-      "term_ids": [
-        "math-t-0401",
-        "math-t-0399",
-        "math-t-0402"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "The fundamental group detects some but not all non-homeomorphism distinctions.",
-          "mechanism": "Homotopy classes of loops define the fundamental group; coverings and van Kampen assemble global topology from local pieces under overlap conditions.",
-          "discriminating_observation": "Contract a loop on a disk, then explain why its analogue cannot shrink around an annular hole."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-CURVATURE",
@@ -597,7 +597,21 @@
       "mechanism_explanation": "The intrinsic first fundamental form measures lengths and angles; Gaussian curvature and Gauss–Bonnet connect local geometry with Euler-characteristic topology.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0606",
+        "math-t-0613",
+        "math-t-0626"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "A cylinder has extrinsic bending but zero intrinsic Gaussian curvature, unlike a sphere.",
+          "mechanism": "The intrinsic first fundamental form measures lengths and angles; Gaussian curvature and Gauss–Bonnet connect local geometry with Euler-characteristic topology.",
+          "discriminating_observation": "Contrast sphere, cylinder and plane via intrinsic distances and total curvature."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "DOCARMO",
           "ref": "2-5",
@@ -618,21 +632,7 @@
           "locator_level": "source_section_inspected",
           "why": "4-5: The Gauss-Bonnet Theorem and Its Applications · printed p. 267"
         }
-      ],
-      "term_ids": [
-        "math-t-0606",
-        "math-t-0613",
-        "math-t-0626"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "A cylinder has extrinsic bending but zero intrinsic Gaussian curvature, unlike a sphere.",
-          "mechanism": "The intrinsic first fundamental form measures lengths and angles; Gaussian curvature and Gauss–Bonnet connect local geometry with Euler-characteristic topology.",
-          "discriminating_observation": "Contrast sphere, cylinder and plane via intrinsic distances and total curvature."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-GEODESIC",
@@ -643,7 +643,21 @@
       "mechanism_explanation": "Geodesics generalize locally straight paths under the surface metric and connection; parallel transport and conjugate points expose additional geometry.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0622",
+        "math-t-0620",
+        "math-t-0625"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Locally geodesic need not mean globally shortest between endpoints.",
+          "mechanism": "Geodesics generalize locally straight paths under the surface metric and connection; parallel transport and conjugate points expose additional geometry.",
+          "discriminating_observation": "Compare short and long arcs of the same great circle."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "DOCARMO",
           "ref": "4-4",
@@ -664,21 +678,7 @@
           "locator_level": "toc_only",
           "why": "5-3: Complete Surfaces. Theorem of Hopf-Rinow · printed p. 331"
         }
-      ],
-      "term_ids": [
-        "math-t-0622",
-        "math-t-0620",
-        "math-t-0625"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Locally geodesic need not mean globally shortest between endpoints.",
-          "mechanism": "Geodesics generalize locally straight paths under the surface metric and connection; parallel transport and conjugate points expose additional geometry.",
-          "discriminating_observation": "Compare short and long arcs of the same great circle."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     }
   ],
   "source_coverage": {

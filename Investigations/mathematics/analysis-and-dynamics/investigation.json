@@ -1400,7 +1400,21 @@
       "mechanism_explanation": "Pointwise convergence uses input-dependent thresholds, while uniform convergence controls every point simultaneously. Integration, differentiation and summation require suitable convergence hypotheses; Rudin gives explicit contrary examples.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0424",
+        "math-t-0423",
+        "math-t-0449"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Pointwise convergence alone does not permit interchange of integration and limit.",
+          "mechanism": "Pointwise convergence uses input-dependent thresholds, while uniform convergence controls every point simultaneously. Integration, differentiation and summation require suitable convergence hypotheses; Rudin gives explicit contrary examples.",
+          "discriminating_observation": "Calculate integrals of a spiky pointwise-vanishing function sequence."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "RUDIN",
           "ref": "7",
@@ -1421,21 +1435,7 @@
           "locator_level": "source_section_inspected",
           "why": "4: Lebesgue Integration · printed p. 62"
         }
-      ],
-      "term_ids": [
-        "math-t-0424",
-        "math-t-0423",
-        "math-t-0449"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Pointwise convergence alone does not permit interchange of integration and limit.",
-          "mechanism": "Pointwise convergence uses input-dependent thresholds, while uniform convergence controls every point simultaneously. Integration, differentiation and summation require suitable convergence hypotheses; Rudin gives explicit contrary examples.",
-          "discriminating_observation": "Calculate integrals of a spiky pointwise-vanishing function sequence."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-COMPLETE",
@@ -1446,7 +1446,21 @@
       "mechanism_explanation": "Completeness is the property that Cauchy sequences converge within the space. Banach and Hilbert spaces retain limits needed for operator and fixed-point arguments.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0375",
+        "math-t-0376",
+        "math-t-0498"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Small differences do not establish that a limit belongs to a noncomplete domain.",
+          "mechanism": "Completeness is the property that Cauchy sequences converge within the space. Banach and Hilbert spaces retain limits needed for operator and fixed-point arguments.",
+          "discriminating_observation": "Take rational approximations to sqrt(2), contrasting Q with R."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "RUDIN",
           "ref": "3",
@@ -1477,21 +1491,7 @@
           "locator_level": "toc_only",
           "why": "7: Complete Metric Spaces and Function Spaces · printed p. 261"
         }
-      ],
-      "term_ids": [
-        "math-t-0375",
-        "math-t-0376",
-        "math-t-0498"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Small differences do not establish that a limit belongs to a noncomplete domain.",
-          "mechanism": "Completeness is the property that Cauchy sequences converge within the space. Banach and Hilbert spaces retain limits needed for operator and fixed-point arguments.",
-          "discriminating_observation": "Take rational approximations to sqrt(2), contrasting Q with R."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-MEASURE",
@@ -1502,7 +1502,21 @@
       "mechanism_explanation": "Sigma-algebras encode permitted measurable events; countably additive measures assign size. Lebesgue's theory includes non-measurable set counterexamples showing a boundary to unrestricted intuitive volume.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0453",
+        "math-t-0459",
+        "math-t-0463"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "A definable collection does not automatically possess a countably additive measure.",
+          "mechanism": "Sigma-algebras encode permitted measurable events; countably additive measures assign size. Lebesgue's theory includes non-measurable set counterexamples showing a boundary to unrestricted intuitive volume.",
+          "discriminating_observation": "Compare length, counting measure and probability on the same measurable carrier."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "ROYDEN",
           "ref": "2.2",
@@ -1533,21 +1547,7 @@
           "locator_level": "toc_only",
           "why": "15: The Axiom of Choice · printed p. 49"
         }
-      ],
-      "term_ids": [
-        "math-t-0453",
-        "math-t-0459",
-        "math-t-0463"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "A definable collection does not automatically possess a countably additive measure.",
-          "mechanism": "Sigma-algebras encode permitted measurable events; countably additive measures assign size. Lebesgue's theory includes non-measurable set counterexamples showing a boundary to unrestricted intuitive volume.",
-          "discriminating_observation": "Compare length, counting measure and probability on the same measurable carrier."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-INTEGRAL",
@@ -1558,7 +1558,21 @@
       "mechanism_explanation": "Monotone and dominated convergence use explicit hypotheses to move limits through integrals; measurable simple approximations build the integral from below.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0466",
+        "math-t-0470",
+        "math-t-0468"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "A function spike can converge at each point while its integral behaves differently.",
+          "mechanism": "Monotone and dominated convergence use explicit hypotheses to move limits through integrals; measurable simple approximations build the integral from below.",
+          "discriminating_observation": "Find a pointwise-convergent family that lacks a common integrable dominating function."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "ROYDEN",
           "ref": "4",
@@ -1579,21 +1593,7 @@
           "locator_level": "source_section_inspected",
           "why": "7: Sequences and Series of Functions · printed p. 132"
         }
-      ],
-      "term_ids": [
-        "math-t-0466",
-        "math-t-0470",
-        "math-t-0468"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "A function spike can converge at each point while its integral behaves differently.",
-          "mechanism": "Monotone and dominated convergence use explicit hypotheses to move limits through integrals; measurable simple approximations build the integral from below.",
-          "discriminating_observation": "Find a pointwise-convergent family that lacks a common integrable dominating function."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-FUNCTIONS",
@@ -1604,7 +1604,21 @@
       "mechanism_explanation": "Lp norms and Hilbert inner products give geometry to function classes; weak and strong convergence describe distinct observational limits. Functions differing almost everywhere may represent one Lp element.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0482",
+        "math-t-0499",
+        "math-t-0509"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Pointwise function equality is not the same as equality almost everywhere; weak convergence does not imply norm convergence.",
+          "mechanism": "Lp norms and Hilbert inner products give geometry to function classes; weak and strong convergence describe distinct observational limits. Functions differing almost everywhere may represent one Lp element.",
+          "discriminating_observation": "Construct a norm-one orthonormal sequence weakly convergent to zero."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "ROYDEN",
           "ref": "7",
@@ -1635,21 +1649,7 @@
           "locator_level": "toc_only",
           "why": "3: Inner Product Spaces; Hilbert Spaces · printed p. 127"
         }
-      ],
-      "term_ids": [
-        "math-t-0482",
-        "math-t-0499",
-        "math-t-0509"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Pointwise function equality is not the same as equality almost everywhere; weak convergence does not imply norm convergence.",
-          "mechanism": "Lp norms and Hilbert inner products give geometry to function classes; weak and strong convergence describe distinct observational limits. Functions differing almost everywhere may represent one Lp element.",
-          "discriminating_observation": "Construct a norm-one orthonormal sequence weakly convergent to zero."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-OPERATOR",
@@ -1660,7 +1660,21 @@
       "mechanism_explanation": "Hahn–Banach and bounded/closed graph theorems analyze linear functionals and operators. Unbounded operators have domains and spectra whose analysis requires more than finite-dimensional eigenvector intuition.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0513",
+        "math-t-0530",
+        "math-t-0521"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "An operator may not be defined on all inputs; boundedness, dense domains and self-adjointness are substantive.",
+          "mechanism": "Hahn–Banach and bounded/closed graph theorems analyze linear functionals and operators. Unbounded operators have domains and spectra whose analysis requires more than finite-dimensional eigenvector intuition.",
+          "discriminating_observation": "Show why differentiation fails to be bounded on a naive L2 normed domain."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "KREYSZIG",
           "ref": "4.2",
@@ -1691,21 +1705,7 @@
           "locator_level": "toc_only",
           "why": "17: Continuous Linear Operators Between Banach Spaces · printed p. 337"
         }
-      ],
-      "term_ids": [
-        "math-t-0513",
-        "math-t-0530",
-        "math-t-0521"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "An operator may not be defined on all inputs; boundedness, dense domains and self-adjointness are substantive.",
-          "mechanism": "Hahn–Banach and bounded/closed graph theorems analyze linear functionals and operators. Unbounded operators have domains and spectra whose analysis requires more than finite-dimensional eigenvector intuition.",
-          "discriminating_observation": "Show why differentiation fails to be bounded on a naive L2 normed domain."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-FIXED",
@@ -1716,7 +1716,21 @@
       "mechanism_explanation": "Banach's contraction theorem couples a complete metric space with an invariant contraction to guarantee a unique fixed point and convergent iteration.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0518",
+        "math-t-0442",
+        "math-t-0376"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Continuous maps need not contract or have uniquely attracting fixed points.",
+          "mechanism": "Banach's contraction theorem couples a complete metric space with an invariant contraction to guarantee a unique fixed point and convergent iteration.",
+          "discriminating_observation": "Compare x→x/2 with a noncontracting iteration."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "KREYSZIG",
           "ref": "5.1",
@@ -1737,21 +1751,7 @@
           "locator_level": "toc_only",
           "why": "9: Functions of Several Variables · printed p. 190"
         }
-      ],
-      "term_ids": [
-        "math-t-0518",
-        "math-t-0442",
-        "math-t-0376"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Continuous maps need not contract or have uniquely attracting fixed points.",
-          "mechanism": "Banach's contraction theorem couples a complete metric space with an invariant contraction to guarantee a unique fixed point and convergent iteration.",
-          "discriminating_observation": "Compare x→x/2 with a noncontracting iteration."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-HOLO",
@@ -1762,7 +1762,21 @@
       "mechanism_explanation": "Holomorphicity links the Cauchy–Riemann equations, contour integrals and analytic rigidity; Cauchy's formula recovers interior values from boundary data.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0545",
+        "math-t-0556",
+        "math-t-0547"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "A function can be real differentiable in two variables but not holomorphic.",
+          "mechanism": "Holomorphicity links the Cauchy–Riemann equations, contour integrals and analytic rigidity; Cauchy's formula recovers interior values from boundary data.",
+          "discriminating_observation": "Contrast z² and complex conjugation under Cauchy–Riemann."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "AHLFORS",
           "ref": "2",
@@ -1783,21 +1797,7 @@
           "locator_level": "source_section_inspected",
           "why": "4: Complex Integration"
         }
-      ],
-      "term_ids": [
-        "math-t-0545",
-        "math-t-0556",
-        "math-t-0547"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "A function can be real differentiable in two variables but not holomorphic.",
-          "mechanism": "Holomorphicity links the Cauchy–Riemann equations, contour integrals and analytic rigidity; Cauchy's formula recovers interior values from boundary data.",
-          "discriminating_observation": "Contrast z² and complex conjugation under Cauchy–Riemann."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-RESIDUES",
@@ -1808,7 +1808,21 @@
       "mechanism_explanation": "Laurent coefficients and residues turn closed-contour integrals into local singular contributions, subject to decay, branch and region assumptions.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0567",
+        "math-t-0565",
+        "math-t-0563"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "The residue theorem does not justify an arbitrary real-to-complex contour with poles on its boundary.",
+          "mechanism": "Laurent coefficients and residues turn closed-contour integrals into local singular contributions, subject to decay, branch and region assumptions.",
+          "discriminating_observation": "Compare a rational integral with and without an admissible decaying semicircular contour."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "AHLFORS",
           "ref": "4",
@@ -1829,21 +1843,7 @@
           "locator_level": "toc_only",
           "why": "5: Series and Product Developments · printed p. 175"
         }
-      ],
-      "term_ids": [
-        "math-t-0567",
-        "math-t-0565",
-        "math-t-0563"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "The residue theorem does not justify an arbitrary real-to-complex contour with poles on its boundary.",
-          "mechanism": "Laurent coefficients and residues turn closed-contour integrals into local singular contributions, subject to decay, branch and region assumptions.",
-          "discriminating_observation": "Compare a rational integral with and without an admissible decaying semicircular contour."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     }
   ],
   "source_coverage": {

@@ -1590,7 +1590,22 @@
       "mechanism_explanation": "Set constructions are constrained by foundational axioms. Relations, products, functions and equivalence classes create new objects; unrestricted self-referential comprehension leads to contradiction.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0001",
+        "math-t-0007",
+        "math-t-0011",
+        "math-t-0032"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "The permission to define a predicate is not permission to collect all satisfying objects into a set.",
+          "mechanism": "Set constructions are constrained by foundational axioms. Relations, products, functions and equivalence classes create new objects; unrestricted self-referential comprehension leads to contradiction.",
+          "discriminating_observation": "Attempt Russell's paradox, then identify which restricted construction blocks it."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "HALMOS-SET",
           "ref": "1",
@@ -1621,22 +1636,7 @@
           "locator_level": "toc_only",
           "why": "1: Set Theory and Logic · printed p. 1"
         }
-      ],
-      "term_ids": [
-        "math-t-0001",
-        "math-t-0007",
-        "math-t-0011",
-        "math-t-0032"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "The permission to define a predicate is not permission to collect all satisfying objects into a set.",
-          "mechanism": "Set constructions are constrained by foundational axioms. Relations, products, functions and equivalence classes create new objects; unrestricted self-referential comprehension leads to contradiction.",
-          "discriminating_observation": "Attempt Russell's paradox, then identify which restricted construction blocks it."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-CHOICE",
@@ -1647,7 +1647,21 @@
       "mechanism_explanation": "Choice, well-ordering, Zorn maximality and transfinite recursion support existential arguments. Halmos explicitly distinguishes these foundations; functional-analysis extension theorems use related ideas.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0034",
+        "math-t-0035",
+        "math-t-0037"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "An existential proof by choice need not be an algorithm with a feasible runtime.",
+          "mechanism": "Choice, well-ordering, Zorn maximality and transfinite recursion support existential arguments. Halmos explicitly distinguishes these foundations; functional-analysis extension theorems use related ideas.",
+          "discriminating_observation": "Identify the first choice/maximal step in a proof, then compare it with finite search."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "HALMOS-SET",
           "ref": "15",
@@ -1678,21 +1692,7 @@
           "locator_level": "toc_only",
           "why": "4.1: Zorn's Lemma · printed p. 210"
         }
-      ],
-      "term_ids": [
-        "math-t-0034",
-        "math-t-0035",
-        "math-t-0037"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "An existential proof by choice need not be an algorithm with a feasible runtime.",
-          "mechanism": "Choice, well-ordering, Zorn maximality and transfinite recursion support existential arguments. Halmos explicitly distinguishes these foundations; functional-analysis extension theorems use related ideas.",
-          "discriminating_observation": "Identify the first choice/maximal step in a proof, then compare it with finite search."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-MAPS",
@@ -1703,7 +1703,22 @@
       "mechanism_explanation": "Bijections preserve cardinality; linear and group isomorphisms preserve algebraic operations; homeomorphisms preserve topology. Each equality-up-to-structure has different invariants.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0762",
+        "math-t-0366",
+        "math-t-0745",
+        "math-t-0764"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "A continuous bijection need not have a continuous inverse; shared size is not shared structure.",
+          "mechanism": "Bijections preserve cardinality; linear and group isomorphisms preserve algebraic operations; homeomorphisms preserve topology. Each equality-up-to-structure has different invariants.",
+          "discriminating_observation": "Produce a continuous bijection with discontinuous inverse."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "HALMOS-LIN",
           "ref": "9",
@@ -1734,22 +1749,7 @@
           "locator_level": "toc_only",
           "why": "2: Topological Spaces and Continuous Functions · printed p. 73"
         }
-      ],
-      "term_ids": [
-        "math-t-0762",
-        "math-t-0366",
-        "math-t-0745",
-        "math-t-0764"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "A continuous bijection need not have a continuous inverse; shared size is not shared structure.",
-          "mechanism": "Bijections preserve cardinality; linear and group isomorphisms preserve algebraic operations; homeomorphisms preserve topology. Each equality-up-to-structure has different invariants.",
-          "discriminating_observation": "Produce a continuous bijection with discontinuous inverse."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-VECTOR",
@@ -1760,7 +1760,22 @@
       "mechanism_explanation": "Vector spaces support basis-free addition and scaling; a matrix is a representation after choosing bases. Kernel, rank and nullity constrain linear maps independently of coordinate systems.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0055",
+        "math-t-0064",
+        "math-t-0066",
+        "math-t-0072"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "A matrix and its represented transformation must not be conflated; invertible basis changes preserve rank.",
+          "mechanism": "Vector spaces support basis-free addition and scaling; a matrix is a representation after choosing bases. Kernel, rank and nullity constrain linear maps independently of coordinate systems.",
+          "discriminating_observation": "Represent the same linear map in two bases and verify invariant rank/nullity."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "HALMOS-LIN",
           "ref": "50",
@@ -1791,22 +1806,7 @@
           "locator_level": "toc_only",
           "why": "4: Linear Operators"
         }
-      ],
-      "term_ids": [
-        "math-t-0055",
-        "math-t-0064",
-        "math-t-0066",
-        "math-t-0072"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "A matrix and its represented transformation must not be conflated; invertible basis changes preserve rank.",
-          "mechanism": "Vector spaces support basis-free addition and scaling; a matrix is a representation after choosing bases. Kernel, rank and nullity constrain linear maps independently of coordinate systems.",
-          "discriminating_observation": "Represent the same linear map in two bases and verify invariant rank/nullity."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-SPECTRAL",
@@ -1817,7 +1817,22 @@
       "mechanism_explanation": "Eigenvectors and invariant subspaces expose stable directions. Spectral theorems need normality or self-adjointness; Jordan structure and infinite-dimensional continuous spectra expose limitations.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0100",
+        "math-t-0088",
+        "math-t-0096",
+        "math-t-0521"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Diagonalizability is not automatic for a general matrix, let alone an unbounded function operator.",
+          "mechanism": "Eigenvectors and invariant subspaces expose stable directions. Spectral theorems need normality or self-adjointness; Jordan structure and infinite-dimensional continuous spectra expose limitations.",
+          "discriminating_observation": "Compare a Jordan block with a symmetric matrix of the same size."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "HALMOS-LIN",
           "ref": "79",
@@ -1848,22 +1863,7 @@
           "locator_level": "toc_only",
           "why": "9: Spectral Theory of Bounded Self-Adjoint Linear Operators finer §9.1 unverified, showing chapter 9"
         }
-      ],
-      "term_ids": [
-        "math-t-0100",
-        "math-t-0088",
-        "math-t-0096",
-        "math-t-0521"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Diagonalizability is not automatic for a general matrix, let alone an unbounded function operator.",
-          "mechanism": "Eigenvectors and invariant subspaces expose stable directions. Spectral theorems need normality or self-adjointness; Jordan structure and infinite-dimensional continuous spectra expose limitations.",
-          "discriminating_observation": "Compare a Jordan block with a symmetric matrix of the same size."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-GROUP",
@@ -1874,7 +1874,22 @@
       "mechanism_explanation": "A group is composition with identity and inverses. Homomorphisms preserve operation; cosets/normal subgroups permit quotients, and representations turn transformations into matrices.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0110",
+        "math-t-0129",
+        "math-t-0127",
+        "math-t-0150"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Quotients by arbitrary nonnormal subgroups do not inherit well-defined group multiplication.",
+          "mechanism": "A group is composition with identity and inverses. Homomorphisms preserve operation; cosets/normal subgroups permit quotients, and representations turn transformations into matrices.",
+          "discriminating_observation": "Test invertibility and normality in permutation subgroups."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "ARTIN",
           "ref": "2",
@@ -1905,22 +1920,7 @@
           "locator_level": "toc_only",
           "why": "10: Group Representations"
         }
-      ],
-      "term_ids": [
-        "math-t-0110",
-        "math-t-0129",
-        "math-t-0127",
-        "math-t-0150"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Quotients by arbitrary nonnormal subgroups do not inherit well-defined group multiplication.",
-          "mechanism": "A group is composition with identity and inverses. Homomorphisms preserve operation; cosets/normal subgroups permit quotients, and representations turn transformations into matrices.",
-          "discriminating_observation": "Test invertibility and normality in permutation subgroups."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-SYMMETRY",
@@ -1931,7 +1931,22 @@
       "mechanism_explanation": "A group action partitions objects into orbits with stabilizers. Representation characters encode transformation behavior; equivalent configurations may be counted once rather than repeatedly.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0120",
+        "math-t-0121",
+        "math-t-0122",
+        "math-t-0150"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "The counted equivalence depends on whether reflections, rotations or relabelings belong to the action.",
+          "mechanism": "A group action partitions objects into orbits with stabilizers. Representation characters encode transformation behavior; equivalent configurations may be counted once rather than repeatedly.",
+          "discriminating_observation": "Count colorings of a ring under rotations, then under all dihedral symmetries."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "ARTIN",
           "ref": "6",
@@ -1962,22 +1977,7 @@
           "locator_level": "toc_only",
           "why": "1: What Is Enumerative Combinatorics? · printed p. 1"
         }
-      ],
-      "term_ids": [
-        "math-t-0120",
-        "math-t-0121",
-        "math-t-0122",
-        "math-t-0150"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "The counted equivalence depends on whether reflections, rotations or relabelings belong to the action.",
-          "mechanism": "A group action partitions objects into orbits with stabilizers. Representation characters encode transformation behavior; equivalent configurations may be counted once rather than repeatedly.",
-          "discriminating_observation": "Count colorings of a ring under rotations, then under all dihedral symmetries."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-RINGS",
@@ -1988,7 +1988,22 @@
       "mechanism_explanation": "Ring multiplication supports ideals, quotient rings and varying notions of primality. Quadratic integer domains can lose unique factorization of elements while ideals recover a structured replacement.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0159",
+        "math-t-0164",
+        "math-t-0173",
+        "math-t-0167"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Prime elements, irreducibles and prime ideals are different notions unless additional hypotheses hold.",
+          "mechanism": "Ring multiplication supports ideals, quotient rings and varying notions of primality. Quadratic integer domains can lose unique factorization of elements while ideals recover a structured replacement.",
+          "discriminating_observation": "Compare factorization of elements and ideals in a non-UFD."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "ARTIN",
           "ref": "11",
@@ -2019,22 +2034,7 @@
           "locator_level": "toc_only",
           "why": "13: Quadratic Number Fields"
         }
-      ],
-      "term_ids": [
-        "math-t-0159",
-        "math-t-0164",
-        "math-t-0173",
-        "math-t-0167"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Prime elements, irreducibles and prime ideals are different notions unless additional hypotheses hold.",
-          "mechanism": "Ring multiplication supports ideals, quotient rings and varying notions of primality. Quadratic integer domains can lose unique factorization of elements while ideals recover a structured replacement.",
-          "discriminating_observation": "Compare factorization of elements and ideals in a non-UFD."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-GALOIS",
@@ -2045,7 +2045,21 @@
       "mechanism_explanation": "Field extensions and automorphism groups encode algebraic relations among roots. Artin uses degree restrictions to distinguish constructible lengths from impossible ruler-and-compass requests.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0188",
+        "math-t-0194",
+        "math-t-0197"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Failure to discover a radical expression is not proof of impossibility; allowed operations must be fixed.",
+          "mechanism": "Field extensions and automorphism groups encode algebraic relations among roots. Artin uses degree restrictions to distinguish constructible lengths from impossible ruler-and-compass requests.",
+          "discriminating_observation": "Explain why a field-extension degree condition restricts a proposed construction."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "ARTIN",
           "ref": "15",
@@ -2066,21 +2080,7 @@
           "locator_level": "source_section_inspected",
           "why": "16: Galois Theory"
         }
-      ],
-      "term_ids": [
-        "math-t-0188",
-        "math-t-0194",
-        "math-t-0197"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Failure to discover a radical expression is not proof of impossibility; allowed operations must be fixed.",
-          "mechanism": "Field extensions and automorphism groups encode algebraic relations among roots. Artin uses degree restrictions to distinguish constructible lengths from impossible ruler-and-compass requests.",
-          "discriminating_observation": "Explain why a field-extension degree condition restricts a proposed construction."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     }
   ],
   "source_coverage": {

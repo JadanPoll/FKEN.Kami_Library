@@ -1179,7 +1179,21 @@
       "mechanism_explanation": "A probability space is measurable events with a normalized measure. Independence and conditional probability are further assumptions; a stochastic model's adequacy is empirical, not a tautology of probability axioms.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0635",
+        "math-t-0643",
+        "math-t-0642"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Sampling without replacement breaks naive independent-trial assumptions.",
+          "mechanism": "A probability space is measurable events with a normalized measure. Independence and conditional probability are further assumptions; a stochastic model's adequacy is empirical, not a tautology of probability axioms.",
+          "discriminating_observation": "Compare distributions of draws with and without replacement."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "FELLER",
           "ref": "I",
@@ -1210,21 +1224,7 @@
           "locator_level": "toc_only",
           "why": "1: Probability Theory · printed p. 1"
         }
-      ],
-      "term_ids": [
-        "math-t-0635",
-        "math-t-0643",
-        "math-t-0642"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Sampling without replacement breaks naive independent-trial assumptions.",
-          "mechanism": "A probability space is measurable events with a normalized measure. Independence and conditional probability are further assumptions; a stochastic model's adequacy is empirical, not a tautology of probability axioms.",
-          "discriminating_observation": "Compare distributions of draws with and without replacement."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-STOCHASTIC",
@@ -1235,7 +1235,22 @@
       "mechanism_explanation": "Random walks, branching, renewal and Markov chains encode temporal dependence and distinct recurrence or extinction phenomena.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0669",
+        "math-t-0679",
+        "math-t-0677",
+        "math-t-0676"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "A Markov chain need not converge to a unique stationary distribution.",
+          "mechanism": "Random walks, branching, renewal and Markov chains encode temporal dependence and distinct recurrence or extinction phenomena.",
+          "discriminating_observation": "Contrast a periodic two-state chain with an aperiodic irreducible chain."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "FELLER",
           "ref": "III",
@@ -1266,22 +1281,7 @@
           "locator_level": "source_section_inspected",
           "why": "XV: Markov Chains · printed p. 372"
         }
-      ],
-      "term_ids": [
-        "math-t-0669",
-        "math-t-0679",
-        "math-t-0677",
-        "math-t-0676"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "A Markov chain need not converge to a unique stationary distribution.",
-          "mechanism": "Random walks, branching, renewal and Markov chains encode temporal dependence and distinct recurrence or extinction phenomena.",
-          "discriminating_observation": "Contrast a periodic two-state chain with an aperiodic irreducible chain."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-STAT",
@@ -1292,7 +1292,21 @@
       "mechanism_explanation": "Statistical inference introduces unknown parameters, a likelihood and sampling distribution. Sufficient statistics preserve information only relative to a specified statistical family.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0690",
+        "math-t-0695",
+        "math-t-0698"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Observing data is not equivalent to knowing which probability law produced them.",
+          "mechanism": "Statistical inference introduces unknown parameters, a likelihood and sampling distribution. Sufficient statistics preserve information only relative to a specified statistical family.",
+          "discriminating_observation": "Test sufficiency of the sum of Bernoulli observations for their success probability."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "CASELLA",
           "ref": "6",
@@ -1323,21 +1337,7 @@
           "locator_level": "toc_only",
           "why": "8: Hypothesis Testing · printed p. 373"
         }
-      ],
-      "term_ids": [
-        "math-t-0690",
-        "math-t-0695",
-        "math-t-0698"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Observing data is not equivalent to knowing which probability law produced them.",
-          "mechanism": "Statistical inference introduces unknown parameters, a likelihood and sampling distribution. Sufficient statistics preserve information only relative to a specified statistical family.",
-          "discriminating_observation": "Test sufficiency of the sum of Bernoulli observations for their success probability."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-ESTIMATE",
@@ -1348,7 +1348,21 @@
       "mechanism_explanation": "Bias, variance, MSE, likelihood and Bayes risk evaluate repeated-sampling quality. Rao–Blackwell conditioning can reduce variance under appropriate hypotheses.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0696",
+        "math-t-0703",
+        "math-t-0708"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Unbiasedness alone is not optimality; a single sample's error is not an estimator's risk.",
+          "mechanism": "Bias, variance, MSE, likelihood and Bayes risk evaluate repeated-sampling quality. Rao–Blackwell conditioning can reduce variance under appropriate hypotheses.",
+          "discriminating_observation": "Compare sampling MSE across two estimators over a range of parameters."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "CASELLA",
           "ref": "7",
@@ -1369,21 +1383,7 @@
           "locator_level": "toc_only",
           "why": "6: Principles of Data Reduction · printed p. 271"
         }
-      ],
-      "term_ids": [
-        "math-t-0696",
-        "math-t-0703",
-        "math-t-0708"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Unbiasedness alone is not optimality; a single sample's error is not an estimator's risk.",
-          "mechanism": "Bias, variance, MSE, likelihood and Bayes risk evaluate repeated-sampling quality. Rao–Blackwell conditioning can reduce variance under appropriate hypotheses.",
-          "discriminating_observation": "Compare sampling MSE across two estimators over a range of parameters."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-TEST",
@@ -1394,7 +1394,22 @@
       "mechanism_explanation": "A significance test controls sampling outcomes under a null law. Type I error, power, confidence coverage and posterior probabilities are different conditional quantities.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0725",
+        "math-t-0721",
+        "math-t-0718",
+        "math-t-0729"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "P(data|null) is not P(null|data).",
+          "mechanism": "A significance test controls sampling outcomes under a null law. Type I error, power, confidence coverage and posterior probabilities are different conditional quantities.",
+          "discriminating_observation": "Simulate false-positive rates under the null and interval coverage under misspecification."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "CASELLA",
           "ref": "8",
@@ -1415,22 +1430,7 @@
           "locator_level": "toc_only",
           "why": "9: Interval Estimation · printed p. 417"
         }
-      ],
-      "term_ids": [
-        "math-t-0725",
-        "math-t-0721",
-        "math-t-0718",
-        "math-t-0729"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "P(data|null) is not P(null|data).",
-          "mechanism": "A significance test controls sampling outcomes under a null law. Type I error, power, confidence coverage and posterior probabilities are different conditional quantities.",
-          "discriminating_observation": "Simulate false-positive rates under the null and interval coverage under misspecification."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     }
   ],
   "source_coverage": {

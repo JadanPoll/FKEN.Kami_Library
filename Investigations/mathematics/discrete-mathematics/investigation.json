@@ -1996,7 +1996,21 @@
       "mechanism_explanation": "Partial orders need not compare every pair; their intervals and incidence algebras permit cumulative aggregation and Möbius inversion. Maximal elements are distinct from greatest elements.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0049",
+        "math-t-0273",
+        "math-t-0276"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "A directed relation becomes an order only with specified reflexivity, antisymmetry and transitivity.",
+          "mechanism": "Partial orders need not compare every pair; their intervals and incidence algebras permit cumulative aggregation and Möbius inversion. Maximal elements are distinct from greatest elements.",
+          "discriminating_observation": "Use the divisors of twelve as a poset and compute greatest lower bounds."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "STANLEY",
           "ref": "3.1",
@@ -2027,21 +2041,7 @@
           "locator_level": "toc_only",
           "why": "14: Order · printed p. 45"
         }
-      ],
-      "term_ids": [
-        "math-t-0049",
-        "math-t-0273",
-        "math-t-0276"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "A directed relation becomes an order only with specified reflexivity, antisymmetry and transitivity.",
-          "mechanism": "Partial orders need not compare every pair; their intervals and incidence algebras permit cumulative aggregation and Möbius inversion. Maximal elements are distinct from greatest elements.",
-          "discriminating_observation": "Use the divisors of twelve as a poset and compute greatest lower bounds."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-ARITH",
@@ -2052,7 +2052,22 @@
       "mechanism_explanation": "Divisibility, congruences, prime distribution and multiplicative arithmetic functions compress number-theoretic problems. Congruence obstructions are powerful negative certificates, not sufficient positive witnesses.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0209",
+        "math-t-0204",
+        "math-t-0211",
+        "math-t-0233"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Satisfying several residue constraints need not solve the original Diophantine equation.",
+          "mechanism": "Divisibility, congruences, prime distribution and multiplicative arithmetic functions compress number-theoretic problems. Congruence obstructions are powerful negative certificates, not sufficient positive witnesses.",
+          "discriminating_observation": "Rule out a Diophantine solution modulo a small prime and contrast a modularly feasible non-solution."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "HARDY",
           "ref": "V",
@@ -2083,22 +2098,7 @@
           "locator_level": "toc_only",
           "why": "XXIV: Geometry of Numbers · printed p. 523"
         }
-      ],
-      "term_ids": [
-        "math-t-0209",
-        "math-t-0204",
-        "math-t-0211",
-        "math-t-0233"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Satisfying several residue constraints need not solve the original Diophantine equation.",
-          "mechanism": "Divisibility, congruences, prime distribution and multiplicative arithmetic functions compress number-theoretic problems. Congruence obstructions are powerful negative certificates, not sufficient positive witnesses.",
-          "discriminating_observation": "Rule out a Diophantine solution modulo a small prime and contrast a modularly feasible non-solution."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-RATIONAL",
@@ -2109,7 +2109,21 @@
       "mechanism_explanation": "Continued fractions and Farey sequences expose rational approximation under denominator constraints; geometry of numbers relates this to lattices.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0223",
+        "math-t-0224",
+        "math-t-0225"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Truncating decimal digits is not generally optimal for a fixed denominator budget.",
+          "mechanism": "Continued fractions and Farey sequences expose rational approximation under denominator constraints; geometry of numbers relates this to lattices.",
+          "discriminating_observation": "Compare continued-fraction convergents and decimals for sqrt(2)."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "HARDY",
           "ref": "III",
@@ -2140,21 +2154,7 @@
           "locator_level": "toc_only",
           "why": "XI: Approximation of Irrationals by Rationals · printed p. 198"
         }
-      ],
-      "term_ids": [
-        "math-t-0223",
-        "math-t-0224",
-        "math-t-0225"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Truncating decimal digits is not generally optimal for a fixed denominator budget.",
-          "mechanism": "Continued fractions and Farey sequences expose rational approximation under denominator constraints; geometry of numbers relates this to lattices.",
-          "discriminating_observation": "Compare continued-fraction convergents and decimals for sqrt(2)."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-COUNT",
@@ -2165,7 +2165,21 @@
       "mechanism_explanation": "Bijections, inclusion–exclusion, the twelvefold way and recurrences encode combinatorial classes. Labeling, order and repetition are part of the question's contract.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0245",
+        "math-t-0265",
+        "math-t-0259"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Labeled boxes and unlabeled boxes can have radically different counts.",
+          "mechanism": "Bijections, inclusion–exclusion, the twelvefold way and recurrences encode combinatorial classes. Labeling, order and repetition are part of the question's contract.",
+          "discriminating_observation": "Count ball-in-box assignments with labels and restrictions changed one at a time."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "STANLEY",
           "ref": "1.9",
@@ -2196,21 +2210,7 @@
           "locator_level": "toc_only",
           "why": "II: Elements of Combinatorial Analysis"
         }
-      ],
-      "term_ids": [
-        "math-t-0245",
-        "math-t-0265",
-        "math-t-0259"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Labeled boxes and unlabeled boxes can have radically different counts.",
-          "mechanism": "Bijections, inclusion–exclusion, the twelvefold way and recurrences encode combinatorial classes. Labeling, order and repetition are part of the question's contract.",
-          "discriminating_observation": "Count ball-in-box assignments with labels and restrictions changed one at a time."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-MOBIUS",
@@ -2221,7 +2221,21 @@
       "mechanism_explanation": "An incidence algebra provides convolution over comparable pairs; Möbius inversion recovers local contributions from cumulative values. Divisor inversion is one special poset.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0275",
+        "math-t-0276",
+        "math-t-0049"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "It is not ordinary numerical reciprocal inversion; it depends on a locally finite ordering.",
+          "mechanism": "An incidence algebra provides convolution over comparable pairs; Möbius inversion recovers local contributions from cumulative values. Divisor inversion is one special poset.",
+          "discriminating_observation": "Invert cumulative counts over subsets, then over integer divisors."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "STANLEY",
           "ref": "3.6",
@@ -2252,21 +2266,7 @@
           "locator_level": "toc_only",
           "why": "XVI: The Arithmetical Functions · printed p. 302"
         }
-      ],
-      "term_ids": [
-        "math-t-0275",
-        "math-t-0276",
-        "math-t-0049"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "It is not ordinary numerical reciprocal inversion; it depends on a locally finite ordering.",
-          "mechanism": "An incidence algebra provides convolution over comparable pairs; Möbius inversion recovers local contributions from cumulative values. Divisor inversion is one special poset.",
-          "discriminating_observation": "Invert cumulative counts over subsets, then over integer divisors."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-GENFUN",
@@ -2277,7 +2277,21 @@
       "mechanism_explanation": "Generating functions encode counts as coefficients. Stanley's transfer-matrix method encodes allowed finite-state transitions as directed paths, counted through matrix powers; formal power series need not analytically converge.",
       "status": "research_active",
       "evidence_status": "source_section_inspected",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0283",
+        "math-t-0290",
+        "math-t-0287"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "An encoding only counts intended objects if states/transitions preserve the relevant restrictions.",
+          "mechanism": "Generating functions encode counts as coefficients. Stanley's transfer-matrix method encodes allowed finite-state transitions as directed paths, counted through matrix powers; formal power series need not analytically converge.",
+          "discriminating_observation": "Count short binary strings avoiding a forbidden pattern by both enumeration and a transition matrix."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "STANLEY",
           "ref": "4.7",
@@ -2308,21 +2322,7 @@
           "locator_level": "toc_only",
           "why": "XI: Integral-Valued Variables; Generating Functions · printed p. 264"
         }
-      ],
-      "term_ids": [
-        "math-t-0283",
-        "math-t-0290",
-        "math-t-0287"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "An encoding only counts intended objects if states/transitions preserve the relevant restrictions.",
-          "mechanism": "Generating functions encode counts as coefficients. Stanley's transfer-matrix method encodes allowed finite-state transitions as directed paths, counted through matrix powers; formal power series need not analytically converge.",
-          "discriminating_observation": "Count short binary strings avoiding a forbidden pattern by both enumeration and a transition matrix."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-GRAPH",
@@ -2333,7 +2333,22 @@
       "mechanism_explanation": "Paths, matchings, flows, colorings and minor structure solve different global questions about one graph. Choosing the correct edge semantics is a necessary modeling step.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0296",
+        "math-t-0306",
+        "math-t-0319",
+        "math-t-0328"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "A shortest path does not prove high capacity or multiple independent routes.",
+          "mechanism": "Paths, matchings, flows, colorings and minor structure solve different global questions about one graph. Choosing the correct edge semantics is a necessary modeling step.",
+          "discriminating_observation": "Reinterpret the same edges as capacity, conflict and communication links."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "DIESTEL",
           "ref": "1",
@@ -2364,22 +2379,7 @@
           "locator_level": "toc_only",
           "why": "3: Connectivity · printed p. 63"
         }
-      ],
-      "term_ids": [
-        "math-t-0296",
-        "math-t-0306",
-        "math-t-0319",
-        "math-t-0328"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "A shortest path does not prove high capacity or multiple independent routes.",
-          "mechanism": "Paths, matchings, flows, colorings and minor structure solve different global questions about one graph. Choosing the correct edge semantics is a necessary modeling step.",
-          "discriminating_observation": "Reinterpret the same edges as capacity, conflict and communication links."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-FLOW",
@@ -2390,7 +2390,21 @@
       "mechanism_explanation": "Flow capacity and cut size connect via max-flow/min-cut duality; Menger-style statements relate disjoint paths to separators under appropriate graph semantics.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0330",
+        "math-t-0329",
+        "math-t-0325"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Many drawn paths can reuse one capacity-limiting edge or vertex.",
+          "mechanism": "Flow capacity and cut size connect via max-flow/min-cut duality; Menger-style statements relate disjoint paths to separators under appropriate graph semantics.",
+          "discriminating_observation": "Construct a network with many walks but a cut of capacity two."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "DIESTEL",
           "ref": "3.3",
@@ -2411,21 +2425,7 @@
           "locator_level": "toc_only",
           "why": "6: Flows · printed p. 155"
         }
-      ],
-      "term_ids": [
-        "math-t-0330",
-        "math-t-0329",
-        "math-t-0325"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Many drawn paths can reuse one capacity-limiting edge or vertex.",
-          "mechanism": "Flow capacity and cut size connect via max-flow/min-cut duality; Menger-style statements relate disjoint paths to separators under appropriate graph semantics.",
-          "discriminating_observation": "Construct a network with many walks but a cut of capacity two."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     },
     {
       "id": "MATH-MINORS",
@@ -2436,7 +2436,21 @@
       "mechanism_explanation": "Graph minors and tree decompositions identify global structure captured by bounded-width local interfaces. Forbidden minors constrain possible graph families.",
       "status": "research_active",
       "evidence_status": "table_of_contents_lead",
-      "source_sections": [
+      "term_ids": [
+        "math-t-0345",
+        "math-t-0348",
+        "math-t-0347"
+      ],
+      "technical_distinctions": [
+        {
+          "contrast": "Sparse edges alone do not guarantee low treewidth; minor and induced subgraph are different operations.",
+          "mechanism": "Graph minors and tree decompositions identify global structure captured by bounded-width local interfaces. Forbidden minors constrain possible graph families.",
+          "discriminating_observation": "Compare dynamic programming on a long path and a clique."
+        }
+      ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "references": [
         {
           "source_id": "DIESTEL",
           "ref": "12.6",
@@ -2457,21 +2471,7 @@
           "locator_level": "toc_only",
           "why": "12.7: The graph minor theorem(⇤) · printed p. 396"
         }
-      ],
-      "term_ids": [
-        "math-t-0345",
-        "math-t-0348",
-        "math-t-0347"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Sparse edges alone do not guarantee low treewidth; minor and induced subgraph are different operations.",
-          "mechanism": "Graph minors and tree decompositions identify global structure captured by bounded-width local interfaces. Forbidden minors constrain possible graph families.",
-          "discriminating_observation": "Compare dynamic programming on a long path and a clique."
-        }
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual"
+      ]
     }
   ],
   "source_coverage": {
