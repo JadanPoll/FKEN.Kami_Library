@@ -17,7 +17,6 @@ Minimal investigation example (illustrative, not a finding):
   "id": "example",
   "title": "A book",
   "sources": [{"id":"B1","title":"Book title","url":"https://example.org/book"}],
-  "curiosity_atlas": {},
   "nodes": [{
     "id":"Q1",
     "entry":true,
@@ -28,7 +27,7 @@ Minimal investigation example (illustrative, not a finding):
 }
 ```
 
-All questions and technical studies live in one `nodes` list. `entry:true` makes a question available in the book browser; it is not a separate record or a different kind of knowledge. `curiosity_atlas` holds only optional grouping and redirects; never store a second entries list. Only add fields when they do real work. Use optional families + family_id for meaningful grouping; term_ids for actual retrieval; applied_challenge:true and worked_solution (same block format as answer) for composed tacits. Answers may contain strings, {"heading":"..."}, {"code":"..."}. An ordinary question is itself a node. It needs no separate technical node, bridge, classification, status or synthetic wrapper. An open question need not pretend to be answered.
+All questions and technical studies live in one `nodes` list. `entry:true` makes a question available in the book browser; it is not a separate record or a different kind of knowledge. Optional `curiosity_atlas` holds only grouping and redirects; never store a second entries list. Only add fields when they do real work. Use optional families + family_id for meaningful grouping; term_ids for actual retrieval; applied_challenge:true and worked_solution (same block format as answer) for composed tacits. Answers may contain strings, {"heading":"..."}, {"code":"..."}. An ordinary question is itself a node. It needs no separate technical node, bridge, classification, status or synthetic wrapper. An open question need not pretend to be answered.
 
 Use `parent_id` for deeper questions and `target_ids` for reuse of independently meaningful canonical nodes, which can themselves own references. The expandable article outline is derived from these links. Named scopes may select node IDs, but never maintain a parallel parent_overrides tree. The viewer follows direct targets without a bridge. Only use navigation_bridges for genuinely different conditional alternatives; never duplicate the same target or reference merely to render it. Source identity belongs in sources; a passage belongs on the question or mechanism that actually uses it. Every passage locator uses `references` on its owning record (including conditional choices or an evidence record). References use source_id, section/locator, printed_page_start or pages, and level (inspected or toc_only) where known; optional kind distinguishes candidate, certificate or assignment contexts. Never use source_sections, section_targets, candidate_references, or nested certificate.references for new knowledge. Keep edition, uncertainty, and printed-vs-PDF numbering clear. Performance models and worked examples are not experimental evidence.
 

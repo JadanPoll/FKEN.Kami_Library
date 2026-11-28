@@ -2426,7 +2426,24 @@
         "description": "Asynchronous copy, tensor fragments, accelerator coordination"
       }
     ],
-    "entry_policy": "Questions and applied challenges are separate entrances into canonical mechanisms; glossary terms can exist independently."
+    "entry_policy": "Questions and applied challenges share one record list. Vocabulary may grow independently.",
+    "redirects": {
+      "PTX-PORT": "PTX-CURI-PORT",
+      "PTX-THREAD": "PTX-CURI-THREAD",
+      "PTX-DIVERGE": "PTX-CURI-DIVERGE",
+      "PTX-REG": "PTX-CURI-REG",
+      "PTX-ADDR": "PTX-CURI-ADDR",
+      "PTX-LAYOUT": "PTX-CURI-LAYOUT",
+      "PTX-CACHE": "PTX-CURI-CACHE",
+      "PTX-TENSOR": "PTX-CURI-TENSOR",
+      "PTX-SHUFFLE": "PTX-CURI-SHUFFLE",
+      "PTX-HIST": "PTX-CURI-HIST",
+      "PTX-ORDER": "PTX-CURI-ORDER",
+      "PTX-NUM": "PTX-CURI-NUM",
+      "PTX-PIPE": "PTX-CURI-PIPE",
+      "PTX-MMA": "PTX-CURI-MMA",
+      "PTX-SPARSE": "PTX-CURI-SPARSE"
+    }
   },
   "nodes": [
     {
@@ -2440,13 +2457,9 @@
       "mechanism_explanation": "Separate the virtual-machine contract, execution geometry, memory movement, communication, arithmetic and target-specific accelerator paths."
     },
     {
-      "id": "PTX-PORT",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-PORT",
+      "family_id": "execution",
       "question": "Why can the same GPU program survive a new generation of NVIDIA chips?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "PTX is a contract between code generators and the target-specific compiler, not the binary instruction stream the GPU executes. A compiler can emit virtual registers, arithmetic and memory operations, then another stage chooses native instructions and physical registers for a particular target. That is why a PTX listing is valuable even when the final machine code looks different.",
       "term_ids": [
         "ptx-t-0001",
         "ptx-t-0002",
@@ -2454,6 +2467,13 @@
         "ptx-t-0004",
         "ptx-t-0005"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "PTX is a contract between code generators and the target-specific compiler, not the binary instruction stream the GPU executes. A compiler can emit virtual registers, arithmetic and memory operations, then another stage chooses native instructions and physical registers for a particular target. That is why a PTX listing is valuable even when the final machine code looks different.",
+        "Portability is conditional: an instruction can require a minimum ISA version or a particular architecture or feature family. Compare the .version and .target directives and the instruction's target notes before treating newer PTX as executable on older hardware. To investigate an optimization, inspect both emitted PTX and native disassembly; one PTX instruction need not correspond to one native instruction."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -2479,16 +2499,15 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-THREAD",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-THREAD",
+      "family_id": "execution",
       "question": "How do a million pixels get assigned to GPU threads without a million separate programs?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "Each thread runs the same kernel but reads its position in the launch hierarchy. In a one-dimensional launch, i = blockIdx.x × blockDim.x + threadIdx.x; in PTX the corresponding registers are %ctaid.x, %ntid.x and %tid.x. For 1,000 pixels with blocks of 256, four blocks cover 1,024 positions; guard i < 1000 so the surplus threads do not touch invalid pixels.",
       "term_ids": [
         "ptx-t-0006",
         "ptx-t-0007",
@@ -2496,6 +2515,13 @@
         "ptx-t-0014",
         "ptx-t-0009"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Each thread runs the same kernel but reads its position in the launch hierarchy. In a one-dimensional launch, i = blockIdx.x × blockDim.x + threadIdx.x; in PTX the corresponding registers are %ctaid.x, %ntid.x and %tid.x. For 1,000 pixels with blocks of 256, four blocks cover 1,024 positions; guard i < 1000 so the surplus threads do not touch invalid pixels.",
+        "A CTA is also a cooperation boundary, not merely an indexing convenience. Threads within it can cooperate through shared storage and synchronization. Cluster-capable targets expose an additional grouping of CTAs. Choose geometry based on what data must be shared, not just the total number of arithmetic operations."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -2545,16 +2571,15 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-DIVERGE",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-DIVERGE",
+      "family_id": "execution",
       "question": "What happens when half the threads in a warp take a different branch?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "Picture 32 lanes thresholding pixels. If sixteen take an expensive branch and sixteen do not, SIMT hardware may issue instructions for different active subsets; useful work per issued instruction can fall. Predication expresses conditional execution without necessarily branching, but does not make disabled lanes perform useful work.",
       "term_ids": [
         "ptx-t-0009",
         "ptx-t-0010",
@@ -2562,6 +2587,13 @@
         "ptx-t-0013",
         "ptx-t-0011"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Picture 32 lanes thresholding pixels. If sixteen take an expensive branch and sixteen do not, SIMT hardware may issue instructions for different active subsets; useful work per issued instruction can fall. Predication expresses conditional execution without necessarily branching, but does not make disabled lanes perform useful work.",
+        "Volta and later maintain per-thread execution state and regroup threads into SIMT units. This is not a promise of independent scalar cores or implicit synchronization between lanes. If neighboring threads exchange a value after divergent work, use the appropriate explicit collective and participation contract. A useful experiment compares clustered versus randomly distributed predicates at equal branch counts."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -2595,22 +2627,28 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-REG",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-REG",
+      "family_id": "execution",
       "question": "Why can giving each GPU thread more temporary variables make the whole kernel slower?",
-      "status": "source_indexed",
-      "evidence_status": "toc_lead_only",
-      "mechanism_explanation": "PTX registers are virtual. The native compiler allocates finite physical registers; a kernel that needs many live values per thread can limit how many warps reside on an SM. If values spill, accesses to thread-private local memory can add traffic. More registers can also remove recomputation or enable reuse, so reducing register count is not automatically beneficial.",
       "term_ids": [
         "ptx-t-0016",
         "ptx-t-0017",
         "ptx-t-0022",
         "ptx-t-0025"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "PTX registers are virtual. The native compiler allocates finite physical registers; a kernel that needs many live values per thread can limit how many warps reside on an SM. If values spill, accesses to thread-private local memory can add traffic. More registers can also remove recomputation or enable reuse, so reducing register count is not automatically beneficial.",
+        "Compare actual register counts, spills, occupancy and time for several tile sizes or unroll factors. PTX alone does not establish register allocation or performance."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -2644,16 +2682,15 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
-      ]
+      ],
+      "evidence_status": "toc_lead_only",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-ADDR",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-ADDR",
+      "family_id": "memory",
       "question": "Can the same pointer refer to global memory in one call and shared memory in another?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "PTX has explicit state spaces as well as generic addresses. Generic addressing maps ranges of addresses to different state spaces; cvta can convert between generic and state-space representations when the address belongs to that space. This makes generic device functions possible while preserving the option to use specific load/store operations.",
       "term_ids": [
         "ptx-t-0026",
         "ptx-t-0027",
@@ -2662,6 +2699,13 @@
         "ptx-t-0022",
         "ptx-t-0024"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "PTX has explicit state spaces as well as generic addresses. Generic addressing maps ranges of addresses to different state spaces; cvta can convert between generic and state-space representations when the address belongs to that space. This makes generic device functions possible while preserving the option to use specific load/store operations.",
+        "Do not confuse a pointer's bit width with its validity in a state space. A shared-memory offset is not automatically a valid global pointer. The owning CTA or cluster, lifetime, alignment and instruction's address-space contract still matter."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -2687,16 +2731,15 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-LAYOUT",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-LAYOUT",
+      "family_id": "memory",
       "question": "Why can reading the same matrix sideways be much slower than reading it row by row?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "The computation may be identical while addresses presented by neighboring lanes differ. With row-major 32-bit elements, adjacent lanes reading adjacent columns access a compact 128-byte span; reading down a column with a wide row stride scatters addresses. The precise global transaction count depends on the hardware and alignment.",
       "term_ids": [
         "ptx-t-0030",
         "ptx-t-0031",
@@ -2704,6 +2747,13 @@
         "ptx-t-0034",
         "ptx-t-0032"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "The computation may be identical while addresses presented by neighboring lanes differ. With row-major 32-bit elements, adjacent lanes reading adjacent columns access a compact 128-byte span; reading down a column with a wide row stride scatters addresses. The precise global transaction count depends on the hardware and alignment.",
+        "A transpose tile can turn both global reads and writes into contiguous patterns by rearranging data in shared memory. But shared storage has banks: a column access can cause contention even after global accesses have improved. Padding or a compatible swizzled layout can change the bank mapping. PTX specifies tensor swizzle modes; device-specific transaction and bank behavior needs separate measurement."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -2745,22 +2795,28 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-CACHE",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-CACHE",
+      "family_id": "memory",
       "question": "Can I fix a stale GPU read by changing the cache modifier on a load?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "Cache modifiers express performance preferences, not a new memory-consistency contract. A producer writing a payload and then a flag needs an appropriate release/acquire relationship with the consumer, including compatible scope and an observation of the published flag. Changing .ca to .cg is not a general correctness fix.",
       "term_ids": [
         "ptx-t-0032",
         "ptx-t-0048",
         "ptx-t-0049",
         "ptx-t-0054"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Cache modifiers express performance preferences, not a new memory-consistency contract. A producer writing a payload and then a flag needs an appropriate release/acquire relationship with the consumer, including compatible scope and an observation of the published flag. Changing .ca to .cg is not a general correctness fix.",
+        "This distinction is powerful because it separates performance knobs from guarantees. If results are wrong, establish the ordering protocol first; then measure cache choices with an equivalent correct program."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -2786,16 +2842,15 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-TENSOR",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-TENSOR",
+      "family_id": "memory",
       "question": "Could a GPU fetch a whole convolution window without every thread computing its own addresses?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "Tensor maps describe multidimensional data, including layout and supported access parameters. Tensor copy operations can express a tile or an im2col-style view, so the movement operation can generate a structured set of addresses rather than relying on every consumer to calculate its own scalar load.",
       "term_ids": [
         "ptx-t-0033",
         "ptx-t-0035",
@@ -2804,6 +2859,13 @@
         "ptx-t-0034",
         "ptx-t-0077"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Tensor maps describe multidimensional data, including layout and supported access parameters. Tensor copy operations can express a tile or an im2col-style view, so the movement operation can generate a structured set of addresses rather than relying on every consumer to calculate its own scalar load.",
+        "For convolution, the logical window may overlap its neighbors or extend outside the image. Tensor access modes define traversal and boundary behavior; shared layout must also match the next consumer. A descriptor is a compact contract between storage, transfer and computation, not a generic promise that every convolution shape is supported."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -2845,22 +2907,28 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-SHUFFLE",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-SHUFFLE",
+      "family_id": "communication",
       "question": "Can 32 threads sum their numbers without writing them all into shared memory?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "Within a full warp, each lane can exchange register values through shfl.sync. To sum 32 numbers, use offsets 16, 8, 4, 2 and 1 with downward shuffles and add only valid partner values. Lane zero then holds the total. The data moves between lane registers without the programmer staging every step in shared memory.",
       "term_ids": [
         "ptx-t-0040",
         "ptx-t-0015",
         "ptx-t-0013",
         "ptx-t-0043"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Within a full warp, each lane can exchange register values through shfl.sync. To sum 32 numbers, use offsets 16, 8, 4, 2 and 1 with downward shuffles and add only valid partner values. Lane zero then holds the total. The data moves between lane registers without the programmer staging every step in shared memory.",
+        "The member mask and participation rules matter. An out-of-range or inactive source is not a general zero-padding mechanism. For partial input, initialize inactive data positions to zero while keeping all participating lanes executing the collective, or design a correctly masked reduction. Across multiple warps a second cooperation stage is required."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -2878,22 +2946,28 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-HIST",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-HIST",
+      "family_id": "communication",
       "question": "What happens if a thousand threads try to increment the same histogram bin?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "A read-add-write sequence can lose updates when two threads read the same old count. An atomic add makes the update indivisible at the required scope. Correctness does not eliminate contention: a popular bin is still a shared destination.",
       "term_ids": [
         "ptx-t-0046",
         "ptx-t-0042",
         "ptx-t-0021",
         "ptx-t-0047"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A read-add-write sequence can lose updates when two threads read the same old count. An atomic add makes the update indivisible at the required scope. Correctness does not eliminate contention: a popular bin is still a shared destination.",
+        "Aggregate identical keys within a warp or build private CTA histograms, then merge. This exchanges memory footprint and merge work for fewer contended global updates. Uniform random inputs and a single hot bin can lead to radically different best designs."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -2927,16 +3001,15 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-ORDER",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-ORDER",
+      "family_id": "communication",
       "question": "How can a GPU thread know that another thread's data is actually ready?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "A flag is not enough merely because its source-code write follows the payload write. A release operation on the flag and a compatible acquire observing the publication establish the required ordering in the specified scope, assuming the other memory-model conditions hold. A .cta scope is insufficient for unrelated CTAs.",
       "term_ids": [
         "ptx-t-0047",
         "ptx-t-0048",
@@ -2945,6 +3018,13 @@
         "ptx-t-0053",
         "ptx-t-0051"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A flag is not enough merely because its source-code write follows the payload write. A release operation on the flag and a compatible acquire observing the publication establish the required ordering in the specified scope, assuming the other memory-model conditions hold. A .cta scope is insufficient for unrelated CTAs.",
+        "Synchronization has multiple dimensions: which threads, which memory operations, what ordering and which access proxy. A fence orders operations; it is not by itself a rendezvous or a guarantee another CTA will be scheduled. For independent blocks, use a launch boundary where a spinning consumer could prevent progress."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -3002,16 +3082,15 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-NUM",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-NUM",
+      "family_id": "arithmetic",
       "question": "Why can two GPUs produce slightly different answers to the same dot product?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "Floating-point addition is not associative. A parallel reduction changes grouping, and fused multiply-add rounds the combined product and sum once rather than rounding two separate operations. Lower-precision inputs, accumulator format, subnormal handling and conversion modes can further change results.",
       "term_ids": [
         "ptx-t-0058",
         "ptx-t-0059",
@@ -3020,6 +3099,13 @@
         "ptx-t-0072",
         "ptx-t-0067"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Floating-point addition is not associative. A parallel reduction changes grouping, and fused multiply-add rounds the combined product and sum once rather than rounding two separate operations. Lower-precision inputs, accumulator format, subnormal handling and conversion modes can further change results.",
+        "For example, in ordinary FP32 rounding, (1e8 + 1) − 1e8 may give zero while (1e8 − 1e8) + 1 gives one. Both orders represent the same real expression. A robust comparison specifies tolerances, input range and cancellation cases rather than requiring every kernel to reproduce one sequential order bit-for-bit."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -3061,16 +3147,15 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-PIPE",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-PIPE",
+      "family_id": "pipeline",
       "question": "Can the GPU load tomorrow's tile while it computes today's tile?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "An asynchronous copy starts a transfer while the issuing thread continues. Two disjoint buffers let computation consume tile k while a transfer fills tile k+1. In an ideal steady state, per-tile time approaches max(copy time, compute time) rather than their sum.",
       "term_ids": [
         "ptx-t-0075",
         "ptx-t-0076",
@@ -3078,6 +3163,13 @@
         "ptx-t-0080",
         "ptx-t-0079"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "An asynchronous copy starts a transfer while the issuing thread continues. Two disjoint buffers let computation consume tile k while a transfer fills tile k+1. In an ideal steady state, per-tile time approaches max(copy time, compute time) rather than their sum.",
+        "Issuing does not mean completion. PTX provides async groups and mbarrier-based completion, depending on the operation. Wait for the relevant completion and ensure visibility to all consumers; do not reuse a buffer while an outstanding transfer or consumer still owns it. More buffers consume shared memory and can reduce residency."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -3103,16 +3195,15 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-MMA",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-MMA",
+      "family_id": "pipeline",
       "question": "How can one matrix multiply instruction involve dozens of threads?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "A matrix instruction is a collective contract: participating lanes hold defined fragments of input and accumulator matrices, or use the prescribed shared/tensor-memory descriptors. Together they issue an operation corresponding to D = A×B+C. The arrangement of values across lanes matters; a lane does not necessarily own a full output row.",
       "term_ids": [
         "ptx-t-0081",
         "ptx-t-0089",
@@ -3122,6 +3213,13 @@
         "ptx-t-0088",
         "ptx-t-0090"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "A matrix instruction is a collective contract: participating lanes hold defined fragments of input and accumulator matrices, or use the prescribed shared/tensor-memory descriptors. Together they issue an operation corresponding to D = A×B+C. The arrangement of values across lanes matters; a lane does not necessarily own a full output row.",
+        "PTX documents different interfaces for warp-level mma, asynchronous warpgroup operations and fifth-generation TensorCore operations. They are not interchangeable spellings. A target-specific kernel must respect shape, operand layout, datatype, participation and completion requirements. The fifth-generation interface even exposes explicitly allocated tensor memory."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -3155,22 +3253,28 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "inspected"
         }
-      ]
+      ],
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
-      "id": "PTX-SPARSE",
-      "parent_id": "PTX-ROOT",
-      "kind": "design_study",
+      "id": "PTX-CURI-SPARSE",
+      "family_id": "pipeline",
       "question": "Can a GPU avoid multiplying by zeros without becoming slower from bookkeeping?",
-      "status": "source_indexed",
-      "evidence_status": "source_section_inspected",
-      "mechanism_explanation": "Sparse matrix acceleration depends on the representation. The sparse MMA family expects a supported structured sparsity pattern and associated metadata; arbitrary zeros in a dense array do not automatically make the instruction skip work. Compressing the supported operand and supplying position metadata allows the instruction to reconstruct the intended products.",
       "term_ids": [
         "ptx-t-0085",
         "ptx-t-0089",
         "ptx-t-0073",
         "ptx-t-0072"
       ],
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "answer": [
+        "Sparse matrix acceleration depends on the representation. The sparse MMA family expects a supported structured sparsity pattern and associated metadata; arbitrary zeros in a dense array do not automatically make the instruction skip work. Compressing the supported operand and supplying position metadata allows the instruction to reconstruct the intended products.",
+        "The tradeoff is not simply zero count versus FLOPs. Check whether the workload already obeys the required pattern, whether pruning changes results, how much packing costs, and whether the target supports the intended sparse instruction. Compare end-to-end time and numerical quality, not just theoretical tensor operation count."
+      ],
+      "entry": true,
       "references": [
         {
           "source_id": "PTX-9.2",
@@ -3188,347 +3292,19 @@
           "page_scheme": "Printed book pages; not PDF viewer offsets",
           "level": "toc_only"
         }
-      ]
-    },
-    {
-      "id": "PTX-CURI-PORT",
-      "family_id": "execution",
-      "question": "Why can the same GPU program survive a new generation of NVIDIA chips?",
-      "target_ids": [
-        "PTX-PORT"
       ],
-      "term_ids": [
-        "ptx-t-0001",
-        "ptx-t-0002",
-        "ptx-t-0003",
-        "ptx-t-0004",
-        "ptx-t-0005"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "PTX is a contract between code generators and the target-specific compiler, not the binary instruction stream the GPU executes. A compiler can emit virtual registers, arithmetic and memory operations, then another stage chooses native instructions and physical registers for a particular target. That is why a PTX listing is valuable even when the final machine code looks different.",
-        "Portability is conditional: an instruction can require a minimum ISA version or a particular architecture or feature family. Compare the .version and .target directives and the instruction's target notes before treating newer PTX as executable on older hardware. To investigate an optimization, inspect both emitted PTX and native disassembly; one PTX instruction need not correspond to one native instruction."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-THREAD",
-      "family_id": "execution",
-      "question": "How do a million pixels get assigned to GPU threads without a million separate programs?",
-      "target_ids": [
-        "PTX-THREAD"
-      ],
-      "term_ids": [
-        "ptx-t-0006",
-        "ptx-t-0007",
-        "ptx-t-0008",
-        "ptx-t-0014",
-        "ptx-t-0009"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "Each thread runs the same kernel but reads its position in the launch hierarchy. In a one-dimensional launch, i = blockIdx.x × blockDim.x + threadIdx.x; in PTX the corresponding registers are %ctaid.x, %ntid.x and %tid.x. For 1,000 pixels with blocks of 256, four blocks cover 1,024 positions; guard i < 1000 so the surplus threads do not touch invalid pixels.",
-        "A CTA is also a cooperation boundary, not merely an indexing convenience. Threads within it can cooperate through shared storage and synchronization. Cluster-capable targets expose an additional grouping of CTAs. Choose geometry based on what data must be shared, not just the total number of arithmetic operations."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-DIVERGE",
-      "family_id": "execution",
-      "question": "What happens when half the threads in a warp take a different branch?",
-      "target_ids": [
-        "PTX-DIVERGE"
-      ],
-      "term_ids": [
-        "ptx-t-0009",
-        "ptx-t-0010",
-        "ptx-t-0012",
-        "ptx-t-0013",
-        "ptx-t-0011"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "Picture 32 lanes thresholding pixels. If sixteen take an expensive branch and sixteen do not, SIMT hardware may issue instructions for different active subsets; useful work per issued instruction can fall. Predication expresses conditional execution without necessarily branching, but does not make disabled lanes perform useful work.",
-        "Volta and later maintain per-thread execution state and regroup threads into SIMT units. This is not a promise of independent scalar cores or implicit synchronization between lanes. If neighboring threads exchange a value after divergent work, use the appropriate explicit collective and participation contract. A useful experiment compares clustered versus randomly distributed predicates at equal branch counts."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-REG",
-      "family_id": "execution",
-      "question": "Why can giving each GPU thread more temporary variables make the whole kernel slower?",
-      "target_ids": [
-        "PTX-REG"
-      ],
-      "term_ids": [
-        "ptx-t-0016",
-        "ptx-t-0017",
-        "ptx-t-0022",
-        "ptx-t-0025"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "PTX registers are virtual. The native compiler allocates finite physical registers; a kernel that needs many live values per thread can limit how many warps reside on an SM. If values spill, accesses to thread-private local memory can add traffic. More registers can also remove recomputation or enable reuse, so reducing register count is not automatically beneficial.",
-        "Compare actual register counts, spills, occupancy and time for several tile sizes or unroll factors. PTX alone does not establish register allocation or performance."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-ADDR",
-      "family_id": "memory",
-      "question": "Can the same pointer refer to global memory in one call and shared memory in another?",
-      "target_ids": [
-        "PTX-ADDR"
-      ],
-      "term_ids": [
-        "ptx-t-0026",
-        "ptx-t-0027",
-        "ptx-t-0020",
-        "ptx-t-0021",
-        "ptx-t-0022",
-        "ptx-t-0024"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "PTX has explicit state spaces as well as generic addresses. Generic addressing maps ranges of addresses to different state spaces; cvta can convert between generic and state-space representations when the address belongs to that space. This makes generic device functions possible while preserving the option to use specific load/store operations.",
-        "Do not confuse a pointer's bit width with its validity in a state space. A shared-memory offset is not automatically a valid global pointer. The owning CTA or cluster, lifetime, alignment and instruction's address-space contract still matter."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-LAYOUT",
-      "family_id": "memory",
-      "question": "Why can reading the same matrix sideways be much slower than reading it row by row?",
-      "target_ids": [
-        "PTX-LAYOUT"
-      ],
-      "term_ids": [
-        "ptx-t-0030",
-        "ptx-t-0031",
-        "ptx-t-0028",
-        "ptx-t-0034",
-        "ptx-t-0032"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "The computation may be identical while addresses presented by neighboring lanes differ. With row-major 32-bit elements, adjacent lanes reading adjacent columns access a compact 128-byte span; reading down a column with a wide row stride scatters addresses. The precise global transaction count depends on the hardware and alignment.",
-        "A transpose tile can turn both global reads and writes into contiguous patterns by rearranging data in shared memory. But shared storage has banks: a column access can cause contention even after global accesses have improved. Padding or a compatible swizzled layout can change the bank mapping. PTX specifies tensor swizzle modes; device-specific transaction and bank behavior needs separate measurement."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-CACHE",
-      "family_id": "memory",
-      "question": "Can I fix a stale GPU read by changing the cache modifier on a load?",
-      "target_ids": [
-        "PTX-CACHE"
-      ],
-      "term_ids": [
-        "ptx-t-0032",
-        "ptx-t-0048",
-        "ptx-t-0049",
-        "ptx-t-0054"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "Cache modifiers express performance preferences, not a new memory-consistency contract. A producer writing a payload and then a flag needs an appropriate release/acquire relationship with the consumer, including compatible scope and an observation of the published flag. Changing .ca to .cg is not a general correctness fix.",
-        "This distinction is powerful because it separates performance knobs from guarantees. If results are wrong, establish the ordering protocol first; then measure cache choices with an equivalent correct program."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-TENSOR",
-      "family_id": "memory",
-      "question": "Could a GPU fetch a whole convolution window without every thread computing its own addresses?",
-      "target_ids": [
-        "PTX-TENSOR"
-      ],
-      "term_ids": [
-        "ptx-t-0033",
-        "ptx-t-0035",
-        "ptx-t-0036",
-        "ptx-t-0037",
-        "ptx-t-0034",
-        "ptx-t-0077"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "Tensor maps describe multidimensional data, including layout and supported access parameters. Tensor copy operations can express a tile or an im2col-style view, so the movement operation can generate a structured set of addresses rather than relying on every consumer to calculate its own scalar load.",
-        "For convolution, the logical window may overlap its neighbors or extend outside the image. Tensor access modes define traversal and boundary behavior; shared layout must also match the next consumer. A descriptor is a compact contract between storage, transfer and computation, not a generic promise that every convolution shape is supported."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-SHUFFLE",
-      "family_id": "communication",
-      "question": "Can 32 threads sum their numbers without writing them all into shared memory?",
-      "target_ids": [
-        "PTX-SHUFFLE"
-      ],
-      "term_ids": [
-        "ptx-t-0040",
-        "ptx-t-0015",
-        "ptx-t-0013",
-        "ptx-t-0043"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "Within a full warp, each lane can exchange register values through shfl.sync. To sum 32 numbers, use offsets 16, 8, 4, 2 and 1 with downward shuffles and add only valid partner values. Lane zero then holds the total. The data moves between lane registers without the programmer staging every step in shared memory.",
-        "The member mask and participation rules matter. An out-of-range or inactive source is not a general zero-padding mechanism. For partial input, initialize inactive data positions to zero while keeping all participating lanes executing the collective, or design a correctly masked reduction. Across multiple warps a second cooperation stage is required."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-HIST",
-      "family_id": "communication",
-      "question": "What happens if a thousand threads try to increment the same histogram bin?",
-      "target_ids": [
-        "PTX-HIST"
-      ],
-      "term_ids": [
-        "ptx-t-0046",
-        "ptx-t-0042",
-        "ptx-t-0021",
-        "ptx-t-0047"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "A read-add-write sequence can lose updates when two threads read the same old count. An atomic add makes the update indivisible at the required scope. Correctness does not eliminate contention: a popular bin is still a shared destination.",
-        "Aggregate identical keys within a warp or build private CTA histograms, then merge. This exchanges memory footprint and merge work for fewer contended global updates. Uniform random inputs and a single hot bin can lead to radically different best designs."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-ORDER",
-      "family_id": "communication",
-      "question": "How can a GPU thread know that another thread's data is actually ready?",
-      "target_ids": [
-        "PTX-ORDER"
-      ],
-      "term_ids": [
-        "ptx-t-0047",
-        "ptx-t-0048",
-        "ptx-t-0049",
-        "ptx-t-0050",
-        "ptx-t-0053",
-        "ptx-t-0051"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "A flag is not enough merely because its source-code write follows the payload write. A release operation on the flag and a compatible acquire observing the publication establish the required ordering in the specified scope, assuming the other memory-model conditions hold. A .cta scope is insufficient for unrelated CTAs.",
-        "Synchronization has multiple dimensions: which threads, which memory operations, what ordering and which access proxy. A fence orders operations; it is not by itself a rendezvous or a guarantee another CTA will be scheduled. For independent blocks, use a launch boundary where a spinning consumer could prevent progress."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-NUM",
-      "family_id": "arithmetic",
-      "question": "Why can two GPUs produce slightly different answers to the same dot product?",
-      "target_ids": [
-        "PTX-NUM"
-      ],
-      "term_ids": [
-        "ptx-t-0058",
-        "ptx-t-0059",
-        "ptx-t-0060",
-        "ptx-t-0061",
-        "ptx-t-0072",
-        "ptx-t-0067"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "Floating-point addition is not associative. A parallel reduction changes grouping, and fused multiply-add rounds the combined product and sum once rather than rounding two separate operations. Lower-precision inputs, accumulator format, subnormal handling and conversion modes can further change results.",
-        "For example, in ordinary FP32 rounding, (1e8 + 1) − 1e8 may give zero while (1e8 − 1e8) + 1 gives one. Both orders represent the same real expression. A robust comparison specifies tolerances, input range and cancellation cases rather than requiring every kernel to reproduce one sequential order bit-for-bit."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-PIPE",
-      "family_id": "pipeline",
-      "question": "Can the GPU load tomorrow's tile while it computes today's tile?",
-      "target_ids": [
-        "PTX-PIPE"
-      ],
-      "term_ids": [
-        "ptx-t-0075",
-        "ptx-t-0076",
-        "ptx-t-0052",
-        "ptx-t-0080",
-        "ptx-t-0079"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "An asynchronous copy starts a transfer while the issuing thread continues. Two disjoint buffers let computation consume tile k while a transfer fills tile k+1. In an ideal steady state, per-tile time approaches max(copy time, compute time) rather than their sum.",
-        "Issuing does not mean completion. PTX provides async groups and mbarrier-based completion, depending on the operation. Wait for the relevant completion and ensure visibility to all consumers; do not reuse a buffer while an outstanding transfer or consumer still owns it. More buffers consume shared memory and can reduce residency."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-MMA",
-      "family_id": "pipeline",
-      "question": "How can one matrix multiply instruction involve dozens of threads?",
-      "target_ids": [
-        "PTX-MMA"
-      ],
-      "term_ids": [
-        "ptx-t-0081",
-        "ptx-t-0089",
-        "ptx-t-0083",
-        "ptx-t-0086",
-        "ptx-t-0087",
-        "ptx-t-0088",
-        "ptx-t-0090"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "A matrix instruction is a collective contract: participating lanes hold defined fragments of input and accumulator matrices, or use the prescribed shared/tensor-memory descriptors. Together they issue an operation corresponding to D = A×B+C. The arrangement of values across lanes matters; a lane does not necessarily own a full output row.",
-        "PTX documents different interfaces for warp-level mma, asynchronous warpgroup operations and fifth-generation TensorCore operations. They are not interchangeable spellings. A target-specific kernel must respect shape, operand layout, datatype, participation and completion requirements. The fifth-generation interface even exposes explicitly allocated tensor memory."
-      ],
-      "entry": true
-    },
-    {
-      "id": "PTX-CURI-SPARSE",
-      "family_id": "pipeline",
-      "question": "Can a GPU avoid multiplying by zeros without becoming slower from bookkeeping?",
-      "target_ids": [
-        "PTX-SPARSE"
-      ],
-      "term_ids": [
-        "ptx-t-0085",
-        "ptx-t-0089",
-        "ptx-t-0073",
-        "ptx-t-0072"
-      ],
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "answer": [
-        "Sparse matrix acceleration depends on the representation. The sparse MMA family expects a supported structured sparsity pattern and associated metadata; arbitrary zeros in a dense array do not automatically make the instruction skip work. Compressing the supported operand and supplying position metadata allows the instruction to reconstruct the intended products.",
-        "The tradeoff is not simply zero count versus FLOPs. Check whether the workload already obeys the required pattern, whether pruning changes results, how much packing costs, and whether the target supports the intended sparse instruction. Compare end-to-end time and numerical quality, not just theoretical tensor operation count."
-      ],
-      "entry": true
+      "evidence_status": "source_section_inspected",
+      "status": "source_indexed",
+      "parent_id": "PTX-ROOT"
     },
     {
       "id": "PTX-TACIT-TRANSPOSE",
       "family_id": "memory",
       "question": "My image processing pipeline needs a fast transpose of a 4097 × 4099 float image. How do I make reads and writes efficient without corrupting the edges?",
       "target_ids": [
-        "PTX-LAYOUT",
-        "PTX-THREAD",
-        "PTX-ADDR"
+        "PTX-CURI-LAYOUT",
+        "PTX-CURI-THREAD",
+        "PTX-CURI-ADDR"
       ],
       "term_ids": [
         "ptx-t-0030",
@@ -3558,16 +3334,17 @@
         "For input A with width W=4099, index rW+c; B has width H=4097, index cH+r. Load a tile with neighboring lanes reading consecutive columns, then synchronize the entire CTA and read the transposed shared tile for contiguous output stores. For the common illustrative 32-bank, 4-byte-bank mapping, tile[32][33] maps a column access to different banks instead of one; verify on the actual GPU.",
         "Guard each load by r<H && c<W and each store using its transposed source coordinates. All threads reach the barrier, even when a load is out of bounds. Only store if the corresponding input exists. Compare naive, tiled and padded variants on odd sizes, thin rectangles and large aligned inputs; check every output against the CPU reference and measure kernel time plus effective bandwidth 2HW×4/time. No measured GPU result is asserted."
       ],
-      "entry": true
+      "entry": true,
+      "parent_id": "PTX-ROOT"
     },
     {
       "id": "PTX-TACIT-HISTOGRAM",
       "family_id": "communication",
       "question": "A live vision histogram is fast on random images but stalls when a frame is nearly one color. How would I redesign it?",
       "target_ids": [
-        "PTX-HIST",
-        "PTX-SHUFFLE",
-        "PTX-ORDER"
+        "PTX-CURI-HIST",
+        "PTX-CURI-SHUFFLE",
+        "PTX-CURI-ORDER"
       ],
       "term_ids": [
         "ptx-t-0046",
@@ -3594,17 +3371,18 @@
         "A direct implementation issues N global atomic adds. Give each CTA a 256-bin shared histogram (1 KiB for 32-bit counters), initialize it cooperatively, synchronize, count locally, synchronize and merge nonzero bins into the global histogram. With 4096 CTAs, an all-identical image needs 4096 global merges instead of 1,048,576 global adds, although the local hot bin is still contended.",
         "A further variant groups equal lane keys using match.sync and adds their multiplicity from one elected lane. The value distribution determines whether grouping pays for itself. Test uniform, skewed, constant and sparse images; compare all bin counts and sum=N, then profile time, atomic contention and shared-memory cost."
       ],
-      "entry": true
+      "entry": true,
+      "parent_id": "PTX-ROOT"
     },
     {
       "id": "PTX-TACIT-PIPELINE",
       "family_id": "pipeline",
       "question": "My tiled GEMM spends as long loading data as multiplying it. Can I keep its arithmetic unit busy?",
       "target_ids": [
-        "PTX-PIPE",
-        "PTX-MMA",
-        "PTX-LAYOUT",
-        "PTX-REG"
+        "PTX-CURI-PIPE",
+        "PTX-CURI-MMA",
+        "PTX-CURI-LAYOUT",
+        "PTX-CURI-REG"
       ],
       "term_ids": [
         "ptx-t-0075",
@@ -3639,16 +3417,17 @@
         "Ideal serialized time is 64×(180+220)=25,600 ns. With double buffering, the first copy precedes computation and the remaining copy stages overlap 63 compute stages: 180+64×220=14,260 ns, about 1.80× ideal speedup. This ignores issue overhead, contention, synchronization and residency.",
         "Use two shared buffers; issue and track the next tile only into the free buffer, wait for completion before consuming the current tile, and ensure all consumers finish before reuse. For an asynchronous MMA consumer, completion may be separate from copy completion. Inspect the target-specific group/barrier protocol and report register/shared-memory usage. Verify irregular matrix dimensions, randomized inputs and a reference result; compare synchronous and pipelined versions rather than claiming the modeled gain."
       ],
-      "entry": true
+      "entry": true,
+      "parent_id": "PTX-ROOT"
     },
     {
       "id": "PTX-TACIT-MAILBOX",
       "family_id": "communication",
       "question": "Can one GPU block publish a work item to another without the consumer ever reading half-written data?",
       "target_ids": [
-        "PTX-ORDER",
-        "PTX-CACHE",
-        "PTX-HIST"
+        "PTX-CURI-ORDER",
+        "PTX-CURI-CACHE",
+        "PTX-CURI-HIST"
       ],
       "term_ids": [
         "ptx-t-0047",
@@ -3673,16 +3452,17 @@
         "Use producer payload write followed by a GPU-scope release store of the flag; use a compatible acquire load that reads the published value before reading the payload. With proper address, alignment and proxy conditions the memory ordering protects the payload. Illustrative PTX sequence: producer st.global.u32 [payload], v; st.release.gpu.global.u32 [flag], one; consumer ld.acquire.gpu.global.u32 r, [flag]; test r before payload load.",
         "This is not a reusable queue yet: reuse needs ownership/versioning, and spinning blocks can prevent producer blocks from being scheduled. Compare a launch-boundary implementation, a cooperative launch where supported, and a bounded litmus test; treat successful repetitions as empirical evidence, not a substitute for the memory-model proof."
       ],
-      "entry": true
+      "entry": true,
+      "parent_id": "PTX-ROOT"
     },
     {
       "id": "PTX-TACIT-PRECISION",
       "family_id": "arithmetic",
       "question": "I want a smaller, faster matrix kernel without losing an application's numerical accuracy. How do I choose the precision?",
       "target_ids": [
-        "PTX-NUM",
-        "PTX-MMA",
-        "PTX-SPARSE"
+        "PTX-CURI-NUM",
+        "PTX-CURI-MMA",
+        "PTX-CURI-SPARSE"
       ],
       "term_ids": [
         "ptx-t-0058",
@@ -3711,7 +3491,8 @@
         "Separate input quantization error from accumulation error. Round operands to the candidate format, compute a high-precision reference on those rounded values, and compare it with the kernel result. Then compare the rounded-input reference against the original-input reference; the two differences identify different error mechanisms.",
         "For example FP16 can represent 1 and 2⁻¹⁰ near one, but values closer than its spacing may round together; a FP32 accumulator cannot recover information lost at input conversion. BF16 has fewer fraction bits but greater exponent range. Select tolerance from the application, check target and instruction shape, and include conversion, packing and memory cost in end-to-end timing."
       ],
-      "entry": true
+      "entry": true,
+      "parent_id": "PTX-ROOT"
     }
   ],
   "source_coverage": {
