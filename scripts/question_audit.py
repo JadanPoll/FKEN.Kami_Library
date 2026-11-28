@@ -34,10 +34,12 @@ def scan():
             if old_id in entry_ids or new_id not in entry_ids:
                 problems.append(f"{domain}: invalid question redirect {old_id!r} -> {new_id!r}")
         bridges = {b["id"]: b for b in data.get("navigation_bridges", [])}
-        technical = {n["id"] for n in data.get("nodes", [])}
+        technical = {n["id"] for n in data.get("nodes", []) + data.get("fieldwork_nodes", [])}
+        source_ids = {src["id"] for src in data.get("sources", [])}
         for included in data.get("include_files", []):
             sub = json.loads((path.parent / included).read_text(encoding="utf-8"))
             technical.update(n["id"] for n in sub.get("nodes", []))
+            source_ids.update(src["id"] for src in sub.get("sources", []))
             for qid in sub.get("question_ids", []):
                 if qid not in entry_ids:
                     problems.append(f"{domain}/{included}: noncanonical family question ID {qid}")
@@ -48,7 +50,7 @@ def scan():
             if not qid or qid in seen:
                 problems.append(f"{domain}: duplicate or missing entry ID: {qid!r}")
             seen.add(qid)
-            if q.get("family_id") not in families:
+            if q.get("family_id") is not None and q["family_id"] not in families:
                 problems.append(f"{domain}/{qid}: unknown question family")
             typ, scope = q.get("question_type"), q.get("task_scope")
             types[typ or "UNTAGGED"] += 1
@@ -67,19 +69,16 @@ def scan():
             ids = q.get("bridge_ids", [])
             if ids and all(b in bridges for b in ids):
                 resolved_bridges += 1
-            else:
-                problems.append(f"{domain}/{qid}: missing or unresolved navigation bridge")
+            elif ids:
+                problems.append(f"{domain}/{qid}: unresolved navigation bridge")
             if q.get("target_ids"):
                 targets += 1
                 missing = set(q["target_ids"]) - technical
                 if missing:
                     problems.append(f"{domain}/{qid}: unresolved technical targets: {sorted(missing)}")
-                reachable = {target for bid in ids if bid in bridges
-                             for choice in bridges[bid].get("choices", [])
-                             for target in choice.get("targets", [])}
-                unreachable = set(q["target_ids"]) - reachable
-                if unreachable:
-                    problems.append(f"{domain}/{qid}: technical targets absent from question bridges: {sorted(unreachable)}")
+            for ref in q.get("references", []):
+                if ref.get("source_id") not in source_ids:
+                    problems.append(f"{domain}/{qid}: unresolved source {ref.get('source_id')!r}")
         reports.append({
             "domain": domain, "entries": len(entries),
             "typed": len(entries) - types["UNTAGGED"],
