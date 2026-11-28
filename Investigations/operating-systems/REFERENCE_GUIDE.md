@@ -83,18 +83,18 @@ Use this when you know what you want to inspect and need the chapter. **Page num
 
 ## How this relates to the question tree
 
-The question tree starts from **“I want to build an OS!”** and keeps the childlike questions about running programs, using memory, talking to devices, and making files survive. Each question links to one or more routes in this reference. It does **not** need a separate copy of every chapter. The routes and chapter catalog are reusable across different investigations.
+The question tree starts from **“I want to build an OS!”** and keeps the childlike questions about running programs, using memory, talking to devices, and making files survive. Each question owns its reading references directly. It does **not** need a separate copy of every chapter. Each book owns its chapter and section index, reusable across questions.
 
 **Candidate C references vs established certificates:** A chapter range says where we expect to find clarity. It is not an established conclusion or a certificate that the claim is true. Once we investigate a question, specific passages, findings, limitations and observed behavior can form a certificate.
 
-Structured source of truth: [`investigation.json`](investigation.json), with `chapter_catalog`, `routes`, `cross_source_routes`, `source_catalogs`, `question_nodes`, and `curiosity_atlas` in one file.
+Structured source of truth: [`investigation.json`](investigation.json), with one `nodes` collection containing questions and their references, and `sources[].sections` containing the six source catalogs.
 
 
 ## Embedded-systems and architecture shelf — indexed once
 
 **Source folder:** [Embedded systems and computer architecture](https://drive.google.com/drive/folders/1Yfk9GlplruQzpIsPq7ks3fmMYNz7lFvS). This folder contains three **existing** OS investigation sources: [Making Embedded Systems](https://drive.google.com/file/d/1hU4l-fAivhO7f3b8ZZK58JOPTKysXzhl/view?usp=drivesdk) (MES), [Computer Organization and Design — RISC-V](https://drive.google.com/file/d/1oLtJEtoD_edhxRXXp9NqBg0eqwdHDpjP/view?usp=drivesdk) (COD-RV), and [Computer Organization and Design — ARM](https://drive.google.com/file/d/11keBAs8ZzIym0p4V_QEUfNtgjGH_91EA/view?usp=drivesdk) (COD-ARM). The book identities were already in the canonical JSON; the addition here is the deeper reusable map.
 
-**Navigation convention:** Source catalogs are canonical in [`investigation.json`](investigation.json) under `source_catalogs.MES`, `source_catalogs.COD-RV`, and `source_catalogs.COD-ARM`. The architecture entries below report **printed page starts** transcribed from these exact PDFs' tables of contents; MES chapter starting pages are **not yet established**. They are not PDF-position offsets or verified Kami jumps. Book contents identify *candidate reading locations*; only the selected observations under `source_inspected_observations` were read more closely.
+**Navigation convention:** Source catalogs are canonical in [`investigation.json`](investigation.json) under `sources[].sections` for source IDs `MES`, `COD-RV`, and `COD-ARM`. The architecture entries below report **printed page starts** transcribed from these exact PDFs' tables of contents; MES chapter starting pages are **not yet established**. They are not PDF-position offsets or verified Kami jumps. Book contents identify *candidate reading locations*; only the selected observations under `source_inspected_observations` were read more closely.
 
 ### What each book contributes to the OS question
 
@@ -198,7 +198,7 @@ Both editions use a parallel progression but differ in concrete instruction-set 
 
 ### Long-term retrieval rule
 
-On a future OS question, **search this guide or the canonical `source_catalogs` first**. Reuse the existing `MES`, `COD-RV`, and `COD-ARM` source IDs. Open only the relevant section, record newly inspected mechanism/evidence with its actual page scheme, and update an existing technical node or source route instead of cloning a question tree or reindexing the books. The embedded folder is a *shelf*, not a new independent research database.
+On a future OS question, **search this guide or the canonical source section indexes first**. Reuse the existing `MES`, `COD-RV`, and `COD-ARM` source IDs. Open only the relevant section, record newly inspected mechanism/evidence with its actual page scheme, and update an existing question or technical node's references instead of cloning a question tree or reindexing the books. The embedded folder is a *shelf*, not a new independent research database.
 
 
 ## Linux programming and kernel references
