@@ -975,99 +975,122 @@
     ],
     "entry_policy": "Search through stable concept IDs and natural questions. The glossary has independent breadth and may contain terms with no mapped question; never force every vocabulary term into technical nodes.",
     "redirects": {
-      "NMR-CURI-why-analog:PHYS:0": "neuromorphic-engineering:PHYS:0",
+      "NMR-CURI-why-analog:PHYS:0": "NMR-CURI-why-analog",
       "NMR-CURI-why-analog:PHYS:1": "neuromorphic-engineering:PHYS:1",
-      "NMR-CURI-why-small-current:PHYS:0": "neuromorphic-engineering:PHYS:0",
+      "NMR-CURI-why-small-current:PHYS:0": "NMR-CURI-why-analog",
       "NMR-CURI-why-small-current:PHYS:1": "neuromorphic-engineering:PHYS:1",
-      "NMR-CURI-copy-current:PHYS:0": "neuromorphic-engineering:PHYS:0",
+      "NMR-CURI-copy-current:PHYS:0": "NMR-CURI-why-analog",
       "NMR-CURI-copy-current:PHYS:1": "neuromorphic-engineering:PHYS:1",
-      "NMR-CURI-calculator-circuit:PHYS:0": "neuromorphic-engineering:PHYS:0",
+      "NMR-CURI-calculator-circuit:PHYS:0": "NMR-CURI-why-analog",
       "NMR-CURI-calculator-circuit:PHYS:1": "neuromorphic-engineering:PHYS:1",
-      "NMR-CURI-analog-memory:DYNAMICS:0": "neuromorphic-engineering:DYNAMICS:0",
+      "NMR-CURI-analog-memory:DYNAMICS:0": "NMR-DYNAMICS",
       "NMR-CURI-analog-memory:DYNAMICS:1": "neuromorphic-engineering:DYNAMICS:1",
-      "NMR-CURI-neurons-fire:SPIKES:0": "neuromorphic-engineering:SPIKES:0",
+      "NMR-CURI-neurons-fire:SPIKES:0": "NMR-SPIKE",
       "NMR-CURI-neurons-fire:SPIKES:1": "neuromorphic-engineering:SPIKES:1",
-      "NMR-CURI-not-brain:VALIDATE:0": "neuromorphic-engineering:VALIDATE:0",
-      "NMR-CURI-not-brain:VALIDATE:1": "neuromorphic-engineering:VALIDATE:1",
-      "NMR-CURI-send-spikes:COMM:0": "neuromorphic-engineering:COMM:0",
-      "NMR-CURI-send-spikes:COMM:1": "neuromorphic-engineering:COMM:1",
-      "NMR-CURI-too-many:COMM:0": "neuromorphic-engineering:COMM:0",
-      "NMR-CURI-too-many:COMM:1": "neuromorphic-engineering:COMM:1",
-      "NMR-CURI-spike-timing:COMM:0": "neuromorphic-engineering:COMM:0",
-      "NMR-CURI-spike-timing:COMM:1": "neuromorphic-engineering:COMM:1",
-      "NMR-CURI-no-frames:RETINA:0": "neuromorphic-engineering:RETINA:0",
-      "NMR-CURI-no-frames:RETINA:1": "neuromorphic-engineering:RETINA:1",
-      "NMR-CURI-dvs-noise:RETINA:0": "neuromorphic-engineering:RETINA:0",
-      "NMR-CURI-dvs-noise:RETINA:1": "neuromorphic-engineering:RETINA:1",
-      "NMR-CURI-frame-vs-event:RETINA:0": "neuromorphic-engineering:RETINA:0",
-      "NMR-CURI-frame-vs-event:RETINA:1": "neuromorphic-engineering:RETINA:1",
-      "NMR-CURI-frame-vs-event:VALIDATE:0": "neuromorphic-engineering:VALIDATE:0",
-      "NMR-CURI-frame-vs-event:VALIDATE:1": "neuromorphic-engineering:VALIDATE:1",
-      "NMR-CURI-cochlea:COCHLEA:0": "neuromorphic-engineering:COCHLEA:0",
+      "NMR-CURI-not-brain:VALIDATE:0": "NMR-CURI-better",
+      "NMR-CURI-not-brain:VALIDATE:1": "NMR-VALIDATE",
+      "NMR-CURI-send-spikes:COMM:0": "NMR-CURI-send-spikes",
+      "NMR-CURI-send-spikes:COMM:1": "NMR-CURI-too-many",
+      "NMR-CURI-too-many:COMM:0": "NMR-CURI-send-spikes",
+      "NMR-CURI-too-many:COMM:1": "NMR-CURI-too-many",
+      "NMR-CURI-spike-timing:COMM:0": "NMR-CURI-send-spikes",
+      "NMR-CURI-spike-timing:COMM:1": "NMR-CURI-too-many",
+      "NMR-CURI-no-frames:RETINA:0": "NMR-RETINA",
+      "NMR-CURI-no-frames:RETINA:1": "NMR-CURI-dvs-noise",
+      "NMR-CURI-dvs-noise:RETINA:0": "NMR-RETINA",
+      "NMR-CURI-dvs-noise:RETINA:1": "NMR-CURI-dvs-noise",
+      "NMR-CURI-frame-vs-event:RETINA:0": "NMR-RETINA",
+      "NMR-CURI-frame-vs-event:RETINA:1": "NMR-CURI-dvs-noise",
+      "NMR-CURI-frame-vs-event:VALIDATE:0": "NMR-CURI-better",
+      "NMR-CURI-frame-vs-event:VALIDATE:1": "NMR-VALIDATE",
+      "NMR-CURI-cochlea:COCHLEA:0": "NMR-CURI-cochlea",
       "NMR-CURI-cochlea:COCHLEA:1": "neuromorphic-engineering:COCHLEA:1",
-      "NMR-CURI-visual-motion:VISUAL-MOTION:0": "neuromorphic-engineering:VISUAL-MOTION:0",
-      "NMR-CURI-forget:LEARNING:0": "neuromorphic-engineering:LEARNING:0",
-      "NMR-CURI-forget:LEARNING:1": "neuromorphic-engineering:LEARNING:1",
-      "NMR-CURI-plasticity:LEARNING:0": "neuromorphic-engineering:LEARNING:0",
-      "NMR-CURI-plasticity:LEARNING:1": "neuromorphic-engineering:LEARNING:1",
-      "NMR-CURI-attractor:LEARNING:0": "neuromorphic-engineering:LEARNING:0",
-      "NMR-CURI-attractor:LEARNING:1": "neuromorphic-engineering:LEARNING:1",
-      "NMR-CURI-program-analog:CONFIG:0": "neuromorphic-engineering:CONFIG:0",
-      "NMR-CURI-program-analog:CONFIG:1": "neuromorphic-engineering:CONFIG:1",
-      "NMR-CURI-bias:CONFIG:0": "neuromorphic-engineering:CONFIG:0",
-      "NMR-CURI-bias:CONFIG:1": "neuromorphic-engineering:CONFIG:1",
-      "NMR-CURI-movement:LOCOMOTION:0": "neuromorphic-engineering:LOCOMOTION:0",
+      "NMR-CURI-visual-motion:VISUAL-MOTION:0": "NMR-MOTION",
+      "NMR-CURI-forget:LEARNING:0": "NMR-LEARNING",
+      "NMR-CURI-forget:LEARNING:1": "NMR-LEARNING",
+      "NMR-CURI-plasticity:LEARNING:0": "NMR-LEARNING",
+      "NMR-CURI-plasticity:LEARNING:1": "NMR-LEARNING",
+      "NMR-CURI-attractor:LEARNING:0": "NMR-LEARNING",
+      "NMR-CURI-attractor:LEARNING:1": "NMR-LEARNING",
+      "NMR-CURI-program-analog:CONFIG:0": "NMR-CURI-program-analog",
+      "NMR-CURI-program-analog:CONFIG:1": "NMR-CURI-bias",
+      "NMR-CURI-bias:CONFIG:0": "NMR-CURI-program-analog",
+      "NMR-CURI-bias:CONFIG:1": "NMR-CURI-bias",
+      "NMR-CURI-movement:LOCOMOTION:0": "NMR-LOCOMOTION",
       "NMR-CURI-movement:LOCOMOTION:1": "neuromorphic-engineering:LOCOMOTION:1",
       "NMR-CURI-software:INTEGRATION:0": "neuromorphic-engineering:INTEGRATION:0",
       "NMR-CURI-software:INTEGRATION:1": "neuromorphic-engineering:INTEGRATION:1",
       "NMR-CURI-fpga:INTEGRATION:0": "neuromorphic-engineering:INTEGRATION:0",
       "NMR-CURI-fpga:INTEGRATION:1": "neuromorphic-engineering:INTEGRATION:1",
-      "NMR-CURI-fpga:COMM:0": "neuromorphic-engineering:COMM:0",
-      "NMR-CURI-fpga:COMM:1": "neuromorphic-engineering:COMM:1",
-      "NMR-CURI-scaling:SCALE:0": "neuromorphic-engineering:SCALE:0",
+      "NMR-CURI-fpga:COMM:0": "NMR-CURI-send-spikes",
+      "NMR-CURI-fpga:COMM:1": "NMR-CURI-too-many",
+      "NMR-CURI-scaling:SCALE:0": "NMR-CURI-scaling",
       "NMR-CURI-scaling:SCALE:1": "neuromorphic-engineering:SCALE:1",
-      "NMR-CURI-scaling:COMM:0": "neuromorphic-engineering:COMM:0",
-      "NMR-CURI-scaling:COMM:1": "neuromorphic-engineering:COMM:1",
-      "NMR-CURI-better:VALIDATE:0": "neuromorphic-engineering:VALIDATE:0",
-      "NMR-CURI-better:VALIDATE:1": "neuromorphic-engineering:VALIDATE:1",
-      "NMR-CURI-real-proof:VALIDATE:0": "neuromorphic-engineering:VALIDATE:0",
-      "NMR-CURI-real-proof:VALIDATE:1": "neuromorphic-engineering:VALIDATE:1",
+      "NMR-CURI-scaling:COMM:0": "NMR-CURI-send-spikes",
+      "NMR-CURI-scaling:COMM:1": "NMR-CURI-too-many",
+      "NMR-CURI-better:VALIDATE:0": "NMR-CURI-better",
+      "NMR-CURI-better:VALIDATE:1": "NMR-VALIDATE",
+      "NMR-CURI-real-proof:VALIDATE:0": "NMR-CURI-better",
+      "NMR-CURI-real-proof:VALIDATE:1": "NMR-VALIDATE",
       "NMR-CURI-what-can-build:INTEGRATION:0": "neuromorphic-engineering:INTEGRATION:0",
       "NMR-CURI-what-can-build:INTEGRATION:1": "neuromorphic-engineering:INTEGRATION:1",
-      "NMR-CURI-what-can-build:RETINA:0": "neuromorphic-engineering:RETINA:0",
-      "NMR-CURI-what-can-build:RETINA:1": "neuromorphic-engineering:RETINA:1",
-      "NMR-CURI-what-can-build:LOCOMOTION:0": "neuromorphic-engineering:LOCOMOTION:0",
+      "NMR-CURI-what-can-build:RETINA:0": "NMR-RETINA",
+      "NMR-CURI-what-can-build:RETINA:1": "NMR-CURI-dvs-noise",
+      "NMR-CURI-what-can-build:LOCOMOTION:0": "NMR-LOCOMOTION",
       "NMR-CURI-what-can-build:LOCOMOTION:1": "neuromorphic-engineering:LOCOMOTION:1",
-      "NMR-CURI-zero-events:COMM:0": "neuromorphic-engineering:COMM:0",
-      "NMR-CURI-zero-events:COMM:1": "neuromorphic-engineering:COMM:1",
-      "NMR-CURI-zero-events:VALIDATE:0": "neuromorphic-engineering:VALIDATE:0",
-      "NMR-CURI-zero-events:VALIDATE:1": "neuromorphic-engineering:VALIDATE:1",
-      "NMR-CAP-current-mirror:PHYS:0": "neuromorphic-engineering:PHYS:0:2",
-      "NMR-CAP-aer-traffic:COMM:0": "neuromorphic-engineering:COMM:0:2",
-      "NMR-CAP-aer-traffic:COMM:1": "neuromorphic-engineering:COMM:1:2",
-      "NMR-TACIT-event-burst:COMM:0": "neuromorphic-engineering:COMM:0",
-      "NMR-TACIT-event-burst:COMM:1": "neuromorphic-engineering:COMM:1:2",
+      "NMR-CURI-zero-events:COMM:0": "NMR-CURI-send-spikes",
+      "NMR-CURI-zero-events:COMM:1": "NMR-CURI-too-many",
+      "NMR-CURI-zero-events:VALIDATE:0": "NMR-CURI-better",
+      "NMR-CURI-zero-events:VALIDATE:1": "NMR-VALIDATE",
+      "NMR-CAP-current-mirror:PHYS:0": "NMR-MIRROR",
+      "NMR-CAP-aer-traffic:COMM:0": "NMR-QUEUES",
+      "NMR-CAP-aer-traffic:COMM:1": "NMR-QUEUES",
+      "NMR-TACIT-event-burst:COMM:0": "NMR-CURI-send-spikes",
+      "NMR-TACIT-event-burst:COMM:1": "NMR-QUEUES",
       "NMR-TACIT-event-burst:INTEGRATION:0": "neuromorphic-engineering:INTEGRATION:0:2",
-      "NMR-TACIT-motion-timing:VISUAL-MOTION:0": "neuromorphic-engineering:VISUAL-MOTION:0",
-      "NMR-TACIT-motion-timing:RETINA:0": "neuromorphic-engineering:RETINA:0",
-      "NMR-TACIT-motion-timing:RETINA:1": "neuromorphic-engineering:RETINA:1",
+      "NMR-TACIT-motion-timing:VISUAL-MOTION:0": "NMR-MOTION",
+      "NMR-TACIT-motion-timing:RETINA:0": "NMR-RETINA",
+      "NMR-TACIT-motion-timing:RETINA:1": "NMR-CURI-dvs-noise",
       "NMR-TACIT-motion-timing:INTEGRATION:0": "neuromorphic-engineering:INTEGRATION:0",
-      "NMR-TACIT-retention:DYNAMICS:0": "neuromorphic-engineering:DYNAMICS:0",
-      "NMR-TACIT-retention:CONFIG:0": "neuromorphic-engineering:CONFIG:0",
-      "NMR-TACIT-retention:CONFIG:1": "neuromorphic-engineering:CONFIG:1:2",
-      "NMR-TACIT-retention:PHYS:0": "neuromorphic-engineering:PHYS:0:3",
+      "NMR-TACIT-retention:DYNAMICS:0": "NMR-DYNAMICS",
+      "NMR-TACIT-retention:CONFIG:0": "NMR-CURI-program-analog",
+      "NMR-TACIT-retention:CONFIG:1": "NMR-BIAS",
+      "NMR-TACIT-retention:PHYS:0": "NMR-PHYS",
       "NMR-TACIT-retention:PHYS:1": "neuromorphic-engineering:PHYS:1:2",
-      "NMR-TACIT-event-system:VALIDATE:0": "neuromorphic-engineering:VALIDATE:0",
-      "NMR-TACIT-event-system:VALIDATE:1": "neuromorphic-engineering:VALIDATE:1",
-      "NMR-TACIT-event-system:RETINA:0": "neuromorphic-engineering:RETINA:0",
-      "NMR-TACIT-event-system:RETINA:1": "neuromorphic-engineering:RETINA:1:2",
-      "NMR-TACIT-event-system:COMM:0": "neuromorphic-engineering:COMM:0:2",
-      "NMR-TACIT-event-system:COMM:1": "neuromorphic-engineering:COMM:1",
+      "NMR-TACIT-event-system:VALIDATE:0": "NMR-CURI-better",
+      "NMR-TACIT-event-system:VALIDATE:1": "NMR-VALIDATE",
+      "NMR-TACIT-event-system:RETINA:0": "NMR-RETINA",
+      "NMR-TACIT-event-system:RETINA:1": "NMR-RETINA",
+      "NMR-TACIT-event-system:COMM:0": "NMR-QUEUES",
+      "NMR-TACIT-event-system:COMM:1": "NMR-CURI-too-many",
       "set:physical-computation": "neuromorphic-engineering:question:physical-computation",
       "set:silicon-senses": "neuromorphic-engineering:question:silicon-senses",
       "set:spiking-and-learning": "neuromorphic-engineering:question:spiking-and-learning",
       "set:integrate-devices": "neuromorphic-engineering:question:integrate-devices",
-      "set:scale-and-validate": "neuromorphic-engineering:question:scale-and-validate"
+      "set:scale-and-validate": "neuromorphic-engineering:question:scale-and-validate",
+      "neuromorphic-engineering:PHYS:0": "NMR-CURI-why-analog",
+      "neuromorphic-engineering:DYNAMICS:0": "NMR-DYNAMICS",
+      "neuromorphic-engineering:SPIKES:0": "NMR-SPIKE",
+      "neuromorphic-engineering:VALIDATE:0": "NMR-CURI-better",
+      "neuromorphic-engineering:VALIDATE:1": "NMR-VALIDATE",
+      "neuromorphic-engineering:COMM:0": "NMR-CURI-send-spikes",
+      "neuromorphic-engineering:COMM:1": "NMR-CURI-too-many",
+      "neuromorphic-engineering:RETINA:0": "NMR-RETINA",
+      "neuromorphic-engineering:RETINA:1": "NMR-CURI-dvs-noise",
+      "neuromorphic-engineering:COCHLEA:0": "NMR-CURI-cochlea",
+      "neuromorphic-engineering:VISUAL-MOTION:0": "NMR-MOTION",
+      "neuromorphic-engineering:LEARNING:0": "NMR-LEARNING",
+      "neuromorphic-engineering:LEARNING:1": "NMR-LEARNING",
+      "neuromorphic-engineering:CONFIG:0": "NMR-CURI-program-analog",
+      "neuromorphic-engineering:CONFIG:1": "NMR-CURI-bias",
+      "neuromorphic-engineering:LOCOMOTION:0": "NMR-LOCOMOTION",
+      "neuromorphic-engineering:SCALE:0": "NMR-CURI-scaling",
+      "neuromorphic-engineering:PHYS:0:2": "NMR-MIRROR",
+      "neuromorphic-engineering:COMM:0:2": "NMR-QUEUES",
+      "neuromorphic-engineering:COMM:1:2": "NMR-QUEUES",
+      "neuromorphic-engineering:CONFIG:1:2": "NMR-BIAS",
+      "neuromorphic-engineering:PHYS:0:3": "NMR-PHYS",
+      "neuromorphic-engineering:RETINA:1:2": "NMR-RETINA"
     }
   },
   "nodes": [
@@ -1933,7 +1956,8 @@
       ],
       "term_ids": [
         "nmr-t-0057",
-        "nmr-t-0102"
+        "nmr-t-0102",
+        "nmr-t-0067"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -1943,8 +1967,18 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:PHYS:0",
+        "NMR-PHYS",
+        "NMR-MIRROR",
+        "NMR-ANALOG",
         "neuromorphic-engineering:PHYS:1"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-1989",
+          "ref": "3",
+          "level": "inspected",
+          "why": "Subthreshold, current mirrors and analog current-mode arithmetic; printed p. 33"
+        }
       ]
     },
     {
@@ -1966,7 +2000,9 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:PHYS:0",
+        "NMR-PHYS",
+        "NMR-MIRROR",
+        "NMR-ANALOG",
         "neuromorphic-engineering:PHYS:1"
       ]
     },
@@ -1988,7 +2024,9 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:PHYS:0",
+        "NMR-PHYS",
+        "NMR-MIRROR",
+        "NMR-ANALOG",
         "neuromorphic-engineering:PHYS:1"
       ]
     },
@@ -2011,7 +2049,9 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:PHYS:0",
+        "NMR-PHYS",
+        "NMR-MIRROR",
+        "NMR-ANALOG",
         "neuromorphic-engineering:PHYS:1"
       ]
     },
@@ -2025,7 +2065,8 @@
       ],
       "term_ids": [
         "nmr-t-0074",
-        "nmr-t-0077"
+        "nmr-t-0077",
+        "nmr-t-0125"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -2035,8 +2076,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:DYNAMICS:0",
+        "NMR-DYNAMICS",
         "neuromorphic-engineering:DYNAMICS:1"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-1989",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "Continuous-time integrators and filters; printed p. 147"
+        }
       ]
     },
     {
@@ -2049,7 +2098,8 @@
       ],
       "term_ids": [
         "nmr-t-0146",
-        "nmr-t-0024"
+        "nmr-t-0024",
+        "nmr-t-0025"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -2059,8 +2109,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:SPIKES:0",
+        "NMR-SPIKE",
         "neuromorphic-engineering:SPIKES:1"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "7",
+          "level": "inspected",
+          "why": "Threshold, integration, refractory and self-reset; printed p. 161"
+        }
       ]
     },
     {
@@ -2082,8 +2140,8 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:VALIDATE:0",
-        "neuromorphic-engineering:VALIDATE:1"
+        "NMR-VALIDATE",
+        "NMR-INTEGRATION"
       ]
     },
     {
@@ -2105,8 +2163,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:COMM:0",
-        "neuromorphic-engineering:COMM:1"
+        "NMR-AER",
+        "NMR-QUEUES",
+        "NMR-VALIDATE"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "2",
+          "level": "inspected",
+          "why": "AER addressing, arbitration and routing; printed p. 12"
+        }
       ]
     },
     {
@@ -2128,8 +2195,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:COMM:0",
-        "neuromorphic-engineering:COMM:1"
+        "NMR-AER",
+        "NMR-QUEUES",
+        "NMR-VALIDATE"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "2",
+          "level": "inspected",
+          "why": "Queue-versus-drop tradeoff in temporal fidelity; printed p. 24"
+        }
       ]
     },
     {
@@ -2151,8 +2227,9 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:COMM:0",
-        "neuromorphic-engineering:COMM:1"
+        "NMR-AER",
+        "NMR-QUEUES",
+        "NMR-VALIDATE"
       ]
     },
     {
@@ -2175,8 +2252,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:RETINA:0",
-        "neuromorphic-engineering:RETINA:1"
+        "NMR-RETINA",
+        "NMR-ALGORITHMS"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "3",
+          "level": "inspected",
+          "why": "DVS temporal contrast rather than synchronous frames; printed p. 40"
+        }
       ]
     },
     {
@@ -2188,7 +2273,8 @@
       ],
       "term_ids": [
         "nmr-t-0256",
-        "nmr-t-0257"
+        "nmr-t-0257",
+        "nmr-t-0346"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
@@ -2198,8 +2284,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:RETINA:0",
-        "neuromorphic-engineering:RETINA:1"
+        "NMR-RETINA",
+        "NMR-ALGORITHMS"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "3",
+          "level": "inspected",
+          "why": "Leakage/background noise versus true scene events; printed p. 62"
+        }
       ]
     },
     {
@@ -2221,10 +2315,10 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:RETINA:0",
-        "neuromorphic-engineering:RETINA:1",
-        "neuromorphic-engineering:VALIDATE:0",
-        "neuromorphic-engineering:VALIDATE:1"
+        "NMR-RETINA",
+        "NMR-ALGORITHMS",
+        "NMR-VALIDATE",
+        "NMR-INTEGRATION"
       ]
     },
     {
@@ -2246,8 +2340,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:COCHLEA:0",
+        "NMR-COCHLEA",
+        "NMR-DYNAMICS",
         "neuromorphic-engineering:COCHLEA:1"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-1989",
+          "ref": "16",
+          "level": "toc_only",
+          "why": "Cascaded resonators and filterbank; printed p. 279"
+        }
       ]
     },
     {
@@ -2265,13 +2368,22 @@
       "question_type": "design",
       "task_scope": "open_goal",
       "target_ids": [
-        "neuromorphic-engineering:VISUAL-MOTION:0"
+        "NMR-MOTION"
       ],
       "answer": [
         "Suppose a bright edge passes pixel A and then pixel B. If a delayed event from A coincides with activity at B, that is evidence of motion from A toward B at a speed matching the delay. A reverse detector responds to the opposite order.",
-        "A bank of delays and neighboring detectors can represent direction and approximate velocity without constructing full images. However, motion parallel to a feature may be ambiguous, and illumination changes can activate many detectors. Local measurements need spatial integration and a representation of confidence."
+        "A bank of delays and neighboring detectors can represent direction and approximate velocity without constructing full images. However, motion parallel to a feature may be ambiguous, and illumination changes can activate many detectors. Local measurements need spatial integration and a representation of confidence.",
+        "The indexed Mead chapter identifies optical-motion circuits and constraint solving; the specific circuit and its performance still require passage inspection and reconstruction."
       ],
-      "entry": true
+      "entry": true,
+      "references": [
+        {
+          "source_id": "MEAD-1989",
+          "ref": "14",
+          "level": "toc_only",
+          "why": "Optical Motion Sensor · printed p. 229"
+        }
+      ]
     },
     {
       "id": "NMR-CURI-forget",
@@ -2293,8 +2405,15 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:LEARNING:0",
-        "neuromorphic-engineering:LEARNING:1"
+        "NMR-LEARNING"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "6",
+          "level": "inspected",
+          "why": "Bounded weights and overwrite/retention tradeoffs; printed p. 122"
+        }
       ]
     },
     {
@@ -2316,8 +2435,7 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:LEARNING:0",
-        "neuromorphic-engineering:LEARNING:1"
+        "NMR-LEARNING"
       ]
     },
     {
@@ -2339,8 +2457,15 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:LEARNING:0",
-        "neuromorphic-engineering:LEARNING:1"
+        "NMR-LEARNING"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "6",
+          "level": "inspected",
+          "why": "Attractor state versus permanent synaptic learning; printed p. 143"
+        }
       ]
     },
     {
@@ -2353,7 +2478,8 @@
       ],
       "term_ids": [
         "nmr-t-0097",
-        "nmr-t-0101"
+        "nmr-t-0101",
+        "nmr-t-0085"
       ],
       "question_type": "transfer",
       "task_scope": "conceptual",
@@ -2363,8 +2489,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:CONFIG:0",
-        "neuromorphic-engineering:CONFIG:1"
+        "NMR-CONFIG",
+        "NMR-BIAS",
+        "NMR-MIRROR"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "10",
+          "level": "toc_only",
+          "why": "Floating-gate parameters and analog bias networks; printed p. 238"
+        }
       ]
     },
     {
@@ -2376,7 +2511,8 @@
       ],
       "term_ids": [
         "nmr-t-0085",
-        "nmr-t-0082"
+        "nmr-t-0082",
+        "nmr-t-0069"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -2386,8 +2522,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:CONFIG:0",
-        "neuromorphic-engineering:CONFIG:1"
+        "NMR-CONFIG",
+        "NMR-BIAS",
+        "NMR-MIRROR"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "11",
+          "level": "toc_only",
+          "why": "Transistor mismatch and adjustable operating points; printed p. 267"
+        }
       ]
     },
     {
@@ -2409,8 +2554,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:LOCOMOTION:0",
+        "NMR-LOCOMOTION",
         "neuromorphic-engineering:LOCOMOTION:1"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "5",
+          "level": "toc_only",
+          "why": "CPG versus centralized timed commands; printed p. 100"
+        }
       ]
     },
     {
@@ -2458,8 +2611,9 @@
       "target_ids": [
         "neuromorphic-engineering:INTEGRATION:0",
         "neuromorphic-engineering:INTEGRATION:1",
-        "neuromorphic-engineering:COMM:0",
-        "neuromorphic-engineering:COMM:1"
+        "NMR-AER",
+        "NMR-QUEUES",
+        "NMR-VALIDATE"
       ]
     },
     {
@@ -2482,10 +2636,19 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:SCALE:0",
+        "NMR-SCALE",
+        "NMR-AER",
+        "NMR-QUEUES",
         "neuromorphic-engineering:SCALE:1",
-        "neuromorphic-engineering:COMM:0",
-        "neuromorphic-engineering:COMM:1"
+        "NMR-VALIDATE"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "16",
+          "level": "toc_only",
+          "why": "Hierarchical AER and interchip traffic; printed p. 384"
+        }
       ]
     },
     {
@@ -2498,7 +2661,8 @@
       ],
       "term_ids": [
         "nmr-t-0413",
-        "nmr-t-0411"
+        "nmr-t-0411",
+        "nmr-t-0367"
       ],
       "question_type": "empirical_investigation",
       "task_scope": "conceptual",
@@ -2509,8 +2673,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:VALIDATE:0",
-        "neuromorphic-engineering:VALIDATE:1"
+        "NMR-VALIDATE",
+        "NMR-INTEGRATION"
+      ],
+      "references": [
+        {
+          "source_id": "LIU-2015",
+          "ref": "14",
+          "level": "inspected",
+          "why": "Whole-system energy and latency accounting; printed p. 353"
+        }
       ]
     },
     {
@@ -2522,7 +2694,8 @@
       ],
       "term_ids": [
         "nmr-t-0376",
-        "nmr-t-0375"
+        "nmr-t-0375",
+        "nmr-t-0411"
       ],
       "question_type": "verification",
       "task_scope": "conceptual",
@@ -2533,8 +2706,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:VALIDATE:0",
-        "neuromorphic-engineering:VALIDATE:1"
+        "NMR-VALIDATE",
+        "NMR-INTEGRATION"
+      ],
+      "references": [
+        {
+          "source_id": "MEAD-1989",
+          "ref": "13",
+          "level": "toc_only",
+          "why": "Reproduction and matched task baselines; printed p. 207"
+        }
       ]
     },
     {
@@ -2559,9 +2740,9 @@
       "target_ids": [
         "neuromorphic-engineering:INTEGRATION:0",
         "neuromorphic-engineering:INTEGRATION:1",
-        "neuromorphic-engineering:RETINA:0",
-        "neuromorphic-engineering:RETINA:1",
-        "neuromorphic-engineering:LOCOMOTION:0",
+        "NMR-RETINA",
+        "NMR-ALGORITHMS",
+        "NMR-LOCOMOTION",
         "neuromorphic-engineering:LOCOMOTION:1"
       ]
     },
@@ -2584,10 +2765,10 @@
       ],
       "entry": true,
       "target_ids": [
-        "neuromorphic-engineering:COMM:0",
-        "neuromorphic-engineering:COMM:1",
-        "neuromorphic-engineering:VALIDATE:0",
-        "neuromorphic-engineering:VALIDATE:1"
+        "NMR-AER",
+        "NMR-QUEUES",
+        "NMR-VALIDATE",
+        "NMR-INTEGRATION"
       ]
     },
     {
@@ -2598,7 +2779,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "neuromorphic-engineering:PHYS:0:2"
+        "NMR-MIRROR"
       ],
       "success_criterion": "Compute the mirror relationship and verify transistor operating regions and mismatch limitations for the given conditions.",
       "term_ids": [
@@ -2616,8 +2797,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "neuromorphic-engineering:COMM:0:2",
-        "neuromorphic-engineering:COMM:1:2"
+        "NMR-QUEUES"
       ],
       "success_criterion": "Given event rates, payload size, service rate and buffer capacity, calculate utilization or backlog and identify a capacity violation.",
       "term_ids": [
@@ -2647,8 +2827,8 @@
         "Replay measured illumination-change and moving-edge traces; record queue high-water marks, drops and timestamp lag. Compare spatial filtering and parallel receivers. The deterministic fluid model is not a measured sensor result."
       ],
       "target_ids": [
-        "neuromorphic-engineering:COMM:0",
-        "neuromorphic-engineering:COMM:1:2",
+        "NMR-AER",
+        "NMR-QUEUES",
         "neuromorphic-engineering:INTEGRATION:0:2"
       ],
       "entry": true
@@ -2675,9 +2855,9 @@
         "Replay synthetic edges at several speeds and recorded sensor traces containing global illumination changes. Compare error, detection delay and false positives against a frame-binned baseline. Preserve event generation timestamps separately from host arrival time."
       ],
       "target_ids": [
-        "neuromorphic-engineering:VISUAL-MOTION:0",
-        "neuromorphic-engineering:RETINA:0",
-        "neuromorphic-engineering:RETINA:1",
+        "NMR-MOTION",
+        "NMR-RETINA",
+        "NMR-ALGORITHMS",
         "neuromorphic-engineering:INTEGRATION:0"
       ],
       "entry": true
@@ -2703,10 +2883,10 @@
         "Measure retention versus stored voltage, time and temperature; repeat across devices and separate immediate sampling error from gradual drift. A constant-leakage calculation is an initial bound, not a measured semiconductor property."
       ],
       "target_ids": [
-        "neuromorphic-engineering:DYNAMICS:0",
-        "neuromorphic-engineering:CONFIG:0",
-        "neuromorphic-engineering:CONFIG:1:2",
-        "neuromorphic-engineering:PHYS:0:3",
+        "NMR-DYNAMICS",
+        "NMR-CONFIG",
+        "NMR-BIAS",
+        "NMR-PHYS",
         "neuromorphic-engineering:PHYS:1:2"
       ],
       "entry": true
@@ -2732,36 +2912,12 @@
         "Replay a distribution of quiet, moving and flickering scenes. Measure wall-clock energy across the sensor, processing and communication boundaries and check detection quality. The numbers are illustrative; the experiment would determine whether the hypothesized advantage survives a representative workload."
       ],
       "target_ids": [
-        "neuromorphic-engineering:VALIDATE:0",
-        "neuromorphic-engineering:VALIDATE:1",
-        "neuromorphic-engineering:RETINA:0",
-        "neuromorphic-engineering:RETINA:1:2",
-        "neuromorphic-engineering:COMM:0:2",
-        "neuromorphic-engineering:COMM:1"
+        "NMR-VALIDATE",
+        "NMR-INTEGRATION",
+        "NMR-RETINA",
+        "NMR-QUEUES"
       ],
       "entry": true
-    },
-    {
-      "id": "neuromorphic-engineering:PHYS:0",
-      "question": "How can the physical behavior of a transistor be used to perform arithmetic?",
-      "context": "Circuit behavior follows semiconductor physics · Subthreshold, current mirrors and analog current-mode arithmetic · PHYS",
-      "target_ids": [
-        "NMR-PHYS",
-        "NMR-MIRROR",
-        "NMR-ANALOG"
-      ],
-      "term_ids": [
-        "nmr-t-0057",
-        "nmr-t-0067"
-      ],
-      "references": [
-        {
-          "source_id": "MEAD-1989",
-          "ref": "3",
-          "level": "inspected",
-          "why": "Subthreshold, current mirrors and analog current-mode arithmetic; printed p. 33"
-        }
-      ]
     },
     {
       "id": "neuromorphic-engineering:PHYS:1",
@@ -2785,25 +2941,6 @@
       ]
     },
     {
-      "id": "neuromorphic-engineering:DYNAMICS:0",
-      "question": "How can a circuit remember something that happened moments ago without a digital memory?",
-      "context": "History appears as stored charge · Continuous-time integrators and filters · DYNAMICS",
-      "target_ids": [
-        "NMR-DYNAMICS"
-      ],
-      "term_ids": [
-        "nmr-t-0125"
-      ],
-      "references": [
-        {
-          "source_id": "MEAD-1989",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "Continuous-time integrators and filters; printed p. 147"
-        }
-      ]
-    },
-    {
       "id": "neuromorphic-engineering:DYNAMICS:1",
       "question": "Can a network of circuits that only talk to their neighbors collectively solve a global problem?",
       "context": "Many coupled elements exhibit collective behavior · Local resistive interactions versus serial computation · DYNAMICS",
@@ -2819,26 +2956,6 @@
           "ref": "7",
           "level": "inspected",
           "why": "Local resistive interactions versus serial computation; printed p. 116"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:SPIKES:0",
-      "question": "How does an electronic neuron decide when to send a pulse?",
-      "context": "A neuron-like cell emits electrical pulses · Threshold, integration, refractory and self-reset · SPIKES",
-      "target_ids": [
-        "NMR-SPIKE"
-      ],
-      "term_ids": [
-        "nmr-t-0146",
-        "nmr-t-0025"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "7",
-          "level": "inspected",
-          "why": "Threshold, integration, refractory and self-reset; printed p. 161"
         }
       ]
     },
@@ -2864,151 +2981,6 @@
       ]
     },
     {
-      "id": "neuromorphic-engineering:VALIDATE:0",
-      "question": "Could an efficient electronic neuron still be part of an energy-hungry computer?",
-      "context": "Neurons and events appear power efficient · Whole-system energy and latency accounting · VALIDATE",
-      "target_ids": [
-        "NMR-VALIDATE",
-        "NMR-INTEGRATION"
-      ],
-      "term_ids": [
-        "nmr-t-0413",
-        "nmr-t-0367"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "14",
-          "level": "inspected",
-          "why": "Whole-system energy and latency accounting; printed p. 353"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:VALIDATE:1",
-      "question": "How could I tell whether a brain-inspired hardware demonstration would work on my own task?",
-      "context": "Extraordinary claims use historical or controlled demonstrations · Reproduction and matched task baselines · VALIDATE",
-      "target_ids": [
-        "NMR-VALIDATE"
-      ],
-      "term_ids": [
-        "nmr-t-0375",
-        "nmr-t-0411"
-      ],
-      "references": [
-        {
-          "source_id": "MEAD-1989",
-          "ref": "13",
-          "level": "toc_only",
-          "why": "Reproduction and matched task baselines; printed p. 207"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:COMM:0",
-      "question": "How can thousands of neurons share a single communication channel without confusing their signals?",
-      "context": "Many event sources share one channel · AER addressing, arbitration and routing · COMM",
-      "target_ids": [
-        "NMR-AER",
-        "NMR-QUEUES"
-      ],
-      "term_ids": [
-        "nmr-t-0187",
-        "nmr-t-0197"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "2",
-          "level": "inspected",
-          "why": "AER addressing, arbitration and routing; printed p. 12"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:COMM:1",
-      "question": "What should a neuromorphic system do when events arrive faster than it can transmit them?",
-      "context": "Events accumulate faster than a channel can serve them · Queue-versus-drop tradeoff in temporal fidelity · COMM",
-      "target_ids": [
-        "NMR-QUEUES",
-        "NMR-VALIDATE"
-      ],
-      "term_ids": [
-        "nmr-t-0206",
-        "nmr-t-0207"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "2",
-          "level": "inspected",
-          "why": "Queue-versus-drop tradeoff in temporal fidelity; printed p. 24"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:RETINA:0",
-      "question": "Why might a camera send almost no data while looking at a bright stationary scene?",
-      "context": "Changes in light provoke sparse events · DVS temporal contrast rather than synchronous frames · RETINA",
-      "target_ids": [
-        "NMR-RETINA"
-      ],
-      "term_ids": [
-        "nmr-t-0232",
-        "nmr-t-0246"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "3",
-          "level": "inspected",
-          "why": "DVS temporal contrast rather than synchronous frames; printed p. 40"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:RETINA:1",
-      "question": "Why can an event camera report activity in a scene where nothing is moving?",
-      "context": "A motion detector has unwanted activity · Leakage/background noise versus true scene events · RETINA",
-      "target_ids": [
-        "NMR-RETINA",
-        "NMR-ALGORITHMS"
-      ],
-      "term_ids": [
-        "nmr-t-0256",
-        "nmr-t-0346"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "3",
-          "level": "inspected",
-          "why": "Leakage/background noise versus true scene events; printed p. 62"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:COCHLEA:0",
-      "question": "How could a chip separate a sound into different frequencies without a digital Fourier transform?",
-      "context": "Sound is separated along many physical frequency channels · Cascaded resonators and filterbank · COCHLEA",
-      "target_ids": [
-        "NMR-COCHLEA",
-        "NMR-DYNAMICS"
-      ],
-      "term_ids": [
-        "nmr-t-0274",
-        "nmr-t-0276"
-      ],
-      "references": [
-        {
-          "source_id": "MEAD-1989",
-          "ref": "16",
-          "level": "toc_only",
-          "why": "Cascaded resonators and filterbank; printed p. 279"
-        }
-      ]
-    },
-    {
       "id": "neuromorphic-engineering:COCHLEA:1",
       "question": "How can the timing of electrical pulses convey information about a sound?",
       "context": "Auditory events are created from filtered analog waves · Analog filtering versus spike-based encoding · COCHLEA",
@@ -3025,132 +2997,6 @@
           "ref": "4",
           "level": "toc_only",
           "why": "Analog filtering versus spike-based encoding; printed p. 83"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:VISUAL-MOTION:0",
-      "question": "How can nearby motion sensors resolve a direction of movement that none of them can determine alone?",
-      "context": "Each local optical sensor observes only part of motion · Analog optical-motion computation · How can local observations determine a visual motion field?",
-      "answer": [
-        "The indexed Mead chapter identifies optical-motion circuits and constraint solving; the specific circuit and its performance still require passage inspection and reconstruction."
-      ],
-      "target_ids": [
-        "NMR-MOTION"
-      ],
-      "term_ids": [
-        "nmr-t-0250",
-        "nmr-t-0249",
-        "nmr-t-0248"
-      ],
-      "references": [
-        {
-          "source_id": "MEAD-1989",
-          "ref": "14",
-          "level": "toc_only",
-          "why": "Optical Motion Sensor · printed p. 229"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:LEARNING:0",
-      "question": "Why can learning something new erase an older memory in a physical neural network?",
-      "context": "Learning changes finite physical synapses · Bounded weights and overwrite/retention tradeoffs · LEARNING",
-      "target_ids": [
-        "NMR-LEARNING"
-      ],
-      "term_ids": [
-        "nmr-t-0171",
-        "nmr-t-0169"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "6",
-          "level": "inspected",
-          "why": "Bounded weights and overwrite/retention tradeoffs; printed p. 122"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:LEARNING:1",
-      "question": "How can a network keep remembering a pattern after the original input disappears?",
-      "context": "Network dynamics recall a stable pattern · Attractor state versus permanent synaptic learning · LEARNING",
-      "target_ids": [
-        "NMR-LEARNING"
-      ],
-      "term_ids": [
-        "nmr-t-0167",
-        "nmr-t-0166"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "6",
-          "level": "inspected",
-          "why": "Attractor state versus permanent synaptic learning; printed p. 143"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:CONFIG:0",
-      "question": "Can I program an analog circuit to retain a precise setting after power is removed?",
-      "context": "An analog circuit is tuned or programmed after fabrication · Floating-gate parameters and analog bias networks · CONFIG",
-      "target_ids": [
-        "NMR-CONFIG",
-        "NMR-BIAS"
-      ],
-      "term_ids": [
-        "nmr-t-0097",
-        "nmr-t-0085"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "10",
-          "level": "toc_only",
-          "why": "Floating-gate parameters and analog bias networks; printed p. 238"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:CONFIG:1",
-      "question": "How can two supposedly identical analog chips behave differently, and can I tune them to match?",
-      "context": "Device performance varies from chip to chip · Transistor mismatch and adjustable operating points · CONFIG",
-      "target_ids": [
-        "NMR-BIAS",
-        "NMR-MIRROR"
-      ],
-      "term_ids": [
-        "nmr-t-0082",
-        "nmr-t-0069"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "11",
-          "level": "toc_only",
-          "why": "Transistor mismatch and adjustable operating points; printed p. 267"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:LOCOMOTION:0",
-      "question": "How can a robot generate a walking rhythm and adapt it when its feet meet unexpected obstacles?",
-      "context": "Rhythmic commands are generated by local dynamics · CPG versus centralized timed commands · LOCOMOTION",
-      "target_ids": [
-        "NMR-LOCOMOTION"
-      ],
-      "term_ids": [
-        "nmr-t-0048",
-        "nmr-t-0290"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "5",
-          "level": "toc_only",
-          "why": "CPG versus centralized timed commands; printed p. 100"
         }
       ]
     },
@@ -3218,28 +3064,6 @@
       ]
     },
     {
-      "id": "neuromorphic-engineering:SCALE:0",
-      "question": "What happens to a neuromorphic computer's communication needs when it gets many more chips?",
-      "context": "More chips require shared event routing · Hierarchical AER and interchip traffic · SCALE",
-      "target_ids": [
-        "NMR-SCALE",
-        "NMR-AER",
-        "NMR-QUEUES"
-      ],
-      "term_ids": [
-        "nmr-t-0224",
-        "nmr-t-0329"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "16",
-          "level": "toc_only",
-          "why": "Hierarchical AER and interchip traffic; printed p. 384"
-        }
-      ]
-    },
-    {
       "id": "neuromorphic-engineering:SCALE:1",
       "question": "Does adding more artificial neurons necessarily give a machine a useful new capability?",
       "context": "A larger system is assumed to be smarter · Capability and task success versus neuron count · SCALE",
@@ -3257,66 +3081,6 @@
           "ref": "16",
           "level": "toc_only",
           "why": "Capability and task success versus neuron count; printed p. 386"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:PHYS:0:2",
-      "question": "How can the physical behavior of a transistor be used to perform arithmetic?",
-      "context": "Circuit behavior follows semiconductor physics · Subthreshold, current mirrors and analog current-mode arithmetic · PHYS",
-      "target_ids": [
-        "NMR-MIRROR"
-      ],
-      "term_ids": [
-        "nmr-t-0057",
-        "nmr-t-0067"
-      ],
-      "references": [
-        {
-          "source_id": "MEAD-1989",
-          "ref": "3",
-          "level": "inspected",
-          "why": "Subthreshold, current mirrors and analog current-mode arithmetic; printed p. 33"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:COMM:0:2",
-      "question": "How can thousands of neurons share a single communication channel without confusing their signals?",
-      "context": "Many event sources share one channel · AER addressing, arbitration and routing · COMM",
-      "target_ids": [
-        "NMR-QUEUES"
-      ],
-      "term_ids": [
-        "nmr-t-0187",
-        "nmr-t-0197"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "2",
-          "level": "inspected",
-          "why": "AER addressing, arbitration and routing; printed p. 12"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:COMM:1:2",
-      "question": "What should a neuromorphic system do when events arrive faster than it can transmit them?",
-      "context": "Events accumulate faster than a channel can serve them · Queue-versus-drop tradeoff in temporal fidelity · COMM",
-      "target_ids": [
-        "NMR-QUEUES"
-      ],
-      "term_ids": [
-        "nmr-t-0206",
-        "nmr-t-0207"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "2",
-          "level": "inspected",
-          "why": "Queue-versus-drop tradeoff in temporal fidelity; printed p. 24"
         }
       ]
     },
@@ -3341,46 +3105,6 @@
       ]
     },
     {
-      "id": "neuromorphic-engineering:CONFIG:1:2",
-      "question": "How can two supposedly identical analog chips behave differently, and can I tune them to match?",
-      "context": "Device performance varies from chip to chip · Transistor mismatch and adjustable operating points · CONFIG",
-      "target_ids": [
-        "NMR-BIAS"
-      ],
-      "term_ids": [
-        "nmr-t-0082",
-        "nmr-t-0069"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "11",
-          "level": "toc_only",
-          "why": "Transistor mismatch and adjustable operating points; printed p. 267"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:PHYS:0:3",
-      "question": "How can the physical behavior of a transistor be used to perform arithmetic?",
-      "context": "Circuit behavior follows semiconductor physics · Subthreshold, current mirrors and analog current-mode arithmetic · PHYS",
-      "target_ids": [
-        "NMR-PHYS"
-      ],
-      "term_ids": [
-        "nmr-t-0057",
-        "nmr-t-0067"
-      ],
-      "references": [
-        {
-          "source_id": "MEAD-1989",
-          "ref": "3",
-          "level": "inspected",
-          "why": "Subthreshold, current mirrors and analog current-mode arithmetic; printed p. 33"
-        }
-      ]
-    },
-    {
       "id": "neuromorphic-engineering:PHYS:1:2",
       "question": "Can I solve a problem by letting a circuit settle rather than by running a program?",
       "context": "Useful computation follows a time constant or network equilibrium · RC integration and resistive spatial coupling · PHYS",
@@ -3397,26 +3121,6 @@
           "ref": "7",
           "level": "inspected",
           "why": "RC integration and resistive spatial coupling; printed p. 101"
-        }
-      ]
-    },
-    {
-      "id": "neuromorphic-engineering:RETINA:1:2",
-      "question": "Why can an event camera report activity in a scene where nothing is moving?",
-      "context": "A motion detector has unwanted activity · Leakage/background noise versus true scene events · RETINA",
-      "target_ids": [
-        "NMR-RETINA"
-      ],
-      "term_ids": [
-        "nmr-t-0256",
-        "nmr-t-0346"
-      ],
-      "references": [
-        {
-          "source_id": "LIU-2015",
-          "ref": "3",
-          "level": "inspected",
-          "why": "Leakage/background noise versus true scene events; printed p. 62"
         }
       ]
     }
