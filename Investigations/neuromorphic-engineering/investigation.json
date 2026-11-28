@@ -1074,7 +1074,7 @@
     {
       "id": "neuromorphic-engineering:question:physical-computation",
       "entry": true,
-      "question": "What can real semiconductor physics compute?",
+      "question": "Can a transistor or a network of electrical components calculate without executing instructions?",
       "context": "A larger investigation projecting existing canonical mechanisms with condition-specific source routes, not a copied research tree.",
       "target_ids": [
         "NMR-CURI-why-analog",
@@ -1130,7 +1130,7 @@
     {
       "id": "neuromorphic-engineering:question:spiking-and-learning",
       "entry": true,
-      "question": "How do events, synapses and networks exchange or retain information?",
+      "question": "How can electronic neurons communicate, remember and learn through electrical pulses?",
       "context": "A larger investigation projecting existing canonical mechanisms with condition-specific source routes, not a copied research tree.",
       "target_ids": [
         "NMR-CURI-neurons-fire",
@@ -1162,7 +1162,7 @@
     {
       "id": "neuromorphic-engineering:question:integrate-devices",
       "entry": true,
-      "question": "How can we build useful sensors and robots from these components?",
+      "question": "Could a robot sense and respond to its surroundings without processing every camera frame in software?",
       "context": "A larger investigation projecting existing canonical mechanisms with condition-specific source routes, not a copied research tree.",
       "target_ids": [
         "NMR-CURI-no-frames",
@@ -1197,7 +1197,7 @@
     {
       "id": "neuromorphic-engineering:question:scale-and-validate",
       "entry": true,
-      "question": "Which neuromorphic claims survive whole-system comparisons?",
+      "question": "When does a brain-inspired chip actually use less energy or solve a problem better than conventional hardware?",
       "context": "A larger investigation projecting existing canonical mechanisms with condition-specific source routes, not a copied research tree.",
       "target_ids": [
         "NMR-CURI-forget",
@@ -2743,7 +2743,7 @@
     },
     {
       "id": "neuromorphic-engineering:PHYS:0",
-      "question": "Which transistor range, bias and precision constraints make the physical nonlinearity useful?",
+      "question": "How can the physical behavior of a transistor be used to perform arithmetic?",
       "context": "Circuit behavior follows semiconductor physics · Subthreshold, current mirrors and analog current-mode arithmetic · PHYS",
       "target_ids": [
         "NMR-PHYS",
@@ -2765,7 +2765,7 @@
     },
     {
       "id": "neuromorphic-engineering:PHYS:1",
-      "question": "Does state evolve continuously through circuit dynamics rather than through explicit instruction steps?",
+      "question": "Can I solve a problem by letting a circuit settle rather than by running a program?",
       "context": "Useful computation follows a time constant or network equilibrium · RC integration and resistive spatial coupling · PHYS",
       "target_ids": [
         "NMR-DYNAMICS",
@@ -2786,7 +2786,7 @@
     },
     {
       "id": "neuromorphic-engineering:DYNAMICS:0",
-      "question": "Is temporal persistence caused by capacitance, feedback, leak or a deliberately clocked state?",
+      "question": "How can a circuit remember something that happened moments ago without a digital memory?",
       "context": "History appears as stored charge · Continuous-time integrators and filters · DYNAMICS",
       "target_ids": [
         "NMR-DYNAMICS"
@@ -2805,7 +2805,7 @@
     },
     {
       "id": "neuromorphic-engineering:DYNAMICS:1",
-      "question": "Does each cell depend only on neighbors, and can the network produce the desired global result?",
+      "question": "Can a network of circuits that only talk to their neighbors collectively solve a global problem?",
       "context": "Many coupled elements exhibit collective behavior · Local resistive interactions versus serial computation · DYNAMICS",
       "target_ids": [
         "NMR-AGGREGATE"
@@ -2824,7 +2824,7 @@
     },
     {
       "id": "neuromorphic-engineering:SPIKES:0",
-      "question": "Does the cell integrate input, cross threshold and recover as a function of circuit parameters?",
+      "question": "How does an electronic neuron decide when to send a pulse?",
       "context": "A neuron-like cell emits electrical pulses · Threshold, integration, refractory and self-reset · SPIKES",
       "target_ids": [
         "NMR-SPIKE"
@@ -2844,7 +2844,7 @@
     },
     {
       "id": "neuromorphic-engineering:SPIKES:1",
-      "question": "Which firing patterns, time constants and perturbations match the biological target?",
+      "question": "How close can a silicon neuron come to the behavior of a biological one?",
       "context": "A spiking model is claimed to reproduce biological behavior · Behavioral abstraction versus biophysical correspondence · SPIKES",
       "target_ids": [
         "NMR-SPIKE",
@@ -2865,7 +2865,7 @@
     },
     {
       "id": "neuromorphic-engineering:VALIDATE:0",
-      "question": "Does the comparison include camera, AER link, host, conversions and output, not just the neuron core?",
+      "question": "Could an efficient electronic neuron still be part of an energy-hungry computer?",
       "context": "Neurons and events appear power efficient · Whole-system energy and latency accounting · VALIDATE",
       "target_ids": [
         "NMR-VALIDATE",
@@ -2886,7 +2886,7 @@
     },
     {
       "id": "neuromorphic-engineering:VALIDATE:1",
-      "question": "Can a documented target-specific setup reproduce outcomes and identify when it fails?",
+      "question": "How could I tell whether a brain-inspired hardware demonstration would work on my own task?",
       "context": "Extraordinary claims use historical or controlled demonstrations · Reproduction and matched task baselines · VALIDATE",
       "target_ids": [
         "NMR-VALIDATE"
@@ -2906,7 +2906,7 @@
     },
     {
       "id": "neuromorphic-engineering:COMM:0",
-      "question": "What identifies the source, and what happens when two events contend for access?",
+      "question": "How can thousands of neurons share a single communication channel without confusing their signals?",
       "context": "Many event sources share one channel · AER addressing, arbitration and routing · COMM",
       "target_ids": [
         "NMR-AER",
@@ -2927,7 +2927,7 @@
     },
     {
       "id": "neuromorphic-engineering:COMM:1",
-      "question": "Which matters more to the task: retaining each event or preserving the newest event's timing?",
+      "question": "What should a neuromorphic system do when events arrive faster than it can transmit them?",
       "context": "Events accumulate faster than a channel can serve them · Queue-versus-drop tradeoff in temporal fidelity · COMM",
       "target_ids": [
         "NMR-QUEUES",
@@ -2948,7 +2948,7 @@
     },
     {
       "id": "neuromorphic-engineering:RETINA:0",
-      "question": "Does the sensor represent brightness level or primarily brightness changes?",
+      "question": "Why might a camera send almost no data while looking at a bright stationary scene?",
       "context": "Changes in light provoke sparse events · DVS temporal contrast rather than synchronous frames · RETINA",
       "target_ids": [
         "NMR-RETINA"
@@ -2968,7 +2968,7 @@
     },
     {
       "id": "neuromorphic-engineering:RETINA:1",
-      "question": "Does activity persist in constant illumination and change with threshold or temperature?",
+      "question": "Why can an event camera report activity in a scene where nothing is moving?",
       "context": "A motion detector has unwanted activity · Leakage/background noise versus true scene events · RETINA",
       "target_ids": [
         "NMR-RETINA",
@@ -2989,7 +2989,7 @@
     },
     {
       "id": "neuromorphic-engineering:COCHLEA:0",
-      "question": "What is the impulse/frequency response of each stage and its nonlinear gain control?",
+      "question": "How could a chip separate a sound into different frequencies without a digital Fourier transform?",
       "context": "Sound is separated along many physical frequency channels · Cascaded resonators and filterbank · COCHLEA",
       "target_ids": [
         "NMR-COCHLEA",
@@ -3010,7 +3010,7 @@
     },
     {
       "id": "neuromorphic-engineering:COCHLEA:1",
-      "question": "Which acoustic features survive the conversion to spikes and at what latency?",
+      "question": "How can the timing of electrical pulses convey information about a sound?",
       "context": "Auditory events are created from filtered analog waves · Analog filtering versus spike-based encoding · COCHLEA",
       "target_ids": [
         "NMR-COCHLEA",
@@ -3030,7 +3030,7 @@
     },
     {
       "id": "neuromorphic-engineering:VISUAL-MOTION:0",
-      "question": "How can neighboring measurements constrain velocity that is ambiguous at one location?",
+      "question": "How can nearby motion sensors resolve a direction of movement that none of them can determine alone?",
       "context": "Each local optical sensor observes only part of motion · Analog optical-motion computation · How can local observations determine a visual motion field?",
       "answer": [
         "The indexed Mead chapter identifies optical-motion circuits and constraint solving; the specific circuit and its performance still require passage inspection and reconstruction."
@@ -3054,7 +3054,7 @@
     },
     {
       "id": "neuromorphic-engineering:LEARNING:0",
-      "question": "Does performance persist after subsequent learning, and which state was actually retained?",
+      "question": "Why can learning something new erase an older memory in a physical neural network?",
       "context": "Learning changes finite physical synapses · Bounded weights and overwrite/retention tradeoffs · LEARNING",
       "target_ids": [
         "NMR-LEARNING"
@@ -3074,7 +3074,7 @@
     },
     {
       "id": "neuromorphic-engineering:LEARNING:1",
-      "question": "Is the recalled pattern stored in changing weights or sustained by network dynamics?",
+      "question": "How can a network keep remembering a pattern after the original input disappears?",
       "context": "Network dynamics recall a stable pattern · Attractor state versus permanent synaptic learning · LEARNING",
       "target_ids": [
         "NMR-LEARNING"
@@ -3094,7 +3094,7 @@
     },
     {
       "id": "neuromorphic-engineering:CONFIG:0",
-      "question": "Can the system persist a precisely calibrated circuit value despite noise, drift and process variation?",
+      "question": "Can I program an analog circuit to retain a precise setting after power is removed?",
       "context": "An analog circuit is tuned or programmed after fabrication · Floating-gate parameters and analog bias networks · CONFIG",
       "target_ids": [
         "NMR-CONFIG",
@@ -3115,7 +3115,7 @@
     },
     {
       "id": "neuromorphic-engineering:CONFIG:1",
-      "question": "Which specification fails from device variation and which bias knob corrects it?",
+      "question": "How can two supposedly identical analog chips behave differently, and can I tune them to match?",
       "context": "Device performance varies from chip to chip · Transistor mismatch and adjustable operating points · CONFIG",
       "target_ids": [
         "NMR-BIAS",
@@ -3136,7 +3136,7 @@
     },
     {
       "id": "neuromorphic-engineering:LOCOMOTION:0",
-      "question": "Does oscillator coupling remain stable under changes in load, gait and sensory feedback?",
+      "question": "How can a robot generate a walking rhythm and adapt it when its feet meet unexpected obstacles?",
       "context": "Rhythmic commands are generated by local dynamics · CPG versus centralized timed commands · LOCOMOTION",
       "target_ids": [
         "NMR-LOCOMOTION"
@@ -3156,7 +3156,7 @@
     },
     {
       "id": "neuromorphic-engineering:LOCOMOTION:1",
-      "question": "Can the same robot and task be compared against a tuned conventional controller?",
+      "question": "When would a brain-inspired controller actually improve a robot's movements?",
       "context": "Neuromorphic control is claimed to improve robot behavior · Closed-loop physical task evaluation · LOCOMOTION",
       "target_ids": [
         "NMR-LOCOMOTION",
@@ -3177,7 +3177,7 @@
     },
     {
       "id": "neuromorphic-engineering:INTEGRATION:0",
-      "question": "Do we preserve capture-time information, or does the application require reaction-time guarantees?",
+      "question": "How can software know when a sensor event occurred even if the event reaches it late?",
       "context": "Sparse sensor events must reach software · Transport, timestamping, FPGA links and event filters · INTEGRATION",
       "target_ids": [
         "NMR-INTEGRATION",
@@ -3198,7 +3198,7 @@
     },
     {
       "id": "neuromorphic-engineering:INTEGRATION:1",
-      "question": "Which feedback delays and real-world disturbances affect the complete control loop?",
+      "question": "Why might a robot's feedback loop become unstable when its event sensor or processor is delayed?",
       "context": "Sensor events feed an embodied device · Central pattern generation, closed-loop control and safe state · INTEGRATION",
       "target_ids": [
         "NMR-LOCOMOTION",
@@ -3219,7 +3219,7 @@
     },
     {
       "id": "neuromorphic-engineering:SCALE:0",
-      "question": "How does required bandwidth change with activity, topology and multicasting?",
+      "question": "What happens to a neuromorphic computer's communication needs when it gets many more chips?",
       "context": "More chips require shared event routing · Hierarchical AER and interchip traffic · SCALE",
       "target_ids": [
         "NMR-SCALE",
@@ -3241,7 +3241,7 @@
     },
     {
       "id": "neuromorphic-engineering:SCALE:1",
-      "question": "What measurable new behavior arises from the extra circuitry after including infrastructure cost?",
+      "question": "Does adding more artificial neurons necessarily give a machine a useful new capability?",
       "context": "A larger system is assumed to be smarter · Capability and task success versus neuron count · SCALE",
       "target_ids": [
         "NMR-SCALE",
@@ -3262,7 +3262,7 @@
     },
     {
       "id": "neuromorphic-engineering:PHYS:0:2",
-      "question": "Which transistor range, bias and precision constraints make the physical nonlinearity useful?",
+      "question": "How can the physical behavior of a transistor be used to perform arithmetic?",
       "context": "Circuit behavior follows semiconductor physics · Subthreshold, current mirrors and analog current-mode arithmetic · PHYS",
       "target_ids": [
         "NMR-MIRROR"
@@ -3282,7 +3282,7 @@
     },
     {
       "id": "neuromorphic-engineering:COMM:0:2",
-      "question": "What identifies the source, and what happens when two events contend for access?",
+      "question": "How can thousands of neurons share a single communication channel without confusing their signals?",
       "context": "Many event sources share one channel · AER addressing, arbitration and routing · COMM",
       "target_ids": [
         "NMR-QUEUES"
@@ -3302,7 +3302,7 @@
     },
     {
       "id": "neuromorphic-engineering:COMM:1:2",
-      "question": "Which matters more to the task: retaining each event or preserving the newest event's timing?",
+      "question": "What should a neuromorphic system do when events arrive faster than it can transmit them?",
       "context": "Events accumulate faster than a channel can serve them · Queue-versus-drop tradeoff in temporal fidelity · COMM",
       "target_ids": [
         "NMR-QUEUES"
@@ -3322,7 +3322,7 @@
     },
     {
       "id": "neuromorphic-engineering:INTEGRATION:0:2",
-      "question": "Do we preserve capture-time information, or does the application require reaction-time guarantees?",
+      "question": "How can software know when a sensor event occurred even if the event reaches it late?",
       "context": "Sparse sensor events must reach software · Transport, timestamping, FPGA links and event filters · INTEGRATION",
       "target_ids": [
         "NMR-INTEGRATION"
@@ -3342,7 +3342,7 @@
     },
     {
       "id": "neuromorphic-engineering:CONFIG:1:2",
-      "question": "Which specification fails from device variation and which bias knob corrects it?",
+      "question": "How can two supposedly identical analog chips behave differently, and can I tune them to match?",
       "context": "Device performance varies from chip to chip · Transistor mismatch and adjustable operating points · CONFIG",
       "target_ids": [
         "NMR-BIAS"
@@ -3362,7 +3362,7 @@
     },
     {
       "id": "neuromorphic-engineering:PHYS:0:3",
-      "question": "Which transistor range, bias and precision constraints make the physical nonlinearity useful?",
+      "question": "How can the physical behavior of a transistor be used to perform arithmetic?",
       "context": "Circuit behavior follows semiconductor physics · Subthreshold, current mirrors and analog current-mode arithmetic · PHYS",
       "target_ids": [
         "NMR-PHYS"
@@ -3382,7 +3382,7 @@
     },
     {
       "id": "neuromorphic-engineering:PHYS:1:2",
-      "question": "Does state evolve continuously through circuit dynamics rather than through explicit instruction steps?",
+      "question": "Can I solve a problem by letting a circuit settle rather than by running a program?",
       "context": "Useful computation follows a time constant or network equilibrium · RC integration and resistive spatial coupling · PHYS",
       "target_ids": [
         "NMR-DYNAMICS"
@@ -3402,7 +3402,7 @@
     },
     {
       "id": "neuromorphic-engineering:RETINA:1:2",
-      "question": "Does activity persist in constant illumination and change with threshold or temperature?",
+      "question": "Why can an event camera report activity in a scene where nothing is moving?",
       "context": "A motion detector has unwanted activity · Leakage/background noise versus true scene events · RETINA",
       "target_ids": [
         "NMR-RETINA"
