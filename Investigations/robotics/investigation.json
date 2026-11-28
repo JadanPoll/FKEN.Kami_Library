@@ -3729,274 +3729,274 @@
     ],
     "entry_policy": "Questions are entrances and reuse technical nodes. Do not manufacture questions simply to link every glossary term or TOC heading.",
     "redirects": {
-      "ROB-CURI-build-rover:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-build-rover:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-build-rover:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-build-rover:GEOMETRY:2": "robotics:GEOMETRY:2",
-      "ROB-CURI-build-rover:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-build-rover:GEOMETRY:2": "ROB-CURI-sideways",
+      "ROB-CURI-build-rover:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-build-rover:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-build-rover:ESTIMATION:2": "robotics:ESTIMATION:2",
+      "ROB-CURI-build-rover:ESTIMATION:2": "ROB-CURI-kidnapped",
       "ROB-CURI-build-rover:MAPPING:0": "robotics:MAPPING:0",
-      "ROB-CURI-build-rover:MAPPING:1": "robotics:MAPPING:1",
-      "ROB-CURI-build-rover:MAPPING:2": "robotics:MAPPING:2",
-      "ROB-CURI-build-rover:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-build-rover:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-build-rover:MOTION:2": "robotics:MOTION:2",
+      "ROB-CURI-build-rover:MAPPING:1": "ROB-CURI-loop",
+      "ROB-CURI-build-rover:MAPPING:2": "ROB-CURI-false-loop",
+      "ROB-CURI-build-rover:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-build-rover:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-build-rover:MOTION:2": "ROB-CURI-path-v-speed",
       "ROB-CURI-build-rover:INTEGRATE:0": "robotics:INTEGRATE:0",
       "ROB-CURI-build-rover:INTEGRATE:1": "robotics:INTEGRATE:1",
-      "ROB-CURI-build-rover:INTEGRATE:2": "robotics:INTEGRATE:2",
-      "ROB-CURI-build-arm:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-build-rover:INTEGRATE:2": "ROB-CURI-test",
+      "ROB-CURI-build-arm:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-build-arm:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-build-arm:GEOMETRY:2": "robotics:GEOMETRY:2",
+      "ROB-CURI-build-arm:GEOMETRY:2": "ROB-CURI-sideways",
       "ROB-CURI-build-arm:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-build-arm:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-build-arm:CONTROL:2": "robotics:CONTROL:2",
-      "ROB-CURI-build-arm:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-build-arm:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-build-arm:MOTION:2": "robotics:MOTION:2",
+      "ROB-CURI-build-arm:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-build-arm:CONTROL:2": "ROB-CURI-outer",
+      "ROB-CURI-build-arm:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-build-arm:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-build-arm:MOTION:2": "ROB-CURI-path-v-speed",
       "ROB-CURI-build-arm:INTEGRATE:0": "robotics:INTEGRATE:0",
       "ROB-CURI-build-arm:INTEGRATE:1": "robotics:INTEGRATE:1",
-      "ROB-CURI-build-arm:INTEGRATE:2": "robotics:INTEGRATE:2",
-      "ROB-CURI-build-flight:FLIGHT:0": "robotics:FLIGHT:0",
+      "ROB-CURI-build-arm:INTEGRATE:2": "ROB-CURI-test",
+      "ROB-CURI-build-flight:FLIGHT:0": "ROB-CURI-speed",
       "ROB-CURI-build-flight:FLIGHT:1": "robotics:FLIGHT:1",
-      "ROB-CURI-build-flight:FLIGHT:2": "robotics:FLIGHT:2",
+      "ROB-CURI-build-flight:FLIGHT:2": "ROB-CURI-waypoints",
       "ROB-CURI-build-flight:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-build-flight:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-build-flight:CONTROL:2": "robotics:CONTROL:2",
+      "ROB-CURI-build-flight:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-build-flight:CONTROL:2": "ROB-CURI-outer",
       "ROB-CURI-build-flight:INTEGRATE:0": "robotics:INTEGRATE:0",
       "ROB-CURI-build-flight:INTEGRATE:1": "robotics:INTEGRATE:1",
-      "ROB-CURI-build-flight:INTEGRATE:2": "robotics:INTEGRATE:2",
-      "ROB-CURI-build-soft:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-build-flight:INTEGRATE:2": "ROB-CURI-test",
+      "ROB-CURI-build-soft:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-build-soft:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-build-soft:GEOMETRY:2": "robotics:GEOMETRY:2",
+      "ROB-CURI-build-soft:GEOMETRY:2": "ROB-CURI-sideways",
       "ROB-CURI-build-soft:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-build-soft:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-build-soft:CONTROL:2": "robotics:CONTROL:2",
+      "ROB-CURI-build-soft:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-build-soft:CONTROL:2": "ROB-CURI-outer",
       "ROB-CURI-build-soft:INTEGRATE:0": "robotics:INTEGRATE:0",
       "ROB-CURI-build-soft:INTEGRATE:1": "robotics:INTEGRATE:1",
-      "ROB-CURI-build-soft:INTEGRATE:2": "robotics:INTEGRATE:2",
-      "ROB-CURI-build-kinect:VISION:0": "robotics:VISION:0",
+      "ROB-CURI-build-soft:INTEGRATE:2": "ROB-CURI-test",
+      "ROB-CURI-build-kinect:VISION:0": "ROB-CURI-distance",
       "ROB-CURI-build-kinect:VISION:1": "robotics:VISION:1",
-      "ROB-CURI-build-kinect:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-build-kinect:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-build-kinect:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-build-kinect:ESTIMATION:2": "robotics:ESTIMATION:2",
+      "ROB-CURI-build-kinect:ESTIMATION:2": "ROB-CURI-kidnapped",
       "ROB-CURI-build-kinect:MAPPING:0": "robotics:MAPPING:0",
-      "ROB-CURI-build-kinect:MAPPING:1": "robotics:MAPPING:1",
-      "ROB-CURI-build-kinect:MAPPING:2": "robotics:MAPPING:2",
-      "ROB-CURI-build-kinect:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-build-kinect:MAPPING:1": "ROB-CURI-loop",
+      "ROB-CURI-build-kinect:MAPPING:2": "ROB-CURI-false-loop",
+      "ROB-CURI-build-kinect:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-build-kinect:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-build-kinect:GEOMETRY:2": "robotics:GEOMETRY:2",
+      "ROB-CURI-build-kinect:GEOMETRY:2": "ROB-CURI-sideways",
       "ROB-CURI-build-digital-twin:INTEGRATE:0": "robotics:INTEGRATE:0",
       "ROB-CURI-build-digital-twin:INTEGRATE:1": "robotics:INTEGRATE:1",
-      "ROB-CURI-build-digital-twin:INTEGRATE:2": "robotics:INTEGRATE:2",
-      "ROB-CURI-build-digital-twin:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-build-digital-twin:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-build-digital-twin:MOTION:2": "robotics:MOTION:2",
+      "ROB-CURI-build-digital-twin:INTEGRATE:2": "ROB-CURI-test",
+      "ROB-CURI-build-digital-twin:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-build-digital-twin:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-build-digital-twin:MOTION:2": "ROB-CURI-path-v-speed",
       "ROB-CURI-build-digital-twin:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-build-digital-twin:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-build-digital-twin:CONTROL:2": "robotics:CONTROL:2",
-      "ROB-CURI-frames:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-build-digital-twin:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-build-digital-twin:CONTROL:2": "ROB-CURI-outer",
+      "ROB-CURI-frames:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-frames:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-frames:GEOMETRY:2": "robotics:GEOMETRY:2",
-      "ROB-CURI-inverse:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-frames:GEOMETRY:2": "ROB-CURI-sideways",
+      "ROB-CURI-inverse:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-inverse:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-inverse:GEOMETRY:2": "robotics:GEOMETRY:2",
-      "ROB-CURI-singularity:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-inverse:GEOMETRY:2": "ROB-CURI-sideways",
+      "ROB-CURI-singularity:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-singularity:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-singularity:GEOMETRY:2": "robotics:GEOMETRY:2",
-      "ROB-CURI-singularity:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-singularity:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-singularity:MOTION:2": "robotics:MOTION:2",
-      "ROB-CURI-sideways:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-singularity:GEOMETRY:2": "ROB-CURI-sideways",
+      "ROB-CURI-singularity:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-singularity:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-singularity:MOTION:2": "ROB-CURI-path-v-speed",
+      "ROB-CURI-sideways:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-sideways:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-sideways:GEOMETRY:2": "robotics:GEOMETRY:2",
-      "ROB-CURI-sideways:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-sideways:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-sideways:MOTION:2": "robotics:MOTION:2",
-      "ROB-CURI-target:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-sideways:GEOMETRY:2": "ROB-CURI-sideways",
+      "ROB-CURI-sideways:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-sideways:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-sideways:MOTION:2": "ROB-CURI-path-v-speed",
+      "ROB-CURI-target:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-target:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-target:GEOMETRY:2": "robotics:GEOMETRY:2",
-      "ROB-CURI-distance:VISION:0": "robotics:VISION:0",
+      "ROB-CURI-target:GEOMETRY:2": "ROB-CURI-sideways",
+      "ROB-CURI-distance:VISION:0": "ROB-CURI-distance",
       "ROB-CURI-distance:VISION:1": "robotics:VISION:1",
-      "ROB-CURI-distance:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-distance:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-distance:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-distance:ESTIMATION:2": "robotics:ESTIMATION:2",
-      "ROB-CURI-imu:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-distance:ESTIMATION:2": "ROB-CURI-kidnapped",
+      "ROB-CURI-imu:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-imu:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-imu:ESTIMATION:2": "robotics:ESTIMATION:2",
-      "ROB-CURI-imu:VISION:0": "robotics:VISION:0",
+      "ROB-CURI-imu:ESTIMATION:2": "ROB-CURI-kidnapped",
+      "ROB-CURI-imu:VISION:0": "ROB-CURI-distance",
       "ROB-CURI-imu:VISION:1": "robotics:VISION:1",
-      "ROB-CURI-gps:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-gps:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-gps:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-gps:ESTIMATION:2": "robotics:ESTIMATION:2",
-      "ROB-CURI-gps:FLIGHT:0": "robotics:FLIGHT:0",
+      "ROB-CURI-gps:ESTIMATION:2": "ROB-CURI-kidnapped",
+      "ROB-CURI-gps:FLIGHT:0": "ROB-CURI-speed",
       "ROB-CURI-gps:FLIGHT:1": "robotics:FLIGHT:1",
-      "ROB-CURI-gps:FLIGHT:2": "robotics:FLIGHT:2",
-      "ROB-CURI-gps:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-gps:FLIGHT:2": "ROB-CURI-waypoints",
+      "ROB-CURI-gps:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-gps:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-gps:GEOMETRY:2": "robotics:GEOMETRY:2",
-      "ROB-CURI-confident-wrong:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-gps:GEOMETRY:2": "ROB-CURI-sideways",
+      "ROB-CURI-confident-wrong:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-confident-wrong:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-confident-wrong:ESTIMATION:2": "robotics:ESTIMATION:2",
+      "ROB-CURI-confident-wrong:ESTIMATION:2": "ROB-CURI-kidnapped",
       "ROB-CURI-confident-wrong:MAPPING:0": "robotics:MAPPING:0",
-      "ROB-CURI-confident-wrong:MAPPING:1": "robotics:MAPPING:1",
-      "ROB-CURI-confident-wrong:MAPPING:2": "robotics:MAPPING:2",
-      "ROB-CURI-two-halls:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-confident-wrong:MAPPING:1": "ROB-CURI-loop",
+      "ROB-CURI-confident-wrong:MAPPING:2": "ROB-CURI-false-loop",
+      "ROB-CURI-two-halls:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-two-halls:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-two-halls:ESTIMATION:2": "robotics:ESTIMATION:2",
+      "ROB-CURI-two-halls:ESTIMATION:2": "ROB-CURI-kidnapped",
       "ROB-CURI-two-halls:MAPPING:0": "robotics:MAPPING:0",
-      "ROB-CURI-two-halls:MAPPING:1": "robotics:MAPPING:1",
-      "ROB-CURI-two-halls:MAPPING:2": "robotics:MAPPING:2",
-      "ROB-CURI-kidnapped:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-two-halls:MAPPING:1": "ROB-CURI-loop",
+      "ROB-CURI-two-halls:MAPPING:2": "ROB-CURI-false-loop",
+      "ROB-CURI-kidnapped:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-kidnapped:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-kidnapped:ESTIMATION:2": "robotics:ESTIMATION:2",
+      "ROB-CURI-kidnapped:ESTIMATION:2": "ROB-CURI-kidnapped",
       "ROB-CURI-map-building:MAPPING:0": "robotics:MAPPING:0",
-      "ROB-CURI-map-building:MAPPING:1": "robotics:MAPPING:1",
-      "ROB-CURI-map-building:MAPPING:2": "robotics:MAPPING:2",
+      "ROB-CURI-map-building:MAPPING:1": "ROB-CURI-loop",
+      "ROB-CURI-map-building:MAPPING:2": "ROB-CURI-false-loop",
       "ROB-CURI-loop:MAPPING:0": "robotics:MAPPING:0",
-      "ROB-CURI-loop:MAPPING:1": "robotics:MAPPING:1",
-      "ROB-CURI-loop:MAPPING:2": "robotics:MAPPING:2",
+      "ROB-CURI-loop:MAPPING:1": "ROB-CURI-loop",
+      "ROB-CURI-loop:MAPPING:2": "ROB-CURI-false-loop",
       "ROB-CURI-false-loop:MAPPING:0": "robotics:MAPPING:0",
-      "ROB-CURI-false-loop:MAPPING:1": "robotics:MAPPING:1",
-      "ROB-CURI-false-loop:MAPPING:2": "robotics:MAPPING:2",
+      "ROB-CURI-false-loop:MAPPING:1": "ROB-CURI-loop",
+      "ROB-CURI-false-loop:MAPPING:2": "ROB-CURI-false-loop",
       "ROB-CURI-slam-factor:MAPPING:0": "robotics:MAPPING:0",
-      "ROB-CURI-slam-factor:MAPPING:1": "robotics:MAPPING:1",
-      "ROB-CURI-slam-factor:MAPPING:2": "robotics:MAPPING:2",
-      "ROB-CURI-path-v-speed:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-path-v-speed:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-path-v-speed:MOTION:2": "robotics:MOTION:2",
-      "ROB-CURI-path-v-speed:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-slam-factor:MAPPING:1": "ROB-CURI-loop",
+      "ROB-CURI-slam-factor:MAPPING:2": "ROB-CURI-false-loop",
+      "ROB-CURI-path-v-speed:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-path-v-speed:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-path-v-speed:MOTION:2": "ROB-CURI-path-v-speed",
+      "ROB-CURI-path-v-speed:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-path-v-speed:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-path-v-speed:GEOMETRY:2": "robotics:GEOMETRY:2",
-      "ROB-CURI-rrt:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-rrt:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-rrt:MOTION:2": "robotics:MOTION:2",
-      "ROB-CURI-doorway:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-doorway:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-doorway:MOTION:2": "robotics:MOTION:2",
-      "ROB-CURI-doorway:GEOMETRY:0": "robotics:GEOMETRY:0",
+      "ROB-CURI-path-v-speed:GEOMETRY:2": "ROB-CURI-sideways",
+      "ROB-CURI-rrt:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-rrt:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-rrt:MOTION:2": "ROB-CURI-path-v-speed",
+      "ROB-CURI-doorway:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-doorway:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-doorway:MOTION:2": "ROB-CURI-path-v-speed",
+      "ROB-CURI-doorway:GEOMETRY:0": "ROB-CURI-frames",
       "ROB-CURI-doorway:GEOMETRY:1": "robotics:GEOMETRY:1",
-      "ROB-CURI-doorway:GEOMETRY:2": "robotics:GEOMETRY:2",
-      "ROB-CURI-waypoints:FLIGHT:0": "robotics:FLIGHT:0",
+      "ROB-CURI-doorway:GEOMETRY:2": "ROB-CURI-sideways",
+      "ROB-CURI-waypoints:FLIGHT:0": "ROB-CURI-speed",
       "ROB-CURI-waypoints:FLIGHT:1": "robotics:FLIGHT:1",
-      "ROB-CURI-waypoints:FLIGHT:2": "robotics:FLIGHT:2",
-      "ROB-CURI-waypoints:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-waypoints:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-waypoints:MOTION:2": "robotics:MOTION:2",
-      "ROB-CURI-wind:FLIGHT:0": "robotics:FLIGHT:0",
+      "ROB-CURI-waypoints:FLIGHT:2": "ROB-CURI-waypoints",
+      "ROB-CURI-waypoints:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-waypoints:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-waypoints:MOTION:2": "ROB-CURI-path-v-speed",
+      "ROB-CURI-wind:FLIGHT:0": "ROB-CURI-speed",
       "ROB-CURI-wind:FLIGHT:1": "robotics:FLIGHT:1",
-      "ROB-CURI-wind:FLIGHT:2": "robotics:FLIGHT:2",
+      "ROB-CURI-wind:FLIGHT:2": "ROB-CURI-waypoints",
       "ROB-CURI-wind:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-wind:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-wind:CONTROL:2": "robotics:CONTROL:2",
+      "ROB-CURI-wind:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-wind:CONTROL:2": "ROB-CURI-outer",
       "ROB-CURI-wobble:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-wobble:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-wobble:CONTROL:2": "robotics:CONTROL:2",
+      "ROB-CURI-wobble:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-wobble:CONTROL:2": "ROB-CURI-outer",
       "ROB-CURI-force:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-force:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-force:CONTROL:2": "robotics:CONTROL:2",
-      "ROB-CURI-load:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-load:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-load:MOTION:2": "robotics:MOTION:2",
+      "ROB-CURI-force:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-force:CONTROL:2": "ROB-CURI-outer",
+      "ROB-CURI-load:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-load:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-load:MOTION:2": "ROB-CURI-path-v-speed",
       "ROB-CURI-load:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-load:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-load:CONTROL:2": "robotics:CONTROL:2",
+      "ROB-CURI-load:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-load:CONTROL:2": "ROB-CURI-outer",
       "ROB-CURI-outer:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-outer:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-outer:CONTROL:2": "robotics:CONTROL:2",
-      "ROB-CURI-outer:FLIGHT:0": "robotics:FLIGHT:0",
+      "ROB-CURI-outer:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-outer:CONTROL:2": "ROB-CURI-outer",
+      "ROB-CURI-outer:FLIGHT:0": "ROB-CURI-speed",
       "ROB-CURI-outer:FLIGHT:1": "robotics:FLIGHT:1",
-      "ROB-CURI-outer:FLIGHT:2": "robotics:FLIGHT:2",
-      "ROB-CURI-trim:FLIGHT:0": "robotics:FLIGHT:0",
+      "ROB-CURI-outer:FLIGHT:2": "ROB-CURI-waypoints",
+      "ROB-CURI-trim:FLIGHT:0": "ROB-CURI-speed",
       "ROB-CURI-trim:FLIGHT:1": "robotics:FLIGHT:1",
-      "ROB-CURI-trim:FLIGHT:2": "robotics:FLIGHT:2",
-      "ROB-CURI-speed:FLIGHT:0": "robotics:FLIGHT:0",
+      "ROB-CURI-trim:FLIGHT:2": "ROB-CURI-waypoints",
+      "ROB-CURI-speed:FLIGHT:0": "ROB-CURI-speed",
       "ROB-CURI-speed:FLIGHT:1": "robotics:FLIGHT:1",
-      "ROB-CURI-speed:FLIGHT:2": "robotics:FLIGHT:2",
-      "ROB-CURI-turn:FLIGHT:0": "robotics:FLIGHT:0",
+      "ROB-CURI-speed:FLIGHT:2": "ROB-CURI-waypoints",
+      "ROB-CURI-turn:FLIGHT:0": "ROB-CURI-speed",
       "ROB-CURI-turn:FLIGHT:1": "robotics:FLIGHT:1",
-      "ROB-CURI-turn:FLIGHT:2": "robotics:FLIGHT:2",
-      "ROB-CURI-turn:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-turn:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-turn:MOTION:2": "robotics:MOTION:2",
-      "ROB-CURI-landing:VISION:0": "robotics:VISION:0",
+      "ROB-CURI-turn:FLIGHT:2": "ROB-CURI-waypoints",
+      "ROB-CURI-turn:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-turn:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-turn:MOTION:2": "ROB-CURI-path-v-speed",
+      "ROB-CURI-landing:VISION:0": "ROB-CURI-distance",
       "ROB-CURI-landing:VISION:1": "robotics:VISION:1",
-      "ROB-CURI-landing:FLIGHT:0": "robotics:FLIGHT:0",
+      "ROB-CURI-landing:FLIGHT:0": "ROB-CURI-speed",
       "ROB-CURI-landing:FLIGHT:1": "robotics:FLIGHT:1",
-      "ROB-CURI-landing:FLIGHT:2": "robotics:FLIGHT:2",
-      "ROB-CURI-look-first:DECIDE:0": "robotics:DECIDE:0",
-      "ROB-CURI-look-first:DECIDE:1": "robotics:DECIDE:1",
+      "ROB-CURI-landing:FLIGHT:2": "ROB-CURI-waypoints",
+      "ROB-CURI-look-first:DECIDE:0": "ROB-CURI-uncertain-choice",
+      "ROB-CURI-look-first:DECIDE:1": "ROB-CURI-look-first",
       "ROB-CURI-look-first:DECIDE:2": "robotics:DECIDE:2",
-      "ROB-CURI-explore:DECIDE:0": "robotics:DECIDE:0",
-      "ROB-CURI-explore:DECIDE:1": "robotics:DECIDE:1",
+      "ROB-CURI-explore:DECIDE:0": "ROB-CURI-uncertain-choice",
+      "ROB-CURI-explore:DECIDE:1": "ROB-CURI-look-first",
       "ROB-CURI-explore:DECIDE:2": "robotics:DECIDE:2",
       "ROB-CURI-explore:MAPPING:0": "robotics:MAPPING:0",
-      "ROB-CURI-explore:MAPPING:1": "robotics:MAPPING:1",
-      "ROB-CURI-explore:MAPPING:2": "robotics:MAPPING:2",
-      "ROB-CURI-uncertain-choice:DECIDE:0": "robotics:DECIDE:0",
-      "ROB-CURI-uncertain-choice:DECIDE:1": "robotics:DECIDE:1",
+      "ROB-CURI-explore:MAPPING:1": "ROB-CURI-loop",
+      "ROB-CURI-explore:MAPPING:2": "ROB-CURI-false-loop",
+      "ROB-CURI-uncertain-choice:DECIDE:0": "ROB-CURI-uncertain-choice",
+      "ROB-CURI-uncertain-choice:DECIDE:1": "ROB-CURI-look-first",
       "ROB-CURI-uncertain-choice:DECIDE:2": "robotics:DECIDE:2",
-      "ROB-CURI-uncertain-choice:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-uncertain-choice:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-uncertain-choice:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-uncertain-choice:ESTIMATION:2": "robotics:ESTIMATION:2",
+      "ROB-CURI-uncertain-choice:ESTIMATION:2": "ROB-CURI-kidnapped",
       "ROB-CURI-sim-perfect:INTEGRATE:0": "robotics:INTEGRATE:0",
       "ROB-CURI-sim-perfect:INTEGRATE:1": "robotics:INTEGRATE:1",
-      "ROB-CURI-sim-perfect:INTEGRATE:2": "robotics:INTEGRATE:2",
+      "ROB-CURI-sim-perfect:INTEGRATE:2": "ROB-CURI-test",
       "ROB-CURI-sim-perfect:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-sim-perfect:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-sim-perfect:CONTROL:2": "robotics:CONTROL:2",
+      "ROB-CURI-sim-perfect:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-sim-perfect:CONTROL:2": "ROB-CURI-outer",
       "ROB-CURI-noisy-full:INTEGRATE:0": "robotics:INTEGRATE:0",
       "ROB-CURI-noisy-full:INTEGRATE:1": "robotics:INTEGRATE:1",
-      "ROB-CURI-noisy-full:INTEGRATE:2": "robotics:INTEGRATE:2",
-      "ROB-CURI-noisy-full:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-noisy-full:INTEGRATE:2": "ROB-CURI-test",
+      "ROB-CURI-noisy-full:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-noisy-full:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-noisy-full:ESTIMATION:2": "robotics:ESTIMATION:2",
+      "ROB-CURI-noisy-full:ESTIMATION:2": "ROB-CURI-kidnapped",
       "ROB-CURI-noisy-full:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-noisy-full:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-noisy-full:CONTROL:2": "robotics:CONTROL:2",
+      "ROB-CURI-noisy-full:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-noisy-full:CONTROL:2": "ROB-CURI-outer",
       "ROB-CURI-test:INTEGRATE:0": "robotics:INTEGRATE:0",
       "ROB-CURI-test:INTEGRATE:1": "robotics:INTEGRATE:1",
-      "ROB-CURI-test:INTEGRATE:2": "robotics:INTEGRATE:2",
-      "ROB-CURI-test:MOTION:0": "robotics:MOTION:0",
-      "ROB-CURI-test:MOTION:1": "robotics:MOTION:1",
-      "ROB-CURI-test:MOTION:2": "robotics:MOTION:2",
-      "ROB-CURI-test:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-test:INTEGRATE:2": "ROB-CURI-test",
+      "ROB-CURI-test:MOTION:0": "ROB-CURI-singularity",
+      "ROB-CURI-test:MOTION:1": "ROB-CURI-doorway",
+      "ROB-CURI-test:MOTION:2": "ROB-CURI-path-v-speed",
+      "ROB-CURI-test:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-test:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-test:ESTIMATION:2": "robotics:ESTIMATION:2",
-      "ROB-CURI-recover:ESTIMATION:0": "robotics:ESTIMATION:0",
+      "ROB-CURI-test:ESTIMATION:2": "ROB-CURI-kidnapped",
+      "ROB-CURI-recover:ESTIMATION:0": "ROB-CURI-confident-wrong",
       "ROB-CURI-recover:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-CURI-recover:ESTIMATION:2": "robotics:ESTIMATION:2",
+      "ROB-CURI-recover:ESTIMATION:2": "ROB-CURI-kidnapped",
       "ROB-CURI-recover:INTEGRATE:0": "robotics:INTEGRATE:0",
       "ROB-CURI-recover:INTEGRATE:1": "robotics:INTEGRATE:1",
-      "ROB-CURI-recover:INTEGRATE:2": "robotics:INTEGRATE:2",
+      "ROB-CURI-recover:INTEGRATE:2": "ROB-CURI-test",
       "ROB-CURI-recover:CONTROL:0": "robotics:CONTROL:0",
-      "ROB-CURI-recover:CONTROL:1": "robotics:CONTROL:1",
-      "ROB-CURI-recover:CONTROL:2": "robotics:CONTROL:2",
+      "ROB-CURI-recover:CONTROL:1": "ROB-CURI-force",
+      "ROB-CURI-recover:CONTROL:2": "ROB-CURI-outer",
       "ROB-CAP-forward-kinematics:GEOMETRY:1": "robotics:GEOMETRY:1:2",
-      "ROB-CAP-bayesian-update:ESTIMATION:0": "robotics:ESTIMATION:0:2",
-      "ROB-CAP-inverse-dynamics:ROBOT-DYNAMICS:0": "robotics:ROBOT-DYNAMICS:0",
-      "ROB-TACIT-active-localization:ESTIMATION:0": "robotics:ESTIMATION:0:2",
+      "ROB-CAP-bayesian-update:ESTIMATION:0": "ROB-BAYES",
+      "ROB-CAP-inverse-dynamics:ROBOT-DYNAMICS:0": "ROB-DYNAMICS",
+      "ROB-TACIT-active-localization:ESTIMATION:0": "ROB-BAYES",
       "ROB-TACIT-active-localization:ESTIMATION:1": "robotics:ESTIMATION:1",
-      "ROB-TACIT-active-localization:ESTIMATION:2": "robotics:ESTIMATION:2",
+      "ROB-TACIT-active-localization:ESTIMATION:2": "ROB-CURI-kidnapped",
       "ROB-TACIT-active-localization:MAPPING:0": "robotics:MAPPING:0:2",
-      "ROB-TACIT-active-localization:DECIDE:0": "robotics:DECIDE:0",
-      "ROB-TACIT-active-localization:DECIDE:1": "robotics:DECIDE:1:2",
+      "ROB-TACIT-active-localization:DECIDE:0": "ROB-CURI-uncertain-choice",
+      "ROB-TACIT-active-localization:DECIDE:1": "ROB-BELIEF-DECISIONS",
       "ROB-TACIT-active-localization:DECIDE:2": "robotics:DECIDE:2:2",
       "ROB-TACIT-doorway-planner:GEOMETRY:1": "robotics:GEOMETRY:1:3",
-      "ROB-TACIT-doorway-planner:GEOMETRY:2": "robotics:GEOMETRY:2:2",
-      "ROB-TACIT-doorway-planner:MOTION:1": "robotics:MOTION:1:2",
-      "ROB-TACIT-doorway-planner:MOTION:2": "robotics:MOTION:2:2",
+      "ROB-TACIT-doorway-planner:GEOMETRY:2": "ROB-MOBILITY",
+      "ROB-TACIT-doorway-planner:MOTION:1": "ROB-COLLISION",
+      "ROB-TACIT-doorway-planner:MOTION:2": "ROB-CURI-path-v-speed",
       "ROB-TACIT-doorway-planner:ESTIMATION:1": "robotics:ESTIMATION:1:2",
-      "ROB-TACIT-doorway-planner:ESTIMATION:2": "robotics:ESTIMATION:2:2",
-      "ROB-TACIT-crosswind:FLIGHT:0": "robotics:FLIGHT:0",
+      "ROB-TACIT-doorway-planner:ESTIMATION:2": "ROB-LOCALIZE",
+      "ROB-TACIT-crosswind:FLIGHT:0": "ROB-CURI-speed",
       "ROB-TACIT-crosswind:FLIGHT:1": "robotics:FLIGHT:1",
-      "ROB-TACIT-crosswind:FLIGHT:2": "robotics:FLIGHT:2:2",
+      "ROB-TACIT-crosswind:FLIGHT:2": "ROB-GUIDANCE",
       "ROB-TACIT-crosswind:CONTROL:0": "robotics:CONTROL:0:2",
-      "ROB-TACIT-crosswind:CONTROL:2": "robotics:CONTROL:2",
-      "ROB-TACIT-payload-arm:MOTION:0": "robotics:MOTION:0",
-      "ROB-TACIT-payload-arm:MOTION:2": "robotics:MOTION:2:3",
+      "ROB-TACIT-crosswind:CONTROL:2": "ROB-CURI-outer",
+      "ROB-TACIT-payload-arm:MOTION:0": "ROB-CURI-singularity",
+      "ROB-TACIT-payload-arm:MOTION:2": "ROB-TRAJECTORY",
       "ROB-TACIT-payload-arm:CONTROL:0": "robotics:CONTROL:0:3",
-      "ROB-TACIT-payload-arm:CONTROL:1": "robotics:CONTROL:1:2",
-      "ROB-TACIT-payload-arm:ROBOT-DYNAMICS:0": "robotics:ROBOT-DYNAMICS:0",
+      "ROB-TACIT-payload-arm:CONTROL:1": "ROB-CONTROL",
+      "ROB-TACIT-payload-arm:ROBOT-DYNAMICS:0": "ROB-DYNAMICS",
       "set:start": "robotics:question:start",
       "set:geometry": "robotics:question:geometry",
       "set:belief": "robotics:question:belief",
@@ -4004,7 +4004,34 @@
       "set:flight": "robotics:question:flight",
       "set:uncertainty": "robotics:question:uncertainty",
       "set:manipulation": "robotics:question:manipulation",
-      "set:diagnosis": "robotics:question:diagnosis"
+      "set:diagnosis": "robotics:question:diagnosis",
+      "robotics:GEOMETRY:0": "ROB-CURI-frames",
+      "robotics:GEOMETRY:2": "ROB-CURI-sideways",
+      "robotics:ESTIMATION:0": "ROB-CURI-confident-wrong",
+      "robotics:ESTIMATION:2": "ROB-CURI-kidnapped",
+      "robotics:MAPPING:1": "ROB-CURI-loop",
+      "robotics:MAPPING:2": "ROB-CURI-false-loop",
+      "robotics:MOTION:0": "ROB-CURI-singularity",
+      "robotics:MOTION:1": "ROB-CURI-doorway",
+      "robotics:MOTION:2": "ROB-CURI-path-v-speed",
+      "robotics:INTEGRATE:2": "ROB-CURI-test",
+      "robotics:CONTROL:1": "ROB-CURI-force",
+      "robotics:CONTROL:2": "ROB-CURI-outer",
+      "robotics:FLIGHT:0": "ROB-CURI-speed",
+      "robotics:FLIGHT:2": "ROB-CURI-waypoints",
+      "robotics:VISION:0": "ROB-CURI-distance",
+      "robotics:DECIDE:0": "ROB-CURI-uncertain-choice",
+      "robotics:DECIDE:1": "ROB-CURI-look-first",
+      "robotics:ESTIMATION:0:2": "ROB-BAYES",
+      "robotics:ROBOT-DYNAMICS:0": "ROB-DYNAMICS",
+      "robotics:DECIDE:1:2": "ROB-BELIEF-DECISIONS",
+      "robotics:GEOMETRY:2:2": "ROB-MOBILITY",
+      "robotics:MOTION:1:2": "ROB-COLLISION",
+      "robotics:MOTION:2:2": "ROB-CURI-path-v-speed",
+      "robotics:ESTIMATION:2:2": "ROB-LOCALIZE",
+      "robotics:FLIGHT:2:2": "ROB-GUIDANCE",
+      "robotics:MOTION:2:3": "ROB-TRAJECTORY",
+      "robotics:CONTROL:1:2": "ROB-CONTROL"
     }
   },
   "nodes": [
@@ -4054,7 +4081,7 @@
     {
       "id": "robotics:question:geometry",
       "entry": true,
-      "question": "Why can a robot know where it wants to go and still be unable to move there?",
+      "question": "How can a robot work out which positions and motions are physically possible for its body?",
       "context": "Distinguish representation, reachable configurations, feasible instantaneous velocities and dynamically achievable motion.",
       "target_ids": [
         "ROB-CURI-frames",
@@ -4235,7 +4262,7 @@
     {
       "id": "robotics:question:uncertainty",
       "entry": true,
-      "question": "When should a robot move somewhere just to find out more?",
+      "question": "How can a robot choose actions before it knows where it is, and deliberately learn enough to act?",
       "context": "From recursive beliefs through alternative inference representations to information-seeking control and exploration.",
       "target_ids": [
         "ROB-CURI-distance",
@@ -4332,7 +4359,7 @@
     {
       "id": "robotics:question:diagnosis",
       "entry": true,
-      "question": "Why can a robot that works perfectly in simulation fail on the real machine?",
+      "question": "How can I find the failing part of a robot when its sensors, map and actual motion disagree?",
       "context": "Use mismatched predictions, observability, frame conventions, saturation, false correspondence, contact constraints, timing and recovery as competing explanations.",
       "target_ids": [
         "ROB-CURI-distance",
@@ -6264,21 +6291,29 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:GEOMETRY:0",
+        "ROB-FRAMES",
+        "ROB-SENSORS",
         "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2",
-        "robotics:ESTIMATION:0",
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE",
+        "ROB-BAYES",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2",
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES",
         "robotics:MAPPING:0",
-        "robotics:MAPPING:1",
-        "robotics:MAPPING:2",
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2",
+        "ROB-SLAM",
+        "ROB-GRAPH-SLAM",
+        "ROB-ASSOCIATION",
+        "ROB-FAST-SLAM",
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY",
         "robotics:INTEGRATE:0",
         "robotics:INTEGRATE:1",
-        "robotics:INTEGRATE:2"
+        "ROB-INTEGRATION"
       ]
     },
     {
@@ -6302,18 +6337,25 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:GEOMETRY:0",
+        "ROB-FRAMES",
+        "ROB-SENSORS",
         "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2",
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE",
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2",
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2",
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
+        "ROB-FLIGHT-FORCES",
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY",
         "robotics:INTEGRATE:0",
         "robotics:INTEGRATE:1",
-        "robotics:INTEGRATE:2"
+        "ROB-INTEGRATION",
+        "ROB-BAYES"
       ]
     },
     {
@@ -6337,15 +6379,21 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:FLIGHT:0",
+        "ROB-FLIGHT-FORCES",
+        "ROB-TRIM",
+        "ROB-FRAMES",
         "robotics:FLIGHT:1",
-        "robotics:FLIGHT:2",
+        "ROB-GUIDANCE",
+        "ROB-MOBILITY",
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2",
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
         "robotics:INTEGRATE:0",
         "robotics:INTEGRATE:1",
-        "robotics:INTEGRATE:2"
+        "ROB-INTEGRATION",
+        "ROB-DYNAMICS",
+        "ROB-BAYES"
       ]
     },
     {
@@ -6367,15 +6415,21 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:GEOMETRY:0",
+        "ROB-FRAMES",
+        "ROB-SENSORS",
         "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2",
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE",
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2",
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
+        "ROB-FLIGHT-FORCES",
         "robotics:INTEGRATE:0",
         "robotics:INTEGRATE:1",
-        "robotics:INTEGRATE:2"
+        "ROB-INTEGRATION",
+        "ROB-DYNAMICS",
+        "ROB-BAYES"
       ]
     },
     {
@@ -6399,17 +6453,23 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:VISION:0",
+        "ROB-VISION",
+        "ROB-FRAMES",
         "robotics:VISION:1",
-        "robotics:ESTIMATION:0",
+        "ROB-SENSORS",
+        "ROB-BAYES",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2",
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES",
         "robotics:MAPPING:0",
-        "robotics:MAPPING:1",
-        "robotics:MAPPING:2",
-        "robotics:GEOMETRY:0",
+        "ROB-SLAM",
+        "ROB-GRAPH-SLAM",
+        "ROB-ASSOCIATION",
+        "ROB-FAST-SLAM",
         "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2"
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE"
       ]
     },
     {
@@ -6435,13 +6495,21 @@
       "target_ids": [
         "robotics:INTEGRATE:0",
         "robotics:INTEGRATE:1",
-        "robotics:INTEGRATE:2",
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2",
+        "ROB-INTEGRATION",
+        "ROB-FRAMES",
+        "ROB-DYNAMICS",
+        "ROB-BAYES",
+        "ROB-KIN",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY",
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE",
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2"
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
+        "ROB-FLIGHT-FORCES"
       ]
     },
     {
@@ -6454,19 +6522,51 @@
       ],
       "term_ids": [
         "robot-t-0023",
-        "robot-t-0009"
+        "robot-t-0009",
+        "robot-t-0013",
+        "robot-t-0018",
+        "robot-t-0397"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
       "answer": [
         "Imagine the camera says an object is 20 cm to its right, but the robot has turned 90 degrees since the image was taken. The coordinates are correct in the camera's frame yet wrong if interpreted as world coordinates. A rigid transform maps position using rotation and translation: p_world = R_world,camera p_camera + t_world,camera.",
-        "Transforms compose, and their order matters. Inverting a rigid transform gives Rᵀ and −Rᵀt, not just negating translation. Test with an independently known point and a deliberately rotated robot, not only by applying a transform and its own inverse: two mutually consistent wrong conventions can pass that round-trip check."
+        "Transforms compose, and their order matters. Inverting a rigid transform gives Rᵀ and −Rᵀt, not just negating translation. Test with an independently known point and a deliberately rotated robot, not only by applying a transform and its own inverse: two mutually consistent wrong conventions can pass that round-trip check.",
+        "An inconsistent frame convention breaks calibration and commands."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:GEOMETRY:0",
+        "ROB-FRAMES",
+        "ROB-SENSORS",
         "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2"
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE"
+      ],
+      "references": [
+        {
+          "source_id": "MR-2017",
+          "ref": "3",
+          "printed_page_start": 59,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§3 · Rigid-Body Motions · printed p. 59",
+          "section": "§3 · Rigid-Body Motions",
+          "pages": "Printed p. 59",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "UAV-2012",
+          "ref": "2.2",
+          "printed_page_start": 12,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§2.2 · MAV Coordinate Frames · printed p. 12",
+          "section": "§2.2 · MAV Coordinate Frames",
+          "pages": "Printed p. 12",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        }
       ]
     },
     {
@@ -6488,9 +6588,11 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:GEOMETRY:0",
+        "ROB-FRAMES",
+        "ROB-SENSORS",
         "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2"
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE"
       ]
     },
     {
@@ -6502,22 +6604,56 @@
       ],
       "term_ids": [
         "robot-t-0064",
-        "robot-t-0060"
+        "robot-t-0060",
+        "robot-t-0035",
+        "robot-t-0037",
+        "robot-t-0090"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "Near full extension of a two-link arm, rotating either joint moves the tip mainly sideways. Outward motion is only second order in small joint angles. Demanding a radial velocity can require enormous joint speeds, or be impossible at exact extension.",
-        "The Jacobian maps joint velocities to end-effector velocity. Near a singularity its smallest singular value approaches zero; inversion amplifies motion and measurement error in that direction. A damped inverse trades tracking accuracy for bounded joint speed; changing the path or posture may avoid the obstruction entirely."
+        "The Jacobian maps joint velocities to end-effector velocity. Near a singularity its smallest singular value approaches zero; inversion amplifies motion and measurement error in that direction. A damped inverse trades tracking accuracy for bounded joint speed; changing the path or posture may avoid the obstruction entirely.",
+        "A kinematic solution can require unbounded rates or excessive torque."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:GEOMETRY:0",
+        "ROB-FRAMES",
+        "ROB-SENSORS",
         "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2",
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2"
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE",
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY"
+      ],
+      "references": [
+        {
+          "source_id": "MR-2017",
+          "ref": "5.1",
+          "printed_page_start": 178,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§5.1 · Manipulator Jacobian · printed p. 178",
+          "section": "§5.1 · Manipulator Jacobian",
+          "pages": "Printed p. 178",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        },
+        {
+          "source_id": "MR-2017",
+          "ref": "8.3.2",
+          "printed_page_start": 294,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§8.3.2 · Newton-Euler Inverse Dynamics Algorithm · printed p. 294",
+          "section": "§8.3.2 · Newton-Euler Inverse Dynamics Algorithm",
+          "pages": "Printed p. 294",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -6529,22 +6665,56 @@
       ],
       "term_ids": [
         "robot-t-0008",
-        "robot-t-0074"
+        "robot-t-0074",
+        "robot-t-0318",
+        "robot-t-0317",
+        "robot-t-0140"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "An ordinary wheel rolls easily along its plane but resists sliding across it. In the ideal no-slip model, a car's instantaneous sideways velocity at its rear axle is zero. Yet it can reach a position beside itself by composing forward motion with turning and reversing.",
-        "This is a nonholonomic constraint: the allowed instantaneous directions are narrower than the set of positions eventually reachable. A planner that draws a straight sideways segment is wrong even if the destination is geometrically nearby. Omnidirectional wheels change the mechanical constraint and therefore the planning problem."
+        "This is a nonholonomic constraint: the allowed instantaneous directions are narrower than the set of positions eventually reachable. A planner that draws a straight sideways segment is wrong even if the destination is geometrically nearby. Omnidirectional wheels change the mechanical constraint and therefore the planning problem.",
+        "The embodiment determines admissible paths."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:GEOMETRY:0",
+        "ROB-FRAMES",
+        "ROB-SENSORS",
         "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2",
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2"
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE",
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY"
+      ],
+      "references": [
+        {
+          "source_id": "MR-2017",
+          "ref": "13.3",
+          "printed_page_start": 520,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§13.3 · Nonholonomic Wheeled Mobile Robots · printed p. 520",
+          "section": "§13.3 · Nonholonomic Wheeled Mobile Robots",
+          "pages": "Printed p. 520",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "UAV-2012",
+          "ref": "11.2",
+          "printed_page_start": 194,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§11.2 · Dubins Paths · printed p. 194",
+          "section": "§11.2 · Dubins Paths",
+          "pages": "Printed p. 194",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -6566,9 +6736,11 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:GEOMETRY:0",
+        "ROB-FRAMES",
+        "ROB-SENSORS",
         "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2"
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE"
       ]
     },
     {
@@ -6580,21 +6752,55 @@
       ],
       "term_ids": [
         "robot-t-0189",
-        "robot-t-0201"
+        "robot-t-0201",
+        "robot-t-0027",
+        "robot-t-0202",
+        "robot-t-0023"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "A small nearby object and a proportionally larger distant object can produce the same image. Perspective projection loses absolute scale unless we supply information such as object size, camera motion, stereo baseline or measured depth.",
-        "With rectified stereo, depth is approximately fB/d, where f is focal length in pixels, B the baseline and d the image disparity. Faraway points have small disparity, so the same one-pixel error causes a much larger depth error. Geometry explains both why another viewpoint helps and why depth estimates deteriorate with distance."
+        "With rectified stereo, depth is approximately fB/d, where f is focal length in pixels, B the baseline and d the image disparity. Faraway points have small disparity, so the same one-pixel error causes a much larger depth error. Geometry explains both why another viewpoint helps and why depth estimates deteriorate with distance.",
+        "A monocular projection needs extra geometry or scale information."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:VISION:0",
+        "ROB-VISION",
+        "ROB-FRAMES",
         "robotics:VISION:1",
-        "robotics:ESTIMATION:0",
+        "ROB-SENSORS",
+        "ROB-BAYES",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2"
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES"
+      ],
+      "references": [
+        {
+          "source_id": "UAV-2012",
+          "ref": "13.1",
+          "printed_page_start": 226,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§13.1 · Gimbal and Camera Frames and Projective Geometry · printed p. 226",
+          "section": "§13.1 · Gimbal and Camera Frames and Projective Geometry",
+          "pages": "Printed p. 226",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "UAV-2012",
+          "ref": "13.5",
+          "printed_page_start": 238,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§13.5 · Time to Collision · printed p. 238",
+          "section": "§13.5 · Time to Collision",
+          "pages": "Printed p. 238",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -6617,10 +6823,14 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:ESTIMATION:0",
+        "ROB-SENSORS",
+        "ROB-BAYES",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2",
-        "robotics:VISION:0",
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES",
+        "ROB-VISION",
+        "ROB-FRAMES",
         "robotics:VISION:1"
       ]
     },
@@ -6645,15 +6855,19 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:ESTIMATION:0",
+        "ROB-SENSORS",
+        "ROB-BAYES",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2",
-        "robotics:FLIGHT:0",
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES",
+        "ROB-FLIGHT-FORCES",
+        "ROB-TRIM",
+        "ROB-FRAMES",
         "robotics:FLIGHT:1",
-        "robotics:FLIGHT:2",
-        "robotics:GEOMETRY:0",
-        "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2"
+        "ROB-GUIDANCE",
+        "ROB-MOBILITY",
+        "robotics:GEOMETRY:1"
       ]
     },
     {
@@ -6665,22 +6879,70 @@
       ],
       "term_ids": [
         "robot-t-0251",
-        "robot-t-0221"
+        "robot-t-0221",
+        "robot-t-0172",
+        "robot-t-0187",
+        "robot-t-0201",
+        "robot-t-0248"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
       "answer": [
         "An estimator's confidence is conditional on its model. If a Kalman filter assumes independent measurements when successive images repeat almost the same evidence, it can shrink its covariance much faster than the real uncertainty shrinks.",
-        "A robot may confidently localize in the wrong identical hallway because its model omitted the alternative hypothesis. Check errors against independent reference measurements and compare their distribution to the predicted uncertainty. A small covariance is not a certificate of accuracy; it describes what the assumed model believes."
+        "A robot may confidently localize in the wrong identical hallway because its model omitted the alternative hypothesis. Check errors against independent reference measurements and compare their distribution to the predicted uncertainty. A small covariance is not a certificate of accuracy; it describes what the assumed model believes.",
+        "Local Gaussian filtering may be sufficient if modeling is credible."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:ESTIMATION:0",
+        "ROB-SENSORS",
+        "ROB-BAYES",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2",
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES",
         "robotics:MAPPING:0",
-        "robotics:MAPPING:1",
-        "robotics:MAPPING:2"
+        "ROB-SLAM",
+        "ROB-GRAPH-SLAM",
+        "ROB-ASSOCIATION",
+        "ROB-FAST-SLAM"
+      ],
+      "references": [
+        {
+          "source_id": "PR-2006",
+          "ref": "2.4.1",
+          "printed_page_start": 26,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§2.4.1 · The Bayes Filter Algorithm · printed p. 26",
+          "section": "§2.4.1 · The Bayes Filter Algorithm",
+          "pages": "Printed p. 26",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        },
+        {
+          "source_id": "PR-2006",
+          "ref": "3.3",
+          "printed_page_start": 54,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§3.3 · The Extended Kalman Filter · printed p. 54",
+          "section": "§3.3 · The Extended Kalman Filter",
+          "pages": "Printed p. 54",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "UAV-2012",
+          "ref": "8.5",
+          "printed_page_start": 151,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§8.5 · Derivation of the Continuous-discrete Kalman Filter · printed p. 151",
+          "section": "§8.5 · Derivation of the Continuous-discrete Kalman Filter",
+          "pages": "Printed p. 151",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -6702,12 +6964,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:ESTIMATION:0",
+        "ROB-SENSORS",
+        "ROB-BAYES",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2",
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES",
         "robotics:MAPPING:0",
-        "robotics:MAPPING:1",
-        "robotics:MAPPING:2"
+        "ROB-SLAM",
+        "ROB-GRAPH-SLAM",
+        "ROB-ASSOCIATION",
+        "ROB-FAST-SLAM"
       ]
     },
     {
@@ -6719,19 +6986,52 @@
       ],
       "term_ids": [
         "robot-t-0256",
-        "robot-t-0236"
+        "robot-t-0236",
+        "robot-t-0253",
+        "robot-t-0254",
+        "robot-t-0235"
       ],
       "question_type": "design",
       "task_scope": "open_goal",
       "answer": [
         "A local pose tracker assumes the robot moved approximately as its motion model predicts. Picking it up breaks that assumption: every hypothesis near the old location may now be wrong. A particle filter that has concentrated all its samples in the old room cannot necessarily recover merely by reweighting them.",
-        "Global localization maintains or reintroduces hypotheses throughout the map. A small fraction of randomly proposed poses, or a deliberate relocalization mode after repeated inconsistent observations, can help recover. In a symmetric building the robot may still need to move to obtain discriminating evidence. Recovery must also change the control policy while localization is unreliable."
+        "Global localization maintains or reintroduces hypotheses throughout the map. A small fraction of randomly proposed poses, or a deliberate relocalization mode after repeated inconsistent observations, can help recover. In a symmetric building the robot may still need to move to obtain discriminating evidence. Recovery must also change the control policy while localization is unreliable.",
+        "Force global hypotheses or recovery behavior to re-enter."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:ESTIMATION:0",
+        "ROB-SENSORS",
+        "ROB-BAYES",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2"
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES"
+      ],
+      "references": [
+        {
+          "source_id": "PR-2006",
+          "ref": "8.3.5",
+          "printed_page_start": 256,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§8.3.5 · Random Particle MCL: Recovery from Failures · printed p. 256",
+          "section": "§8.3.5 · Random Particle MCL: Recovery from Failures",
+          "pages": "Printed p. 256",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "PR-2006",
+          "ref": "8.3",
+          "printed_page_start": 250,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§8.3 · Monte Carlo Localization · printed p. 250",
+          "section": "§8.3 · Monte Carlo Localization",
+          "pages": "Printed p. 250",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        }
       ]
     },
     {
@@ -6754,8 +7054,10 @@
       "entry": true,
       "target_ids": [
         "robotics:MAPPING:0",
-        "robotics:MAPPING:1",
-        "robotics:MAPPING:2"
+        "ROB-SLAM",
+        "ROB-GRAPH-SLAM",
+        "ROB-ASSOCIATION",
+        "ROB-FAST-SLAM"
       ]
     },
     {
@@ -6767,19 +7069,51 @@
       ],
       "term_ids": [
         "robot-t-0271",
-        "robot-t-0268"
+        "robot-t-0268",
+        "robot-t-0266",
+        "robot-t-0284",
+        "robot-t-0270"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "Imagine walking around a building while accumulating a small error at each step. When you arrive back at the entrance, your estimated position is a meter away from where it started. Recognizing the entrance adds a new constraint between distant points in the trajectory.",
-        "A pose graph represents robot poses and relative-motion observations as nodes and edges. Optimization redistributes the inconsistency across the trajectory instead of simply snapping the latest pose to the start. Revisit detection therefore turns accumulated local error into a globally correctable geometric problem."
+        "A pose graph represents robot poses and relative-motion observations as nodes and edges. Optimization redistributes the inconsistency across the trajectory instead of simply snapping the latest pose to the start. Revisit detection therefore turns accumulated local error into a globally correctable geometric problem.",
+        "The graph needs valid evidence that the two observations represent one place."
       ],
       "entry": true,
       "target_ids": [
         "robotics:MAPPING:0",
-        "robotics:MAPPING:1",
-        "robotics:MAPPING:2"
+        "ROB-SLAM",
+        "ROB-GRAPH-SLAM",
+        "ROB-ASSOCIATION",
+        "ROB-FAST-SLAM"
+      ],
+      "references": [
+        {
+          "source_id": "PR-2006",
+          "ref": "11.2",
+          "printed_page_start": 340,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§11.2 · Intuitive Description · printed p. 340",
+          "section": "§11.2 · Intuitive Description",
+          "pages": "Printed p. 340",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        },
+        {
+          "source_id": "PR-2006",
+          "ref": "11.5",
+          "printed_page_start": 362,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§11.5 · Data Association in GraphSLAM · printed p. 362",
+          "section": "§11.5 · Data Association in GraphSLAM",
+          "pages": "Printed p. 362",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        }
       ]
     },
     {
@@ -6792,19 +7126,52 @@
       ],
       "term_ids": [
         "robot-t-0185",
-        "robot-t-0270"
+        "robot-t-0270",
+        "robot-t-0186",
+        "robot-t-0271",
+        "robot-t-0243",
+        "robot-t-0278"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
       "answer": [
         "A loop closure is a constraint with large leverage: it connects two parts of a trajectory that may otherwise be far apart. If similar-looking but different rooms are declared identical, optimization can deform many poses to satisfy a false observation.",
-        "Use geometric verification, robust loss functions and consistency with other constraints to reduce that risk. Compare the residuals and map geometry before and after adding the proposed loop. A low optimization residual is not enough if the entire graph has accommodated a wrong correspondence."
+        "Use geometric verification, robust loss functions and consistency with other constraints to reduce that risk. Compare the residuals and map geometry before and after adding the proposed loop. A low optimization residual is not enough if the entire graph has accommodated a wrong correspondence.",
+        "Backend optimization is not a detector of true identity."
       ],
       "entry": true,
       "target_ids": [
         "robotics:MAPPING:0",
-        "robotics:MAPPING:1",
-        "robotics:MAPPING:2"
+        "ROB-SLAM",
+        "ROB-GRAPH-SLAM",
+        "ROB-ASSOCIATION",
+        "ROB-FAST-SLAM"
+      ],
+      "references": [
+        {
+          "source_id": "PR-2006",
+          "ref": "11.5",
+          "printed_page_start": 362,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§11.5 · Data Association in GraphSLAM · printed p. 362",
+          "section": "§11.5 · Data Association in GraphSLAM",
+          "pages": "Printed p. 362",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "PR-2006",
+          "ref": "13.2",
+          "printed_page_start": 439,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§13.2 · Factoring the SLAM Posterior · printed p. 439",
+          "section": "§13.2 · Factoring the SLAM Posterior",
+          "pages": "Printed p. 439",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -6827,8 +7194,10 @@
       "entry": true,
       "target_ids": [
         "robotics:MAPPING:0",
-        "robotics:MAPPING:1",
-        "robotics:MAPPING:2"
+        "ROB-SLAM",
+        "ROB-GRAPH-SLAM",
+        "ROB-ASSOCIATION",
+        "ROB-FAST-SLAM"
       ]
     },
     {
@@ -6842,22 +7211,57 @@
       "term_ids": [
         "robot-t-0293",
         "robot-t-0297",
-        "robot-t-0008"
+        "robot-t-0008",
+        "robot-t-0295",
+        "robot-t-0298",
+        "robot-t-0109",
+        "robot-t-0074"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "A geometric shortest path specifies where to go, not how rapidly the robot can traverse it. A sharp corner can demand an instantaneous change in velocity; a real actuator has finite acceleration and a vehicle may have a minimum turn radius.",
-        "Time parameterization adds speed and acceleration constraints to the path. A slightly longer smooth curve may be faster, safer and easier to track than a short sequence of corners. A collision-free path is also insufficient if stopping distance grows beyond the available free space."
+        "Time parameterization adds speed and acceleration constraints to the path. A slightly longer smooth curve may be faster, safer and easier to track than a short sequence of corners. A collision-free path is also insufficient if stopping distance grows beyond the available free space.",
+        "Speed and turn limits are different constraints on the same route."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2",
-        "robotics:GEOMETRY:0",
-        "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2"
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY",
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE",
+        "ROB-FRAMES",
+        "ROB-SENSORS",
+        "robotics:GEOMETRY:1"
+      ],
+      "references": [
+        {
+          "source_id": "MR-2017",
+          "ref": "9.4",
+          "printed_page_start": 336,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§9.4 · Time-Optimal Time Scaling · printed p. 336",
+          "section": "§9.4 · Time-Optimal Time Scaling",
+          "pages": "Printed p. 336",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "UAV-2012",
+          "ref": "11.2",
+          "printed_page_start": 194,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§11.2 · Dubins Paths · printed p. 194",
+          "section": "§11.2 · Dubins Paths",
+          "pages": "Printed p. 194",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -6880,9 +7284,13 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2"
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY",
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE"
       ]
     },
     {
@@ -6894,22 +7302,56 @@
       ],
       "term_ids": [
         "robot-t-0301",
-        "robot-t-0300"
+        "robot-t-0300",
+        "robot-t-0302",
+        "robot-t-0308",
+        "robot-t-0309"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
       "answer": [
         "The robot's center is not its body. A rectangular robot may fit through a doorway when aligned yet hit the jamb while rotating. Planning must account for the shape swept by the robot throughout the motion, not only at path endpoints.",
-        "For a circular footprint, expanding obstacles by the robot's radius reduces the problem to moving a point through the remaining space. For a noncircular robot, orientation becomes part of configuration space. Inflate further for localization uncertainty when appropriate; a doorway that is physically wide enough may be operationally unsafe."
+        "For a circular footprint, expanding obstacles by the robot's radius reduces the problem to moving a point through the remaining space. For a noncircular robot, orientation becomes part of configuration space. Inflate further for localization uncertainty when appropriate; a doorway that is physically wide enough may be operationally unsafe.",
+        "Path points must encode whole-body clearance."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2",
-        "robotics:GEOMETRY:0",
-        "robotics:GEOMETRY:1",
-        "robotics:GEOMETRY:2"
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY",
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE",
+        "ROB-FRAMES",
+        "ROB-SENSORS",
+        "robotics:GEOMETRY:1"
+      ],
+      "references": [
+        {
+          "source_id": "MR-2017",
+          "ref": "10.2",
+          "printed_page_start": 358,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§10.2 · Foundations · printed p. 358",
+          "section": "§10.2 · Foundations",
+          "pages": "Printed p. 358",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        },
+        {
+          "source_id": "MR-2017",
+          "ref": "10.5",
+          "printed_page_start": 378,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§10.5 · Sampling Methods · printed p. 378",
+          "section": "§10.5 · Sampling Methods",
+          "pages": "Printed p. 378",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -6922,22 +7364,57 @@
       ],
       "term_ids": [
         "robot-t-0317",
-        "robot-t-0320"
+        "robot-t-0320",
+        "robot-t-0140",
+        "robot-t-0397",
+        "robot-t-0074"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
       "answer": [
         "A sequence of GPS positions does not specify a dynamically feasible transition between them. If a fixed-wing aircraft aims directly at each point, the desired course can change abruptly at a waypoint and demand a bank angle beyond its limits.",
-        "A guidance law can track a line or an arc with lookahead, or join poses with minimum-radius curves such as Dubins paths in a simplified still-air model. Wind and actuator limits can invalidate that geometry. The path generator should give the controller a trajectory it can track, rather than make the controller repair impossible commands."
+        "A guidance law can track a line or an arc with lookahead, or join poses with minimum-radius curves such as Dubins paths in a simplified still-air model. Wind and actuator limits can invalidate that geometry. The path generator should give the controller a trajectory it can track, rather than make the controller repair impossible commands.",
+        "A path manager must preserve turn feasibility."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:FLIGHT:0",
+        "ROB-FLIGHT-FORCES",
+        "ROB-TRIM",
+        "ROB-FRAMES",
         "robotics:FLIGHT:1",
-        "robotics:FLIGHT:2",
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2"
+        "ROB-GUIDANCE",
+        "ROB-MOBILITY",
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY"
+      ],
+      "references": [
+        {
+          "source_id": "UAV-2012",
+          "ref": "11.2",
+          "printed_page_start": 194,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§11.2 · Dubins Paths · printed p. 194",
+          "section": "§11.2 · Dubins Paths",
+          "pages": "Printed p. 194",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        },
+        {
+          "source_id": "UAV-2012",
+          "ref": "10.1",
+          "printed_page_start": 175,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§10.1 · Straight-line Path Following · printed p. 175",
+          "section": "§10.1 · Straight-line Path Following",
+          "pages": "Printed p. 175",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        }
       ]
     },
     {
@@ -6959,12 +7436,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:FLIGHT:0",
+        "ROB-FLIGHT-FORCES",
+        "ROB-TRIM",
+        "ROB-FRAMES",
         "robotics:FLIGHT:1",
-        "robotics:FLIGHT:2",
+        "ROB-GUIDANCE",
+        "ROB-MOBILITY",
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2"
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE"
       ]
     },
     {
@@ -6987,8 +7468,10 @@
       "entry": true,
       "target_ids": [
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2"
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
+        "ROB-FLIGHT-FORCES"
       ]
     },
     {
@@ -7001,19 +7484,52 @@
       ],
       "term_ids": [
         "robot-t-0145",
-        "robot-t-0143"
+        "robot-t-0143",
+        "robot-t-0354",
+        "robot-t-0353",
+        "robot-t-0345",
+        "robot-t-0121"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
       "answer": [
         "A position controller tries to reduce position error by commanding force or torque. Against an immovable wall, the desired position remains beyond the contact surface, so the controller can keep increasing effort even though motion is impossible.",
-        "Impedance control instead specifies a relationship between motion error and force, making the robot behave like a virtual spring and damper. Force control can regulate measured contact directly. Contact transitions and sensor delays still matter; safe manipulation requires bounded effort independently of whether the position objective is achieved."
+        "Impedance control instead specifies a relationship between motion error and force, making the robot behave like a virtual spring and damper. Force control can regulate measured contact directly. Contact transitions and sensor delays still matter; safe manipulation requires bounded effort independently of whether the position objective is achieved.",
+        "Contact changes which variable should be imposed versus allowed to respond."
       ],
       "entry": true,
       "target_ids": [
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2"
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
+        "ROB-FLIGHT-FORCES"
+      ],
+      "references": [
+        {
+          "source_id": "MR-2017",
+          "ref": "11.7",
+          "printed_page_start": 441,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§11.7 · Impedance Control · printed p. 441",
+          "section": "§11.7 · Impedance Control",
+          "pages": "Printed p. 441",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        },
+        {
+          "source_id": "MR-2017",
+          "ref": "12.2.1",
+          "printed_page_start": 484,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§12.2.1 · Friction · printed p. 484",
+          "section": "§12.2.1 · Friction",
+          "pages": "Printed p. 484",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -7035,12 +7551,18 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2",
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY",
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE",
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2"
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
+        "ROB-FLIGHT-FORCES"
       ]
     },
     {
@@ -7053,22 +7575,55 @@
       "term_ids": [
         "robot-t-0147",
         "robot-t-0148",
-        "robot-t-0149"
+        "robot-t-0149",
+        "robot-t-0109",
+        "robot-t-0372"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
       "answer": [
         "A roll controller can accurately track a bank-angle command while the navigation loop supplies the wrong bank angle or changes it too quickly. Roll stability is an inner-loop property; course tracking depends on the outer loop, wind, speed and guidance geometry.",
-        "Separate the interfaces: desired course produces a desired bank, the inner controller produces actuator commands, and the aircraft responds. Log each signal on the same time axis. A saturated bank command or incorrect ground-course measurement may explain the miss even when the attitude controller is excellent."
+        "Separate the interfaces: desired course produces a desired bank, the inner controller produces actuator commands, and the aircraft responds. Log each signal on the same time axis. A saturated bank command or incorrect ground-course measurement may explain the miss even when the attitude controller is excellent.",
+        "The inner loop is a physical dependency, not a transparent actuator."
       ],
       "entry": true,
       "target_ids": [
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2",
-        "robotics:FLIGHT:0",
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
+        "ROB-FLIGHT-FORCES",
+        "ROB-TRIM",
+        "ROB-FRAMES",
         "robotics:FLIGHT:1",
-        "robotics:FLIGHT:2"
+        "ROB-GUIDANCE",
+        "ROB-MOBILITY"
+      ],
+      "references": [
+        {
+          "source_id": "UAV-2012",
+          "ref": "6.1",
+          "printed_page_start": 95,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§6.1 · Successive Loop Closure · printed p. 95",
+          "section": "§6.1 · Successive Loop Closure",
+          "pages": "Printed p. 95",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "UAV-2012",
+          "ref": "6.2",
+          "printed_page_start": 97,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§6.2 · Saturation Constraints and Performance · printed p. 97",
+          "section": "§6.2 · Saturation Constraints and Performance",
+          "pages": "Printed p. 97",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -7092,9 +7647,12 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:FLIGHT:0",
+        "ROB-FLIGHT-FORCES",
+        "ROB-TRIM",
+        "ROB-FRAMES",
         "robotics:FLIGHT:1",
-        "robotics:FLIGHT:2"
+        "ROB-GUIDANCE",
+        "ROB-MOBILITY"
       ]
     },
     {
@@ -7107,19 +7665,65 @@
       "term_ids": [
         "robot-t-0395",
         "robot-t-0394",
-        "robot-t-0396"
+        "robot-t-0396",
+        "robot-t-0372",
+        "robot-t-0384",
+        "robot-t-0378",
+        "robot-t-0379"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "GPS measures motion relative to the ground, but the wing generates lift from airflow relative to itself. With a strong tailwind, an aircraft can have large ground speed at low airspeed. Lift is approximately ½ρV_air²SC_L, and a wing stalls when its critical angle of attack is exceeded.",
-        "Ground speed is useful for navigation but cannot alone establish a stall margin. Airspeed and angle-of-attack estimates serve different purposes; load factor also changes required lift. A controller that maintains a GPS speed without considering wind can demand an unsafe air-relative operating point."
+        "Ground speed is useful for navigation but cannot alone establish a stall margin. Airspeed and angle-of-attack estimates serve different purposes; load factor also changes required lift. A controller that maintains a GPS speed without considering wind can demand an unsafe air-relative operating point.",
+        "Wind and airspeed, not GPS ground speed alone, determine dynamic pressure."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:FLIGHT:0",
+        "ROB-FLIGHT-FORCES",
+        "ROB-TRIM",
+        "ROB-FRAMES",
         "robotics:FLIGHT:1",
-        "robotics:FLIGHT:2"
+        "ROB-GUIDANCE",
+        "ROB-MOBILITY"
+      ],
+      "references": [
+        {
+          "source_id": "UAV-2012",
+          "ref": "2.3",
+          "printed_page_start": 18,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§2.3 · Airspeed, Wind Speed, and Ground Speed · printed p. 18",
+          "section": "§2.3 · Airspeed, Wind Speed, and Ground Speed",
+          "pages": "Printed p. 18",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "UAV-2012",
+          "ref": "4.2",
+          "printed_page_start": 40,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§4.2 · Aerodynamic Forces and Moments · printed p. 40",
+          "section": "§4.2 · Aerodynamic Forces and Moments",
+          "pages": "Printed p. 40",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        },
+        {
+          "source_id": "UAV-2012",
+          "ref": "5.3",
+          "printed_page_start": 65,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§5.3 · Trim Conditions · printed p. 65",
+          "section": "§5.3 · Trim Conditions",
+          "pages": "Printed p. 65",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        }
       ]
     },
     {
@@ -7141,12 +7745,17 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:FLIGHT:0",
+        "ROB-FLIGHT-FORCES",
+        "ROB-TRIM",
+        "ROB-FRAMES",
         "robotics:FLIGHT:1",
-        "robotics:FLIGHT:2",
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2"
+        "ROB-GUIDANCE",
+        "ROB-MOBILITY",
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY"
       ]
     },
     {
@@ -7169,11 +7778,14 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:VISION:0",
+        "ROB-VISION",
+        "ROB-FRAMES",
         "robotics:VISION:1",
-        "robotics:FLIGHT:0",
+        "ROB-FLIGHT-FORCES",
+        "ROB-TRIM",
         "robotics:FLIGHT:1",
-        "robotics:FLIGHT:2"
+        "ROB-GUIDANCE",
+        "ROB-MOBILITY"
       ]
     },
     {
@@ -7185,19 +7797,51 @@
       ],
       "term_ids": [
         "robot-t-0326",
-        "robot-t-0335"
+        "robot-t-0335",
+        "robot-t-0324",
+        "robot-t-0327",
+        "robot-t-0328",
+        "robot-t-0329"
       ],
       "question_type": "design",
       "task_scope": "open_goal",
       "answer": [
         "A shortest route through a corridor may pass a region where the robot cannot distinguish its location. An extra observation can reduce the chance of a wrong turn or collision enough to justify its cost. This makes sensing an action, not merely a passive input to planning.",
-        "Estimate how each candidate movement changes the distribution of possible observations and the downstream cost of acting with uncertainty. An information-gain measure such as entropy reduction is useful, but a tiny reduction in uncertainty about a dangerous branch may matter more than a large reduction about an irrelevant one."
+        "Estimate how each candidate movement changes the distribution of possible observations and the downstream cost of acting with uncertainty. An information-gain measure such as entropy reduction is useful, but a tiny reduction in uncertainty about a dangerous branch may matter more than a large reduction about an irrelevant one.",
+        "The best sensor action can differ from the shortest route."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:DECIDE:0",
-        "robotics:DECIDE:1",
+        "ROB-BAYES",
+        "ROB-BELIEF-DECISIONS",
+        "ROB-EXPLORATION",
         "robotics:DECIDE:2"
+      ],
+      "references": [
+        {
+          "source_id": "PR-2006",
+          "ref": "17.2.1",
+          "printed_page_start": 571,
+          "level": "inspected",
+          "locator_status": "source_section_inspected",
+          "why": "§17.2.1 · Information Gain · printed p. 571",
+          "section": "§17.2.1 · Information Gain",
+          "pages": "Printed p. 571",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "inspected"
+        },
+        {
+          "source_id": "PR-2006",
+          "ref": "17.4",
+          "printed_page_start": 580,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§17.4 · Exploration for Learning Occupancy Grid Maps · printed p. 580",
+          "section": "§17.4 · Exploration for Learning Occupancy Grid Maps",
+          "pages": "Printed p. 580",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        }
       ]
     },
     {
@@ -7219,12 +7863,15 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:DECIDE:0",
-        "robotics:DECIDE:1",
+        "ROB-BAYES",
+        "ROB-BELIEF-DECISIONS",
+        "ROB-EXPLORATION",
         "robotics:DECIDE:2",
         "robotics:MAPPING:0",
-        "robotics:MAPPING:1",
-        "robotics:MAPPING:2"
+        "ROB-SLAM",
+        "ROB-GRAPH-SLAM",
+        "ROB-ASSOCIATION",
+        "ROB-FAST-SLAM"
       ]
     },
     {
@@ -7236,22 +7883,56 @@
       ],
       "term_ids": [
         "robot-t-0330",
-        "robot-t-0209"
+        "robot-t-0209",
+        "robot-t-0214",
+        "robot-t-0217",
+        "robot-t-0216",
+        "robot-t-0329"
       ],
       "question_type": "design",
       "task_scope": "open_goal",
       "answer": [
         "Suppose a robot may be in either of two rooms. Turning left is safe in one and collides in the other. The most likely pose alone does not specify a safe action. Evaluate actions over the entire belief distribution and distinguish uncertainty from the consequences of being wrong.",
-        "A safe common action may gather evidence that separates the hypotheses. A belief-space planner can compare immediate progress against the value of observing first. The best action is conditional on the failure cost, not necessarily the one that maximizes confidence or follows the shortest path."
+        "A safe common action may gather evidence that separates the hypotheses. A belief-space planner can compare immediate progress against the value of observing first. The best action is conditional on the failure cost, not necessarily the one that maximizes confidence or follows the shortest path.",
+        "Information about hidden state is an action value."
       ],
       "entry": true,
       "target_ids": [
-        "robotics:DECIDE:0",
-        "robotics:DECIDE:1",
+        "ROB-BAYES",
+        "ROB-BELIEF-DECISIONS",
+        "ROB-EXPLORATION",
         "robotics:DECIDE:2",
-        "robotics:ESTIMATION:0",
+        "ROB-SENSORS",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2"
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES"
+      ],
+      "references": [
+        {
+          "source_id": "PR-2006",
+          "ref": "15",
+          "printed_page_start": 513,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§15 · Partially Observable Markov Decision Processes · printed p. 513",
+          "section": "§15 · Partially Observable Markov Decision Processes",
+          "pages": "Printed p. 513",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "PR-2006",
+          "ref": "16",
+          "printed_page_start": 547,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§16 · Approximate POMDP Techniques · printed p. 547",
+          "section": "§16 · Approximate POMDP Techniques",
+          "pages": "Printed p. 547",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        }
       ]
     },
     {
@@ -7275,10 +7956,15 @@
       "target_ids": [
         "robotics:INTEGRATE:0",
         "robotics:INTEGRATE:1",
-        "robotics:INTEGRATE:2",
+        "ROB-INTEGRATION",
+        "ROB-FRAMES",
+        "ROB-DYNAMICS",
+        "ROB-BAYES",
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2"
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
+        "ROB-FLIGHT-FORCES"
       ]
     },
     {
@@ -7302,13 +7988,20 @@
       "target_ids": [
         "robotics:INTEGRATE:0",
         "robotics:INTEGRATE:1",
-        "robotics:INTEGRATE:2",
-        "robotics:ESTIMATION:0",
+        "ROB-INTEGRATION",
+        "ROB-FRAMES",
+        "ROB-DYNAMICS",
+        "ROB-BAYES",
+        "ROB-SENSORS",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2",
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES",
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2"
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
+        "ROB-FLIGHT-FORCES"
       ]
     },
     {
@@ -7320,25 +8013,64 @@
       ],
       "term_ids": [
         "robot-t-0521",
-        "robot-t-0440"
+        "robot-t-0440",
+        "robot-t-0423",
+        "robot-t-0438",
+        "robot-t-0432",
+        "robot-t-0023"
       ],
       "question_type": "verification",
       "task_scope": "conceptual",
       "answer": [
         "A useful demonstration should contain the actual capability and the conditions that could make it fail. For a home rover, show that it navigates to an unfamiliar room, avoids a new obstacle, returns to a known point and handles one localization failure without relying on a human silently correcting it.",
-        "Record the conditions, repeat across meaningful variations, and make failures inspectable. A beautiful video of one successful run gives weaker evidence than a modest repeatable task with pose error, collisions and recovery outcomes recorded. Choose demonstrations that retire the uncertainties blocking the next ambitious project."
+        "Record the conditions, repeat across meaningful variations, and make failures inspectable. A beautiful video of one successful run gives weaker evidence than a modest repeatable task with pose error, collisions and recovery outcomes recorded. Choose demonstrations that retire the uncertainties blocking the next ambitious project.",
+        "Build an integration boundary whose result can contradict your model."
       ],
       "entry": true,
       "target_ids": [
         "robotics:INTEGRATE:0",
         "robotics:INTEGRATE:1",
-        "robotics:INTEGRATE:2",
-        "robotics:MOTION:0",
-        "robotics:MOTION:1",
-        "robotics:MOTION:2",
-        "robotics:ESTIMATION:0",
+        "ROB-INTEGRATION",
+        "ROB-FRAMES",
+        "ROB-DYNAMICS",
+        "ROB-BAYES",
+        "ROB-KIN",
+        "ROB-COLLISION",
+        "ROB-SAMPLING",
+        "ROB-TRAJECTORY",
+        "ROB-MOBILITY",
+        "ROB-GUIDANCE",
+        "ROB-SENSORS",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2"
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES"
+      ],
+      "references": [
+        {
+          "source_id": "MR-2017",
+          "ref": "3",
+          "printed_page_start": 59,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§3 · Rigid-Body Motions · printed p. 59",
+          "section": "§3 · Rigid-Body Motions",
+          "pages": "Printed p. 59",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        },
+        {
+          "source_id": "PR-2006",
+          "ref": "2",
+          "printed_page_start": 13,
+          "level": "toc_only",
+          "locator_status": "table_of_contents_inspected",
+          "why": "§2 · Recursive State Estimation · printed p. 13",
+          "section": "§2 · Recursive State Estimation",
+          "pages": "Printed p. 13",
+          "page_scheme": "Printed book TOC, not PDF viewer offset",
+          "locator_level": "toc_only"
+        }
       ]
     },
     {
@@ -7362,15 +8094,22 @@
       ],
       "entry": true,
       "target_ids": [
-        "robotics:ESTIMATION:0",
+        "ROB-SENSORS",
+        "ROB-BAYES",
+        "ROB-GAUSSIAN",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2",
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES",
         "robotics:INTEGRATE:0",
         "robotics:INTEGRATE:1",
-        "robotics:INTEGRATE:2",
+        "ROB-INTEGRATION",
+        "ROB-FRAMES",
+        "ROB-DYNAMICS",
         "robotics:CONTROL:0",
-        "robotics:CONTROL:1",
-        "robotics:CONTROL:2"
+        "ROB-CONTACT",
+        "ROB-CONTROL",
+        "ROB-CASCADE",
+        "ROB-FLIGHT-FORCES"
       ]
     },
     {
@@ -7399,7 +8138,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "robotics:ESTIMATION:0:2"
+        "ROB-BAYES"
       ],
       "success_criterion": "Given a prior and observation model, calculate a normalized posterior and test how it changes when the evidence is uninformative.",
       "term_ids": [
@@ -7419,7 +8158,7 @@
         "Newton–Euler torque calculation"
       ],
       "target_ids": [
-        "robotics:ROBOT-DYNAMICS:0"
+        "ROB-DYNAMICS"
       ],
       "term_ids": [
         "robot-t-0090",
@@ -7430,7 +8169,24 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "success_criterion": "Given a rigid-link model, joint trajectory and stated external loads, calculate joint torques; check a static or single-joint limiting case and compare against the actuator's limits.",
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Newton–Euler inverse dynamics propagates link motion forward and forces backward. Compare predicted torque with actuator and transmission limits; friction and elasticity may require additional modeling."
+      ],
+      "references": [
+        {
+          "source_id": "MR-2017",
+          "ref": "8.3.2",
+          "level": "inspected",
+          "why": "§8.3.2 · Newton-Euler Inverse Dynamics Algorithm · printed p. 294"
+        },
+        {
+          "source_id": "MR-2017",
+          "ref": "8.9",
+          "level": "toc_only",
+          "why": "§8.9 · Actuation, Gearing, and Friction · printed p. 303"
+        }
+      ]
     },
     {
       "id": "ROB-TACIT-active-localization",
@@ -7452,12 +8208,12 @@
         "Compare policies in simulation across both locations, noisy detections and ambiguous views; track wrong turns and time to decision. This is an illustrative decision model, not a tested robot."
       ],
       "target_ids": [
-        "robotics:ESTIMATION:0:2",
+        "ROB-BAYES",
         "robotics:ESTIMATION:1",
-        "robotics:ESTIMATION:2",
+        "ROB-LOCALIZE",
+        "ROB-PARTICLES",
         "robotics:MAPPING:0:2",
-        "robotics:DECIDE:0",
-        "robotics:DECIDE:1:2",
+        "ROB-BELIEF-DECISIONS",
         "robotics:DECIDE:2:2"
       ],
       "entry": true
@@ -7484,11 +8240,11 @@
       ],
       "target_ids": [
         "robotics:GEOMETRY:1:3",
-        "robotics:GEOMETRY:2:2",
-        "robotics:MOTION:1:2",
-        "robotics:MOTION:2:2",
+        "ROB-MOBILITY",
+        "ROB-COLLISION",
+        "ROB-TRAJECTORY",
         "robotics:ESTIMATION:1:2",
-        "robotics:ESTIMATION:2:2"
+        "ROB-LOCALIZE"
       ],
       "entry": true
     },
@@ -7513,11 +8269,13 @@
         "Simulate gusts, biased wind estimates and a saturated bank command. Track cross-track error, minimum airspeed and margin to obstacles. Define contingency behavior when the desired path is infeasible. This is an illustrative guidance calculation, not a flight-ready design."
       ],
       "target_ids": [
-        "robotics:FLIGHT:0",
+        "ROB-FLIGHT-FORCES",
+        "ROB-TRIM",
+        "ROB-FRAMES",
         "robotics:FLIGHT:1",
-        "robotics:FLIGHT:2:2",
+        "ROB-GUIDANCE",
         "robotics:CONTROL:0:2",
-        "robotics:CONTROL:2"
+        "ROB-CASCADE"
       ],
       "entry": true
     },
@@ -7542,58 +8300,13 @@
         "Measure position error and motor current during bounded motions, increasing acceleration gradually. Check the actual torque-speed and thermal ratings and the arm's own inertia. A static hold does not demonstrate dynamic capability."
       ],
       "target_ids": [
-        "robotics:MOTION:0",
-        "robotics:MOTION:2:3",
+        "ROB-KIN",
+        "ROB-DYNAMICS",
+        "ROB-TRAJECTORY",
         "robotics:CONTROL:0:3",
-        "robotics:CONTROL:1:2",
-        "robotics:ROBOT-DYNAMICS:0"
+        "ROB-CONTROL"
       ],
       "entry": true
-    },
-    {
-      "id": "robotics:GEOMETRY:0",
-      "question": "Why can a robot reach for the wrong place even when the coordinate calculations look right?",
-      "context": "The coordinate answer is wrong even though the math is right · How does robot geometry change the answer?",
-      "answer": [
-        "An inconsistent frame convention breaks calibration and commands."
-      ],
-      "target_ids": [
-        "ROB-FRAMES",
-        "ROB-SENSORS"
-      ],
-      "term_ids": [
-        "robot-t-0023",
-        "robot-t-0009",
-        "robot-t-0013",
-        "robot-t-0018",
-        "robot-t-0397"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "3",
-          "printed_page_start": 59,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§3 · Rigid-Body Motions · printed p. 59",
-          "section": "§3 · Rigid-Body Motions",
-          "pages": "Printed p. 59",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "2.2",
-          "printed_page_start": 12,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§2.2 · MAV Coordinate Frames · printed p. 12",
-          "section": "§2.2 · MAV Coordinate Frames",
-          "pages": "Printed p. 12",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        }
-      ]
     },
     {
       "id": "robotics:GEOMETRY:1",
@@ -7654,109 +8367,6 @@
       ]
     },
     {
-      "id": "robotics:GEOMETRY:2",
-      "question": "Why can't a wheeled robot or a fixed-wing aircraft simply move sideways?",
-      "context": "Wheels or wings forbid a sideways shortcut · How does robot geometry change the answer?",
-      "answer": [
-        "The embodiment determines admissible paths."
-      ],
-      "target_ids": [
-        "ROB-MOBILITY",
-        "ROB-GUIDANCE"
-      ],
-      "term_ids": [
-        "robot-t-0074",
-        "robot-t-0008",
-        "robot-t-0318",
-        "robot-t-0317",
-        "robot-t-0140"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "13.3",
-          "printed_page_start": 520,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§13.3 · Nonholonomic Wheeled Mobile Robots · printed p. 520",
-          "section": "§13.3 · Nonholonomic Wheeled Mobile Robots",
-          "pages": "Printed p. 520",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "11.2",
-          "printed_page_start": 194,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§11.2 · Dubins Paths · printed p. 194",
-          "section": "§11.2 · Dubins Paths",
-          "pages": "Printed p. 194",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:ESTIMATION:0",
-      "question": "Why can a robot become increasingly certain of the wrong position?",
-      "context": "Sensors disagree, but there is one plausible pose · Why is the robot unsure where it is?",
-      "answer": [
-        "Local Gaussian filtering may be sufficient if modeling is credible."
-      ],
-      "target_ids": [
-        "ROB-SENSORS",
-        "ROB-BAYES",
-        "ROB-GAUSSIAN"
-      ],
-      "term_ids": [
-        "robot-t-0221",
-        "robot-t-0172",
-        "robot-t-0187",
-        "robot-t-0201",
-        "robot-t-0248"
-      ],
-      "references": [
-        {
-          "source_id": "PR-2006",
-          "ref": "2.4.1",
-          "printed_page_start": 26,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§2.4.1 · The Bayes Filter Algorithm · printed p. 26",
-          "section": "§2.4.1 · The Bayes Filter Algorithm",
-          "pages": "Printed p. 26",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "PR-2006",
-          "ref": "3.3",
-          "printed_page_start": 54,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§3.3 · The Extended Kalman Filter · printed p. 54",
-          "section": "§3.3 · The Extended Kalman Filter",
-          "pages": "Printed p. 54",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "8.5",
-          "printed_page_start": 151,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§8.5 · Derivation of the Continuous-discrete Kalman Filter · printed p. 151",
-          "section": "§8.5 · Derivation of the Continuous-discrete Kalman Filter",
-          "pages": "Printed p. 151",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
       "id": "robotics:ESTIMATION:1",
       "question": "How can a robot keep several possible locations in mind at once?",
       "context": "Several locations look identical · Why is the robot unsure where it is?",
@@ -7786,51 +8396,6 @@
           "pages": "Printed p. 96",
           "page_scheme": "Printed book TOC, not PDF viewer offset",
           "locator_level": "inspected"
-        },
-        {
-          "source_id": "PR-2006",
-          "ref": "8.3",
-          "printed_page_start": 250,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§8.3 · Monte Carlo Localization · printed p. 250",
-          "section": "§8.3 · Monte Carlo Localization",
-          "pages": "Printed p. 250",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "robotics:ESTIMATION:2",
-      "question": "If I pick up a robot and move it, how can it find itself again?",
-      "context": "Robot teleports or loses localization · Why is the robot unsure where it is?",
-      "answer": [
-        "Force global hypotheses or recovery behavior to re-enter."
-      ],
-      "target_ids": [
-        "ROB-LOCALIZE",
-        "ROB-PARTICLES"
-      ],
-      "term_ids": [
-        "robot-t-0253",
-        "robot-t-0254",
-        "robot-t-0236",
-        "robot-t-0256",
-        "robot-t-0235"
-      ],
-      "references": [
-        {
-          "source_id": "PR-2006",
-          "ref": "8.3.5",
-          "printed_page_start": 256,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§8.3.5 · Random Particle MCL: Recovery from Failures · printed p. 256",
-          "section": "§8.3.5 · Random Particle MCL: Recovery from Failures",
-          "pages": "Printed p. 256",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
         },
         {
           "source_id": "PR-2006",
@@ -7886,234 +8451,6 @@
           "why": "§6.4 · Likelihood Fields for Range Finders · printed p. 169",
           "section": "§6.4 · Likelihood Fields for Range Finders",
           "pages": "Printed p. 169",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:MAPPING:1",
-      "question": "How can a robot recognize a place it has visited before and correct its map?",
-      "context": "The robot returns to the start but doesn't recognize it · Why does the map diverge or contradict the world?",
-      "answer": [
-        "The graph needs valid evidence that the two observations represent one place."
-      ],
-      "target_ids": [
-        "ROB-SLAM",
-        "ROB-GRAPH-SLAM",
-        "ROB-ASSOCIATION"
-      ],
-      "term_ids": [
-        "robot-t-0266",
-        "robot-t-0271",
-        "robot-t-0284",
-        "robot-t-0268",
-        "robot-t-0270"
-      ],
-      "references": [
-        {
-          "source_id": "PR-2006",
-          "ref": "11.2",
-          "printed_page_start": 340,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§11.2 · Intuitive Description · printed p. 340",
-          "section": "§11.2 · Intuitive Description",
-          "pages": "Printed p. 340",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "PR-2006",
-          "ref": "11.5",
-          "printed_page_start": 362,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§11.5 · Data Association in GraphSLAM · printed p. 362",
-          "section": "§11.5 · Data Association in GraphSLAM",
-          "pages": "Printed p. 362",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "robotics:MAPPING:2",
-      "question": "What happens to a robot's map if it mistakes one place for another?",
-      "context": "The map gets worse after an apparent loop closure · Why does the map diverge or contradict the world?",
-      "answer": [
-        "Backend optimization is not a detector of true identity."
-      ],
-      "target_ids": [
-        "ROB-ASSOCIATION",
-        "ROB-FAST-SLAM",
-        "ROB-GRAPH-SLAM"
-      ],
-      "term_ids": [
-        "robot-t-0185",
-        "robot-t-0186",
-        "robot-t-0271",
-        "robot-t-0243",
-        "robot-t-0278"
-      ],
-      "references": [
-        {
-          "source_id": "PR-2006",
-          "ref": "11.5",
-          "printed_page_start": 362,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§11.5 · Data Association in GraphSLAM · printed p. 362",
-          "section": "§11.5 · Data Association in GraphSLAM",
-          "pages": "Printed p. 362",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "PR-2006",
-          "ref": "13.2",
-          "printed_page_start": 439,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§13.2 · Factoring the SLAM Posterior · printed p. 439",
-          "section": "§13.2 · Factoring the SLAM Posterior",
-          "pages": "Printed p. 439",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:MOTION:0",
-      "question": "Why can moving a robot's hand a little require enormous joint speeds?",
-      "context": "Joint positions are valid but arm speeds explode · Why doesn't a feasible-looking motion work?",
-      "answer": [
-        "A kinematic solution can require unbounded rates or excessive torque."
-      ],
-      "target_ids": [
-        "ROB-KIN",
-        "ROB-DYNAMICS"
-      ],
-      "term_ids": [
-        "robot-t-0035",
-        "robot-t-0060",
-        "robot-t-0037",
-        "robot-t-0064",
-        "robot-t-0090"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "5.1",
-          "printed_page_start": 178,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§5.1 · Manipulator Jacobian · printed p. 178",
-          "section": "§5.1 · Manipulator Jacobian",
-          "pages": "Printed p. 178",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "MR-2017",
-          "ref": "8.3.2",
-          "printed_page_start": 294,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§8.3.2 · Newton-Euler Inverse Dynamics Algorithm · printed p. 294",
-          "section": "§8.3.2 · Newton-Euler Inverse Dynamics Algorithm",
-          "pages": "Printed p. 294",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:MOTION:1",
-      "question": "How can a robot plan a route that accounts for the shape of its entire body?",
-      "context": "The robot hits an obstacle despite a drawn free line · Why doesn't a feasible-looking motion work?",
-      "answer": [
-        "Path points must encode whole-body clearance."
-      ],
-      "target_ids": [
-        "ROB-COLLISION",
-        "ROB-SAMPLING"
-      ],
-      "term_ids": [
-        "robot-t-0301",
-        "robot-t-0300",
-        "robot-t-0302",
-        "robot-t-0308",
-        "robot-t-0309"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "10.2",
-          "printed_page_start": 358,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§10.2 · Foundations · printed p. 358",
-          "section": "§10.2 · Foundations",
-          "pages": "Printed p. 358",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "MR-2017",
-          "ref": "10.5",
-          "printed_page_start": 378,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§10.5 · Sampling Methods · printed p. 378",
-          "section": "§10.5 · Sampling Methods",
-          "pages": "Printed p. 378",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:MOTION:2",
-      "question": "Why can a path be geometrically possible but impossible to follow at the desired speed?",
-      "context": "The planned maneuver is too fast or tight · Why doesn't a feasible-looking motion work?",
-      "answer": [
-        "Speed and turn limits are different constraints on the same route."
-      ],
-      "target_ids": [
-        "ROB-TRAJECTORY",
-        "ROB-MOBILITY",
-        "ROB-GUIDANCE"
-      ],
-      "term_ids": [
-        "robot-t-0295",
-        "robot-t-0297",
-        "robot-t-0298",
-        "robot-t-0109",
-        "robot-t-0074"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "9.4",
-          "printed_page_start": 336,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§9.4 · Time-Optimal Time Scaling · printed p. 336",
-          "section": "§9.4 · Time-Optimal Time Scaling",
-          "pages": "Printed p. 336",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "11.2",
-          "printed_page_start": 194,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§11.2 · Dubins Paths · printed p. 194",
-          "section": "§11.2 · Dubins Paths",
-          "pages": "Printed p. 194",
           "page_scheme": "Printed book TOC, not PDF viewer offset",
           "locator_level": "inspected"
         }
@@ -8224,53 +8561,6 @@
       ]
     },
     {
-      "id": "robotics:INTEGRATE:2",
-      "question": "What is the smallest experiment that would show whether my autonomous robot can work?",
-      "context": "I want a minimal simulator that teaches transferable robotics · How do I establish useful competence instead of an ideal-world demo?",
-      "answer": [
-        "Build an integration boundary whose result can contradict your model."
-      ],
-      "target_ids": [
-        "ROB-INTEGRATION",
-        "ROB-FRAMES",
-        "ROB-DYNAMICS",
-        "ROB-BAYES"
-      ],
-      "term_ids": [
-        "robot-t-0423",
-        "robot-t-0438",
-        "robot-t-0440",
-        "robot-t-0432",
-        "robot-t-0023"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "3",
-          "printed_page_start": 59,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§3 · Rigid-Body Motions · printed p. 59",
-          "section": "§3 · Rigid-Body Motions",
-          "pages": "Printed p. 59",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "PR-2006",
-          "ref": "2",
-          "printed_page_start": 13,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§2 · Recursive State Estimation · printed p. 13",
-          "section": "§2 · Recursive State Estimation",
-          "pages": "Printed p. 13",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        }
-      ]
-    },
-    {
       "id": "robotics:CONTROL:0",
       "question": "Why does a robot oscillate or stop tracking when its motors cannot deliver enough force?",
       "context": "Tracking fails when commands become large · Why does the robot wobble, overshoot or push too hard?",
@@ -8299,154 +8589,6 @@
           "why": "§6.2 · Saturation Constraints and Performance · printed p. 97",
           "section": "§6.2 · Saturation Constraints and Performance",
           "pages": "Printed p. 97",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "5.3",
-          "printed_page_start": 65,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§5.3 · Trim Conditions · printed p. 65",
-          "section": "§5.3 · Trim Conditions",
-          "pages": "Printed p. 65",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:CONTROL:1",
-      "question": "How can a robot press against an object without crushing it or losing contact?",
-      "context": "The robot maintains pose but damages a contacted object · Why does the robot wobble, overshoot or push too hard?",
-      "answer": [
-        "Contact changes which variable should be imposed versus allowed to respond."
-      ],
-      "target_ids": [
-        "ROB-CONTACT",
-        "ROB-CONTROL"
-      ],
-      "term_ids": [
-        "robot-t-0145",
-        "robot-t-0354",
-        "robot-t-0353",
-        "robot-t-0345",
-        "robot-t-0121"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "11.7",
-          "printed_page_start": 441,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§11.7 · Impedance Control · printed p. 441",
-          "section": "§11.7 · Impedance Control",
-          "pages": "Printed p. 441",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "MR-2017",
-          "ref": "12.2.1",
-          "printed_page_start": 484,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§12.2.1 · Friction · printed p. 484",
-          "section": "§12.2.1 · Friction",
-          "pages": "Printed p. 484",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:CONTROL:2",
-      "question": "Why can asking a robot to change direction too quickly defeat an otherwise stable controller?",
-      "context": "The outer controller works in isolation, not in flight · Why does the robot wobble, overshoot or push too hard?",
-      "answer": [
-        "The inner loop is a physical dependency, not a transparent actuator."
-      ],
-      "target_ids": [
-        "ROB-CASCADE",
-        "ROB-FLIGHT-FORCES"
-      ],
-      "term_ids": [
-        "robot-t-0147",
-        "robot-t-0109",
-        "robot-t-0148",
-        "robot-t-0149",
-        "robot-t-0372"
-      ],
-      "references": [
-        {
-          "source_id": "UAV-2012",
-          "ref": "6.1",
-          "printed_page_start": 95,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§6.1 · Successive Loop Closure · printed p. 95",
-          "section": "§6.1 · Successive Loop Closure",
-          "pages": "Printed p. 95",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "6.2",
-          "printed_page_start": 97,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§6.2 · Saturation Constraints and Performance · printed p. 97",
-          "section": "§6.2 · Saturation Constraints and Performance",
-          "pages": "Printed p. 97",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:FLIGHT:0",
-      "question": "Why can an aircraft be moving quickly over the ground and still be close to stalling?",
-      "context": "Ground track looks fine but the wing loses lift · Why can an aircraft navigate correctly and still fail to fly?",
-      "answer": [
-        "Wind and airspeed, not GPS ground speed alone, determine dynamic pressure."
-      ],
-      "target_ids": [
-        "ROB-FLIGHT-FORCES",
-        "ROB-TRIM",
-        "ROB-FRAMES"
-      ],
-      "term_ids": [
-        "robot-t-0372",
-        "robot-t-0384",
-        "robot-t-0378",
-        "robot-t-0379",
-        "robot-t-0396"
-      ],
-      "references": [
-        {
-          "source_id": "UAV-2012",
-          "ref": "2.3",
-          "printed_page_start": 18,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§2.3 · Airspeed, Wind Speed, and Ground Speed · printed p. 18",
-          "section": "§2.3 · Airspeed, Wind Speed, and Ground Speed",
-          "pages": "Printed p. 18",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "4.2",
-          "printed_page_start": 40,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§4.2 · Aerodynamic Forces and Moments · printed p. 40",
-          "section": "§4.2 · Aerodynamic Forces and Moments",
-          "pages": "Printed p. 40",
           "page_scheme": "Printed book TOC, not PDF viewer offset",
           "locator_level": "inspected"
         },
@@ -8523,96 +8665,6 @@
       ]
     },
     {
-      "id": "robotics:FLIGHT:2",
-      "question": "How can a fixed-wing aircraft reach a waypoint with the right heading if it cannot turn sharply?",
-      "context": "Waypoints are reached but path transitions are awkward · Why can an aircraft navigate correctly and still fail to fly?",
-      "answer": [
-        "A path manager must preserve turn feasibility."
-      ],
-      "target_ids": [
-        "ROB-GUIDANCE",
-        "ROB-MOBILITY"
-      ],
-      "term_ids": [
-        "robot-t-0140",
-        "robot-t-0320",
-        "robot-t-0317",
-        "robot-t-0397",
-        "robot-t-0074"
-      ],
-      "references": [
-        {
-          "source_id": "UAV-2012",
-          "ref": "11.2",
-          "printed_page_start": 194,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§11.2 · Dubins Paths · printed p. 194",
-          "section": "§11.2 · Dubins Paths",
-          "pages": "Printed p. 194",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "10.1",
-          "printed_page_start": 175,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§10.1 · Straight-line Path Following · printed p. 175",
-          "section": "§10.1 · Straight-line Path Following",
-          "pages": "Printed p. 175",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "robotics:VISION:0",
-      "question": "Why can a camera tell which direction an object lies in but not how far away it is?",
-      "context": "A target moves in pixels yet range remains unknown · Why can a camera see a target but not know how far away it is?",
-      "answer": [
-        "A monocular projection needs extra geometry or scale information."
-      ],
-      "target_ids": [
-        "ROB-VISION",
-        "ROB-FRAMES"
-      ],
-      "term_ids": [
-        "robot-t-0027",
-        "robot-t-0189",
-        "robot-t-0201",
-        "robot-t-0202",
-        "robot-t-0023"
-      ],
-      "references": [
-        {
-          "source_id": "UAV-2012",
-          "ref": "13.1",
-          "printed_page_start": 226,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§13.1 · Gimbal and Camera Frames and Projective Geometry · printed p. 226",
-          "section": "§13.1 · Gimbal and Camera Frames and Projective Geometry",
-          "pages": "Printed p. 226",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "13.5",
-          "printed_page_start": 238,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§13.5 · Time to Collision · printed p. 238",
-          "section": "§13.5 · Time to Collision",
-          "pages": "Printed p. 238",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
       "id": "robotics:VISION:1",
       "question": "Why can a moving camera point to the wrong place even when its image recognition is correct?",
       "context": "Images and body state disagree · Why can a camera see a target but not know how far away it is?",
@@ -8653,96 +8705,6 @@
           "why": "§13.3 · Geolocation · printed p. 231",
           "section": "§13.3 · Geolocation",
           "pages": "Printed p. 231",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "robotics:DECIDE:0",
-      "question": "How can a robot choose its next move when it is unsure where it is?",
-      "context": "A fast route may be dangerous because location is uncertain · When should an autonomous robot look, move or explore?",
-      "answer": [
-        "Information about hidden state is an action value."
-      ],
-      "target_ids": [
-        "ROB-BAYES",
-        "ROB-BELIEF-DECISIONS"
-      ],
-      "term_ids": [
-        "robot-t-0214",
-        "robot-t-0209",
-        "robot-t-0217",
-        "robot-t-0216",
-        "robot-t-0329"
-      ],
-      "references": [
-        {
-          "source_id": "PR-2006",
-          "ref": "15",
-          "printed_page_start": 513,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§15 · Partially Observable Markov Decision Processes · printed p. 513",
-          "section": "§15 · Partially Observable Markov Decision Processes",
-          "pages": "Printed p. 513",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "PR-2006",
-          "ref": "16",
-          "printed_page_start": 547,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§16 · Approximate POMDP Techniques · printed p. 547",
-          "section": "§16 · Approximate POMDP Techniques",
-          "pages": "Printed p. 547",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "robotics:DECIDE:1",
-      "question": "When is it worth taking a detour to gather information rather than moving directly toward a goal?",
-      "context": "The robot should learn before committing · When should an autonomous robot look, move or explore?",
-      "answer": [
-        "The best sensor action can differ from the shortest route."
-      ],
-      "target_ids": [
-        "ROB-EXPLORATION",
-        "ROB-BELIEF-DECISIONS"
-      ],
-      "term_ids": [
-        "robot-t-0326",
-        "robot-t-0324",
-        "robot-t-0327",
-        "robot-t-0328",
-        "robot-t-0329"
-      ],
-      "references": [
-        {
-          "source_id": "PR-2006",
-          "ref": "17.2.1",
-          "printed_page_start": 571,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§17.2.1 · Information Gain · printed p. 571",
-          "section": "§17.2.1 · Information Gain",
-          "pages": "Printed p. 571",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "PR-2006",
-          "ref": "17.4",
-          "printed_page_start": 580,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§17.4 · Exploration for Learning Occupancy Grid Maps · printed p. 580",
-          "section": "§17.4 · Exploration for Learning Occupancy Grid Maps",
-          "pages": "Printed p. 580",
           "page_scheme": "Printed book TOC, not PDF viewer offset",
           "locator_level": "toc_only"
         }
@@ -8850,93 +8812,6 @@
       ]
     },
     {
-      "id": "robotics:ESTIMATION:0:2",
-      "question": "Why can a robot become increasingly certain of the wrong position?",
-      "context": "Sensors disagree, but there is one plausible pose · Why is the robot unsure where it is?",
-      "answer": [
-        "Local Gaussian filtering may be sufficient if modeling is credible."
-      ],
-      "target_ids": [
-        "ROB-BAYES"
-      ],
-      "term_ids": [
-        "robot-t-0221",
-        "robot-t-0172",
-        "robot-t-0187",
-        "robot-t-0201",
-        "robot-t-0248"
-      ],
-      "references": [
-        {
-          "source_id": "PR-2006",
-          "ref": "2.4.1",
-          "printed_page_start": 26,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§2.4.1 · The Bayes Filter Algorithm · printed p. 26",
-          "section": "§2.4.1 · The Bayes Filter Algorithm",
-          "pages": "Printed p. 26",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "PR-2006",
-          "ref": "3.3",
-          "printed_page_start": 54,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§3.3 · The Extended Kalman Filter · printed p. 54",
-          "section": "§3.3 · The Extended Kalman Filter",
-          "pages": "Printed p. 54",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "8.5",
-          "printed_page_start": 151,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§8.5 · Derivation of the Continuous-discrete Kalman Filter · printed p. 151",
-          "section": "§8.5 · Derivation of the Continuous-discrete Kalman Filter",
-          "pages": "Printed p. 151",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:ROBOT-DYNAMICS:0",
-      "question": "Given joint positions, velocities, accelerations and link parameters, what torques realize the motion?",
-      "context": "Find the torques needed for a desired joint trajectory · Rigid-body inverse dynamics · How can a robot's motion determine actuator loads?",
-      "answer": [
-        "Newton–Euler inverse dynamics propagates link motion forward and forces backward. Compare predicted torque with actuator and transmission limits; friction and elasticity may require additional modeling."
-      ],
-      "target_ids": [
-        "ROB-DYNAMICS"
-      ],
-      "term_ids": [
-        "robot-t-0090",
-        "robot-t-0096",
-        "robot-t-0097",
-        "robot-t-0098"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "8.3.2",
-          "level": "inspected",
-          "why": "§8.3.2 · Newton-Euler Inverse Dynamics Algorithm · printed p. 294"
-        },
-        {
-          "source_id": "MR-2017",
-          "ref": "8.9",
-          "level": "toc_only",
-          "why": "§8.9 · Actuation, Gearing, and Friction · printed p. 303"
-        }
-      ]
-    },
-    {
       "id": "robotics:MAPPING:0:2",
       "question": "How can a robot build a map if it is not sure where it is?",
       "context": "Each range scan seems believable but walls smear · Why does the map diverge or contradict the world?",
@@ -8977,50 +8852,6 @@
           "pages": "Printed p. 169",
           "page_scheme": "Printed book TOC, not PDF viewer offset",
           "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:DECIDE:1:2",
-      "question": "When is it worth taking a detour to gather information rather than moving directly toward a goal?",
-      "context": "The robot should learn before committing · When should an autonomous robot look, move or explore?",
-      "answer": [
-        "The best sensor action can differ from the shortest route."
-      ],
-      "target_ids": [
-        "ROB-BELIEF-DECISIONS"
-      ],
-      "term_ids": [
-        "robot-t-0326",
-        "robot-t-0324",
-        "robot-t-0327",
-        "robot-t-0328",
-        "robot-t-0329"
-      ],
-      "references": [
-        {
-          "source_id": "PR-2006",
-          "ref": "17.2.1",
-          "printed_page_start": 571,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§17.2.1 · Information Gain · printed p. 571",
-          "section": "§17.2.1 · Information Gain",
-          "pages": "Printed p. 571",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "PR-2006",
-          "ref": "17.4",
-          "printed_page_start": 580,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§17.4 · Exploration for Learning Occupancy Grid Maps · printed p. 580",
-          "section": "§17.4 · Exploration for Learning Occupancy Grid Maps",
-          "pages": "Printed p. 580",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
         }
       ]
     },
@@ -9126,139 +8957,6 @@
       ]
     },
     {
-      "id": "robotics:GEOMETRY:2:2",
-      "question": "Why can't a wheeled robot or a fixed-wing aircraft simply move sideways?",
-      "context": "Wheels or wings forbid a sideways shortcut · How does robot geometry change the answer?",
-      "answer": [
-        "The embodiment determines admissible paths."
-      ],
-      "target_ids": [
-        "ROB-MOBILITY"
-      ],
-      "term_ids": [
-        "robot-t-0074",
-        "robot-t-0008",
-        "robot-t-0318",
-        "robot-t-0317",
-        "robot-t-0140"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "13.3",
-          "printed_page_start": 520,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§13.3 · Nonholonomic Wheeled Mobile Robots · printed p. 520",
-          "section": "§13.3 · Nonholonomic Wheeled Mobile Robots",
-          "pages": "Printed p. 520",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "11.2",
-          "printed_page_start": 194,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§11.2 · Dubins Paths · printed p. 194",
-          "section": "§11.2 · Dubins Paths",
-          "pages": "Printed p. 194",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:MOTION:1:2",
-      "question": "How can a robot plan a route that accounts for the shape of its entire body?",
-      "context": "The robot hits an obstacle despite a drawn free line · Why doesn't a feasible-looking motion work?",
-      "answer": [
-        "Path points must encode whole-body clearance."
-      ],
-      "target_ids": [
-        "ROB-COLLISION"
-      ],
-      "term_ids": [
-        "robot-t-0301",
-        "robot-t-0300",
-        "robot-t-0302",
-        "robot-t-0308",
-        "robot-t-0309"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "10.2",
-          "printed_page_start": 358,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§10.2 · Foundations · printed p. 358",
-          "section": "§10.2 · Foundations",
-          "pages": "Printed p. 358",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "MR-2017",
-          "ref": "10.5",
-          "printed_page_start": 378,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§10.5 · Sampling Methods · printed p. 378",
-          "section": "§10.5 · Sampling Methods",
-          "pages": "Printed p. 378",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:MOTION:2:2",
-      "question": "Why can a path be geometrically possible but impossible to follow at the desired speed?",
-      "context": "The planned maneuver is too fast or tight · Why doesn't a feasible-looking motion work?",
-      "answer": [
-        "Speed and turn limits are different constraints on the same route."
-      ],
-      "target_ids": [
-        "ROB-TRAJECTORY",
-        "ROB-MOBILITY"
-      ],
-      "term_ids": [
-        "robot-t-0295",
-        "robot-t-0297",
-        "robot-t-0298",
-        "robot-t-0109",
-        "robot-t-0074"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "9.4",
-          "printed_page_start": 336,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§9.4 · Time-Optimal Time Scaling · printed p. 336",
-          "section": "§9.4 · Time-Optimal Time Scaling",
-          "pages": "Printed p. 336",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "11.2",
-          "printed_page_start": 194,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§11.2 · Dubins Paths · printed p. 194",
-          "section": "§11.2 · Dubins Paths",
-          "pages": "Printed p. 194",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
       "id": "robotics:ESTIMATION:1:2",
       "question": "How can a robot keep several possible locations in mind at once?",
       "context": "Several locations look identical · Why is the robot unsure where it is?",
@@ -9297,94 +8995,6 @@
           "why": "§8.3 · Monte Carlo Localization · printed p. 250",
           "section": "§8.3 · Monte Carlo Localization",
           "pages": "Printed p. 250",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "robotics:ESTIMATION:2:2",
-      "question": "If I pick up a robot and move it, how can it find itself again?",
-      "context": "Robot teleports or loses localization · Why is the robot unsure where it is?",
-      "answer": [
-        "Force global hypotheses or recovery behavior to re-enter."
-      ],
-      "target_ids": [
-        "ROB-LOCALIZE"
-      ],
-      "term_ids": [
-        "robot-t-0253",
-        "robot-t-0254",
-        "robot-t-0236",
-        "robot-t-0256",
-        "robot-t-0235"
-      ],
-      "references": [
-        {
-          "source_id": "PR-2006",
-          "ref": "8.3.5",
-          "printed_page_start": 256,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§8.3.5 · Random Particle MCL: Recovery from Failures · printed p. 256",
-          "section": "§8.3.5 · Random Particle MCL: Recovery from Failures",
-          "pages": "Printed p. 256",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "PR-2006",
-          "ref": "8.3",
-          "printed_page_start": 250,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§8.3 · Monte Carlo Localization · printed p. 250",
-          "section": "§8.3 · Monte Carlo Localization",
-          "pages": "Printed p. 250",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "robotics:FLIGHT:2:2",
-      "question": "How can a fixed-wing aircraft reach a waypoint with the right heading if it cannot turn sharply?",
-      "context": "Waypoints are reached but path transitions are awkward · Why can an aircraft navigate correctly and still fail to fly?",
-      "answer": [
-        "A path manager must preserve turn feasibility."
-      ],
-      "target_ids": [
-        "ROB-GUIDANCE"
-      ],
-      "term_ids": [
-        "robot-t-0140",
-        "robot-t-0320",
-        "robot-t-0317",
-        "robot-t-0397",
-        "robot-t-0074"
-      ],
-      "references": [
-        {
-          "source_id": "UAV-2012",
-          "ref": "11.2",
-          "printed_page_start": 194,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§11.2 · Dubins Paths · printed p. 194",
-          "section": "§11.2 · Dubins Paths",
-          "pages": "Printed p. 194",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "10.1",
-          "printed_page_start": 175,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§10.1 · Straight-line Path Following · printed p. 175",
-          "section": "§10.1 · Straight-line Path Following",
-          "pages": "Printed p. 175",
           "page_scheme": "Printed book TOC, not PDF viewer offset",
           "locator_level": "toc_only"
         }
@@ -9436,50 +9046,6 @@
       ]
     },
     {
-      "id": "robotics:MOTION:2:3",
-      "question": "Why can a path be geometrically possible but impossible to follow at the desired speed?",
-      "context": "The planned maneuver is too fast or tight · Why doesn't a feasible-looking motion work?",
-      "answer": [
-        "Speed and turn limits are different constraints on the same route."
-      ],
-      "target_ids": [
-        "ROB-TRAJECTORY"
-      ],
-      "term_ids": [
-        "robot-t-0295",
-        "robot-t-0297",
-        "robot-t-0298",
-        "robot-t-0109",
-        "robot-t-0074"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "9.4",
-          "printed_page_start": 336,
-          "level": "toc_only",
-          "locator_status": "table_of_contents_inspected",
-          "why": "§9.4 · Time-Optimal Time Scaling · printed p. 336",
-          "section": "§9.4 · Time-Optimal Time Scaling",
-          "pages": "Printed p. 336",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "toc_only"
-        },
-        {
-          "source_id": "UAV-2012",
-          "ref": "11.2",
-          "printed_page_start": 194,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§11.2 · Dubins Paths · printed p. 194",
-          "section": "§11.2 · Dubins Paths",
-          "pages": "Printed p. 194",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
       "id": "robotics:CONTROL:0:3",
       "question": "Why does a robot oscillate or stop tracking when its motors cannot deliver enough force?",
       "context": "Tracking fails when commands become large · Why does the robot wobble, overshoot or push too hard?",
@@ -9518,50 +9084,6 @@
           "why": "§5.3 · Trim Conditions · printed p. 65",
           "section": "§5.3 · Trim Conditions",
           "pages": "Printed p. 65",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "robotics:CONTROL:1:2",
-      "question": "How can a robot press against an object without crushing it or losing contact?",
-      "context": "The robot maintains pose but damages a contacted object · Why does the robot wobble, overshoot or push too hard?",
-      "answer": [
-        "Contact changes which variable should be imposed versus allowed to respond."
-      ],
-      "target_ids": [
-        "ROB-CONTROL"
-      ],
-      "term_ids": [
-        "robot-t-0145",
-        "robot-t-0354",
-        "robot-t-0353",
-        "robot-t-0345",
-        "robot-t-0121"
-      ],
-      "references": [
-        {
-          "source_id": "MR-2017",
-          "ref": "11.7",
-          "printed_page_start": 441,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§11.7 · Impedance Control · printed p. 441",
-          "section": "§11.7 · Impedance Control",
-          "pages": "Printed p. 441",
-          "page_scheme": "Printed book TOC, not PDF viewer offset",
-          "locator_level": "inspected"
-        },
-        {
-          "source_id": "MR-2017",
-          "ref": "12.2.1",
-          "printed_page_start": 484,
-          "level": "inspected",
-          "locator_status": "source_section_inspected",
-          "why": "§12.2.1 · Friction · printed p. 484",
-          "section": "§12.2.1 · Friction",
-          "pages": "Printed p. 484",
           "page_scheme": "Printed book TOC, not PDF viewer offset",
           "locator_level": "inspected"
         }
