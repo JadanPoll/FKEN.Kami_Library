@@ -1,35 +1,6 @@
 {
   "id": "human-ai-symbiosis",
   "title": "Human–AI collaboration — curiosities, mechanisms, evidence, and working cases",
-  "status": "question-landscape-reframed-for-entire-population; empirical tiers not yet calibrated",
-  "question": "How do ordinary people, effective practitioners, specialists, and rare human–AI collaborators differ; what explains their results; and how could we demystify, learn and surpass their capabilities?",
-  "models": [
-    {
-      "id": "HAI-M01",
-      "name": "Two independent axes",
-      "statement": "Observed achievement and transferable collaboration competence should not be inferred from one another."
-    },
-    {
-      "id": "HAI-M02",
-      "name": "Capability composition",
-      "statement": "Problem selection, domain expertise, interaction, tools, evaluators, coordination and revision may interact; their contribution varies by task."
-    },
-    {
-      "id": "HAI-M03",
-      "name": "Distribution and conditional ranks",
-      "statement": "Ordinary, 90th, 99th, and 99.9th strata are explicit research targets; they are not factual ranks without a reference population, task distribution and outcome measurements."
-    },
-    {
-      "id": "HAI-M04",
-      "name": "Legend-to-mechanism reduction",
-      "statement": "An impressive achievement should be explained via a causal workflow, artifacts, prior expertise, resource constraints, failures, simpler reconstructions and transfer tests; unexplained residuals stay explicit."
-    },
-    {
-      "id": "HAI-M05",
-      "name": "Within-person and across-person transfer",
-      "statement": "A working method in one tool, project or domain need not transfer to others; practical capability requires repeated success beyond the original example."
-    }
-  ],
   "nodes": [
     {
       "id": "human-ai-symbiosis:question:daily-use",
@@ -262,6 +233,12 @@
           "source_id": "QUANTA",
           "kind": "source"
         }
+      ],
+      "observed": [
+        "Alpöge's original announcement describes his role in selecting analogies and mathematical directions, and Claude contributing unexpected further steps. The proof claim was being examined at publication. (Basis: ALPOGE.)"
+      ],
+      "transferable_insight": [
+        "Interpretation: Promising example of expert steering with extensive AI exploration; effectiveness and correctness not established merely by the announcement."
       ]
     },
     {
@@ -288,6 +265,12 @@
           "source_id": "ALPHAEVOLVE",
           "kind": "source"
         }
+      ],
+      "observed": [
+        "DeepMind describes model-generated code, automated execution/scoring, and evolutionary selection; reports production deployment of several algorithmic improvements. (Basis: ALPHAEVOLVE.)"
+      ],
+      "transferable_insight": [
+        "Interpretation: A plausible demonstration that model generation and reliable evaluators form a useful compound capability."
       ]
     },
     {
@@ -321,6 +304,12 @@
           "source_id": "METR",
           "kind": "source"
         }
+      ],
+      "observed": [
+        "METR reports early-2025 experienced open-source developers took 19% longer when AI tools were available; a later study had substantial selection and measurement limitations. (Basis: METR.)"
+      ],
+      "transferable_insight": [
+        "Interpretation: Productivity depends on tasks, tools, practitioner context and measurement; cannot be inferred from tool use alone."
       ]
     },
     {
@@ -395,6 +384,12 @@
           "source_id": "ANTH_ECON",
           "kind": "source"
         }
+      ],
+      "observed": [
+        "OpenAI Signals v3.0 describes sampled individual ChatGPT use through September 2026, excluding enterprise and Codex. Anthropic's January 2026 Economic Index classifies Claude usage by task, interaction and estimated success; it reports November 2025 augmentation at 52% and automated use at 45% on Claude.ai. (Basis: OPENAI_SIGNALS; ANTH_ECON.)"
+      ],
+      "transferable_insight": [
+        "Interpretation: These anchor usage landscapes, but do not assign intellectual capability percentiles, nor establish that collaboration causes better outcomes."
       ]
     },
     {
@@ -419,6 +414,11 @@
         "hai-t-0133",
         "hai-t-0134",
         "hai-t-0122"
+      ],
+      "answer": [
+        "Retain the ordinary / 90th / 99th / 99.9th / frontier-alien strata as provisional sampling targets. These are not empirically ranked populations: measured percentiles require a cohort, outcome, observation procedure, and calibration data. Treat achievements, transferable competence, resources, and different domain specialties separately.",
+        "Do not assign actual percentile ranks to people or workflows based on a few anecdotes. Define a reference population, a task family, a measure of independently verified performance or capability and a representative sample first.",
+        "Sample across casual consumer; student and self-directed learner; working professional; independent investigator and engineer; expert practitioner and researcher; collaborative team and institutional lab; unusual cross-domain practitioner; frontier case with documented artifacts. Compare domain and technical background; task difficulty and novelty; human and model contributions; iteration and delegation style; tools, compute and collaborators; verification and observed outcome; time, cost, reliability, maintenance; accessibility for novice, skilled individual, specialist or institution. Watch for publicity/survivorship bias; unequal resources; selection and nonresponse bias; self-reported productivity; task difficulty and outcome conflation; model generation confounded with human expertise; apparently simple prompts hiding extensive preparation."
       ]
     },
     {
@@ -460,6 +460,12 @@
           "source_id": "KNOWLEDGE_VIEWER",
           "kind": "source"
         }
+      ],
+      "observed": [
+        "The existing Knowledge Tree Navigator collaboration shows source-linked design, repository commits, bug reports (including trailing-slash API 404), a mistaken edit to Discord-Wiki and subsequent recovery. (Basis: KNOWLEDGE_VIEWER plus prior conversation export.)"
+      ],
+      "transferable_insight": [
+        "Interpretation: A concrete workflow for analyzing human–AI symbiosis end-to-end; determine benefits and costs from the actual artifacts before any tier attribution."
       ]
     },
     {
@@ -509,6 +515,11 @@
           "source_id": "ALPHAEVOLVE",
           "kind": "source"
         }
+      ],
+      "answer": [
+        "An impressive artifact is not a complete causal trace. Replace reverence for an outcome or person with inspectable mechanisms, evidence and reproducible capabilities. Preserve real differences in expertise and resources. Do not replace a legend with a simplistic 'anyone can do it' story. Distinguish replicable method, expertise, unusually favorable problem selection, institution-scale resources and unexplained residuals.",
+        "Reconstruct the actual problem and why it was selected; prior expertise and preparation; human decisions, rejected approaches, tools, model contributions, collaborators, compute, time, failures, and independently checked outcomes. Compare a lower-resource reconstruction against a simpler baseline and distinguish transferable technique from genuinely necessary expertise or resources.",
+        "A case is not demystified merely by a fluent summary or an impressive resulting artifact. Require checkable mechanisms and a feasible independent competence probe; preserve unavailable evidence."
       ]
     },
     {
@@ -563,6 +574,12 @@
         "FW-ALPOGE",
         "FW-METR",
         "FW-MOLLICK"
+      ],
+      "observed": [
+        "OpenAI Signals and Anthropic Economic Index characterize ordinary use and interaction categories; SF Fed records business-use narratives; HBS reports owner Andy Brown built operational apps; Harvard controlled study evaluates a tailored AI tutor. (Basis: fieldwork cases FW-OPENAI, FW-CLAUDE, FW-SMALLBUS, FW-ANDY, FW-STUDENTS.)"
+      ],
+      "transferable_insight": [
+        "Interpretation: AI use spans many environments and knowledge levels. Aggregate message distributions and isolated stories cannot establish population percentiles or general superiority."
       ]
     },
     {
@@ -596,11 +613,26 @@
         "hai-t-0064"
       ],
       "minimum_reconstruction_probe": [
-        "Compare concurrency versus dependency: Identify tasks independent enough to split, and errors requiring end-to-end sequential diagnosis — Decisive architecture question for future Logical Cloud agents"
+        "Compare concurrency versus dependency: Identify tasks independent enough to split, and errors requiring end-to-end sequential diagnosis — Decisive architecture question for future Logical Cloud agents",
+        "Take an existing real systems-code issue containing multiple independent failures and a different issue with one tightly coupled end-to-end failure. Hold model and quality requirements constant; compare one agent with multiple agents using the same time/compute budget, then repeat with an oracle that partitions failures. Record successful fixes, regression rate, engineer intervention and integration time."
       ],
       "target_ids": [
         "FW-CARLINI",
         "FW-CLAX"
+      ],
+      "observed": [
+        "Carlini chose parallel agents for separable compiler tasks and invested heavily in evaluators; Mishra-Sharma's coupled numerical solver was better suited to mostly sequential debugging against CLASS. (Basis: fieldwork cases FW-CARLINI and FW-CLAX.)"
+      ],
+      "transferable_insight": [
+        "Interpretation: Hypothesis: coupling among tasks and quality of the evaluator, not number of agents, govern effective orchestration. This contrast is not itself a controlled test."
+      ],
+      "answer": [
+        "M — Model: A task is a dependency graph; parallelism helps where tasks and evaluations can be decoupled, while strongly coupled errors require causal tracing.",
+        "B — competing beliefs: Hypothesis A: number of agents is decisive; B: task factorization and evaluator make agents productive; C: domain knowledge is the chief limitation; D: resources dominate.",
+        "Q — consequential question: Would one excellent agent with a robust oracle outperform many poorly coordinated agents on a coupled task?",
+        "C — source-based finding: Carlini directly reports 16 agents converging on the same kernel problem and introducing GCC-assisted file-level bisection; Mishra-Sharma explicitly favors sequential causal diagnosis for his tightly coupled solver. This supports, but does not prove, the dependence-structure explanation.",
+        "Competing explanations: An oracle is the enabling capability, whether parallel or sequential. Task coupling explains the effective organizational structure. Agent quality, cost and initial domain experience drive more of the difference than organization. The two projects are too different to support a causal explanation without further tests.",
+        "source-bounded contrast; not a confirmed cross-domain rule"
       ]
     },
     {
@@ -630,6 +662,89 @@
         "FW-SIMON",
         "FW-CLAX",
         "FW-CARLINI"
+      ],
+      "observed": [
+        "Found working primary artifacts: Showboat/Rodney, mini-swe-agent, DSPy, Claude C compiler, clax. Communities include Hugging Face, Latent Space, Lean and AI engineering talks. (Basis: working implementations and communities.)"
+      ],
+      "transferable_insight": [
+        "Interpretation: These are candidate FKEN gas resources and practical scaffolding, not proof of acquired tacit competence."
+      ],
+      "references": [
+        {
+          "source_id": "P-SHOWBOAT",
+          "kind": "source",
+          "role": "Inspectable executable demonstration documents"
+        },
+        {
+          "source_id": "P-RODNEY",
+          "kind": "source",
+          "role": "CLI browser automation to operate and observe real app flows"
+        },
+        {
+          "source_id": "P-TOOLS",
+          "kind": "source",
+          "role": "Accumulated HTML tools and traceable versions"
+        },
+        {
+          "source_id": "P-MINI-SWE",
+          "kind": "source",
+          "role": "Minimal open agent loop to study instead of inventing an agent harness"
+        },
+        {
+          "source_id": "P-DSPY",
+          "kind": "source",
+          "role": "Declarative LM programs with evaluator-driven optimization"
+        },
+        {
+          "source_id": "P-CLAX",
+          "kind": "source",
+          "role": "Scientific compute project including source, commits and progress log"
+        },
+        {
+          "source_id": "P-CC",
+          "kind": "source",
+          "role": "Inspect compiled artifacts, implementation limits and tests"
+        },
+        {
+          "source_id": "KNOWLEDGE_VIEWER",
+          "kind": "source",
+          "role": "First-person longitudinal AI-assisted engineering case"
+        },
+        {
+          "source_id": "COM-LATENT",
+          "kind": "source",
+          "role": "Practitioner interviews, tools, agent engineering and builder community; useful for finding actual workflows rather than merely demos"
+        },
+        {
+          "source_id": "COM-AIE",
+          "kind": "source",
+          "role": "Recorded practitioner and implementer sessions on evaluations, context engineering, sandboxes, tools and workflows"
+        },
+        {
+          "source_id": "COM-HF",
+          "kind": "source",
+          "role": "Applied open-source ML ecosystem and working projects; observe practitioner discussion and implementation issues"
+        },
+        {
+          "source_id": "COM-LEAN",
+          "kind": "source",
+          "role": "Mathematical formalization, expert review, and source of counterexamples to confident AI-generated proofs"
+        },
+        {
+          "source_id": "COM-SWE",
+          "kind": "source",
+          "role": "Real agent failures, maintenance friction and low-cost implementation machinery"
+        },
+        {
+          "source_id": "P-DSPY",
+          "kind": "source",
+          "role": "Metric-driven LM programs and optimizer discussions"
+        },
+        {
+          "source_id": "COM-METR",
+          "kind": "source",
+          "role": "Measured productivity and task-horizon methods that constrain claims of exceptional AI effectiveness"
+        }
       ]
     },
     {
@@ -1839,8 +1954,12 @@
       "parent_id": null,
       "question": "How do people use AI, from ordinary help to seemingly alien-level intellectual work?",
       "status": "candidate",
-      "why": "How people use AI for everyday tasks, learning, engineering, research, and work that might otherwise be out of reach.",
-      "entry": true
+      "why": "How people use AI for everyday tasks, learning, engineering, research, and work that might otherwise be out of reach.\n\nUnderstand the whole human–AI symbiosis distribution and expand my ability to learn, investigate and engineer with AI, without mystifying exceptional practitioners.\n\nInvestigate ordinary users, independent builders, experts and frontier cases, separating actual achievement, human–AI practice, transferable competence, economics and the ability to improve subsequent investigations.",
+      "entry": true,
+      "target_ids": [
+        "HAI-I00",
+        "FW-ROOT"
+      ]
     },
     {
       "id": "HAI-Q07",
@@ -2840,7 +2959,13 @@
       "parent_id": null,
       "type": "root",
       "description": "A deliberately mixed sampling landscape: ordinary use, real work, engineering, scientific research and counterexamples.",
-      "question": "How do people actually collaborate with AI?"
+      "question": "How do people actually collaborate with AI?",
+      "answer": [
+        "The 90th, 99th and 99.9th percentiles are user-requested hypotheses, not observed tiers. We have not measured a representative population of AI users.",
+        "Case inclusion is purposefully heterogeneous. A named entrepreneur, research study, AI team, and user case are not comparable units without defining a task and measure.",
+        "Mechanisms are proposed explanations. We should not promote them to established conclusions without comparative evidence.",
+        "An exceptional result should be demystified through concrete artifacts and reconstructions, without denying genuine expertise or resource limits."
+      ]
     },
     {
       "id": "FW-A",
@@ -3117,6 +3242,21 @@
         {
           "source_id": "S-SHOWBOAT",
           "kind": "source"
+        },
+        {
+          "source_id": "P-SHOWBOAT",
+          "kind": "source",
+          "role": "Inspectable executable demonstration documents"
+        },
+        {
+          "source_id": "P-RODNEY",
+          "kind": "source",
+          "role": "CLI browser automation to operate and observe real app flows"
+        },
+        {
+          "source_id": "P-TOOLS",
+          "kind": "source",
+          "role": "Accumulated HTML tools and traceable versions"
         }
       ]
     },
@@ -3206,6 +3346,16 @@
         {
           "source_id": "S-USER",
           "kind": "source"
+        },
+        {
+          "source_id": "P-MINI-SWE",
+          "kind": "source",
+          "role": "Minimal open agent loop to study instead of inventing an agent harness"
+        },
+        {
+          "source_id": "KNOWLEDGE_VIEWER",
+          "kind": "source",
+          "role": "First-person longitudinal AI-assisted engineering case"
         }
       ]
     },
@@ -3229,7 +3379,6 @@
         "Would one agent with the same compute do almost as well?",
         "What functionality still fails?"
       ],
-      "minimum_reconstruction_probe": "Take an existing real systems-code issue containing multiple independent failures and a different issue with one tightly coupled end-to-end failure. Hold model and quality requirements constant; compare one agent with multiple agents using the same time/compute budget, then repeat with an oracle that partitions failures. Record successful fixes, regression rate, engineer intervention and integration time.",
       "resource_or_outcome_limitations": [
         "Research demo with unusual compute budget; not a general coding benchmark."
       ],
@@ -3279,10 +3428,6 @@
           "evidence": "S-CARLINI 'Evaluation'"
         }
       ],
-      "comparison_id": "CMP-CARLINI-CLAX",
-      "compare_with": [
-        "FW-CLAX"
-      ],
       "failure_to_intervention": "Sixteen workers encountered the same monolithic kernel-compilation obstruction; GCC-based file-subset isolation transformed it into several distinguishable failures.",
       "term_ids": [
         "hai-t-0068",
@@ -3294,6 +3439,16 @@
         {
           "source_id": "S-CARLINI",
           "kind": "source"
+        },
+        {
+          "source_id": "P-MINI-SWE",
+          "kind": "source",
+          "role": "Minimal open agent loop to study instead of inventing an agent harness"
+        },
+        {
+          "source_id": "P-CC",
+          "kind": "source",
+          "role": "Inspect compiled artifacts, implementation limits and tests"
         }
       ]
     },
@@ -3362,10 +3517,6 @@
           "evidence": "S-CLAX 'The result'"
         }
       ],
-      "comparison_id": "CMP-CARLINI-CLAX",
-      "compare_with": [
-        "FW-CARLINI"
-      ],
       "failure_to_intervention": "Coupled numerical stages favored sequential diagnosis against CLASS over unstructured independent parallel changes.",
       "term_ids": [
         "hai-t-0084"
@@ -3375,6 +3526,11 @@
         {
           "source_id": "S-CLAX",
           "kind": "source"
+        },
+        {
+          "source_id": "P-CLAX",
+          "kind": "source",
+          "role": "Scientific compute project including source, commits and progress log"
         }
       ]
     },
@@ -3422,6 +3578,11 @@
         {
           "source_id": "S-ALPHAEVOLVE",
           "kind": "source"
+        },
+        {
+          "source_id": "P-DSPY",
+          "kind": "source",
+          "role": "Declarative LM programs with evaluator-driven optimization"
         }
       ]
     },
@@ -3559,56 +3720,120 @@
           "kind": "source"
         }
       ]
-    }
-  ],
-  "evidence_notes": [
-    {
-      "node_id": "HAI-I01",
-      "observation": "Alpöge's original announcement describes his role in selecting analogies and mathematical directions, and Claude contributing unexpected further steps. The proof claim was being examined at publication.",
-      "basis": "ALPOGE",
-      "interpretation": "Promising example of expert steering with extensive AI exploration; effectiveness and correctness not established merely by the announcement."
     },
     {
-      "node_id": "HAI-I02",
-      "observation": "DeepMind describes model-generated code, automated execution/scoring, and evolutionary selection; reports production deployment of several algorithmic improvements.",
-      "basis": "ALPHAEVOLVE",
-      "interpretation": "A plausible demonstration that model generation and reliable evaluators form a useful compound capability."
+      "id": "HAI-M01",
+      "parent_id": "HAI-I00",
+      "title": "Two independent axes",
+      "answer": [
+        "Working model: Observed achievement and transferable collaboration competence should not be inferred from one another."
+      ]
     },
     {
-      "node_id": "HAI-I03",
-      "observation": "METR reports early-2025 experienced open-source developers took 19% longer when AI tools were available; a later study had substantial selection and measurement limitations.",
-      "basis": "METR",
-      "interpretation": "Productivity depends on tasks, tools, practitioner context and measurement; cannot be inferred from tool use alone."
+      "id": "HAI-M02",
+      "parent_id": "HAI-I00",
+      "title": "Capability composition",
+      "answer": [
+        "Working model: Problem selection, domain expertise, interaction, tools, evaluators, coordination and revision may interact; their contribution varies by task."
+      ]
     },
     {
-      "node_id": "HAI-I05",
-      "observation": "OpenAI Signals v3.0 describes sampled individual ChatGPT use through September 2026, excluding enterprise and Codex. Anthropic's January 2026 Economic Index classifies Claude usage by task, interaction and estimated success; it reports November 2025 augmentation at 52% and automated use at 45% on Claude.ai.",
-      "basis": "OPENAI_SIGNALS; ANTH_ECON",
-      "interpretation": "These anchor usage landscapes, but do not assign intellectual capability percentiles, nor establish that collaboration causes better outcomes."
+      "id": "HAI-M03",
+      "parent_id": "HAI-I00",
+      "title": "Distribution and conditional ranks",
+      "answer": [
+        "Working model: Ordinary, 90th, 99th, and 99.9th strata are explicit research targets; they are not factual ranks without a reference population, task distribution and outcome measurements."
+      ]
     },
     {
-      "node_id": "HAI-I07",
-      "observation": "The existing Knowledge Tree Navigator collaboration shows source-linked design, repository commits, bug reports (including trailing-slash API 404), a mistaken edit to Discord-Wiki and subsequent recovery.",
-      "basis": "KNOWLEDGE_VIEWER plus prior conversation export",
-      "interpretation": "A concrete workflow for analyzing human–AI symbiosis end-to-end; determine benefits and costs from the actual artifacts before any tier attribution."
+      "id": "HAI-M04",
+      "parent_id": "HAI-I00",
+      "title": "Legend-to-mechanism reduction",
+      "answer": [
+        "Working model: An impressive achievement should be explained via a causal workflow, artifacts, prior expertise, resource constraints, failures, simpler reconstructions and transfer tests; unexplained residuals stay explicit."
+      ]
     },
     {
-      "node_id": "HAI-I10",
-      "observation": "OpenAI Signals and Anthropic Economic Index characterize ordinary use and interaction categories; SF Fed records business-use narratives; HBS reports owner Andy Brown built operational apps; Harvard controlled study evaluates a tailored AI tutor.",
-      "basis": "fieldwork_nodes cases FW-OPENAI, FW-CLAUDE, FW-SMALLBUS, FW-ANDY, FW-STUDENTS",
-      "interpretation": "AI use spans many environments and knowledge levels. Aggregate message distributions and isolated stories cannot establish population percentiles or general superiority."
+      "id": "HAI-M05",
+      "parent_id": "HAI-I00",
+      "title": "Within-person and across-person transfer",
+      "answer": [
+        "Working model: A working method in one tool, project or domain need not transfer to others; practical capability requires repeated success beyond the original example."
+      ]
     },
     {
-      "node_id": "HAI-I11",
-      "observation": "Carlini chose parallel agents for separable compiler tasks and invested heavily in evaluators; Mishra-Sharma's coupled numerical solver was better suited to mostly sequential debugging against CLASS.",
-      "basis": "fieldwork_nodes cases FW-CARLINI and FW-CLAX",
-      "interpretation": "Hypothesis: coupling among tasks and quality of the evaluator, not number of agents, govern effective orchestration. This contrast is not itself a controlled test."
+      "id": "H-1",
+      "parent_id": "HAI-I00",
+      "question": "Are better outcomes explained mainly by domain expertise?",
+      "answer": [
+        "Hypothesis, not an established finding: Experts can identify the right problem, cheaply reject nonsense and supply missing assumptions.",
+        "Disconfirming evidence: Novices using an economical workflow achieve comparable novel outcomes on the same task family."
+      ],
+      "target_ids": [
+        "FW-SIMON",
+        "FW-ARMIN",
+        "FW-ALPOGE",
+        "FW-CLAX"
+      ]
     },
     {
-      "node_id": "HAI-I12",
-      "observation": "Found working primary artifacts: Showboat/Rodney, mini-swe-agent, DSPy, Claude C compiler, clax. Communities include Hugging Face, Latent Space, Lean and AI engineering talks.",
-      "basis": "fieldwork_nodes projects and communities",
-      "interpretation": "These are candidate FKEN gas resources and practical scaffolding, not proof of acquired tacit competence."
+      "id": "H-2",
+      "parent_id": "HAI-I00",
+      "question": "Does an executable evaluator explain more than prompt quality?",
+      "answer": [
+        "Hypothesis, not an established finding: A test oracle turns uncertain output into an iterative search process.",
+        "Disconfirming evidence: Adding realistic tests/evaluators does not improve final quality after equalizing attempts, human time and compute."
+      ],
+      "target_ids": [
+        "FW-SIMON",
+        "FW-ALPHA",
+        "FW-CLAX",
+        "FW-CARLINI"
+      ]
+    },
+    {
+      "id": "H-3",
+      "parent_id": "HAI-I00",
+      "question": "Does autonomy buy capability or mostly scale and hidden work?",
+      "answer": [
+        "Hypothesis, not an established finding: Agents progress while humans are absent, but risk building wrong things or expensive review debt.",
+        "Disconfirming evidence: Comparable finished tasks show stable efficiency and quality gains independent of pre-existing infrastructure."
+      ],
+      "target_ids": [
+        "FW-CARLINI",
+        "FW-CLAX",
+        "FW-METR",
+        "FW-ARMIN",
+        "FW-MOLLICK"
+      ]
+    },
+    {
+      "id": "H-4",
+      "parent_id": "HAI-I00",
+      "question": "Is ordinary high-leverage use often task selection rather than sophisticated orchestration?",
+      "answer": [
+        "Hypothesis, not an established finding: Knowledge of local work identifies consequential low-cost opportunities.",
+        "Disconfirming evidence: Operational benefits vanish after including repairs and human acceptance."
+      ],
+      "target_ids": [
+        "FW-SMALLBUS",
+        "FW-ANDY",
+        "FW-STUDENTS"
+      ]
+    },
+    {
+      "id": "H-5",
+      "parent_id": "HAI-I00",
+      "question": "Do AI collaborations leave transferable human competence?",
+      "answer": [
+        "Hypothesis, not an established finding: Debugging, explanation, experiments and revisitable artifacts create learning.",
+        "Disconfirming evidence: No-AI transfer tasks and one-month maintenance require just as much assistance as before."
+      ],
+      "target_ids": [
+        "FW-OWN",
+        "FW-STUDENTS",
+        "FW-CLAX"
+      ]
     }
   ],
   "sources": [
@@ -3772,110 +3997,85 @@
       "url": "https://www.oneusefulthing.org/p/agency-and-agents",
       "kind": "practitioner analysis and proposed human-agent work model",
       "scope": "Twilight Factory is a proposed interaction pattern, not a measured general productivity finding."
+    },
+    {
+      "id": "P-SHOWBOAT",
+      "title": "Showboat",
+      "url": "https://github.com/simonw/showboat",
+      "role": "Inspectable executable demonstration documents"
+    },
+    {
+      "id": "P-RODNEY",
+      "title": "Rodney",
+      "url": "https://github.com/simonw/rodney",
+      "role": "CLI browser automation to operate and observe real app flows"
+    },
+    {
+      "id": "P-TOOLS",
+      "title": "Simon's one-file tools",
+      "url": "https://github.com/simonw/tools",
+      "role": "Accumulated HTML tools and traceable versions"
+    },
+    {
+      "id": "P-MINI-SWE",
+      "title": "mini-swe-agent",
+      "url": "https://github.com/SWE-agent/mini-swe-agent",
+      "role": "Minimal open agent loop to study instead of inventing an agent harness"
+    },
+    {
+      "id": "P-DSPY",
+      "title": "DSPy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "role": "Declarative LM programs with evaluator-driven optimization"
+    },
+    {
+      "id": "P-CLAX",
+      "title": "clax",
+      "url": "https://github.com/smsharma/clax",
+      "role": "Scientific compute project including source, commits and progress log"
+    },
+    {
+      "id": "P-CC",
+      "title": "Claude C compiler",
+      "url": "https://github.com/anthropics/claudes-c-compiler",
+      "role": "Inspect compiled artifacts, implementation limits and tests"
+    },
+    {
+      "id": "COM-LATENT",
+      "title": "Latent Space community",
+      "url": "https://latent.space/p/community/",
+      "role": "Practitioner interviews, tools, agent engineering and builder community; useful for finding actual workflows rather than merely demos"
+    },
+    {
+      "id": "COM-AIE",
+      "title": "AI Engineer World's Fair talk archive",
+      "url": "https://ai.engineer/worldsfair/2026",
+      "role": "Recorded practitioner and implementer sessions on evaluations, context engineering, sandboxes, tools and workflows"
+    },
+    {
+      "id": "COM-HF",
+      "title": "Hugging Face Discord",
+      "url": "https://huggingface.co/discord-community",
+      "role": "Applied open-source ML ecosystem and working projects; observe practitioner discussion and implementation issues"
+    },
+    {
+      "id": "COM-LEAN",
+      "title": "Lean community and mathlib Zulip",
+      "url": "https://leanprover-community.github.io/contribute/index.html",
+      "role": "Mathematical formalization, expert review, and source of counterexamples to confident AI-generated proofs"
+    },
+    {
+      "id": "COM-SWE",
+      "title": "mini-swe-agent issues and contributor community",
+      "url": "https://github.com/SWE-agent/mini-swe-agent/issues",
+      "role": "Real agent failures, maintenance friction and low-cost implementation machinery"
+    },
+    {
+      "id": "COM-METR",
+      "title": "METR research",
+      "url": "https://metr.org/",
+      "role": "Measured productivity and task-horizon methods that constrain claims of exceptional AI effectiveness"
     }
-  ],
-  "next_question": "Investigate how two existing exceptional but different AI collaborations work (Carlini parallel compiler versus Mishra-Sharma coupled numerical solver), then relate their mechanisms to ordinary and independent workflows; acquire evidence before assigning percentile ranks.",
-  "population_sampling": {
-    "tier_labels": [
-      "ordinary / population baseline",
-      "90th percentile hypothesis",
-      "99th percentile hypothesis",
-      "99.9th percentile hypothesis",
-      "frontier / alien-level speculative category"
-    ],
-    "calibration_rule": "Do not assign actual percentile ranks to people or workflows based on a few anecdotes. Define a reference population, a task family, a measure of independently verified performance or capability and a representative sample first.",
-    "sampling_axes": [
-      "domain and technical background",
-      "task difficulty and novelty",
-      "human and model contributions",
-      "iteration and delegation style",
-      "tools, compute and collaborators",
-      "verification and observed outcome",
-      "time, cost, reliability, maintenance",
-      "accessibility for novice, skilled individual, specialist or institution"
-    ],
-    "sampling_targets": [
-      "casual consumer",
-      "student and self-directed learner",
-      "working professional",
-      "independent investigator and engineer",
-      "expert practitioner and researcher",
-      "collaborative team and institutional lab",
-      "unusual cross-domain practitioner",
-      "frontier case with documented artifacts"
-    ],
-    "biases_to_watch": [
-      "publicity/survivorship bias",
-      "unequal resources",
-      "selection and nonresponse bias",
-      "self-reported productivity",
-      "task difficulty and outcome conflation",
-      "model generation confounded with human expertise",
-      "apparently simple prompts hiding extensive preparation"
-    ]
-  },
-  "demystification_contract": {
-    "purpose": "Replace reverence for an outcome or person with inspectable mechanisms, evidence and reproducible capabilities. Preserve real differences in expertise and resources.",
-    "case_questions": [
-      "What problem did this person actually choose, and why?",
-      "What was already known or prepared before AI entered?",
-      "Exactly what did the human ask, decide, reject, test, revise and contribute?",
-      "What did the model produce and what could it do without the human?",
-      "Which tools, references, infrastructure, collaborators and prior expertise were essential?",
-      "How many failed approaches, retries and intermediate steps occurred?",
-      "What was observed, checked and independently reproduced?",
-      "What would the simplest lower-resource reconstruction look like?",
-      "Which capability can a capable beginner learn, which requires deliberate practice and which requires deep domain expertise?",
-      "What remains unexplained or currently inaccessible, and what evidence would resolve it?"
-    ],
-    "anti_myth_rule": "Do not replace a legend with a simplistic 'anyone can do it' story. Distinguish replicable method, expertise, unusually favorable problem selection, institution-scale resources and unexplained residuals."
-  },
-  "case_study_contract": {
-    "starting_question": "If we remove the person's name and reputation, what did they actually do?",
-    "fields": [
-      "claim and independent outcome evidence",
-      "task definition and pre-existing knowledge",
-      "full action trace when available",
-      "human contributions",
-      "AI contributions",
-      "external tools and resources",
-      "failure/retry history",
-      "hypotheses for why it worked",
-      "simplest replication",
-      "time/cost/skill requirements",
-      "transfer to other domains",
-      "remaining unexplained factors"
-    ],
-    "completion_rule": "A case is not demystified merely by a fluent summary or an impressive resulting artifact. Require checkable mechanisms and a feasible independent competence probe; preserve unavailable evidence."
-  },
-  "fieldwork_status": "14 source-linked cases covering everyday work and learning, working engineers, scientific systems, frontier claims and counterexamples; empirical percentile assignment unresolved",
-  "method_revision": {
-    "rsm": [
-      "RSM-02.04",
-      "RSM-02.08",
-      "RSM-04.07",
-      "RSM-05.01–05.03"
-    ],
-    "fken": [
-      "FKEN-05",
-      "FKEN-07",
-      "FKEN-10",
-      "FKEN-13",
-      "FKEN-15"
-    ],
-    "what_changed": "First comparative investigation through documentary samples, not speculative ranking. Each case records observed workflow, competing mechanism hypotheses, remaining uncertainty and cheap reconstruction probes.",
-    "relevance": "Cases inform multiple questions without turning the question tree into a celebrity list."
-  },
-  "original_curiosity": "I want to investigate the landscape of human–AI intellectual symbiosis, from ordinary users through the 90th, 99th, 99.9th percentiles, and eventually what we might call alien-level intelligence or capability.",
-  "original_prompt": "I want to investigate the landscape of human–AI intellectual symbiosis, from ordinary users through the 90th, 99th, 99.9th percentiles, and eventually what we might call alien-level intelligence or capability. I'm interested in how the most capable people use AI to accomplish extraordinary intellectual and engineering work. For example, consider Levent Alpöge's reported use of Claude in pursuing a proof of the Riemann hypothesis. Following RSM and FKEN, let's develop a rich question landscape and investigation tree. I want to discover the people, techniques, workflows, projects, tools, communities, and constituent capabilities that distinguish these levels. Importantly, don't just admire extraordinary outcomes or reduce everything to prompting. Investigate how the capabilities compose, what makes them effective, and how we could progressively reproduce, acquire, and surpass them. The investigations should completely demystify what they did and soften the idea of the 'untouchable legend', while studying average users, percentile tiers, and people using AI in ways similar to mine.",
-  "parent_purpose": "Understand the whole human–AI symbiosis distribution and expand my ability to learn, investigate and engineer with AI, without mystifying exceptional practitioners.",
-  "framing": "Retain the ordinary / 90th / 99th / 99.9th / frontier-alien strata as provisional sampling targets. These are not empirically ranked populations: measured percentiles require a cohort, outcome, observation procedure, and calibration data. Treat achievements, transferable competence, resources, and different domain specialties separately.",
-  "possible_perspectives": [
-    "Achievement: what was produced and how strongly was it verified",
-    "Practice: what the human and AI each did",
-    "Transfer: what a nonexpert or another expert could reproduce",
-    "Economics: time, cost, attention and reliability",
-    "Generativity: which capabilities improve the next investigation"
   ],
   "curiosity_atlas": {
     "purpose": "Begin from everyday uses, frustrations, professional ambitions or extraordinary claims, then encounter the relevant technical explanations, evidence and contrasting cases without flattening the investigation.",
@@ -3994,332 +4194,10 @@
       "human-ai-symbiosis:HAI-BRG-population:0": "HAI-CURI-measure-populations",
       "human-ai-symbiosis:HAI-BRG-population:1": "HAI-CURI-unequal",
       "set:questions": "HAI-00",
-      "set:fieldwork": "FW-ROOT"
+      "set:fieldwork": "FW-ROOT",
+      "CMP-CARLINI-CLAX": "HAI-I11"
     }
   },
-  "projects": [
-    {
-      "id": "P-SHOWBOAT",
-      "name": "Showboat",
-      "url": "https://github.com/simonw/showboat",
-      "role": "Inspectable executable demonstration documents",
-      "case_ids": [
-        "FW-SIMON"
-      ]
-    },
-    {
-      "id": "P-RODNEY",
-      "name": "Rodney",
-      "url": "https://github.com/simonw/rodney",
-      "role": "CLI browser automation to operate and observe real app flows",
-      "case_ids": [
-        "FW-SIMON"
-      ]
-    },
-    {
-      "id": "P-TOOLS",
-      "name": "Simon's one-file tools",
-      "url": "https://github.com/simonw/tools",
-      "role": "Accumulated HTML tools and traceable versions",
-      "case_ids": [
-        "FW-SIMON"
-      ]
-    },
-    {
-      "id": "P-MINI-SWE",
-      "name": "mini-swe-agent",
-      "url": "https://github.com/SWE-agent/mini-swe-agent",
-      "role": "Minimal open agent loop to study instead of inventing an agent harness",
-      "case_ids": [
-        "FW-CARLINI",
-        "FW-OWN"
-      ]
-    },
-    {
-      "id": "P-DSPY",
-      "name": "DSPy",
-      "url": "https://github.com/stanfordnlp/dspy",
-      "role": "Declarative LM programs with evaluator-driven optimization",
-      "case_ids": [
-        "FW-ALPHA"
-      ]
-    },
-    {
-      "id": "P-CLAX",
-      "name": "clax",
-      "url": "https://github.com/smsharma/clax",
-      "role": "Scientific compute project including source, commits and progress log",
-      "case_ids": [
-        "FW-CLAX"
-      ]
-    },
-    {
-      "id": "P-CC",
-      "name": "Claude C compiler",
-      "url": "https://github.com/anthropics/claudes-c-compiler",
-      "role": "Inspect compiled artifacts, implementation limits and tests",
-      "case_ids": [
-        "FW-CARLINI"
-      ]
-    },
-    {
-      "id": "P-OSTREE",
-      "name": "RSM Knowledge Tree Navigator",
-      "url": "https://github.com/JadanPoll/Learning_Visualizations_Taxonomy/blob/main/RSM_Tree_Viewer.html",
-      "role": "First-person longitudinal AI-assisted engineering case",
-      "case_ids": [
-        "FW-OWN"
-      ]
-    }
-  ],
-  "communities": [
-    {
-      "id": "COM-LATENT",
-      "name": "Latent Space community",
-      "url": "https://latent.space/p/community/",
-      "relevance": "Practitioner interviews, tools, agent engineering and builder community; useful for finding actual workflows rather than merely demos"
-    },
-    {
-      "id": "COM-AIE",
-      "name": "AI Engineer World's Fair talk archive",
-      "url": "https://ai.engineer/worldsfair/2026",
-      "relevance": "Recorded practitioner and implementer sessions on evaluations, context engineering, sandboxes, tools and workflows"
-    },
-    {
-      "id": "COM-HF",
-      "name": "Hugging Face Discord",
-      "url": "https://huggingface.co/discord-community",
-      "relevance": "Applied open-source ML ecosystem and working projects; observe practitioner discussion and implementation issues"
-    },
-    {
-      "id": "COM-LEAN",
-      "name": "Lean community and mathlib Zulip",
-      "url": "https://leanprover-community.github.io/contribute/index.html",
-      "relevance": "Mathematical formalization, expert review, and source of counterexamples to confident AI-generated proofs"
-    },
-    {
-      "id": "COM-SWE",
-      "name": "mini-swe-agent issues and contributor community",
-      "url": "https://github.com/SWE-agent/mini-swe-agent/issues",
-      "relevance": "Real agent failures, maintenance friction and low-cost implementation machinery"
-    },
-    {
-      "id": "COM-DSPY",
-      "name": "DSPy open-source ecosystem",
-      "url": "https://github.com/stanfordnlp/dspy",
-      "relevance": "Metric-driven LM programs and optimizer discussions"
-    },
-    {
-      "id": "COM-METR",
-      "name": "METR research",
-      "url": "https://metr.org/",
-      "relevance": "Measured productivity and task-horizon methods that constrain claims of exceptional AI effectiveness"
-    }
-  ],
-  "causal_hypotheses": [
-    {
-      "id": "H-1",
-      "question": "Are better outcomes explained mainly by domain expertise?",
-      "plausible_mechanism": "Experts can identify the right problem, cheaply reject nonsense and supply missing assumptions.",
-      "disconfirming_evidence": "Novices using an economical workflow achieve comparable novel outcomes on the same task family.",
-      "cases": [
-        "FW-SIMON",
-        "FW-ARMIN",
-        "FW-ALPOGE",
-        "FW-CLAX"
-      ]
-    },
-    {
-      "id": "H-2",
-      "question": "Does an executable evaluator explain more than prompt quality?",
-      "plausible_mechanism": "A test oracle turns uncertain output into an iterative search process.",
-      "disconfirming_evidence": "Adding realistic tests/evaluators does not improve final quality after equalizing attempts, human time and compute.",
-      "cases": [
-        "FW-SIMON",
-        "FW-ALPHA",
-        "FW-CLAX",
-        "FW-CARLINI"
-      ]
-    },
-    {
-      "id": "H-3",
-      "question": "Does autonomy buy capability or mostly scale and hidden work?",
-      "plausible_mechanism": "Agents progress while humans are absent, but risk building wrong things or expensive review debt.",
-      "disconfirming_evidence": "Comparable finished tasks show stable efficiency and quality gains independent of pre-existing infrastructure.",
-      "cases": [
-        "FW-CARLINI",
-        "FW-CLAX",
-        "FW-METR",
-        "FW-ARMIN",
-        "FW-MOLLICK"
-      ]
-    },
-    {
-      "id": "H-4",
-      "question": "Is ordinary high-leverage use often task selection rather than sophisticated orchestration?",
-      "plausible_mechanism": "Knowledge of local work identifies consequential low-cost opportunities.",
-      "disconfirming_evidence": "Operational benefits vanish after including repairs and human acceptance.",
-      "cases": [
-        "FW-SMALLBUS",
-        "FW-ANDY",
-        "FW-STUDENTS"
-      ]
-    },
-    {
-      "id": "H-5",
-      "question": "Do AI collaborations leave transferable human competence?",
-      "plausible_mechanism": "Debugging, explanation, experiments and revisitable artifacts create learning.",
-      "disconfirming_evidence": "No-AI transfer tasks and one-month maintenance require just as much assistance as before.",
-      "cases": [
-        "FW-OWN",
-        "FW-STUDENTS",
-        "FW-CLAX"
-      ]
-    }
-  ],
-  "mechanism_comparison": {
-    "id": "CMP-CARLINI-CLAX",
-    "question": "What actually determines whether more independent agents help on a difficult engineering problem?",
-    "cases": [
-      "FW-CARLINI",
-      "FW-CLAX"
-    ],
-    "status": "observed contrast, not controlled causal conclusion",
-    "rsm_trajectory": [
-      {
-        "stage": "M — Model",
-        "detail": "A task is a dependency graph; parallelism helps where tasks and evaluations can be decoupled, while strongly coupled errors require causal tracing."
-      },
-      {
-        "stage": "B — competing beliefs",
-        "detail": "Hypothesis A: number of agents is decisive; B: task factorization and evaluator make agents productive; C: domain knowledge is the chief limitation; D: resources dominate."
-      },
-      {
-        "stage": "Q — consequential question",
-        "detail": "Would one excellent agent with a robust oracle outperform many poorly coordinated agents on a coupled task?"
-      },
-      {
-        "stage": "C — source-based finding",
-        "detail": "Carlini directly reports 16 agents converging on the same kernel problem and introducing GCC-assisted file-level bisection; Mishra-Sharma explicitly favors sequential causal diagnosis for his tightly coupled solver. This supports, but does not prove, the dependence-structure explanation."
-      }
-    ],
-    "carlini_observed_trace": [
-      {
-        "step": 1,
-        "what": "Set an ambitious compiler functional target and significant structural requirements.",
-        "who": "human",
-        "evidence": "S-CARLINI 'Stress testing limits'"
-      },
-      {
-        "step": 2,
-        "what": "Run agents in persistent loops, isolated Docker workspaces, Git clones and task-file locks; work is pulled and merged.",
-        "who": "human-designed harness and model-executed workflow",
-        "evidence": "S-CARLINI 'Enabling long-running Claudes'; 'Running Claude in parallel'"
-      },
-      {
-        "step": 3,
-        "what": "Design compiler tests, quality gates, concise structured errors, random/quick test subsamples and accumulated progress records.",
-        "who": "human engineer, with agent feedback",
-        "evidence": "S-CARLINI 'Write extremely high-quality tests'; 'Put yourself in Claude's shoes'"
-      },
-      {
-        "step": 4,
-        "what": "All agents hit the same monolithic Linux kernel compilation failure; changes collided rather than adding useful parallel work.",
-        "who": "observed agents/harness failure",
-        "evidence": "S-CARLINI 'Make parallelism easy'"
-      },
-      {
-        "step": 5,
-        "what": "Use GCC to compile controlled subsets of kernel files, narrowing failing combinations and allowing different agents to work on different offending files.",
-        "who": "human-designed oracle plus agents",
-        "evidence": "S-CARLINI 'Make parallelism easy'"
-      },
-      {
-        "step": 6,
-        "what": "Compiler reportedly built Linux and other projects, but used GCC for 16-bit x86 bootstrapping and assembler/linker; output efficiency and Rust quality remained weaker than mature alternatives.",
-        "who": "published result and explicit limits",
-        "evidence": "S-CARLINI 'Evaluation'"
-      }
-    ],
-    "mishra_sharma_observed_trace": [
-      {
-        "step": 1,
-        "what": "Set requirements: fully differentiable JAX cosmological solver and initially 0.1% desired accuracy relative to CLASS.",
-        "who": "human project definition",
-        "evidence": "S-CLAX 'Draft a plan'"
-      },
-      {
-        "step": 2,
-        "what": "Use a CLAUDE.md plan and a CHANGELOG.md log of progress, failed attempts, accuracy and limits.",
-        "who": "human and agent jointly maintained representation",
-        "evidence": "S-CLAX 'Memory across sessions'"
-      },
-      {
-        "step": 3,
-        "what": "Compare numerical outputs against CLASS, commit recoverable units and keep a persistent compute process.",
-        "who": "human-designed validation loop executed by model",
-        "evidence": "S-CLAX 'The test oracle'; 'Git as coordination'; 'Execution loop'"
-      },
-      {
-        "step": 4,
-        "what": "Use predominantly sequential, causal diagnosis; coupled solver stages make unstructured independent parallel tasks less effective.",
-        "who": "architectural judgment by human investigator",
-        "evidence": "S-CLAX 'The premise'"
-      },
-      {
-        "step": 5,
-        "what": "Reach sub-percent agreement on some outputs; gaps in parameter coverage and science-domain conventions limit full reliability.",
-        "who": "observed reported result and shortcomings",
-        "evidence": "S-CLAX 'The result'"
-      }
-    ],
-    "competing_explanations": [
-      "An oracle is the enabling capability, whether parallel or sequential.",
-      "Task coupling explains the effective organizational structure.",
-      "Agent quality, cost and initial domain experience drive more of the difference than organization.",
-      "The two projects are too different to support a causal explanation without further tests."
-    ],
-    "cheapest_discriminating_probe": "Take an existing real systems-code issue containing multiple independent failures and a different issue with one tightly coupled end-to-end failure. Hold model and quality requirements constant; compare one agent with multiple agents using the same time/compute budget, then repeat with an oracle that partitions failures. Record successful fixes, regression rate, engineer intervention and integration time.",
-    "certificate_status": "source-bounded contrast; not a confirmed cross-domain rule"
-  },
-  "fieldwork_method_trace": [
-    {
-      "decision": "Use groups by observable work situations, not prestige rankings",
-      "rsm_clause": "RSM-02.09; RSM-03.01",
-      "why": "Preserve parent curiosity and avoid inventing percentile membership"
-    },
-    {
-      "decision": "Attach source identity, bounded observation and open questions to each case",
-      "rsm_clause": "RSM-01.02; RSM-01.04; RSM-04.08–04.09",
-      "why": "Do not confuse a report, a hypothesis and an established outcome"
-    },
-    {
-      "decision": "Choose first-hand traces, real tools and counterexamples",
-      "rsm_clause": "RSM-02.04; RSM-02.08",
-      "why": "Find working mechanisms and questions whose different answers change what we do"
-    },
-    {
-      "decision": "Separate questions from investigation and case records",
-      "rsm_clause": "RSM-05.01–05.03",
-      "why": "One case may inform many questions and not every question needs investigation"
-    },
-    {
-      "decision": "Stop surveying when enough contrasts have emerged to design discriminating probes",
-      "rsm_clause": "RSM-04.07",
-      "why": "Do not build an exhaustive celebrity directory"
-    },
-    {
-      "decision": "Record communities and tools as gas elements and possible scaffolding paths",
-      "fken_clause": "FKEN-05; FKEN-07; FKEN-10; FKEN-13; FKEN-15",
-      "why": "Recognition is not competence; cases must expose practical capabilities and reuse routes"
-    }
-  ],
-  "fieldwork_notes": [
-    "The 90th, 99th and 99.9th percentiles are user-requested hypotheses, not observed tiers. We have not measured a representative population of AI users.",
-    "Case inclusion is purposefully heterogeneous. A named entrepreneur, research study, AI team, and user case are not comparable units without defining a task and measure.",
-    "Mechanisms are proposed explanations. We should not promote them to established conclusions without comparative evidence.",
-    "An exceptional result should be demystified through concrete artifacts and reconstructions, without denying genuine expertise or resource limits."
-  ],
   "relations": [
     {
       "from": "HAI-Q01B",
