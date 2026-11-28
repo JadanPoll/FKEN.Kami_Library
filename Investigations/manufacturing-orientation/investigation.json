@@ -210,7 +210,7 @@
     {
       "id": "manufacturing-orientation:question:make",
       "entry": true,
-      "question": "How could I make an unfamiliar functional thing?",
+      "question": "How can I turn an unfamiliar shape or mechanism into a real working object?",
       "context": "Start from the intended behavior and an accessible route; select construction and process alternatives, then verify real strength, interfaces and tolerances.",
       "target_ids": [
         "MFG-REALIZE",
@@ -264,7 +264,7 @@
     {
       "id": "manufacturing-orientation:question:mechanisms",
       "entry": true,
-      "question": "How can motion and force be synthesized?",
+      "question": "How can a continuously moving motor make something pause, push harder or follow a particular path?",
       "context": "Start from output motion, force, timing and allowed degrees of freedom; compare rigid and compliant alternatives before committing to a fabrication route.",
       "target_ids": [
         "MFG-FUNC-MOTION",
@@ -311,7 +311,7 @@
     {
       "id": "manufacturing-orientation:question:production",
       "entry": true,
-      "question": "How do we manufacture reliably at scale?",
+      "question": "Why might the best way to make one part be a terrible way to make ten thousand?",
       "context": "Compare tooling and digital processes under specified volume, required geometry, part variation, yield, assembly and total lifetime cost.",
       "target_ids": [
         "MFG-SCALE-TOOL",
@@ -2358,7 +2358,7 @@
     },
     {
       "id": "manufacturing-orientation:METAL:0",
-      "question": "Is the break at the bend, and does it take many cycles?",
+      "question": "Why does a metal wire break at the bend after being bent back and forth?",
       "context": "It snaps after I bend it back and forth · Cyclic plastic bending and fatigue crack propagation",
       "answer": [
         "Repeated bending of a metal wire can initiate and propagate a crack; the exact mechanism and lifetime depend on stress/strain amplitude, geometry and material. This is not the same as failure along printed plastic layers."
@@ -2386,7 +2386,7 @@
     },
     {
       "id": "manufacturing-orientation:METAL:1",
-      "question": "Is the break at an especially sharp bend, notch or flaw?",
+      "question": "Why does a tiny notch or sharp bend make a part easier to break?",
       "context": "It snaps the first time or near a nick · Single-load fracture and stress concentration",
       "answer": [
         "If it fails in one event, inspect local geometry and the strength under the actual load; do not mislabel every fracture as high-cycle fatigue."
@@ -2417,7 +2417,7 @@
     },
     {
       "id": "manufacturing-orientation:METAL:2",
-      "question": "Does it need to deflect without breaking while carrying a load?",
+      "question": "How can a part bend repeatedly without breaking while still carrying a load?",
       "context": "I want a bendable design that survives · Strength versus stiffness under deliberate flexure",
       "answer": [
         "A flexible mechanism may be strong without being stiff. Structural geometry and allowable strain must be distinguished from material strength."
@@ -2448,7 +2448,7 @@
     },
     {
       "id": "manufacturing-orientation:SNAP:0",
-      "question": "Does the crack follow the stacked layers or printed perimeter?",
+      "question": "Why can a 3D-printed part split along its layers rather than through the solid material?",
       "context": "It splits across printed layers · Interlayer adhesion and anisotropic failure",
       "answer": [
         "Interlayer strength depends on orientation, fusion and load direction; try a different orientation or geometry before attributing failure to material alone."
@@ -2482,7 +2482,7 @@
     },
     {
       "id": "manufacturing-orientation:SNAP:1",
-      "question": "Where is bending concentrated; could a longer or differently supported flexure lower strain?",
+      "question": "Could changing the shape of a printed hinge let it bend farther without cracking?",
       "context": "The bendable tab stretches too far · Flexure geometry and strain concentration",
       "answer": [
         "A flexible element needs a strain-limited load path, not only a convenient hinge shape."
@@ -2520,7 +2520,7 @@
     },
     {
       "id": "manufacturing-orientation:SNAP:2",
-      "question": "Does failure correlate with repeated cycles even below the one-time breaking load?",
+      "question": "Why can a printed part survive one heavy load but fail after many smaller ones?",
       "context": "It fails after many cycles, not on the first bend · Cyclic loading and fatigue life",
       "answer": [
         "Fatigue is a distinct failure mechanism; do not infer an endurance limit from a one-time strength test."
@@ -2553,7 +2553,7 @@
     },
     {
       "id": "manufacturing-orientation:FLEX:0",
-      "question": "Could bending replace a sliding or pinned interface while preserving useful motion?",
+      "question": "Can I make a hinge or joint with no separate moving pieces?",
       "context": "I want motion without pin joints or backlash · Compliant kinematic substitution for pin joints",
       "answer": [
         "Flexural replacement reduces some joint issues but introduces elastic strain, restoring forces and limited travel."
@@ -2585,7 +2585,7 @@
     },
     {
       "id": "manufacturing-orientation:FLEX:1",
-      "question": "What degrees of freedom should it allow or forbid?",
+      "question": "How can a flexible piece move in one direction while resisting motion in another?",
       "context": "The hinge needs a very specific allowed direction · Degrees of freedom and off-axis constraints",
       "answer": [
         "Choose constraints based on function instead of copying a particular flexure shape."
@@ -2613,7 +2613,7 @@
     },
     {
       "id": "manufacturing-orientation:FLEX:2",
-      "question": "What stress, strain and cycles will it see?",
+      "question": "How can I tell whether a flexible joint will survive repeated motion?",
       "context": "It will flex many times or carry significant weight · Strain, load capacity and fatigue design",
       "answer": [
         "Strength and stiffness are different; a design can work once yet fail through fatigue."
@@ -2652,7 +2652,7 @@
     },
     {
       "id": "manufacturing-orientation:FIT:0",
-      "question": "Did actual measurements change in X/Y, holes, or the assembled position?",
+      "question": "Why do two parts that fit in CAD fail to fit when manufactured?",
       "context": "The printed dimensions differ from the model · Dimensional deviation and process compensation",
       "answer": [
         "Measure the printer and compensation behavior before adjusting nominal clearances."
@@ -2680,7 +2680,7 @@
     },
     {
       "id": "manufacturing-orientation:FIT:1",
-      "question": "Which surfaces and datums actually constrain mating?",
+      "question": "Which surfaces actually determine where two assembled parts end up?",
       "context": "Each part looks close, but the assembly jams · Geometric tolerancing of mating interfaces",
       "answer": [
         "Allowed form, position and orientation errors matter separately from size."
@@ -2708,7 +2708,7 @@
     },
     {
       "id": "manufacturing-orientation:FIT:2",
-      "question": "Could a different connection tolerate the variation or move adjustment to assembly?",
+      "question": "How can I design two parts to fit even if neither is made to an exact dimension?",
       "context": "I can redesign the joint rather than tighten precision · Joint redesign and tolerance accommodation",
       "answer": [
         "A suitable fastening or joinery strategy may lower required process accuracy."
@@ -2744,7 +2744,7 @@
     },
     {
       "id": "manufacturing-orientation:WOBBLE:0",
-      "question": "Which motions are actually allowed, and what is resisting the others?",
+      "question": "Why does a mechanism move in directions I never intended?",
       "context": "It moves in extra directions · Parasitic degrees of freedom and insufficient constraints",
       "answer": [
         "Freedom/constraint analysis can reveal a missing or weak constraint before attempting tighter machining."
@@ -2772,7 +2772,7 @@
     },
     {
       "id": "manufacturing-orientation:WOBBLE:1",
-      "question": "Are there datum/fit errors or loose mechanical interfaces?",
+      "question": "How can a small error at a joint make an entire mechanism wobble?",
       "context": "There is clearance or misalignment at a joint · Clearance, datum error and joint alignment",
       "answer": [
         "A rigid or compliant mechanism must satisfy geometric fits and assembly tolerances."
@@ -2806,7 +2806,7 @@
     },
     {
       "id": "manufacturing-orientation:WOBBLE:2",
-      "question": "Do friction, backlash, hysteresis or spring restoring forces explain the change?",
+      "question": "Why does a mechanism end up in different positions depending on which direction it approached from?",
       "context": "It returns differently after load reverses · Backlash, hysteresis and elastic recovery",
       "answer": [
         "A reversible ideal kinematic diagram does not certify repeatability under real loads."
@@ -2845,7 +2845,7 @@
     },
     {
       "id": "manufacturing-orientation:QUANTITY:0",
-      "question": "Would paying for fixed tooling before the shape stabilizes be wasteful?",
+      "question": "When is it a mistake to pay for a mold before a design is finalized?",
       "context": "I expect to revise the design frequently · Revision economics and digitally defined geometry",
       "answer": [
         "Digital instructions often reduce shape-revision setup, but production speed and postprocessing still matter."
@@ -2879,7 +2879,7 @@
     },
     {
       "id": "manufacturing-orientation:QUANTITY:1",
-      "question": "How large are tooling/setup costs compared with per-part machine time, finishing, scrap and inspection?",
+      "question": "At what production quantity does expensive tooling begin to save money?",
       "context": "I need thousands of repeatable copies · Reusable tooling, cycle time and amortization",
       "answer": [
         "Reusable hard tooling may amortize across many copies. The break-even quantity must be estimated from actual quotations."
@@ -2907,7 +2907,7 @@
     },
     {
       "id": "manufacturing-orientation:QUANTITY:2",
-      "question": "Could an expendable mold, cutting or additive route avoid unjustified tooling?",
+      "question": "How could I manufacture a small batch without paying for a permanent mold?",
       "context": "My quantity is small or my part is large or complex · Low-volume alternatives and secondary operations",
       "answer": [
         "Process feasibility and assembly can matter more than purely nominal per-unit cost."
@@ -2945,7 +2945,7 @@
     },
     {
       "id": "manufacturing-orientation:STEP:0",
-      "question": "How long must it remain stationary, and what motion occurs during each index?",
+      "question": "How can a machine move in steps and remain still between them?",
       "context": "I need a mechanical rest between movements · Intermittent kinematic indexing and dwell",
       "answer": [
         "Geneva mechanisms inherently alternate engagement and dwell, but acceleration and locking geometry constrain speed."
@@ -2970,7 +2970,7 @@
     },
     {
       "id": "manufacturing-orientation:STEP:1",
-      "question": "Is the movement profile more important than using a simple fixed mechanism?",
+      "question": "How can I shape the speed of a moving mechanism without changing the motor speed?",
       "context": "I need to vary the timing or acceleration · Motion-law design and acceleration control",
       "answer": [
         "Cam profiles and modified indexers can alter velocity and dwell; compare wear and controls."
@@ -2996,7 +2996,7 @@
     },
     {
       "id": "manufacturing-orientation:STEP:2",
-      "question": "Which movements must be free and which forbidden?",
+      "question": "How can a mechanism guide one motion while preventing others?",
       "context": "I need very precise motion in selected directions · Constraint topology for precise guidance",
       "answer": [
         "Start from allowed/forbidden freedoms, then evaluate alternative guiding arrangements."
@@ -3025,7 +3025,7 @@
     },
     {
       "id": "manufacturing-orientation:FORCE:0",
-      "question": "How much output travel can I give up in exchange for force?",
+      "question": "How can a mechanism multiply force, and what movement do I give up?",
       "context": "I need to multiply force over short motion · Work-conserving force/displacement transformation",
       "answer": [
         "Work conservation and losses constrain leverage, gears and screw mechanisms."
@@ -3051,7 +3051,7 @@
     },
     {
       "id": "manufacturing-orientation:FORCE:1",
-      "question": "Can the power or actuator change instead?",
+      "question": "When is changing the motor a better idea than adding mechanical advantage?",
       "context": "I need both travel and force at the same time · Power constraints and actuator sizing",
       "answer": [
         "Pure gearing cannot multiply both force and travel at the same energy input."
@@ -3077,7 +3077,7 @@
     },
     {
       "id": "manufacturing-orientation:CAVITY:0",
-      "question": "Would layer construction or a disposable mold avoid the extraction obstruction?",
+      "question": "How can I make a hollow shape that cannot be pulled out of a reusable mold?",
       "context": "I cannot remove a rigid tool or core from inside · Tool-release constraints and sacrificial supports",
       "answer": [
         "Shape access, support and release determine whether internal features are realizable."
@@ -3114,7 +3114,7 @@
     },
     {
       "id": "manufacturing-orientation:CAVITY:1",
-      "question": "Which parts can be manufactured separately and still satisfy the interface contract?",
+      "question": "When is it better to make a complicated object from several simpler pieces?",
       "context": "I can split the object and join it later · Topology decomposition, joining and fit",
       "answer": [
         "Decomposition exchanges difficult fabrication for additional joints and tolerances."
@@ -3152,7 +3152,7 @@
     },
     {
       "id": "manufacturing-orientation:HEAT:0",
-      "question": "Could an erosion-based process avoid a heat-affected cutting zone?",
+      "question": "How can I cut a material without damaging the region next to the cut with heat?",
       "context": "The material is sensitive to heating while cutting · Cold erosion versus heat-affected material removal",
       "answer": [
         "Abrasive-waterjet cutting can avoid thermal damage but creates kerf, taper and edge-quality constraints."
@@ -3176,7 +3176,7 @@
     },
     {
       "id": "manufacturing-orientation:HEAT:1",
-      "question": "How is the part fixtured, and how does cutting force interact with geometry?",
+      "question": "Why can a workpiece deform or move while it is being cut?",
       "context": "The part distorts from force, supports, or finishing · Cutting forces, fixturing and secondary finishing",
       "answer": [
         "A nominally cold cut does not eliminate mechanical distortion or postprocess requirements."
@@ -3200,7 +3200,7 @@
     },
     {
       "id": "manufacturing-orientation:SUPPORT:0",
-      "question": "Does the nozzle deposit material with insufficient support from earlier layers?",
+      "question": "Why does a 3D printer fail when it tries to print into empty space?",
       "context": "The plastic droops where there is nothing underneath · Overhang geometry and temporary support generation",
       "answer": [
         "Changing orientation, using designed supports or redesigning the overhang changes whether filament can be placed reliably."
@@ -3229,7 +3229,7 @@
     },
     {
       "id": "manufacturing-orientation:SUPPORT:1",
-      "question": "How far must the strand span before it can touch the next support?",
+      "question": "How far can a printer bridge a gap without support?",
       "context": "It sags when it prints across a gap · Unsupported bridging and cooling during deposition",
       "answer": [
         "Bridging is not equivalent to an overhang: the deposited filament spans unsupported space and can sag depending on distance, material, temperature and cooling."
@@ -3259,7 +3259,7 @@
     },
     {
       "id": "manufacturing-orientation:SUPPORT:2",
-      "question": "Is there enough stable bed contact and a suitable initial layer?",
+      "question": "Why does an otherwise printable part detach from the print bed?",
       "context": "The whole print tips over or detaches · Bed-contact geometry and adhesion stability",
       "answer": [
         "A tall or narrow build can fail despite viable upper geometry if its first-layer contact and support are insufficient; this is a process-stability problem rather than a strength calculation alone."
@@ -3287,7 +3287,7 @@
     },
     {
       "id": "manufacturing-orientation:OUTSOURCE:0",
-      "question": "Can a plate plus bends or joints satisfy the desired shape?",
+      "question": "Can I make a three-dimensional object from flat sheet material and bends?",
       "context": "My part can be cut from flat sheet · 2D cutting plus part decomposition",
       "answer": [
         "A cutting service plus assembly may replace ownership of a machine shop; check edge accuracy and finishing."
@@ -3311,7 +3311,7 @@
     },
     {
       "id": "manufacturing-orientation:OUTSOURCE:1",
-      "question": "Is a digitally fabricated shape sufficient despite directional properties and tolerances?",
+      "question": "When is a digitally fabricated part good enough to substitute for a machined one?",
       "context": "I need a bespoke 3D part with changes · Digital fabrication as a service",
       "answer": [
         "An external printing service removes machine ownership but not the engineering responsibility for function and fit."
@@ -3348,7 +3348,7 @@
     },
     {
       "id": "manufacturing-orientation:OUTSOURCE:2",
-      "question": "What minimum work can be specified, commissioned, inspected and joined by you?",
+      "question": "How much of a complex product could I make by commissioning parts and assembling them myself?",
       "context": "The shape must be molded, cast, or assembled · Casting, assembly and verification contracts",
       "answer": [
         "You may acquire fabrication as a service; tools for inspecting results and specifying interfaces remain a bottleneck."
@@ -3387,7 +3387,7 @@
     },
     {
       "id": "manufacturing-orientation:JOIN:0",
-      "question": "What loads must the joint transmit, what access is available, and must it come apart?",
+      "question": "How do I choose a joint that carries the load but can still be assembled or taken apart?",
       "context": "Separate parts must transmit load and remain serviceable · Joint geometry, fasteners and bonding · How can separately manufactured parts become a reliable assembly?",
       "answer": [
         "Splitting a part can remove fabrication constraints while introducing joint strength, alignment and assembly obligations. These chapters are targeted reading leads."
@@ -3426,7 +3426,7 @@
     },
     {
       "id": "manufacturing-orientation:FLEX:2:2",
-      "question": "What stress, strain and cycles will it see?",
+      "question": "How can I tell whether a flexible joint will survive repeated motion?",
       "context": "It will flex many times or carry significant weight · Strain, load capacity and fatigue design",
       "answer": [
         "Strength and stiffness are different; a design can work once yet fail through fatigue."
@@ -3464,7 +3464,7 @@
     },
     {
       "id": "manufacturing-orientation:OUTSOURCE:1:2",
-      "question": "Is a digitally fabricated shape sufficient despite directional properties and tolerances?",
+      "question": "When is a digitally fabricated part good enough to substitute for a machined one?",
       "context": "I need a bespoke 3D part with changes · Digital fabrication as a service",
       "answer": [
         "An external printing service removes machine ownership but not the engineering responsibility for function and fit."
@@ -3500,7 +3500,7 @@
     },
     {
       "id": "manufacturing-orientation:OUTSOURCE:2:2",
-      "question": "What minimum work can be specified, commissioned, inspected and joined by you?",
+      "question": "How much of a complex product could I make by commissioning parts and assembling them myself?",
       "context": "The shape must be molded, cast, or assembled · Casting, assembly and verification contracts",
       "answer": [
         "You may acquire fabrication as a service; tools for inspecting results and specifying interfaces remain a bottleneck."
@@ -3538,7 +3538,7 @@
     },
     {
       "id": "manufacturing-orientation:WOBBLE:2:2",
-      "question": "Do friction, backlash, hysteresis or spring restoring forces explain the change?",
+      "question": "Why does a mechanism end up in different positions depending on which direction it approached from?",
       "context": "It returns differently after load reverses · Backlash, hysteresis and elastic recovery",
       "answer": [
         "A reversible ideal kinematic diagram does not certify repeatability under real loads."
