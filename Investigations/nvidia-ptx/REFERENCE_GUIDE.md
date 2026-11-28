@@ -161,7 +161,7 @@ No GPU execution is claimed. A useful result includes the exact device/SM archit
 
 ## Source recovery and continuation
 
-- The canonical section catalog is `book_landscaplets[source_id=PTX-9.2]`: `sections` holds all 14 chapter starts and `subsections` holds 459 subsection starts. For an opcode or phrase, search these existing entries first, then open the exact PDF at the printed page and inspect the relevant body and target notes.
+- The canonical section catalog is `sources[id=PTX-9.2].sections`: one flat index of all 473 chapter and subsection starts. The numbered section identifiers encode hierarchy. For an opcode or phrase, search these existing entries first, then open the exact PDF at the printed page and inspect the relevant body and target notes.
 - Passage references live on the nodes that use them: `source_id`, section/ref, printed page start and inspection level. Applied challenges reuse those nodes through their existing links. Do not manufacture extra question records to cover TOC headings or glossary entries.
 - The existing source-inspection work is selective; the completeness of the original extraction and the printed-to-viewer page mapping remain unverified. The reference guide does not certify every instruction's semantics or the worked challenges.
 - To evaluate real retrieval utility, start with a skewed histogram, stale flag, incorrect tail tile or an incompatible tensor instruction and find the relevant source without knowing its technical name. Reverse-test tensor memory, memory proxies, texture/surface instructions and cluster launch control. Record wrong turns and investigate the missing mechanisms rather than counting links.
