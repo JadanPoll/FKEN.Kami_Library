@@ -74,7 +74,6 @@
       "id": "operating-systems:question:systems-as-experience",
       "entry": true,
       "question": "Why can very different devices feel like usable computers?",
-      "context": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
       "target_ids": [
         "OS-CURI-browser-os",
         "OS-CURI-small-os",
@@ -111,7 +110,6 @@
       "id": "operating-systems:question:programs-and-resources",
       "entry": true,
       "question": "How can independent work safely share computation?",
-      "context": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
       "target_ids": [
         "OS-CURI-freeze",
         "OS-CURI-memory",
@@ -142,13 +140,103 @@
       ],
       "aliases": [
         "Sharing"
+      ],
+      "answer": [
+        "Imagine a video call, a browser running untrusted JavaScript and a file-copying program all sharing one processor and one physical memory. The useful trick is to give each activity a private *view* of computation while letting the kernel multiplex the actual resources. The scheduler saves a thread's execution state and restores another's; a timer interrupt lets the kernel regain control even from a thread that never voluntarily yields. Page tables let two processes use the same virtual address while accessing different physical frames.",
+        "But preventing accidental interference is only half the design. Applications must sometimes exchange data and use common devices. The kernel can authorize a specific operation through a file descriptor, map a shared page deliberately, or accept a message at a protected interface. Once two threads share mutable state, scheduling and isolation alone cannot establish correctness: a lock or protocol has to preserve the invariant that the threads jointly depend on.",
+        "These mechanisms give us several independent questions to ask when isolation fails. Did a task prevent other work from being scheduled? Did memory pressure make otherwise independent tasks contend for residency? Did two threads acquire shared resources in an order that prevents either from proceeding? Did the system grant an operation to the wrong principal? They can look like the same frozen application but demand different interventions. A system that isolates address spaces yet allows one task to monopolize RAM or hold a critical shared lock indefinitely has only partially solved the problem."
+      ],
+      "references": [
+        {
+          "source_id": "OSTEP",
+          "section": "Ch. 4 — The Abstraction: The Process",
+          "pages": {
+            "kind": "printed",
+            "start": 25,
+            "end": 36
+          },
+          "role": "Process model",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Ch. 6 — Mechanism: Limited Direct Execution",
+          "pages": {
+            "kind": "printed",
+            "start": 49,
+            "end": 64
+          },
+          "role": "Mechanism, privilege transitions and control",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 13–15 — Address spaces, memory API, address translation",
+          "pages": {
+            "kind": "printed",
+            "start": 121,
+            "end": 154
+          },
+          "role": "Model and mechanism",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 18–23 — Paging, TLBs, multi-level tables, swapping and VM policy",
+          "pages": {
+            "kind": "printed",
+            "start": 185,
+            "end": 278
+          },
+          "role": "Alternative mechanisms and boundary cases",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 26–28 — Concurrency, thread API, locks",
+          "pages": {
+            "kind": "printed",
+            "start": 287,
+            "end": 336
+          },
+          "role": "Shared-state and exclusion mechanism",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Chs. 29–33 — Concurrent structures, condition variables, semaphores, bugs, events",
+          "pages": {
+            "kind": "printed",
+            "start": 337,
+            "end": 412
+          },
+          "role": "Different synchronization mechanisms and failure patterns",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "OSTEP",
+          "section": "Ch. 6 — Limited Direct Execution",
+          "pages": {
+            "kind": "printed",
+            "start": 49,
+            "end": 64
+          },
+          "role": "Isolation and privilege transitions",
+          "verification": "chapter/title and boundary checked against this PDF's contents",
+          "kind": "certificate"
+        }
       ]
     },
     {
       "id": "operating-systems:question:failures-and-recovery",
       "entry": true,
       "question": "What breaks, what survives and what can be restored?",
-      "context": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
       "target_ids": [
         "OS-CURI-save",
         "OS-CURI-recovery",
@@ -187,7 +275,6 @@
       "id": "operating-systems:question:connected-computers",
       "entry": true,
       "question": "How do local and distributed OS guarantees interact?",
-      "context": "This is a reusable scope over the same canonical OS technical questions, not a separately authored tree.",
       "target_ids": [
         "OS-CURI-remote",
         "OS-CURI-distributed",
