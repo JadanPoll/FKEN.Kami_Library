@@ -57,259 +57,259 @@
     "redirects": {
       "MATH-CURI-inclusion": "MATH-CAP-inclusion-exclusion",
       "MATH-CURI-mobius": "MATH-CAP-mobius-inversion",
-      "MATH-CURI-same:STRUCTURE:0": "mathematics:STRUCTURE:0",
-      "MATH-CURI-same:STRUCTURE:1": "mathematics:STRUCTURE:1",
-      "MATH-CURI-same:STRUCTURE:2": "mathematics:STRUCTURE:2",
-      "MATH-CURI-same:PROOF:0": "mathematics:PROOF:0",
-      "MATH-CURI-same:PROOF:1": "mathematics:PROOF:1",
+      "MATH-CURI-same:STRUCTURE:0": "MATH-CURI-same",
+      "MATH-CURI-same:STRUCTURE:1": "MATH-CURI-symmetry",
+      "MATH-CURI-same:STRUCTURE:2": "MATH-CURI-quotient",
+      "MATH-CURI-same:PROOF:0": "MATH-CURI-exist",
+      "MATH-CURI-same:PROOF:1": "MATH-CURI-limit-integral",
       "MATH-CURI-same:PROOF:2": "mathematics:PROOF:2",
-      "MATH-CURI-exist:PROOF:0": "mathematics:PROOF:0",
-      "MATH-CURI-exist:PROOF:1": "mathematics:PROOF:1",
+      "MATH-CURI-exist:PROOF:0": "MATH-CURI-exist",
+      "MATH-CURI-exist:PROOF:1": "MATH-CURI-limit-integral",
       "MATH-CURI-exist:PROOF:2": "mathematics:PROOF:2",
-      "MATH-CURI-paradox:PROOF:0": "mathematics:PROOF:0",
-      "MATH-CURI-paradox:PROOF:1": "mathematics:PROOF:1",
+      "MATH-CURI-paradox:PROOF:0": "MATH-CURI-exist",
+      "MATH-CURI-paradox:PROOF:1": "MATH-CURI-limit-integral",
       "MATH-CURI-paradox:PROOF:2": "mathematics:PROOF:2",
-      "MATH-CURI-structure:STRUCTURE:0": "mathematics:STRUCTURE:0",
-      "MATH-CURI-structure:STRUCTURE:1": "mathematics:STRUCTURE:1",
-      "MATH-CURI-structure:STRUCTURE:2": "mathematics:STRUCTURE:2",
-      "MATH-CURI-structure:SPACE:0": "mathematics:SPACE:0",
-      "MATH-CURI-structure:SPACE:1": "mathematics:SPACE:1",
-      "MATH-CURI-structure:SPACE:2": "mathematics:SPACE:2",
-      "MATH-CURI-quotient:TRANSFER:0": "mathematics:TRANSFER:0",
+      "MATH-CURI-structure:STRUCTURE:0": "MATH-CURI-same",
+      "MATH-CURI-structure:STRUCTURE:1": "MATH-CURI-symmetry",
+      "MATH-CURI-structure:STRUCTURE:2": "MATH-CURI-quotient",
+      "MATH-CURI-structure:SPACE:0": "MATH-CURI-holes",
+      "MATH-CURI-structure:SPACE:1": "MATH-CURI-local-global",
+      "MATH-CURI-structure:SPACE:2": "MATH-CURI-residue",
+      "MATH-CURI-quotient:TRANSFER:0": "MATH-CURI-transplant",
       "MATH-CURI-quotient:TRANSFER:1": "mathematics:TRANSFER:1",
       "MATH-CURI-quotient:TRANSFER:2": "mathematics:TRANSFER:2",
-      "MATH-CURI-quotient:STRUCTURE:0": "mathematics:STRUCTURE:0",
-      "MATH-CURI-quotient:STRUCTURE:1": "mathematics:STRUCTURE:1",
-      "MATH-CURI-quotient:STRUCTURE:2": "mathematics:STRUCTURE:2",
-      "MATH-CURI-basis:LINEAR:0": "mathematics:LINEAR:0",
-      "MATH-CURI-basis:LINEAR:1": "mathematics:LINEAR:1",
-      "MATH-CURI-basis:LINEAR:2": "mathematics:LINEAR:2",
-      "MATH-CURI-dual:LINEAR:0": "mathematics:LINEAR:0",
-      "MATH-CURI-dual:LINEAR:1": "mathematics:LINEAR:1",
-      "MATH-CURI-dual:LINEAR:2": "mathematics:LINEAR:2",
-      "MATH-CURI-dual:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-dual:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-quotient:STRUCTURE:0": "MATH-CURI-same",
+      "MATH-CURI-quotient:STRUCTURE:1": "MATH-CURI-symmetry",
+      "MATH-CURI-quotient:STRUCTURE:2": "MATH-CURI-quotient",
+      "MATH-CURI-basis:LINEAR:0": "MATH-CURI-basis",
+      "MATH-CURI-basis:LINEAR:1": "MATH-CURI-diagonal",
+      "MATH-CURI-basis:LINEAR:2": "MATH-CURI-infinite-operator",
+      "MATH-CURI-dual:LINEAR:0": "MATH-CURI-basis",
+      "MATH-CURI-dual:LINEAR:1": "MATH-CURI-diagonal",
+      "MATH-CURI-dual:LINEAR:2": "MATH-CURI-infinite-operator",
+      "MATH-CURI-dual:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-dual:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-dual:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
-      "MATH-CURI-diagonal:LINEAR:0": "mathematics:LINEAR:0",
-      "MATH-CURI-diagonal:LINEAR:1": "mathematics:LINEAR:1",
-      "MATH-CURI-diagonal:LINEAR:2": "mathematics:LINEAR:2",
-      "MATH-CURI-symmetry:STRUCTURE:0": "mathematics:STRUCTURE:0",
-      "MATH-CURI-symmetry:STRUCTURE:1": "mathematics:STRUCTURE:1",
-      "MATH-CURI-symmetry:STRUCTURE:2": "mathematics:STRUCTURE:2",
+      "MATH-CURI-diagonal:LINEAR:0": "MATH-CURI-basis",
+      "MATH-CURI-diagonal:LINEAR:1": "MATH-CURI-diagonal",
+      "MATH-CURI-diagonal:LINEAR:2": "MATH-CURI-infinite-operator",
+      "MATH-CURI-symmetry:STRUCTURE:0": "MATH-CURI-same",
+      "MATH-CURI-symmetry:STRUCTURE:1": "MATH-CURI-symmetry",
+      "MATH-CURI-symmetry:STRUCTURE:2": "MATH-CURI-quotient",
       "MATH-CURI-symmetry:DISCRETE:0": "mathematics:DISCRETE:0",
       "MATH-CURI-symmetry:DISCRETE:1": "mathematics:DISCRETE:1",
-      "MATH-CURI-symmetry:DISCRETE:2": "mathematics:DISCRETE:2",
+      "MATH-CURI-symmetry:DISCRETE:2": "MATH-CURI-automaton",
       "MATH-CURI-symmetry:DISCRETE:3": "mathematics:DISCRETE:3",
-      "MATH-CURI-factor:STRUCTURE:0": "mathematics:STRUCTURE:0",
-      "MATH-CURI-factor:STRUCTURE:1": "mathematics:STRUCTURE:1",
-      "MATH-CURI-factor:STRUCTURE:2": "mathematics:STRUCTURE:2",
-      "MATH-CURI-unsolvable:STRUCTURE:0": "mathematics:STRUCTURE:0",
-      "MATH-CURI-unsolvable:STRUCTURE:1": "mathematics:STRUCTURE:1",
-      "MATH-CURI-unsolvable:STRUCTURE:2": "mathematics:STRUCTURE:2",
-      "MATH-CURI-unsolvable:PROOF:0": "mathematics:PROOF:0",
-      "MATH-CURI-unsolvable:PROOF:1": "mathematics:PROOF:1",
+      "MATH-CURI-factor:STRUCTURE:0": "MATH-CURI-same",
+      "MATH-CURI-factor:STRUCTURE:1": "MATH-CURI-symmetry",
+      "MATH-CURI-factor:STRUCTURE:2": "MATH-CURI-quotient",
+      "MATH-CURI-unsolvable:STRUCTURE:0": "MATH-CURI-same",
+      "MATH-CURI-unsolvable:STRUCTURE:1": "MATH-CURI-symmetry",
+      "MATH-CURI-unsolvable:STRUCTURE:2": "MATH-CURI-quotient",
+      "MATH-CURI-unsolvable:PROOF:0": "MATH-CURI-exist",
+      "MATH-CURI-unsolvable:PROOF:1": "MATH-CURI-limit-integral",
       "MATH-CURI-unsolvable:PROOF:2": "mathematics:PROOF:2",
-      "MATH-CURI-infinite-operator:LINEAR:0": "mathematics:LINEAR:0",
-      "MATH-CURI-infinite-operator:LINEAR:1": "mathematics:LINEAR:1",
-      "MATH-CURI-infinite-operator:LINEAR:2": "mathematics:LINEAR:2",
-      "MATH-CURI-infinite-operator:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-infinite-operator:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-infinite-operator:LINEAR:0": "MATH-CURI-basis",
+      "MATH-CURI-infinite-operator:LINEAR:1": "MATH-CURI-diagonal",
+      "MATH-CURI-infinite-operator:LINEAR:2": "MATH-CURI-infinite-operator",
+      "MATH-CURI-infinite-operator:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-infinite-operator:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-infinite-operator:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
       "MATH-CURI-count-many:DISCRETE:0": "mathematics:DISCRETE:0",
       "MATH-CURI-count-many:DISCRETE:1": "mathematics:DISCRETE:1",
-      "MATH-CURI-count-many:DISCRETE:2": "mathematics:DISCRETE:2",
+      "MATH-CURI-count-many:DISCRETE:2": "MATH-CURI-automaton",
       "MATH-CURI-count-many:DISCRETE:3": "mathematics:DISCRETE:3",
       "MATH-CURI-labels:DISCRETE:0": "mathematics:DISCRETE:0",
       "MATH-CURI-labels:DISCRETE:1": "mathematics:DISCRETE:1",
-      "MATH-CURI-labels:DISCRETE:2": "mathematics:DISCRETE:2",
+      "MATH-CURI-labels:DISCRETE:2": "MATH-CURI-automaton",
       "MATH-CURI-labels:DISCRETE:3": "mathematics:DISCRETE:3",
       "MATH-CURI-automaton:DISCRETE:0": "mathematics:DISCRETE:0",
       "MATH-CURI-automaton:DISCRETE:1": "mathematics:DISCRETE:1",
-      "MATH-CURI-automaton:DISCRETE:2": "mathematics:DISCRETE:2",
+      "MATH-CURI-automaton:DISCRETE:2": "MATH-CURI-automaton",
       "MATH-CURI-automaton:DISCRETE:3": "mathematics:DISCRETE:3",
-      "MATH-CURI-automaton:LINEAR:0": "mathematics:LINEAR:0",
-      "MATH-CURI-automaton:LINEAR:1": "mathematics:LINEAR:1",
-      "MATH-CURI-automaton:LINEAR:2": "mathematics:LINEAR:2",
+      "MATH-CURI-automaton:LINEAR:0": "MATH-CURI-basis",
+      "MATH-CURI-automaton:LINEAR:1": "MATH-CURI-diagonal",
+      "MATH-CURI-automaton:LINEAR:2": "MATH-CURI-infinite-operator",
       "MATH-CURI-bottleneck:DISCRETE:0": "mathematics:DISCRETE:0",
       "MATH-CURI-bottleneck:DISCRETE:1": "mathematics:DISCRETE:1",
-      "MATH-CURI-bottleneck:DISCRETE:2": "mathematics:DISCRETE:2",
+      "MATH-CURI-bottleneck:DISCRETE:2": "MATH-CURI-automaton",
       "MATH-CURI-bottleneck:DISCRETE:3": "mathematics:DISCRETE:3",
       "MATH-CURI-connect:DISCRETE:0": "mathematics:DISCRETE:0",
       "MATH-CURI-connect:DISCRETE:1": "mathematics:DISCRETE:1",
-      "MATH-CURI-connect:DISCRETE:2": "mathematics:DISCRETE:2",
+      "MATH-CURI-connect:DISCRETE:2": "MATH-CURI-automaton",
       "MATH-CURI-connect:DISCRETE:3": "mathematics:DISCRETE:3",
       "MATH-CURI-treewidth:DISCRETE:0": "mathematics:DISCRETE:0",
       "MATH-CURI-treewidth:DISCRETE:1": "mathematics:DISCRETE:1",
-      "MATH-CURI-treewidth:DISCRETE:2": "mathematics:DISCRETE:2",
+      "MATH-CURI-treewidth:DISCRETE:2": "MATH-CURI-automaton",
       "MATH-CURI-treewidth:DISCRETE:3": "mathematics:DISCRETE:3",
       "MATH-CURI-primes:DISCRETE:0": "mathematics:DISCRETE:0",
       "MATH-CURI-primes:DISCRETE:1": "mathematics:DISCRETE:1",
-      "MATH-CURI-primes:DISCRETE:2": "mathematics:DISCRETE:2",
+      "MATH-CURI-primes:DISCRETE:2": "MATH-CURI-automaton",
       "MATH-CURI-primes:DISCRETE:3": "mathematics:DISCRETE:3",
       "MATH-CURI-approx-rational:DISCRETE:0": "mathematics:DISCRETE:0",
       "MATH-CURI-approx-rational:DISCRETE:1": "mathematics:DISCRETE:1",
-      "MATH-CURI-approx-rational:DISCRETE:2": "mathematics:DISCRETE:2",
+      "MATH-CURI-approx-rational:DISCRETE:2": "MATH-CURI-automaton",
       "MATH-CURI-approx-rational:DISCRETE:3": "mathematics:DISCRETE:3",
-      "MATH-CURI-approx-rational:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-approx-rational:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-approx-rational:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-approx-rational:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-approx-rational:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
-      "MATH-CURI-limit-integral:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-limit-integral:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-limit-integral:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-limit-integral:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-limit-integral:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
-      "MATH-CURI-limit-integral:PROOF:0": "mathematics:PROOF:0",
-      "MATH-CURI-limit-integral:PROOF:1": "mathematics:PROOF:1",
+      "MATH-CURI-limit-integral:PROOF:0": "MATH-CURI-exist",
+      "MATH-CURI-limit-integral:PROOF:1": "MATH-CURI-limit-integral",
       "MATH-CURI-limit-integral:PROOF:2": "mathematics:PROOF:2",
-      "MATH-CURI-uniform:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-uniform:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-uniform:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-uniform:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-uniform:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
-      "MATH-CURI-complete:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-complete:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-complete:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-complete:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-complete:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
-      "MATH-CURI-fp:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-fp:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-fp:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-fp:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-fp:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
-      "MATH-CURI-fp:PROOF:0": "mathematics:PROOF:0",
-      "MATH-CURI-fp:PROOF:1": "mathematics:PROOF:1",
+      "MATH-CURI-fp:PROOF:0": "MATH-CURI-exist",
+      "MATH-CURI-fp:PROOF:1": "MATH-CURI-limit-integral",
       "MATH-CURI-fp:PROOF:2": "mathematics:PROOF:2",
-      "MATH-CURI-integrable:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-integrable:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-integrable:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-integrable:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-integrable:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
       "MATH-CURI-integrable:RANDOM:0": "mathematics:RANDOM:0",
-      "MATH-CURI-integrable:RANDOM:1": "mathematics:RANDOM:1",
-      "MATH-CURI-integrable:RANDOM:2": "mathematics:RANDOM:2",
-      "MATH-CURI-unbounded:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-unbounded:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-integrable:RANDOM:1": "MATH-CURI-sufficient",
+      "MATH-CURI-integrable:RANDOM:2": "MATH-CURI-pvalue",
+      "MATH-CURI-unbounded:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-unbounded:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-unbounded:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
-      "MATH-CURI-unbounded:LINEAR:0": "mathematics:LINEAR:0",
-      "MATH-CURI-unbounded:LINEAR:1": "mathematics:LINEAR:1",
-      "MATH-CURI-unbounded:LINEAR:2": "mathematics:LINEAR:2",
-      "MATH-CURI-holes:SPACE:0": "mathematics:SPACE:0",
-      "MATH-CURI-holes:SPACE:1": "mathematics:SPACE:1",
-      "MATH-CURI-holes:SPACE:2": "mathematics:SPACE:2",
-      "MATH-CURI-compact:SPACE:0": "mathematics:SPACE:0",
-      "MATH-CURI-compact:SPACE:1": "mathematics:SPACE:1",
-      "MATH-CURI-compact:SPACE:2": "mathematics:SPACE:2",
-      "MATH-CURI-compact:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-compact:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-unbounded:LINEAR:0": "MATH-CURI-basis",
+      "MATH-CURI-unbounded:LINEAR:1": "MATH-CURI-diagonal",
+      "MATH-CURI-unbounded:LINEAR:2": "MATH-CURI-infinite-operator",
+      "MATH-CURI-holes:SPACE:0": "MATH-CURI-holes",
+      "MATH-CURI-holes:SPACE:1": "MATH-CURI-local-global",
+      "MATH-CURI-holes:SPACE:2": "MATH-CURI-residue",
+      "MATH-CURI-compact:SPACE:0": "MATH-CURI-holes",
+      "MATH-CURI-compact:SPACE:1": "MATH-CURI-local-global",
+      "MATH-CURI-compact:SPACE:2": "MATH-CURI-residue",
+      "MATH-CURI-compact:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-compact:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-compact:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
-      "MATH-CURI-sphere:SPACE:0": "mathematics:SPACE:0",
-      "MATH-CURI-sphere:SPACE:1": "mathematics:SPACE:1",
-      "MATH-CURI-sphere:SPACE:2": "mathematics:SPACE:2",
-      "MATH-CURI-straight:SPACE:0": "mathematics:SPACE:0",
-      "MATH-CURI-straight:SPACE:1": "mathematics:SPACE:1",
-      "MATH-CURI-straight:SPACE:2": "mathematics:SPACE:2",
-      "MATH-CURI-holomorphic:SPACE:0": "mathematics:SPACE:0",
-      "MATH-CURI-holomorphic:SPACE:1": "mathematics:SPACE:1",
-      "MATH-CURI-holomorphic:SPACE:2": "mathematics:SPACE:2",
-      "MATH-CURI-residue:SPACE:0": "mathematics:SPACE:0",
-      "MATH-CURI-residue:SPACE:1": "mathematics:SPACE:1",
-      "MATH-CURI-residue:SPACE:2": "mathematics:SPACE:2",
+      "MATH-CURI-sphere:SPACE:0": "MATH-CURI-holes",
+      "MATH-CURI-sphere:SPACE:1": "MATH-CURI-local-global",
+      "MATH-CURI-sphere:SPACE:2": "MATH-CURI-residue",
+      "MATH-CURI-straight:SPACE:0": "MATH-CURI-holes",
+      "MATH-CURI-straight:SPACE:1": "MATH-CURI-local-global",
+      "MATH-CURI-straight:SPACE:2": "MATH-CURI-residue",
+      "MATH-CURI-holomorphic:SPACE:0": "MATH-CURI-holes",
+      "MATH-CURI-holomorphic:SPACE:1": "MATH-CURI-local-global",
+      "MATH-CURI-holomorphic:SPACE:2": "MATH-CURI-residue",
+      "MATH-CURI-residue:SPACE:0": "MATH-CURI-holes",
+      "MATH-CURI-residue:SPACE:1": "MATH-CURI-local-global",
+      "MATH-CURI-residue:SPACE:2": "MATH-CURI-residue",
       "MATH-CURI-prob-vs-data:RANDOM:0": "mathematics:RANDOM:0",
-      "MATH-CURI-prob-vs-data:RANDOM:1": "mathematics:RANDOM:1",
-      "MATH-CURI-prob-vs-data:RANDOM:2": "mathematics:RANDOM:2",
-      "MATH-CURI-prob-vs-data:PROOF:0": "mathematics:PROOF:0",
-      "MATH-CURI-prob-vs-data:PROOF:1": "mathematics:PROOF:1",
+      "MATH-CURI-prob-vs-data:RANDOM:1": "MATH-CURI-sufficient",
+      "MATH-CURI-prob-vs-data:RANDOM:2": "MATH-CURI-pvalue",
+      "MATH-CURI-prob-vs-data:PROOF:0": "MATH-CURI-exist",
+      "MATH-CURI-prob-vs-data:PROOF:1": "MATH-CURI-limit-integral",
       "MATH-CURI-prob-vs-data:PROOF:2": "mathematics:PROOF:2",
       "MATH-CURI-independence:RANDOM:0": "mathematics:RANDOM:0",
-      "MATH-CURI-independence:RANDOM:1": "mathematics:RANDOM:1",
-      "MATH-CURI-independence:RANDOM:2": "mathematics:RANDOM:2",
+      "MATH-CURI-independence:RANDOM:1": "MATH-CURI-sufficient",
+      "MATH-CURI-independence:RANDOM:2": "MATH-CURI-pvalue",
       "MATH-CURI-markov:RANDOM:0": "mathematics:RANDOM:0",
-      "MATH-CURI-markov:RANDOM:1": "mathematics:RANDOM:1",
-      "MATH-CURI-markov:RANDOM:2": "mathematics:RANDOM:2",
+      "MATH-CURI-markov:RANDOM:1": "MATH-CURI-sufficient",
+      "MATH-CURI-markov:RANDOM:2": "MATH-CURI-pvalue",
       "MATH-CURI-estimate:RANDOM:0": "mathematics:RANDOM:0",
-      "MATH-CURI-estimate:RANDOM:1": "mathematics:RANDOM:1",
-      "MATH-CURI-estimate:RANDOM:2": "mathematics:RANDOM:2",
+      "MATH-CURI-estimate:RANDOM:1": "MATH-CURI-sufficient",
+      "MATH-CURI-estimate:RANDOM:2": "MATH-CURI-pvalue",
       "MATH-CURI-sufficient:RANDOM:0": "mathematics:RANDOM:0",
-      "MATH-CURI-sufficient:RANDOM:1": "mathematics:RANDOM:1",
-      "MATH-CURI-sufficient:RANDOM:2": "mathematics:RANDOM:2",
-      "MATH-CURI-sufficient:TRANSFER:0": "mathematics:TRANSFER:0",
+      "MATH-CURI-sufficient:RANDOM:1": "MATH-CURI-sufficient",
+      "MATH-CURI-sufficient:RANDOM:2": "MATH-CURI-pvalue",
+      "MATH-CURI-sufficient:TRANSFER:0": "MATH-CURI-transplant",
       "MATH-CURI-sufficient:TRANSFER:1": "mathematics:TRANSFER:1",
       "MATH-CURI-sufficient:TRANSFER:2": "mathematics:TRANSFER:2",
       "MATH-CURI-pvalue:RANDOM:0": "mathematics:RANDOM:0",
-      "MATH-CURI-pvalue:RANDOM:1": "mathematics:RANDOM:1",
-      "MATH-CURI-pvalue:RANDOM:2": "mathematics:RANDOM:2",
-      "MATH-CURI-pvalue:PROOF:0": "mathematics:PROOF:0",
-      "MATH-CURI-pvalue:PROOF:1": "mathematics:PROOF:1",
+      "MATH-CURI-pvalue:RANDOM:1": "MATH-CURI-sufficient",
+      "MATH-CURI-pvalue:RANDOM:2": "MATH-CURI-pvalue",
+      "MATH-CURI-pvalue:PROOF:0": "MATH-CURI-exist",
+      "MATH-CURI-pvalue:PROOF:1": "MATH-CURI-limit-integral",
       "MATH-CURI-pvalue:PROOF:2": "mathematics:PROOF:2",
-      "MATH-CURI-transplant:TRANSFER:0": "mathematics:TRANSFER:0",
+      "MATH-CURI-transplant:TRANSFER:0": "MATH-CURI-transplant",
       "MATH-CURI-transplant:TRANSFER:1": "mathematics:TRANSFER:1",
       "MATH-CURI-transplant:TRANSFER:2": "mathematics:TRANSFER:2",
-      "MATH-CURI-topo-algebra:TRANSFER:0": "mathematics:TRANSFER:0",
+      "MATH-CURI-topo-algebra:TRANSFER:0": "MATH-CURI-transplant",
       "MATH-CURI-topo-algebra:TRANSFER:1": "mathematics:TRANSFER:1",
       "MATH-CURI-topo-algebra:TRANSFER:2": "mathematics:TRANSFER:2",
-      "MATH-CURI-topo-algebra:STRUCTURE:0": "mathematics:STRUCTURE:0",
-      "MATH-CURI-topo-algebra:STRUCTURE:1": "mathematics:STRUCTURE:1",
-      "MATH-CURI-topo-algebra:STRUCTURE:2": "mathematics:STRUCTURE:2",
-      "MATH-CURI-local-global:TRANSFER:0": "mathematics:TRANSFER:0",
+      "MATH-CURI-topo-algebra:STRUCTURE:0": "MATH-CURI-same",
+      "MATH-CURI-topo-algebra:STRUCTURE:1": "MATH-CURI-symmetry",
+      "MATH-CURI-topo-algebra:STRUCTURE:2": "MATH-CURI-quotient",
+      "MATH-CURI-local-global:TRANSFER:0": "MATH-CURI-transplant",
       "MATH-CURI-local-global:TRANSFER:1": "mathematics:TRANSFER:1",
       "MATH-CURI-local-global:TRANSFER:2": "mathematics:TRANSFER:2",
-      "MATH-CURI-local-global:SPACE:0": "mathematics:SPACE:0",
-      "MATH-CURI-local-global:SPACE:1": "mathematics:SPACE:1",
-      "MATH-CURI-local-global:SPACE:2": "mathematics:SPACE:2",
-      "MATH-CURI-operator:TRANSFER:0": "mathematics:TRANSFER:0",
+      "MATH-CURI-local-global:SPACE:0": "MATH-CURI-holes",
+      "MATH-CURI-local-global:SPACE:1": "MATH-CURI-local-global",
+      "MATH-CURI-local-global:SPACE:2": "MATH-CURI-residue",
+      "MATH-CURI-operator:TRANSFER:0": "MATH-CURI-transplant",
       "MATH-CURI-operator:TRANSFER:1": "mathematics:TRANSFER:1",
       "MATH-CURI-operator:TRANSFER:2": "mathematics:TRANSFER:2",
-      "MATH-CURI-counterexample:PROOF:0": "mathematics:PROOF:0",
-      "MATH-CURI-counterexample:PROOF:1": "mathematics:PROOF:1",
+      "MATH-CURI-counterexample:PROOF:0": "MATH-CURI-exist",
+      "MATH-CURI-counterexample:PROOF:1": "MATH-CURI-limit-integral",
       "MATH-CURI-counterexample:PROOF:2": "mathematics:PROOF:2",
-      "MATH-CURI-counterexample:CONTINUOUS:0": "mathematics:CONTINUOUS:0",
-      "MATH-CURI-counterexample:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
+      "MATH-CURI-counterexample:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CURI-counterexample:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CURI-counterexample:CONTINUOUS:2": "mathematics:CONTINUOUS:2",
-      "MATH-CURI-normal-word:PROOF:0": "mathematics:PROOF:0",
-      "MATH-CURI-normal-word:PROOF:1": "mathematics:PROOF:1",
+      "MATH-CURI-normal-word:PROOF:0": "MATH-CURI-exist",
+      "MATH-CURI-normal-word:PROOF:1": "MATH-CURI-limit-integral",
       "MATH-CURI-normal-word:PROOF:2": "mathematics:PROOF:2",
-      "MATH-CURI-normal-word:TRANSFER:0": "mathematics:TRANSFER:0",
+      "MATH-CURI-normal-word:TRANSFER:0": "MATH-CURI-transplant",
       "MATH-CURI-normal-word:TRANSFER:1": "mathematics:TRANSFER:1",
       "MATH-CURI-normal-word:TRANSFER:2": "mathematics:TRANSFER:2",
-      "MATH-CAP-sets-operations:STRUCTURE:0": "mathematics:STRUCTURE:0:2",
-      "MATH-CAP-equivalence-relations:STRUCTURE:0": "mathematics:STRUCTURE:0:2",
-      "MATH-CAP-quotient-sets:STRUCTURE:0": "mathematics:STRUCTURE:0:3",
-      "MATH-CAP-injective-surjective:STRUCTURE:0": "mathematics:STRUCTURE:0:3",
+      "MATH-CAP-sets-operations:STRUCTURE:0": "MATH-CURI-same",
+      "MATH-CAP-equivalence-relations:STRUCTURE:0": "MATH-CURI-same",
+      "MATH-CAP-quotient-sets:STRUCTURE:0": "MATH-CURI-same",
+      "MATH-CAP-injective-surjective:STRUCTURE:0": "MATH-CURI-same",
       "MATH-CAP-row-reduction:LINEAR-SYSTEMS:0": "mathematics:LINEAR-SYSTEMS:0",
       "MATH-CAP-linear-systems:LINEAR-SYSTEMS:0": "mathematics:LINEAR-SYSTEMS:0",
-      "MATH-CAP-kernel-image:LINEAR:0": "mathematics:LINEAR:0",
-      "MATH-CAP-change-basis:LINEAR:0": "mathematics:LINEAR:0",
-      "MATH-CAP-eigenspaces:LINEAR:1": "mathematics:LINEAR:1",
-      "MATH-CAP-group-cosets:STRUCTURE:1": "mathematics:STRUCTURE:1:2",
-      "MATH-CAP-orbit-stabilizer:STRUCTURE:1": "mathematics:STRUCTURE:1:3",
-      "MATH-CAP-polynomial-factor:STRUCTURE:2": "mathematics:STRUCTURE:2:2",
+      "MATH-CAP-kernel-image:LINEAR:0": "MATH-CURI-basis",
+      "MATH-CAP-change-basis:LINEAR:0": "MATH-CURI-basis",
+      "MATH-CAP-eigenspaces:LINEAR:1": "MATH-CURI-diagonal",
+      "MATH-CAP-group-cosets:STRUCTURE:1": "MATH-CURI-symmetry",
+      "MATH-CAP-orbit-stabilizer:STRUCTURE:1": "MATH-CURI-symmetry",
+      "MATH-CAP-polynomial-factor:STRUCTURE:2": "MATH-CURI-quotient",
       "MATH-CAP-hasse-diagram:DISCRETE:0": "mathematics:DISCRETE:0:2",
       "MATH-CAP-euclidean-algorithm:ARITHMETIC:0": "mathematics:ARITHMETIC:0",
       "MATH-CAP-congruence-systems:ARITHMETIC:0": "mathematics:ARITHMETIC:0",
       "MATH-CAP-continued-fractions:ARITHMETIC:1": "mathematics:ARITHMETIC:1",
       "MATH-CAP-inclusion-exclusion:DISCRETE:0": "mathematics:DISCRETE:0:3",
       "MATH-CAP-mobius-inversion:DISCRETE:1": "mathematics:DISCRETE:1",
-      "MATH-CAP-generating-functions:DISCRETE:2": "mathematics:DISCRETE:2",
+      "MATH-CAP-generating-functions:DISCRETE:2": "MATH-CURI-automaton",
       "MATH-CAP-graph-connectivity:DISCRETE:3": "mathematics:DISCRETE:3:2",
       "MATH-CAP-max-flow:DISCRETE:3": "mathematics:DISCRETE:3:3",
-      "MATH-CAP-epsilon-proofs:CONTINUOUS:0": "mathematics:CONTINUOUS:0:2",
-      "MATH-CAP-pointwise-uniform:CONTINUOUS:0": "mathematics:CONTINUOUS:0:2",
-      "MATH-CAP-limit-interchange:CONTINUOUS:0": "mathematics:CONTINUOUS:0:3",
-      "MATH-CAP-completeness:CONTINUOUS:1": "mathematics:CONTINUOUS:1:2",
+      "MATH-CAP-epsilon-proofs:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CAP-pointwise-uniform:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CAP-limit-interchange:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "MATH-CAP-completeness:CONTINUOUS:1": "MATH-CURI-complete",
       "MATH-CAP-lp-norms:CONTINUOUS:2": "mathematics:CONTINUOUS:2:2",
-      "MATH-CAP-fixed-point:CONTINUOUS:1": "mathematics:CONTINUOUS:1:3",
-      "MATH-CAP-residue-integral:SPACE:2": "mathematics:SPACE:2:2",
-      "MATH-CAP-topological-continuity:SPACE:0": "mathematics:SPACE:0:2",
+      "MATH-CAP-fixed-point:CONTINUOUS:1": "MATH-CURI-complete",
+      "MATH-CAP-residue-integral:SPACE:2": "MATH-CURI-residue",
+      "MATH-CAP-topological-continuity:SPACE:0": "MATH-CURI-holes",
       "MATH-CAP-compactness-test:PROOF:2": "mathematics:PROOF:2:2",
-      "MATH-CAP-fundamental-group:SPACE:0": "mathematics:SPACE:0:3",
-      "MATH-CAP-surface-curvature:SPACE:1": "mathematics:SPACE:1:2",
-      "MATH-CAP-geodesic-equations:SPACE:1": "mathematics:SPACE:1:3",
+      "MATH-CAP-fundamental-group:SPACE:0": "MATH-CURI-holes",
+      "MATH-CAP-surface-curvature:SPACE:1": "MATH-CURI-local-global",
+      "MATH-CAP-geodesic-equations:SPACE:1": "MATH-CURI-local-global",
       "MATH-CAP-conditional-bayes:RANDOM:0": "mathematics:RANDOM:0:2",
       "MATH-CAP-independence:RANDOM:0": "mathematics:RANDOM:0:2",
       "MATH-CAP-markov-stationary:RANDOM:0": "mathematics:RANDOM:0:3",
-      "MATH-CAP-maximum-likelihood:RANDOM:1": "mathematics:RANDOM:1:2",
-      "MATH-CAP-confidence-interval:RANDOM:1": "mathematics:RANDOM:1:3",
-      "MATH-CAP-hypothesis-test:RANDOM:2": "mathematics:RANDOM:2",
+      "MATH-CAP-maximum-likelihood:RANDOM:1": "MATH-CURI-sufficient",
+      "MATH-CAP-confidence-interval:RANDOM:1": "MATH-CURI-sufficient",
+      "MATH-CAP-hypothesis-test:RANDOM:2": "MATH-CURI-pvalue",
       "MATH-TACIT-network-capacity:DISCRETE:3": "mathematics:DISCRETE:3:4",
-      "MATH-TACIT-network-observability:LINEAR:0": "mathematics:LINEAR:0",
-      "MATH-TACIT-network-observability:LINEAR:1": "mathematics:LINEAR:1",
-      "MATH-TACIT-iterative-solver:CONTINUOUS:1": "mathematics:CONTINUOUS:1",
-      "MATH-TACIT-iterative-solver:PROOF:0": "mathematics:PROOF:0:2",
-      "MATH-TACIT-surface-mapping:SPACE:1": "mathematics:SPACE:1",
+      "MATH-TACIT-network-observability:LINEAR:0": "MATH-CURI-basis",
+      "MATH-TACIT-network-observability:LINEAR:1": "MATH-CURI-diagonal",
+      "MATH-TACIT-iterative-solver:CONTINUOUS:1": "MATH-CURI-complete",
+      "MATH-TACIT-iterative-solver:PROOF:0": "MATH-CURI-exist",
+      "MATH-TACIT-surface-mapping:SPACE:1": "MATH-CURI-local-global",
       "MATH-TACIT-detection-inference:RANDOM:0": "mathematics:RANDOM:0:2",
-      "MATH-TACIT-detection-inference:RANDOM:1": "mathematics:RANDOM:1",
-      "MATH-TACIT-detection-inference:RANDOM:2": "mathematics:RANDOM:2",
-      "MATH-TACIT-configuration-count:STRUCTURE:1": "mathematics:STRUCTURE:1:3",
+      "MATH-TACIT-detection-inference:RANDOM:1": "MATH-CURI-sufficient",
+      "MATH-TACIT-detection-inference:RANDOM:2": "MATH-CURI-pvalue",
+      "MATH-TACIT-configuration-count:STRUCTURE:1": "MATH-CURI-symmetry",
       "MATH-TACIT-configuration-count:DISCRETE:0": "mathematics:DISCRETE:0:3",
       "set:objects": "mathematics:question:objects",
       "set:transform": "mathematics:question:transform",
@@ -319,14 +319,48 @@
       "set:uncertainty": "mathematics:question:uncertainty",
       "set:transfer": "mathematics:question:transfer",
       "set:diagnosis": "mathematics:question:diagnosis",
-      "set:applications": "mathematics:question:applications"
+      "set:applications": "mathematics:question:applications",
+      "mathematics:STRUCTURE:0": "MATH-CURI-same",
+      "mathematics:STRUCTURE:1": "MATH-CURI-symmetry",
+      "mathematics:STRUCTURE:2": "MATH-CURI-quotient",
+      "mathematics:PROOF:0": "MATH-CURI-exist",
+      "mathematics:PROOF:1": "MATH-CURI-limit-integral",
+      "mathematics:SPACE:0": "MATH-CURI-holes",
+      "mathematics:SPACE:1": "MATH-CURI-local-global",
+      "mathematics:SPACE:2": "MATH-CURI-residue",
+      "mathematics:TRANSFER:0": "MATH-CURI-transplant",
+      "mathematics:LINEAR:0": "MATH-CURI-basis",
+      "mathematics:LINEAR:1": "MATH-CURI-diagonal",
+      "mathematics:LINEAR:2": "MATH-CURI-infinite-operator",
+      "mathematics:CONTINUOUS:0": "MATH-CURI-limit-integral",
+      "mathematics:CONTINUOUS:1": "MATH-CURI-complete",
+      "mathematics:DISCRETE:2": "MATH-CURI-automaton",
+      "mathematics:RANDOM:1": "MATH-CURI-sufficient",
+      "mathematics:RANDOM:2": "MATH-CURI-pvalue",
+      "mathematics:STRUCTURE:0:2": "MATH-CURI-same",
+      "mathematics:STRUCTURE:0:3": "MATH-CURI-same",
+      "mathematics:STRUCTURE:1:2": "MATH-CURI-symmetry",
+      "mathematics:STRUCTURE:1:3": "MATH-CURI-symmetry",
+      "mathematics:STRUCTURE:2:2": "MATH-CURI-quotient",
+      "mathematics:CONTINUOUS:0:2": "MATH-CURI-limit-integral",
+      "mathematics:CONTINUOUS:0:3": "MATH-CURI-limit-integral",
+      "mathematics:CONTINUOUS:1:2": "MATH-CURI-complete",
+      "mathematics:CONTINUOUS:1:3": "MATH-CURI-complete",
+      "mathematics:SPACE:2:2": "MATH-CURI-residue",
+      "mathematics:SPACE:0:2": "MATH-CURI-holes",
+      "mathematics:SPACE:0:3": "MATH-CURI-holes",
+      "mathematics:SPACE:1:2": "MATH-CURI-local-global",
+      "mathematics:SPACE:1:3": "MATH-CURI-local-global",
+      "mathematics:RANDOM:1:2": "MATH-CURI-sufficient",
+      "mathematics:RANDOM:1:3": "MATH-CURI-sufficient",
+      "mathematics:PROOF:0:2": "MATH-CURI-exist"
     }
   },
   "nodes": [
     {
       "id": "mathematics:question:objects",
       "entry": true,
-      "question": "When are two very differently described mathematical objects actually the same?",
+      "question": "What can we build from sets, and when do two constructions describe the same mathematical object?",
       "context": "Start from sets and equivalences; add structures and existence contracts",
       "target_ids": [
         "MATH-CURI-same",
@@ -907,22 +941,59 @@
       "aliases": [],
       "term_ids": [
         "math-t-0762",
-        "math-t-0366"
+        "math-t-0366",
+        "math-t-0745",
+        "math-t-0764",
+        "math-t-0001",
+        "math-t-0007",
+        "math-t-0011"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "A square drawn on paper and the same square rotated by 30° are different sets of coordinates, but their lengths and angles agree under a rigid motion. Whether they are 'the same' depends on the structure we want to preserve. A bijection preserves the distinction between individual elements; an isomorphism must additionally preserve the relevant operations or relations.",
-        "For example, ℤ under addition and the positive powers of 2 under multiplication correspond by n↦2ⁿ (allowing all integer powers). Addition becomes multiplication: 2^(m+n)=2^m·2^n. We can transport an entire argument across this map. A mere bijection between two sets would not justify that transfer."
+        "For example, ℤ under addition and the positive powers of 2 under multiplication correspond by n↦2ⁿ (allowing all integer powers). Addition becomes multiplication: 2^(m+n)=2^m·2^n. We can transport an entire argument across this map. A mere bijection between two sets would not justify that transfer.",
+        "Equality of counts does not imply structural equivalence."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:STRUCTURE:0",
-        "mathematics:STRUCTURE:1",
-        "mathematics:STRUCTURE:2",
-        "mathematics:PROOF:0",
-        "mathematics:PROOF:1",
+        "MATH-MAPS",
+        "MATH-SETS",
+        "MATH-GROUP",
+        "MATH-SYMMETRY",
+        "MATH-RINGS",
+        "MATH-GALOIS",
+        "MATH-CHOICE",
+        "MATH-FIXED",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
         "mathematics:PROOF:2"
+      ],
+      "references": [
+        {
+          "source_id": "HALMOS-LIN",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "9: Isomorphism · printed p. 14"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "2.6",
+          "level": "toc_only",
+          "why": "2.6: Isomorphisms"
+        },
+        {
+          "source_id": "HALMOS-SET",
+          "ref": "1",
+          "level": "toc_only",
+          "why": "1: The Axiom of Extension · printed p. 1"
+        },
+        {
+          "source_id": "HALMOS-SET",
+          "ref": "2",
+          "level": "toc_only",
+          "why": "2: The Axiom of Specification · printed p. 4"
+        }
       ]
     },
     {
@@ -932,19 +1003,53 @@
       "aliases": [],
       "term_ids": [
         "math-t-0035",
-        "math-t-0782"
+        "math-t-0782",
+        "math-t-0034",
+        "math-t-0037",
+        "math-t-0518",
+        "math-t-0442",
+        "math-t-0376"
       ],
       "question_type": "verification",
       "task_scope": "conceptual",
       "answer": [
         "There exist irrational numbers a and b for which aᵇ is rational. Let c=(√2)^(√2). If c is rational, choose a=b=√2. If c is irrational, choose a=c and b=√2: then aᵇ=(√2)^2=2, which is rational. Either case proves existence without deciding which construction the argument supplies.",
-        "This is a proof by cases using the law of excluded middle. An independent theorem can resolve the cases, but the argument itself does not do so. Distinguish a proof of existence from a method that finds a witness and from an algorithm with a usable error or resource bound. The intermediate value theorem, for example, can be combined with bisection when sign information is computable; existence then becomes operationally useful."
+        "This is a proof by cases using the law of excluded middle. An independent theorem can resolve the cases, but the argument itself does not do so. Distinguish a proof of existence from a method that finds a witness and from an algorithm with a usable error or resource bound. The intermediate value theorem, for example, can be combined with bisection when sign information is computable; existence then becomes operationally useful.",
+        "Maximality proofs need not provide a feasible algorithm."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:PROOF:0",
-        "mathematics:PROOF:1",
+        "MATH-CHOICE",
+        "MATH-FIXED",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
         "mathematics:PROOF:2"
+      ],
+      "references": [
+        {
+          "source_id": "HALMOS-SET",
+          "ref": "15",
+          "level": "inspected",
+          "why": "15: The Axiom of Choice · printed p. 49"
+        },
+        {
+          "source_id": "HALMOS-SET",
+          "ref": "18",
+          "level": "inspected",
+          "why": "18: Transfinite Recursion · printed p. 58"
+        },
+        {
+          "source_id": "KREYSZIG",
+          "ref": "5.1",
+          "level": "inspected",
+          "why": "5.1: Banach Fixed Point Theorem · printed p. 299"
+        },
+        {
+          "source_id": "RUDIN",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "9: Functions of Several Variables · printed p. 190"
+        }
       ]
     },
     {
@@ -964,8 +1069,10 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:PROOF:0",
-        "mathematics:PROOF:1",
+        "MATH-CHOICE",
+        "MATH-FIXED",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
         "mathematics:PROOF:2"
       ]
     },
@@ -987,12 +1094,18 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:STRUCTURE:0",
-        "mathematics:STRUCTURE:1",
-        "mathematics:STRUCTURE:2",
-        "mathematics:SPACE:0",
-        "mathematics:SPACE:1",
-        "mathematics:SPACE:2"
+        "MATH-MAPS",
+        "MATH-SETS",
+        "MATH-GROUP",
+        "MATH-SYMMETRY",
+        "MATH-RINGS",
+        "MATH-GALOIS",
+        "MATH-TOPOLOGY",
+        "MATH-LOOPS",
+        "MATH-CURVATURE",
+        "MATH-GEODESIC",
+        "MATH-HOLO",
+        "MATH-RESIDUES"
       ]
     },
     {
@@ -1002,22 +1115,58 @@
       "aliases": [],
       "term_ids": [
         "math-t-0753",
-        "math-t-0008"
+        "math-t-0008",
+        "math-t-0159",
+        "math-t-0164",
+        "math-t-0173",
+        "math-t-0167",
+        "math-t-0188",
+        "math-t-0194",
+        "math-t-0197"
       ],
       "question_type": "transfer",
       "task_scope": "conceptual",
       "answer": [
         "Suppose a clock displays hours 0 through 11. Treat every integer differing by a multiple of 12 as equivalent. The quotient replaces infinitely many integers with twelve equivalence classes, while addition remains meaningful: (a+12k)+(b+12l) differs from a+b by a multiple of 12.",
-        "The critical requirement is that the operations descend to classes independently of the representatives chosen. Reducing integers modulo 12 preserves addition and multiplication, but division by an arbitrary nonzero residue is not always possible. Quotienting deliberately forgets distinctions; it is powerful precisely when the forgotten information is irrelevant to the operation we need."
+        "The critical requirement is that the operations descend to classes independently of the representatives chosen. Reducing integers modulo 12 preserves addition and multiplication, but division by an arbitrary nonzero residue is not always possible. Quotienting deliberately forgets distinctions; it is powerful precisely when the forgotten information is irrelevant to the operation we need.",
+        "Prime elements and prime ideals are different objects."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:TRANSFER:0",
+        "MATH-MAPS",
+        "MATH-GROUP",
+        "MATH-RINGS",
         "mathematics:TRANSFER:1",
         "mathematics:TRANSFER:2",
-        "mathematics:STRUCTURE:0",
-        "mathematics:STRUCTURE:1",
-        "mathematics:STRUCTURE:2"
+        "MATH-SETS",
+        "MATH-SYMMETRY",
+        "MATH-GALOIS"
+      ],
+      "references": [
+        {
+          "source_id": "ARTIN",
+          "ref": "11",
+          "level": "toc_only",
+          "why": "11: Rings"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "12",
+          "level": "toc_only",
+          "why": "12: Factoring"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "15",
+          "level": "toc_only",
+          "why": "15: Fields"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "16",
+          "level": "inspected",
+          "why": "16: Galois Theory"
+        }
       ]
     },
     {
@@ -1027,19 +1176,37 @@
       "aliases": [],
       "term_ids": [
         "math-t-0066",
-        "math-t-0064"
+        "math-t-0064",
+        "math-t-0055",
+        "math-t-0072"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "A matrix records the coordinates of a linear transformation relative to selected input and output bases. The transformation itself is independent of that description. If P maps coordinates in a new basis to coordinates in the old basis, the same endomorphism represented by A becomes P⁻¹AP in the new basis.",
-        "Choosing the new basis to consist of eigenvectors makes the matrix diagonal when such a basis exists. This is not a different physical transformation: it exposes independent directions in which the original transformation simply scales. A coordinate change can simplify a problem without changing its invariant properties."
+        "Choosing the new basis to consist of eigenvectors makes the matrix diagonal when such a basis exists. This is not a different physical transformation: it exposes independent directions in which the original transformation simply scales. A coordinate change can simplify a problem without changing its invariant properties.",
+        "Rank and nullity remain invariant."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:LINEAR:0",
-        "mathematics:LINEAR:1",
-        "mathematics:LINEAR:2"
+        "MATH-VECTOR",
+        "MATH-SPECTRAL",
+        "MATH-FUNCTIONS",
+        "MATH-OPERATOR"
+      ],
+      "references": [
+        {
+          "source_id": "HALMOS-LIN",
+          "ref": "50",
+          "level": "inspected",
+          "why": "50: Rank and nullity · printed p. 90"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "3",
+          "level": "toc_only",
+          "why": "3: Vector Spaces"
+        }
       ]
     },
     {
@@ -1059,11 +1226,14 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:LINEAR:0",
-        "mathematics:LINEAR:1",
-        "mathematics:LINEAR:2",
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-VECTOR",
+        "MATH-SPECTRAL",
+        "MATH-FUNCTIONS",
+        "MATH-OPERATOR",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
+        "MATH-COMPLETE",
+        "MATH-FIXED",
         "mathematics:CONTINUOUS:2"
       ]
     },
@@ -1074,19 +1244,37 @@
       "aliases": [],
       "term_ids": [
         "math-t-0100",
-        "math-t-0088"
+        "math-t-0088",
+        "math-t-0096",
+        "math-t-0521"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "A matrix acts independently on a direction v if Av=λv. If enough independent eigenvectors exist, every state can be written as a combination of such modes, so repeated application simply multiplies each component by λⁿ.",
-        "But consider A=[[1,1],[0,1]]. It has only one independent eigenvector, despite having eigenvalue 1 twice. Repeated application gives Aⁿ=[[1,n],[0,1]]: one component accumulates into another. Jordan blocks expose behavior that eigenvalues alone do not describe. Symmetric real matrices avoid this obstruction because they admit an orthonormal eigenbasis."
+        "But consider A=[[1,1],[0,1]]. It has only one independent eigenvector, despite having eigenvalue 1 twice. Repeated application gives Aⁿ=[[1,n],[0,1]]: one component accumulates into another. Jordan blocks expose behavior that eigenvalues alone do not describe. Symmetric real matrices avoid this obstruction because they admit an orthonormal eigenbasis.",
+        "Eigenvectors need not span."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:LINEAR:0",
-        "mathematics:LINEAR:1",
-        "mathematics:LINEAR:2"
+        "MATH-VECTOR",
+        "MATH-SPECTRAL",
+        "MATH-FUNCTIONS",
+        "MATH-OPERATOR"
+      ],
+      "references": [
+        {
+          "source_id": "HALMOS-LIN",
+          "ref": "79",
+          "level": "inspected",
+          "why": "79: Spec\u0002tral theorem · printed p. 155"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "4.7",
+          "level": "toc_only",
+          "why": "4.7: Jordan Form"
+        }
       ]
     },
     {
@@ -1096,23 +1284,58 @@
       "aliases": [],
       "term_ids": [
         "math-t-0120",
-        "math-t-0121"
+        "math-t-0121",
+        "math-t-0110",
+        "math-t-0129",
+        "math-t-0127",
+        "math-t-0150",
+        "math-t-0122"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "Counting colored necklaces by counting all strings and dividing by the number of rotations fails when some strings are unchanged by nontrivial rotations. A necklace with every bead the same has fewer distinct rotated representations than a necklace with no rotational symmetry.",
-        "Burnside's lemma counts orbits by averaging the number of configurations fixed by each group element. For four beads with two colors, rotations fix 16, 2, 4 and 2 colorings, giving (16+2+4+2)/4=6 necklaces when only rotations are identified. The symmetry changes the counting problem into a family of much simpler fixed-point counts."
+        "Burnside's lemma counts orbits by averaging the number of configurations fixed by each group element. For four beads with two colors, rotations fix 16, 2, 4 and 2 colorings, giving (16+2+4+2)/4=6 necklaces when only rotations are identified. The symmetry changes the counting problem into a family of much simpler fixed-point counts.",
+        "The action, not appearance, defines equivalent configurations."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:STRUCTURE:0",
-        "mathematics:STRUCTURE:1",
-        "mathematics:STRUCTURE:2",
+        "MATH-MAPS",
+        "MATH-SETS",
+        "MATH-GROUP",
+        "MATH-SYMMETRY",
+        "MATH-RINGS",
+        "MATH-GALOIS",
         "mathematics:DISCRETE:0",
         "mathematics:DISCRETE:1",
-        "mathematics:DISCRETE:2",
+        "MATH-GENFUN",
         "mathematics:DISCRETE:3"
+      ],
+      "references": [
+        {
+          "source_id": "ARTIN",
+          "ref": "2",
+          "level": "toc_only",
+          "why": "2: Groups"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "7",
+          "level": "toc_only",
+          "why": "7: More Group Theory"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "6",
+          "level": "toc_only",
+          "why": "6: Symmetry"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "7.1",
+          "level": "toc_only",
+          "why": "7.1: Cayley's Theorem"
+        }
       ]
     },
     {
@@ -1132,9 +1355,12 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:STRUCTURE:0",
-        "mathematics:STRUCTURE:1",
-        "mathematics:STRUCTURE:2"
+        "MATH-MAPS",
+        "MATH-SETS",
+        "MATH-GROUP",
+        "MATH-SYMMETRY",
+        "MATH-RINGS",
+        "MATH-GALOIS"
       ]
     },
     {
@@ -1154,11 +1380,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:STRUCTURE:0",
-        "mathematics:STRUCTURE:1",
-        "mathematics:STRUCTURE:2",
-        "mathematics:PROOF:0",
-        "mathematics:PROOF:1",
+        "MATH-MAPS",
+        "MATH-SETS",
+        "MATH-GROUP",
+        "MATH-SYMMETRY",
+        "MATH-RINGS",
+        "MATH-GALOIS",
+        "MATH-CHOICE",
+        "MATH-FIXED",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
         "mathematics:PROOF:2"
       ]
     },
@@ -1169,22 +1400,56 @@
       "aliases": [],
       "term_ids": [
         "math-t-0521",
-        "math-t-0530"
+        "math-t-0530",
+        "math-t-0482",
+        "math-t-0499",
+        "math-t-0509",
+        "math-t-0513"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "In finite dimensions every linear map between normed spaces is continuous, but infinite-dimensional spaces admit operations that amplify increasingly fine features without bound. On differentiable functions with the supremum norm, consider fₙ(x)=sin(nx)/n on [0,2π]. The functions approach zero uniformly, yet their derivatives cos(nx) have supremum norm 1.",
-        "Differentiation is therefore not continuous with respect to that input and output norm. Its domain also matters: not every continuous function is differentiable. Choosing a different space or graph norm can make a related operator well behaved. A finite matrix approximation can conceal these domain and convergence obligations."
+        "Differentiation is therefore not continuous with respect to that input and output norm. Its domain also matters: not every continuous function is differentiable. Choosing a different space or graph norm can make a related operator well behaved. A finite matrix approximation can conceal these domain and convergence obligations.",
+        "Not all linear maps are bounded."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:LINEAR:0",
-        "mathematics:LINEAR:1",
-        "mathematics:LINEAR:2",
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-VECTOR",
+        "MATH-SPECTRAL",
+        "MATH-FUNCTIONS",
+        "MATH-OPERATOR",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
+        "MATH-COMPLETE",
+        "MATH-FIXED",
         "mathematics:CONTINUOUS:2"
+      ],
+      "references": [
+        {
+          "source_id": "ROYDEN",
+          "ref": "7",
+          "level": "toc_only",
+          "why": "7: The Lp Spaces: Completeness and Approximation"
+        },
+        {
+          "source_id": "ROYDEN",
+          "ref": "8",
+          "level": "toc_only",
+          "why": "8: The Lp Spaces: Duality, Weak Convergence, and Minimization"
+        },
+        {
+          "source_id": "KREYSZIG",
+          "ref": "4.2",
+          "level": "inspected",
+          "why": "4.2: Hahn-Banach Theorem · printed p. 213"
+        },
+        {
+          "source_id": "KREYSZIG",
+          "ref": "10",
+          "level": "toc_only",
+          "why": "10: Unbounded Linear Operators in Hilbert Space finer §10.1 unverified, showing chapter 10"
+        }
       ]
     },
     {
@@ -1206,7 +1471,7 @@
       "target_ids": [
         "mathematics:DISCRETE:0",
         "mathematics:DISCRETE:1",
-        "mathematics:DISCRETE:2",
+        "MATH-GENFUN",
         "mathematics:DISCRETE:3"
       ]
     },
@@ -1229,7 +1494,7 @@
       "target_ids": [
         "mathematics:DISCRETE:0",
         "mathematics:DISCRETE:1",
-        "mathematics:DISCRETE:2",
+        "MATH-GENFUN",
         "mathematics:DISCRETE:3"
       ]
     },
@@ -1240,7 +1505,9 @@
       "aliases": [],
       "term_ids": [
         "math-t-0290",
-        "math-t-0832"
+        "math-t-0832",
+        "math-t-0283",
+        "math-t-0287"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
@@ -1249,17 +1516,33 @@
         {
           "code": "[aₙ₊₁]   [1 1] [aₙ]\n[bₙ₊₁] = [1 0] [bₙ]"
         },
-        "Starting with (1,0), totals are 1,2,3,5,8,13. In general Mᵢⱼ counts labeled transitions from i to j; uᵀMⁿv counts accepted strings of length n in a deterministic machine. A nondeterministic machine may count the same string via multiple accepting paths. Repeated squaring handles enormous n; changing a forbidden substring changes the machine. We replaced a population with sufficient state. This is Operational2B's calibration."
+        "Starting with (1,0), totals are 1,2,3,5,8,13. In general Mᵢⱼ counts labeled transitions from i to j; uᵀMⁿv counts accepted strings of length n in a deterministic machine. A nondeterministic machine may count the same string via multiple accepting paths. Repeated squaring handles enormous n; changing a forbidden substring changes the machine. We replaced a population with sufficient state. This is Operational2B's calibration.",
+        "The automaton state must preserve the restrictions."
       ],
       "entry": true,
       "target_ids": [
         "mathematics:DISCRETE:0",
         "mathematics:DISCRETE:1",
-        "mathematics:DISCRETE:2",
+        "MATH-GENFUN",
         "mathematics:DISCRETE:3",
-        "mathematics:LINEAR:0",
-        "mathematics:LINEAR:1",
-        "mathematics:LINEAR:2"
+        "MATH-VECTOR",
+        "MATH-SPECTRAL",
+        "MATH-FUNCTIONS",
+        "MATH-OPERATOR"
+      ],
+      "references": [
+        {
+          "source_id": "STANLEY",
+          "ref": "4.7",
+          "level": "inspected",
+          "why": "4.7: The Transfer-Matrix Method · printed p. 500"
+        },
+        {
+          "source_id": "STANLEY",
+          "ref": "4.1",
+          "level": "toc_only",
+          "why": "4.1: Rational Power Series in One Variable · printed p. 464"
+        }
       ]
     },
     {
@@ -1280,7 +1563,7 @@
       "target_ids": [
         "mathematics:DISCRETE:0",
         "mathematics:DISCRETE:1",
-        "mathematics:DISCRETE:2",
+        "MATH-GENFUN",
         "mathematics:DISCRETE:3"
       ]
     },
@@ -1303,7 +1586,7 @@
       "target_ids": [
         "mathematics:DISCRETE:0",
         "mathematics:DISCRETE:1",
-        "mathematics:DISCRETE:2",
+        "MATH-GENFUN",
         "mathematics:DISCRETE:3"
       ]
     },
@@ -1326,7 +1609,7 @@
       "target_ids": [
         "mathematics:DISCRETE:0",
         "mathematics:DISCRETE:1",
-        "mathematics:DISCRETE:2",
+        "MATH-GENFUN",
         "mathematics:DISCRETE:3"
       ]
     },
@@ -1348,7 +1631,7 @@
       "target_ids": [
         "mathematics:DISCRETE:0",
         "mathematics:DISCRETE:1",
-        "mathematics:DISCRETE:2",
+        "MATH-GENFUN",
         "mathematics:DISCRETE:3"
       ]
     },
@@ -1371,10 +1654,12 @@
       "target_ids": [
         "mathematics:DISCRETE:0",
         "mathematics:DISCRETE:1",
-        "mathematics:DISCRETE:2",
+        "MATH-GENFUN",
         "mathematics:DISCRETE:3",
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
+        "MATH-COMPLETE",
+        "MATH-FIXED",
         "mathematics:CONTINUOUS:2"
       ]
     },
@@ -1385,22 +1670,43 @@
       "aliases": [],
       "term_ids": [
         "math-t-0424",
-        "math-t-0470"
+        "math-t-0470",
+        "math-t-0423",
+        "math-t-0449",
+        "math-t-0466",
+        "math-t-0468"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "Consider fₙ(x)=n on 0<x<1/n and zero elsewhere on [0,1]. At every fixed x, fₙ eventually becomes zero, so its pointwise limit is zero. But every integral equals one: the mass becomes taller and narrower rather than disappearing.",
-        "The dominated convergence theorem excludes this failure if the functions converge almost everywhere and share an integrable dominating function. Pointwise convergence alone controls individual locations but not how total mass moves. When replacing a continuous model by increasingly concentrated approximations, check whether the limiting operation preserves the quantity you care about."
+        "The dominated convergence theorem excludes this failure if the functions converge almost everywhere and share an integrable dominating function. Pointwise convergence alone controls individual locations but not how total mass moves. When replacing a continuous model by increasingly concentrated approximations, check whether the limiting operation preserves the quantity you care about.",
+        "Pointwise convergence is not generally sufficient.",
+        "No unrestricted interchange theorem exists."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
+        "MATH-COMPLETE",
+        "MATH-FIXED",
         "mathematics:CONTINUOUS:2",
-        "mathematics:PROOF:0",
-        "mathematics:PROOF:1",
+        "MATH-CHOICE",
         "mathematics:PROOF:2"
+      ],
+      "references": [
+        {
+          "source_id": "RUDIN",
+          "ref": "7",
+          "level": "inspected",
+          "why": "7: Sequences and Series of Functions · printed p. 132"
+        },
+        {
+          "source_id": "ROYDEN",
+          "ref": "4",
+          "level": "inspected",
+          "why": "4: Lebesgue Integration · printed p. 62"
+        }
       ]
     },
     {
@@ -1420,8 +1726,10 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
+        "MATH-COMPLETE",
+        "MATH-FIXED",
         "mathematics:CONTINUOUS:2"
       ]
     },
@@ -1432,19 +1740,51 @@
       "aliases": [],
       "term_ids": [
         "math-t-0376",
-        "math-t-0375"
+        "math-t-0375",
+        "math-t-0498",
+        "math-t-0518",
+        "math-t-0442"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "A sequence of rational approximations to √2 becomes arbitrarily close to itself: for sufficiently late terms, all pairs differ by as little as we like. Yet its limit is not rational. The rational numbers contain a Cauchy sequence whose required limit lies outside their space.",
-        "Completeness says that every Cauchy sequence has a limit inside the metric space. Completing ℚ gives ℝ, and completing spaces of functions produces objects such as L² equivalence classes. This is not merely adding missing points; it can make iterative approximation and existence arguments valid in the representation in which we work."
+        "Completeness says that every Cauchy sequence has a limit inside the metric space. Completing ℚ gives ℝ, and completing spaces of functions produces objects such as L² equivalence classes. This is not merely adding missing points; it can make iterative approximation and existence arguments valid in the representation in which we work.",
+        "Small successive differences are insufficient."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
+        "MATH-COMPLETE",
+        "MATH-FIXED",
         "mathematics:CONTINUOUS:2"
+      ],
+      "references": [
+        {
+          "source_id": "RUDIN",
+          "ref": "3",
+          "level": "toc_only",
+          "why": "3: Numerical Sequences and Series · printed p. 43"
+        },
+        {
+          "source_id": "KREYSZIG",
+          "ref": "1.4",
+          "level": "toc_only",
+          "why": "1.4: Convergence, Cauchy Sequence, Completeness · printed p. 25"
+        },
+        {
+          "source_id": "KREYSZIG",
+          "ref": "5.1",
+          "level": "inspected",
+          "why": "5.1: Banach Fixed Point Theorem · printed p. 299"
+        },
+        {
+          "source_id": "RUDIN",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "9: Functions of Several Variables · printed p. 190"
+        }
       ]
     },
     {
@@ -1464,11 +1804,12 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
+        "MATH-COMPLETE",
+        "MATH-FIXED",
         "mathematics:CONTINUOUS:2",
-        "mathematics:PROOF:0",
-        "mathematics:PROOF:1",
+        "MATH-CHOICE",
         "mathematics:PROOF:2"
       ]
     },
@@ -1489,12 +1830,15 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
+        "MATH-COMPLETE",
+        "MATH-FIXED",
         "mathematics:CONTINUOUS:2",
         "mathematics:RANDOM:0",
-        "mathematics:RANDOM:1",
-        "mathematics:RANDOM:2"
+        "MATH-STAT",
+        "MATH-ESTIMATE",
+        "MATH-TEST"
       ]
     },
     {
@@ -1514,12 +1858,15 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
+        "MATH-COMPLETE",
+        "MATH-FIXED",
         "mathematics:CONTINUOUS:2",
-        "mathematics:LINEAR:0",
-        "mathematics:LINEAR:1",
-        "mathematics:LINEAR:2"
+        "MATH-VECTOR",
+        "MATH-SPECTRAL",
+        "MATH-FUNCTIONS",
+        "MATH-OPERATOR"
       ]
     },
     {
@@ -1529,19 +1876,53 @@
       "aliases": [],
       "term_ids": [
         "math-t-0401",
-        "math-t-0399"
+        "math-t-0399",
+        "math-t-0355",
+        "math-t-0365",
+        "math-t-0366",
+        "math-t-0402"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "Imagine a loop on a circle. Its winding number cannot change under a continuous deformation within the circle: a loop that winds once cannot be shrunk to a point without leaving the space. This turns a visual idea into an invariant.",
-        "The fundamental group records loops up to deformation, with concatenation as its operation. A circle has fundamental group ℤ, while a disk is simply connected because its interior fills the hole. Homology records related but different information in higher dimensions. An invariant can distinguish shapes without coordinates or pictures."
+        "The fundamental group records loops up to deformation, with concatenation as its operation. A circle has fundamental group ℤ, while a disk is simply connected because its interior fills the hole. Homology records related but different information in higher dimensions. An invariant can distinguish shapes without coordinates or pictures.",
+        "A local chart does not classify global holes."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:SPACE:0",
-        "mathematics:SPACE:1",
-        "mathematics:SPACE:2"
+        "MATH-TOPOLOGY",
+        "MATH-LOOPS",
+        "MATH-CURVATURE",
+        "MATH-GEODESIC",
+        "MATH-HOLO",
+        "MATH-RESIDUES"
+      ],
+      "references": [
+        {
+          "source_id": "MUNKRES",
+          "ref": "2",
+          "level": "toc_only",
+          "why": "2: Topological Spaces and Continuous Functions · printed p. 73"
+        },
+        {
+          "source_id": "MUNKRES",
+          "ref": "3",
+          "level": "toc_only",
+          "why": "3: Connectedness and Compactness · printed p. 145"
+        },
+        {
+          "source_id": "MUNKRES",
+          "ref": "9",
+          "level": "inspected",
+          "why": "9: The Fundamental Group · printed p. 317"
+        },
+        {
+          "source_id": "MUNKRES",
+          "ref": "11",
+          "level": "toc_only",
+          "why": "11: The Seifert-van Kampen Theorem · printed p. 403"
+        }
       ]
     },
     {
@@ -1561,11 +1942,16 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:SPACE:0",
-        "mathematics:SPACE:1",
-        "mathematics:SPACE:2",
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-TOPOLOGY",
+        "MATH-LOOPS",
+        "MATH-CURVATURE",
+        "MATH-GEODESIC",
+        "MATH-HOLO",
+        "MATH-RESIDUES",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
+        "MATH-COMPLETE",
+        "MATH-FIXED",
         "mathematics:CONTINUOUS:2"
       ]
     },
@@ -1586,9 +1972,12 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:SPACE:0",
-        "mathematics:SPACE:1",
-        "mathematics:SPACE:2"
+        "MATH-TOPOLOGY",
+        "MATH-LOOPS",
+        "MATH-CURVATURE",
+        "MATH-GEODESIC",
+        "MATH-HOLO",
+        "MATH-RESIDUES"
       ]
     },
     {
@@ -1608,9 +1997,12 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:SPACE:0",
-        "mathematics:SPACE:1",
-        "mathematics:SPACE:2"
+        "MATH-TOPOLOGY",
+        "MATH-LOOPS",
+        "MATH-CURVATURE",
+        "MATH-GEODESIC",
+        "MATH-HOLO",
+        "MATH-RESIDUES"
       ]
     },
     {
@@ -1630,9 +2022,12 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:SPACE:0",
-        "mathematics:SPACE:1",
-        "mathematics:SPACE:2"
+        "MATH-TOPOLOGY",
+        "MATH-LOOPS",
+        "MATH-CURVATURE",
+        "MATH-GEODESIC",
+        "MATH-HOLO",
+        "MATH-RESIDUES"
       ]
     },
     {
@@ -1642,19 +2037,47 @@
       "aliases": [],
       "term_ids": [
         "math-t-0567",
-        "math-t-0563"
+        "math-t-0563",
+        "math-t-0545",
+        "math-t-0556",
+        "math-t-0547",
+        "math-t-0565"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "The integral of 1/z around a circle enclosing zero is 2πi, while the integral of zᵏ is zero for every other integer exponent k. In a Laurent expansion, the coefficient of 1/z therefore isolates the contribution of a singularity.",
-        "For example, integrating 1/(1+x²) over the real line can be completed by a large semicircle in the upper half-plane. The arc contribution tends to zero, and the enclosed simple pole at i has residue 1/(2i), yielding π. The trick works because analytic structure relates a difficult integral along a path to a few local coefficients; the contour and decay assumptions matter."
+        "For example, integrating 1/(1+x²) over the real line can be completed by a large semicircle in the upper half-plane. The arc contribution tends to zero, and the enclosed simple pole at i has residue 1/(2i), yielding π. The trick works because analytic structure relates a difficult integral along a path to a few local coefficients; the contour and decay assumptions matter.",
+        "Analyticity and contour topology matter."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:SPACE:0",
-        "mathematics:SPACE:1",
-        "mathematics:SPACE:2"
+        "MATH-TOPOLOGY",
+        "MATH-LOOPS",
+        "MATH-CURVATURE",
+        "MATH-GEODESIC",
+        "MATH-HOLO",
+        "MATH-RESIDUES"
+      ],
+      "references": [
+        {
+          "source_id": "AHLFORS",
+          "ref": "2",
+          "level": "toc_only",
+          "why": "2: Complex Functions"
+        },
+        {
+          "source_id": "AHLFORS",
+          "ref": "4",
+          "level": "inspected",
+          "why": "4: Complex Integration"
+        },
+        {
+          "source_id": "AHLFORS",
+          "ref": "5",
+          "level": "toc_only",
+          "why": "5: Series and Product Developments · printed p. 175"
+        }
       ]
     },
     {
@@ -1675,10 +2098,13 @@
       "entry": true,
       "target_ids": [
         "mathematics:RANDOM:0",
-        "mathematics:RANDOM:1",
-        "mathematics:RANDOM:2",
-        "mathematics:PROOF:0",
-        "mathematics:PROOF:1",
+        "MATH-STAT",
+        "MATH-ESTIMATE",
+        "MATH-TEST",
+        "MATH-CHOICE",
+        "MATH-FIXED",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
         "mathematics:PROOF:2"
       ]
     },
@@ -1700,8 +2126,9 @@
       "entry": true,
       "target_ids": [
         "mathematics:RANDOM:0",
-        "mathematics:RANDOM:1",
-        "mathematics:RANDOM:2"
+        "MATH-STAT",
+        "MATH-ESTIMATE",
+        "MATH-TEST"
       ]
     },
     {
@@ -1722,8 +2149,9 @@
       "entry": true,
       "target_ids": [
         "mathematics:RANDOM:0",
-        "mathematics:RANDOM:1",
-        "mathematics:RANDOM:2"
+        "MATH-STAT",
+        "MATH-ESTIMATE",
+        "MATH-TEST"
       ]
     },
     {
@@ -1744,8 +2172,9 @@
       "entry": true,
       "target_ids": [
         "mathematics:RANDOM:0",
-        "mathematics:RANDOM:1",
-        "mathematics:RANDOM:2"
+        "MATH-STAT",
+        "MATH-ESTIMATE",
+        "MATH-TEST"
       ]
     },
     {
@@ -1755,22 +2184,50 @@
       "aliases": [],
       "term_ids": [
         "math-t-0698",
-        "math-t-0703"
+        "math-t-0703",
+        "math-t-0690",
+        "math-t-0695",
+        "math-t-0696",
+        "math-t-0708"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "For n independent Bernoulli observations with success probability p, the likelihood is p^s(1−p)^(n−s), where s is the number of successes. The order of successes and failures contributes no additional information about p under this model. The count is a sufficient statistic.",
-        "This is a strong form of compression: retain only what changes the likelihood for the parameter. If the probability changes over time, the order may suddenly matter. Sufficiency is a contract between a statistic, a model and a parameter, not a universal declaration that all discarded data are irrelevant."
+        "This is a strong form of compression: retain only what changes the likelihood for the parameter. If the probability changes over time, the order may suddenly matter. Sufficiency is a contract between a statistic, a model and a parameter, not a universal declaration that all discarded data are irrelevant.",
+        "One good-looking estimate cannot establish low risk."
       ],
       "entry": true,
       "target_ids": [
         "mathematics:RANDOM:0",
-        "mathematics:RANDOM:1",
-        "mathematics:RANDOM:2",
-        "mathematics:TRANSFER:0",
+        "MATH-STAT",
+        "MATH-ESTIMATE",
+        "MATH-TEST",
+        "MATH-MAPS",
+        "MATH-GROUP",
+        "MATH-RINGS",
         "mathematics:TRANSFER:1",
         "mathematics:TRANSFER:2"
+      ],
+      "references": [
+        {
+          "source_id": "CASELLA",
+          "ref": "6",
+          "level": "toc_only",
+          "why": "6: Principles of Data Reduction · printed p. 271"
+        },
+        {
+          "source_id": "CASELLA",
+          "ref": "7",
+          "level": "toc_only",
+          "why": "7: Point Estimation · printed p. 311"
+        },
+        {
+          "source_id": "CASELLA",
+          "ref": "7",
+          "level": "inspected",
+          "why": "7: Point Estimation · printed p. 311"
+        }
       ]
     },
     {
@@ -1780,22 +2237,42 @@
       "aliases": [],
       "term_ids": [
         "math-t-0725",
-        "math-t-0721"
+        "math-t-0721",
+        "math-t-0718",
+        "math-t-0729"
       ],
       "question_type": "explanation",
       "task_scope": "conceptual",
       "answer": [
         "A p-value is calculated under a specified null model: it measures the probability of a test statistic at least as incompatible with that model as the observed one, according to the chosen test. It is not the posterior probability that the null hypothesis is true.",
-        "Imagine testing 100 independent true null hypotheses at a 5% significance threshold. On average five may appear significant. The meaning of a low p-value changes when many tests are tried or the analysis is selected after looking at the data. Effect size, study design and uncertainty matter; a probability about a hypothesis needs additional modeling."
+        "Imagine testing 100 independent true null hypotheses at a 5% significance threshold. On average five may appear significant. The meaning of a low p-value changes when many tests are tried or the analysis is selected after looking at the data. Effect size, study design and uncertainty matter; a probability about a hypothesis needs additional modeling.",
+        "P(data|null) is not P(null|data)."
       ],
       "entry": true,
       "target_ids": [
         "mathematics:RANDOM:0",
-        "mathematics:RANDOM:1",
-        "mathematics:RANDOM:2",
-        "mathematics:PROOF:0",
-        "mathematics:PROOF:1",
+        "MATH-STAT",
+        "MATH-ESTIMATE",
+        "MATH-TEST",
+        "MATH-CHOICE",
+        "MATH-FIXED",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
         "mathematics:PROOF:2"
+      ],
+      "references": [
+        {
+          "source_id": "CASELLA",
+          "ref": "8",
+          "level": "toc_only",
+          "why": "8: Hypothesis Testing · printed p. 373"
+        },
+        {
+          "source_id": "CASELLA",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "9: Interval Estimation · printed p. 417"
+        }
       ]
     },
     {
@@ -1805,19 +2282,55 @@
       "aliases": [],
       "term_ids": [
         "math-t-0752",
-        "math-t-0021"
+        "math-t-0021",
+        "math-t-0762",
+        "math-t-0366",
+        "math-t-0745",
+        "math-t-0764",
+        "math-t-0110",
+        "math-t-0129",
+        "math-t-0127"
       ],
       "question_type": "transfer",
       "task_scope": "conceptual",
       "answer": [
         "An inverse of a bijective function undoes a map on elements; a matrix inverse undoes a linear map; a group inverse undoes composition with a single element. They share a compositional identity but operate on different objects and require different conditions.",
-        "A left inverse need not be a right inverse in infinite settings. The unilateral shift on sequences is injective but not surjective; shifting back after shifting forward recovers the original, while shifting forward after shifting back can lose a coordinate. This exposes where an analogy transfers and where finite-dimensional assumptions were doing hidden work."
+        "A left inverse need not be a right inverse in infinite settings. The unilateral shift on sequences is injective but not surjective; shifting back after shifting forward recovers the original, while shifting forward after shifting back can lose a coordinate. This exposes where an analogy transfers and where finite-dimensional assumptions were doing hidden work.",
+        "Names do not certify transferable laws."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:TRANSFER:0",
+        "MATH-MAPS",
+        "MATH-GROUP",
+        "MATH-RINGS",
         "mathematics:TRANSFER:1",
         "mathematics:TRANSFER:2"
+      ],
+      "references": [
+        {
+          "source_id": "HALMOS-LIN",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "9: Isomorphism · printed p. 14"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "2.6",
+          "level": "toc_only",
+          "why": "2.6: Isomorphisms"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "2",
+          "level": "toc_only",
+          "why": "2: Groups"
+        },
+        {
+          "source_id": "ARTIN",
+          "ref": "7",
+          "level": "toc_only",
+          "why": "7: More Group Theory"
+        }
       ]
     },
     {
@@ -1837,12 +2350,14 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:TRANSFER:0",
+        "MATH-MAPS",
+        "MATH-GROUP",
+        "MATH-RINGS",
         "mathematics:TRANSFER:1",
         "mathematics:TRANSFER:2",
-        "mathematics:STRUCTURE:0",
-        "mathematics:STRUCTURE:1",
-        "mathematics:STRUCTURE:2"
+        "MATH-SETS",
+        "MATH-SYMMETRY",
+        "MATH-GALOIS"
       ]
     },
     {
@@ -1852,22 +2367,59 @@
       "aliases": [],
       "term_ids": [
         "math-t-0626",
-        "math-t-0401"
+        "math-t-0401",
+        "math-t-0606",
+        "math-t-0613",
+        "math-t-0622",
+        "math-t-0620",
+        "math-t-0625"
       ],
       "question_type": "transfer",
       "task_scope": "conceptual",
       "answer": [
         "On a curved surface, curvature can be measured in arbitrarily small neighborhoods. Yet the Gauss–Bonnet theorem relates integrated Gaussian curvature, together with boundary terms when present, to the surface's Euler characteristic. For a closed oriented surface, the integral is 2πχ.",
-        "A sphere has χ=2, giving total curvature 4π regardless of its smooth deformation that preserves topology. A torus has χ=0: positive and negative curvature can cancel. This is remarkable because a local differential quantity constrains a global topological invariant. Local observations alone need not determine global structure, but some relationships force them to agree."
+        "A sphere has χ=2, giving total curvature 4π regardless of its smooth deformation that preserves topology. A torus has χ=0: positive and negative curvature can cancel. This is remarkable because a local differential quantity constrains a global topological invariant. Local observations alone need not determine global structure, but some relationships force them to agree.",
+        "Local geodesicity is not global minimality."
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:TRANSFER:0",
+        "MATH-MAPS",
+        "MATH-GROUP",
+        "MATH-RINGS",
         "mathematics:TRANSFER:1",
         "mathematics:TRANSFER:2",
-        "mathematics:SPACE:0",
-        "mathematics:SPACE:1",
-        "mathematics:SPACE:2"
+        "MATH-TOPOLOGY",
+        "MATH-LOOPS",
+        "MATH-CURVATURE",
+        "MATH-GEODESIC",
+        "MATH-HOLO",
+        "MATH-RESIDUES"
+      ],
+      "references": [
+        {
+          "source_id": "DOCARMO",
+          "ref": "2-5",
+          "level": "toc_only",
+          "why": "2-5: The First Fundamental Form; Area · printed p. 94"
+        },
+        {
+          "source_id": "DOCARMO",
+          "ref": "4-5",
+          "level": "inspected",
+          "why": "4-5: The Gauss-Bonnet Theorem and Its Applications · printed p. 267"
+        },
+        {
+          "source_id": "DOCARMO",
+          "ref": "4-4",
+          "level": "toc_only",
+          "why": "4-4: Parallel Transport. Geodesics. · printed p. 241"
+        },
+        {
+          "source_id": "DOCARMO",
+          "ref": "5-3",
+          "level": "toc_only",
+          "why": "5-3: Complete Surfaces. Theorem of Hopf-Rinow · printed p. 331"
+        }
       ]
     },
     {
@@ -1889,7 +2441,9 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:TRANSFER:0",
+        "MATH-MAPS",
+        "MATH-GROUP",
+        "MATH-RINGS",
         "mathematics:TRANSFER:1",
         "mathematics:TRANSFER:2"
       ]
@@ -1912,11 +2466,12 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:PROOF:0",
-        "mathematics:PROOF:1",
+        "MATH-CHOICE",
+        "MATH-FIXED",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
         "mathematics:PROOF:2",
-        "mathematics:CONTINUOUS:0",
-        "mathematics:CONTINUOUS:1",
+        "MATH-COMPLETE",
         "mathematics:CONTINUOUS:2"
       ]
     },
@@ -1938,10 +2493,14 @@
       ],
       "entry": true,
       "target_ids": [
-        "mathematics:PROOF:0",
-        "mathematics:PROOF:1",
+        "MATH-CHOICE",
+        "MATH-FIXED",
+        "MATH-LIMITS",
+        "MATH-INTEGRAL",
         "mathematics:PROOF:2",
-        "mathematics:TRANSFER:0",
+        "MATH-MAPS",
+        "MATH-GROUP",
+        "MATH-RINGS",
         "mathematics:TRANSFER:1",
         "mathematics:TRANSFER:2"
       ]
@@ -1954,7 +2513,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:STRUCTURE:0:2"
+        "MATH-SETS"
       ],
       "success_criterion": "Carry out the indicated set operations, respecting element and pair identity; verify membership and cardinalities where finite.",
       "term_ids": [
@@ -1972,7 +2531,7 @@
       "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:STRUCTURE:0:2"
+        "MATH-SETS"
       ],
       "success_criterion": "Check reflexivity, symmetry and transitivity separately; produce a violating pair/triple if a condition fails.",
       "term_ids": [
@@ -1990,7 +2549,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:STRUCTURE:0:3"
+        "MATH-MAPS"
       ],
       "success_criterion": "Find all distinct equivalence classes and verify they partition the carrier when the relation is an equivalence relation.",
       "term_ids": [
@@ -2008,7 +2567,7 @@
       "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:STRUCTURE:0:3"
+        "MATH-MAPS"
       ],
       "success_criterion": "Apply each definition; exhibit collisions or missing outputs when necessary, and construct an inverse only when justified.",
       "term_ids": [
@@ -2062,7 +2621,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:LINEAR:0"
+        "MATH-VECTOR"
       ],
       "success_criterion": "Give bases for kernel and image and verify rank–nullity and the defining map equations.",
       "term_ids": [
@@ -2080,7 +2639,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:LINEAR:0"
+        "MATH-VECTOR"
       ],
       "success_criterion": "Construct an invertible change-of-basis matrix and check the transformed representation maps the same abstract vectors.",
       "term_ids": [
@@ -2098,7 +2657,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:LINEAR:1"
+        "MATH-SPECTRAL"
       ],
       "success_criterion": "Compute the characteristic polynomial and eigenspaces; produce a diagonalization or certify the deficiency of an eigenbasis.",
       "term_ids": [
@@ -2116,7 +2675,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:STRUCTURE:1:2"
+        "MATH-GROUP"
       ],
       "success_criterion": "Verify closure/identity/inverses as needed; list valid cosets and check partition and index relationships.",
       "term_ids": [
@@ -2134,7 +2693,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:STRUCTURE:1:3"
+        "MATH-SYMMETRY"
       ],
       "success_criterion": "Identify the actual group action, compute orbits/stabilizers and check the orbit–stabilizer or Burnside count.",
       "term_ids": [
@@ -2152,7 +2711,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:STRUCTURE:2:2"
+        "MATH-RINGS"
       ],
       "success_criterion": "Respect the coefficient domain, perform justified divisions/factorizations and multiply back to check.",
       "term_ids": [
@@ -2282,7 +2841,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:DISCRETE:2"
+        "MATH-GENFUN"
       ],
       "success_criterion": "Specify the combinatorial class and its generating function, then recover small coefficients by direct counting.",
       "term_ids": [
@@ -2336,7 +2895,7 @@
       "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:CONTINUOUS:0:2"
+        "MATH-LIMITS"
       ],
       "success_criterion": "Given a claimed limit, produce a valid N for arbitrary positive epsilon and justify all inequalities.",
       "term_ids": [
@@ -2354,7 +2913,7 @@
       "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:CONTINUOUS:0:2"
+        "MATH-LIMITS"
       ],
       "success_criterion": "Find the pointwise limit, quantify the sup-norm error or produce a failure witness for uniform convergence.",
       "term_ids": [
@@ -2372,7 +2931,7 @@
       "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:CONTINUOUS:0:3"
+        "MATH-INTEGRAL"
       ],
       "success_criterion": "Check the applicable convergence hypotheses, or calculate a counterexample with different limit/integral values.",
       "term_ids": [
@@ -2390,7 +2949,7 @@
       "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:CONTINUOUS:1:2"
+        "MATH-COMPLETE"
       ],
       "success_criterion": "Prove convergence within the space for every Cauchy sequence, or exhibit one whose limit leaves it.",
       "term_ids": [
@@ -2426,7 +2985,7 @@
       "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:CONTINUOUS:1:3"
+        "MATH-FIXED"
       ],
       "success_criterion": "Verify completeness, self-map and contraction hypotheses; bound approximation error after iteration.",
       "term_ids": [
@@ -2444,7 +3003,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:SPACE:2:2"
+        "MATH-RESIDUES"
       ],
       "success_criterion": "Identify singularities inside the contour, compute residues and apply the residue theorem with orientation correct.",
       "term_ids": [
@@ -2462,7 +3021,7 @@
       "question_type": "verification",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:SPACE:0:2"
+        "MATH-TOPOLOGY"
       ],
       "success_criterion": "Check the inverse image criterion under the specified source/target topologies, or provide a violating open set.",
       "term_ids": [
@@ -2498,7 +3057,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:SPACE:0:3"
+        "MATH-LOOPS"
       ],
       "success_criterion": "Identify a basepoint and justified homotopy/deformation or covering argument; classify the resulting loop classes.",
       "term_ids": [
@@ -2516,7 +3075,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:SPACE:1:2"
+        "MATH-CURVATURE"
       ],
       "success_criterion": "Calculate metric coefficients and curvature from a regular parametrization and check known special cases.",
       "term_ids": [
@@ -2534,7 +3093,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:SPACE:1:3"
+        "MATH-GEODESIC"
       ],
       "success_criterion": "Compute needed Christoffel symbols/equations, verify candidate curves and distinguish local from global minimality.",
       "term_ids": [
@@ -2606,7 +3165,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:RANDOM:1:2"
+        "MATH-ESTIMATE"
       ],
       "success_criterion": "Write the likelihood with its domain, optimize including boundaries and verify the candidate's admissibility.",
       "term_ids": [
@@ -2624,7 +3183,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:RANDOM:1:3"
+        "MATH-STAT"
       ],
       "success_criterion": "Choose a procedure appropriate to the sampling model and quantify its repeated-sampling coverage.",
       "term_ids": [
@@ -2642,7 +3201,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "mathematics:RANDOM:2"
+        "MATH-TEST"
       ],
       "success_criterion": "Compute the null reference distribution and tail probability and distinguish the result from P(H0|data).",
       "term_ids": [
@@ -2697,8 +3256,8 @@
         "With noisy data, an invertible system can still be poorly conditioned. Compare the smallest singular value for several possible measurement choices and propagate measurement error. The same reasoning applies to reconstructing hidden states, calibrating sensors and identifying parameters."
       ],
       "target_ids": [
-        "mathematics:LINEAR:0",
-        "mathematics:LINEAR:1"
+        "MATH-VECTOR",
+        "MATH-SPECTRAL"
       ],
       "entry": true
     },
@@ -2723,8 +3282,8 @@
         "If the controller is changed so the derivative bound exceeds one, the proof no longer applies even if several runs still converge. Analyze the local behavior or find a smaller invariant interval rather than silently reusing the old guarantee. Roundoff also needs to fit inside the error budget."
       ],
       "target_ids": [
-        "mathematics:CONTINUOUS:1",
-        "mathematics:PROOF:0:2"
+        "MATH-COMPLETE",
+        "MATH-FIXED"
       ],
       "entry": true
     },
@@ -2749,7 +3308,8 @@
         "Represent waypoint positions using unit vectors and compute geodesic distance as R·arccos(u·v), with numerical care near coincidence. For local navigation use an appropriate chart and quantify the distortion over its working region. This ideal sphere example explains what breaks when a planar planning model is extended too far."
       ],
       "target_ids": [
-        "mathematics:SPACE:1"
+        "MATH-CURVATURE",
+        "MATH-GEODESIC"
       ],
       "entry": true
     },
@@ -2775,8 +3335,9 @@
       ],
       "target_ids": [
         "mathematics:RANDOM:0:2",
-        "mathematics:RANDOM:1",
-        "mathematics:RANDOM:2"
+        "MATH-STAT",
+        "MATH-ESTIMATE",
+        "MATH-TEST"
       ],
       "entry": true
     },
@@ -2801,243 +3362,10 @@
         "The naive division fails because periodic patterns have smaller orbits. To extend to more colors, count fixed assignments to cycles with the required multiplicities; to identify reflections too, include the dihedral group's reflection permutations. A short enumeration of all 64 binary patterns can independently check the result, while the cycle method scales to larger configurations."
       ],
       "target_ids": [
-        "mathematics:STRUCTURE:1:3",
+        "MATH-SYMMETRY",
         "mathematics:DISCRETE:0:3"
       ],
       "entry": true
-    },
-    {
-      "id": "mathematics:STRUCTURE:0",
-      "question": "Why can two sets with the same number of elements still have different mathematical structure?",
-      "context": "These objects look alike · What mathematical structure must a transformation preserve?",
-      "answer": [
-        "Equality of counts does not imply structural equivalence."
-      ],
-      "target_ids": [
-        "MATH-MAPS",
-        "MATH-SETS"
-      ],
-      "term_ids": [
-        "math-t-0762",
-        "math-t-0366",
-        "math-t-0745",
-        "math-t-0764",
-        "math-t-0001",
-        "math-t-0007",
-        "math-t-0011"
-      ],
-      "references": [
-        {
-          "source_id": "HALMOS-LIN",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "9: Isomorphism · printed p. 14"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "2.6",
-          "level": "toc_only",
-          "why": "2.6: Isomorphisms"
-        },
-        {
-          "source_id": "HALMOS-SET",
-          "ref": "1",
-          "level": "toc_only",
-          "why": "1: The Axiom of Extension · printed p. 1"
-        },
-        {
-          "source_id": "HALMOS-SET",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: The Axiom of Specification · printed p. 4"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:STRUCTURE:1",
-      "question": "How can treating symmetric objects as equivalent simplify a mathematical problem?",
-      "context": "The problem contains symmetries · What mathematical structure must a transformation preserve?",
-      "answer": [
-        "The action, not appearance, defines equivalent configurations."
-      ],
-      "target_ids": [
-        "MATH-GROUP",
-        "MATH-SYMMETRY"
-      ],
-      "term_ids": [
-        "math-t-0110",
-        "math-t-0129",
-        "math-t-0127",
-        "math-t-0150",
-        "math-t-0120",
-        "math-t-0121",
-        "math-t-0122"
-      ],
-      "references": [
-        {
-          "source_id": "ARTIN",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: Groups"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "7",
-          "level": "toc_only",
-          "why": "7: More Group Theory"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "6: Symmetry"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "7.1",
-          "level": "toc_only",
-          "why": "7.1: Cayley's Theorem"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:STRUCTURE:2",
-      "question": "What happens to arithmetic when I identify some numbers or algebraic expressions as equivalent?",
-      "context": "An unfamiliar number system factors strangely · What mathematical structure must a transformation preserve?",
-      "answer": [
-        "Prime elements and prime ideals are different objects."
-      ],
-      "target_ids": [
-        "MATH-RINGS",
-        "MATH-GALOIS"
-      ],
-      "term_ids": [
-        "math-t-0159",
-        "math-t-0164",
-        "math-t-0173",
-        "math-t-0167",
-        "math-t-0188",
-        "math-t-0194",
-        "math-t-0197"
-      ],
-      "references": [
-        {
-          "source_id": "ARTIN",
-          "ref": "11",
-          "level": "toc_only",
-          "why": "11: Rings"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "12",
-          "level": "toc_only",
-          "why": "12: Factoring"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "15",
-          "level": "toc_only",
-          "why": "15: Fields"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "16",
-          "level": "inspected",
-          "why": "16: Galois Theory"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:PROOF:0",
-      "question": "Can a proof show that something exists without telling me how to find it?",
-      "context": "It seems obvious something exists · Where does the mathematical argument require an additional hypothesis?",
-      "answer": [
-        "Maximality proofs need not provide a feasible algorithm."
-      ],
-      "target_ids": [
-        "MATH-CHOICE",
-        "MATH-FIXED"
-      ],
-      "term_ids": [
-        "math-t-0034",
-        "math-t-0035",
-        "math-t-0037",
-        "math-t-0518",
-        "math-t-0442",
-        "math-t-0376"
-      ],
-      "references": [
-        {
-          "source_id": "HALMOS-SET",
-          "ref": "15",
-          "level": "inspected",
-          "why": "15: The Axiom of Choice · printed p. 49"
-        },
-        {
-          "source_id": "HALMOS-SET",
-          "ref": "18",
-          "level": "inspected",
-          "why": "18: Transfinite Recursion · printed p. 58"
-        },
-        {
-          "source_id": "KREYSZIG",
-          "ref": "5.1",
-          "level": "inspected",
-          "why": "5.1: Banach Fixed Point Theorem · printed p. 299"
-        },
-        {
-          "source_id": "RUDIN",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "9: Functions of Several Variables · printed p. 190"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:PROOF:1",
-      "question": "Why can exchanging a limit with an integral give the wrong answer?",
-      "context": "I switched a limit with another operation · Where does the mathematical argument require an additional hypothesis?",
-      "answer": [
-        "Pointwise convergence is not generally sufficient."
-      ],
-      "target_ids": [
-        "MATH-LIMITS",
-        "MATH-INTEGRAL"
-      ],
-      "term_ids": [
-        "math-t-0424",
-        "math-t-0423",
-        "math-t-0449",
-        "math-t-0466",
-        "math-t-0470",
-        "math-t-0468"
-      ],
-      "references": [
-        {
-          "source_id": "RUDIN",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Sequences and Series of Functions · printed p. 132"
-        },
-        {
-          "source_id": "ROYDEN",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Lebesgue Integration · printed p. 62"
-        },
-        {
-          "source_id": "ROYDEN",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Lebesgue Integration · printed p. 62"
-        },
-        {
-          "source_id": "RUDIN",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Sequences and Series of Functions · printed p. 132"
-        }
-      ]
     },
     {
       "id": "mathematics:PROOF:2",
@@ -3084,192 +3412,6 @@
           "ref": "2.5",
           "level": "toc_only",
           "why": "2.5: Compactness and Finite Dimension · printed p. 77"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:SPACE:0",
-      "question": "How can a loop reveal a hole in a space even when I cannot draw the space?",
-      "context": "Two spaces seem locally similar but differ globally · What global geometric structure is invisible locally?",
-      "answer": [
-        "A local chart does not classify global holes."
-      ],
-      "target_ids": [
-        "MATH-TOPOLOGY",
-        "MATH-LOOPS"
-      ],
-      "term_ids": [
-        "math-t-0355",
-        "math-t-0365",
-        "math-t-0366",
-        "math-t-0401",
-        "math-t-0399",
-        "math-t-0402"
-      ],
-      "references": [
-        {
-          "source_id": "MUNKRES",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: Topological Spaces and Continuous Functions · printed p. 73"
-        },
-        {
-          "source_id": "MUNKRES",
-          "ref": "3",
-          "level": "toc_only",
-          "why": "3: Connectedness and Compactness · printed p. 145"
-        },
-        {
-          "source_id": "MUNKRES",
-          "ref": "9",
-          "level": "inspected",
-          "why": "9: The Fundamental Group · printed p. 317"
-        },
-        {
-          "source_id": "MUNKRES",
-          "ref": "11",
-          "level": "toc_only",
-          "why": "11: The Seifert-van Kampen Theorem · printed p. 403"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:SPACE:1",
-      "question": "How can measuring curvature locally tell me something about an entire surface?",
-      "context": "A curved surface has surprising lengths or total curvature · What global geometric structure is invisible locally?",
-      "answer": [
-        "Local geodesicity is not global minimality."
-      ],
-      "target_ids": [
-        "MATH-CURVATURE",
-        "MATH-GEODESIC"
-      ],
-      "term_ids": [
-        "math-t-0606",
-        "math-t-0613",
-        "math-t-0626",
-        "math-t-0622",
-        "math-t-0620",
-        "math-t-0625"
-      ],
-      "references": [
-        {
-          "source_id": "DOCARMO",
-          "ref": "2-5",
-          "level": "toc_only",
-          "why": "2-5: The First Fundamental Form; Area · printed p. 94"
-        },
-        {
-          "source_id": "DOCARMO",
-          "ref": "4-5",
-          "level": "inspected",
-          "why": "4-5: The Gauss-Bonnet Theorem and Its Applications · printed p. 267"
-        },
-        {
-          "source_id": "DOCARMO",
-          "ref": "4-4",
-          "level": "toc_only",
-          "why": "4-4: Parallel Transport. Geodesics. · printed p. 241"
-        },
-        {
-          "source_id": "DOCARMO",
-          "ref": "5-3",
-          "level": "toc_only",
-          "why": "5-3: Complete Surfaces. Theorem of Hopf-Rinow · printed p. 331"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:SPACE:2",
-      "question": "How can an integral around a closed curve reveal information about singularities inside it?",
-      "context": "Complex differentiability restricts possible maps · What global geometric structure is invisible locally?",
-      "answer": [
-        "Analyticity and contour topology matter."
-      ],
-      "target_ids": [
-        "MATH-HOLO",
-        "MATH-RESIDUES"
-      ],
-      "term_ids": [
-        "math-t-0545",
-        "math-t-0556",
-        "math-t-0547",
-        "math-t-0567",
-        "math-t-0565",
-        "math-t-0563"
-      ],
-      "references": [
-        {
-          "source_id": "AHLFORS",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: Complex Functions"
-        },
-        {
-          "source_id": "AHLFORS",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Complex Integration"
-        },
-        {
-          "source_id": "AHLFORS",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Complex Integration"
-        },
-        {
-          "source_id": "AHLFORS",
-          "ref": "5",
-          "level": "toc_only",
-          "why": "5: Series and Product Developments · printed p. 175"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:TRANSFER:0",
-      "question": "When can a method from one branch of mathematics really be transferred to another?",
-      "context": "Several fields use quotient or inverse terminology · Which operations can be transported between mathematical domains?",
-      "answer": [
-        "Names do not certify transferable laws."
-      ],
-      "target_ids": [
-        "MATH-MAPS",
-        "MATH-GROUP",
-        "MATH-RINGS"
-      ],
-      "term_ids": [
-        "math-t-0762",
-        "math-t-0366",
-        "math-t-0745",
-        "math-t-0764",
-        "math-t-0110",
-        "math-t-0129",
-        "math-t-0127"
-      ],
-      "references": [
-        {
-          "source_id": "HALMOS-LIN",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "9: Isomorphism · printed p. 14"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "2.6",
-          "level": "toc_only",
-          "why": "2.6: Isomorphisms"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: Groups"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "7",
-          "level": "toc_only",
-          "why": "7: More Group Theory"
         }
       ]
     },
@@ -3366,205 +3508,6 @@
           "ref": "4-5",
           "level": "inspected",
           "why": "4-5: The Gauss-Bonnet Theorem and Its Applications · printed p. 267"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:LINEAR:0",
-      "question": "Why can one linear transformation have several different matrices?",
-      "context": "Changing coordinates gives a new matrix · What information is preserved by a linear representation?",
-      "answer": [
-        "Rank and nullity remain invariant."
-      ],
-      "target_ids": [
-        "MATH-VECTOR"
-      ],
-      "term_ids": [
-        "math-t-0055",
-        "math-t-0064",
-        "math-t-0066",
-        "math-t-0072"
-      ],
-      "references": [
-        {
-          "source_id": "HALMOS-LIN",
-          "ref": "50",
-          "level": "inspected",
-          "why": "50: Rank and nullity · printed p. 90"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "3",
-          "level": "toc_only",
-          "why": "3: Vector Spaces"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:LINEAR:1",
-      "question": "Why can some linear transformations be separated into independent modes while others cannot?",
-      "context": "I cannot diagonalize the transformation · What information is preserved by a linear representation?",
-      "answer": [
-        "Eigenvectors need not span."
-      ],
-      "target_ids": [
-        "MATH-SPECTRAL"
-      ],
-      "term_ids": [
-        "math-t-0100",
-        "math-t-0088",
-        "math-t-0096",
-        "math-t-0521"
-      ],
-      "references": [
-        {
-          "source_id": "HALMOS-LIN",
-          "ref": "79",
-          "level": "inspected",
-          "why": "79: Spec\u0002tral theorem · printed p. 155"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "4.7",
-          "level": "toc_only",
-          "why": "4.7: Jordan Form"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:LINEAR:2",
-      "question": "What changes when a linear transformation acts on an infinite-dimensional space?",
-      "context": "A linear functional or operator behaves strangely · What information is preserved by a linear representation?",
-      "answer": [
-        "Not all linear maps are bounded."
-      ],
-      "target_ids": [
-        "MATH-FUNCTIONS",
-        "MATH-OPERATOR"
-      ],
-      "term_ids": [
-        "math-t-0482",
-        "math-t-0499",
-        "math-t-0509",
-        "math-t-0513",
-        "math-t-0530",
-        "math-t-0521"
-      ],
-      "references": [
-        {
-          "source_id": "ROYDEN",
-          "ref": "7",
-          "level": "toc_only",
-          "why": "7: The Lp Spaces: Completeness and Approximation"
-        },
-        {
-          "source_id": "ROYDEN",
-          "ref": "8",
-          "level": "toc_only",
-          "why": "8: The Lp Spaces: Duality, Weak Convergence, and Minimization"
-        },
-        {
-          "source_id": "KREYSZIG",
-          "ref": "4.2",
-          "level": "inspected",
-          "why": "4.2: Hahn-Banach Theorem · printed p. 213"
-        },
-        {
-          "source_id": "KREYSZIG",
-          "ref": "10",
-          "level": "toc_only",
-          "why": "10: Unbounded Linear Operators in Hilbert Space finer §10.1 unverified, showing chapter 10"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:CONTINUOUS:0",
-      "question": "Why does a sequence of functions converging at every point not guarantee that their integrals converge?",
-      "context": "An integral and pointwise limit disagree · Which limit, norm or completeness assumption matters?",
-      "answer": [
-        "No unrestricted interchange theorem exists."
-      ],
-      "target_ids": [
-        "MATH-LIMITS",
-        "MATH-INTEGRAL"
-      ],
-      "term_ids": [
-        "math-t-0424",
-        "math-t-0423",
-        "math-t-0449",
-        "math-t-0466",
-        "math-t-0470",
-        "math-t-0468"
-      ],
-      "references": [
-        {
-          "source_id": "RUDIN",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Sequences and Series of Functions · printed p. 132"
-        },
-        {
-          "source_id": "ROYDEN",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Lebesgue Integration · printed p. 62"
-        },
-        {
-          "source_id": "ROYDEN",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Lebesgue Integration · printed p. 62"
-        },
-        {
-          "source_id": "RUDIN",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Sequences and Series of Functions · printed p. 132"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:CONTINUOUS:1",
-      "question": "Why might a sequence of increasingly close approximations never reach an object in the original space?",
-      "context": "Iterates approach a value outside the domain · Which limit, norm or completeness assumption matters?",
-      "answer": [
-        "Small successive differences are insufficient."
-      ],
-      "target_ids": [
-        "MATH-COMPLETE",
-        "MATH-FIXED"
-      ],
-      "term_ids": [
-        "math-t-0375",
-        "math-t-0376",
-        "math-t-0498",
-        "math-t-0518",
-        "math-t-0442"
-      ],
-      "references": [
-        {
-          "source_id": "RUDIN",
-          "ref": "3",
-          "level": "toc_only",
-          "why": "3: Numerical Sequences and Series · printed p. 43"
-        },
-        {
-          "source_id": "KREYSZIG",
-          "ref": "1.4",
-          "level": "toc_only",
-          "why": "1.4: Convergence, Cauchy Sequence, Completeness · printed p. 25"
-        },
-        {
-          "source_id": "KREYSZIG",
-          "ref": "5.1",
-          "level": "inspected",
-          "why": "5.1: Banach Fixed Point Theorem · printed p. 299"
-        },
-        {
-          "source_id": "RUDIN",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "9: Functions of Several Variables · printed p. 190"
         }
       ]
     },
@@ -3691,36 +3634,6 @@
       ]
     },
     {
-      "id": "mathematics:DISCRETE:2",
-      "question": "How can multiplying matrices count possible strings without listing them?",
-      "context": "A finite-state rule generates many strings · How can combinatorial scale be compressed into manageable operators?",
-      "answer": [
-        "The automaton state must preserve the restrictions."
-      ],
-      "target_ids": [
-        "MATH-GENFUN"
-      ],
-      "term_ids": [
-        "math-t-0283",
-        "math-t-0290",
-        "math-t-0287"
-      ],
-      "references": [
-        {
-          "source_id": "STANLEY",
-          "ref": "4.7",
-          "level": "inspected",
-          "why": "4.7: The Transfer-Matrix Method · printed p. 500"
-        },
-        {
-          "source_id": "STANLEY",
-          "ref": "4.1",
-          "level": "toc_only",
-          "why": "4.1: Rational Power Series in One Variable · printed p. 464"
-        }
-      ]
-    },
-    {
       "id": "mathematics:DISCRETE:3",
       "question": "How can I prove that no assignment or route satisfying a set of constraints exists?",
       "context": "A network cannot sustain sufficient throughput · How can combinatorial scale be compressed into manageable operators?",
@@ -3816,175 +3729,6 @@
       ]
     },
     {
-      "id": "mathematics:RANDOM:1",
-      "question": "How can I decide whether my data contains all the information needed to estimate a parameter?",
-      "context": "I want a useful parameter estimate · Which statement follows from a probability model versus actual data?",
-      "answer": [
-        "One good-looking estimate cannot establish low risk."
-      ],
-      "target_ids": [
-        "MATH-STAT",
-        "MATH-ESTIMATE"
-      ],
-      "term_ids": [
-        "math-t-0690",
-        "math-t-0695",
-        "math-t-0698",
-        "math-t-0696",
-        "math-t-0703",
-        "math-t-0708"
-      ],
-      "references": [
-        {
-          "source_id": "CASELLA",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "6: Principles of Data Reduction · printed p. 271"
-        },
-        {
-          "source_id": "CASELLA",
-          "ref": "7",
-          "level": "toc_only",
-          "why": "7: Point Estimation · printed p. 311"
-        },
-        {
-          "source_id": "CASELLA",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Point Estimation · printed p. 311"
-        },
-        {
-          "source_id": "CASELLA",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "6: Principles of Data Reduction · printed p. 271"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:RANDOM:2",
-      "question": "Why can a statistically significant result still fail to establish what I wanted to know?",
-      "context": "A statistical test was significant · Which statement follows from a probability model versus actual data?",
-      "answer": [
-        "P(data|null) is not P(null|data)."
-      ],
-      "target_ids": [
-        "MATH-TEST"
-      ],
-      "term_ids": [
-        "math-t-0725",
-        "math-t-0721",
-        "math-t-0718",
-        "math-t-0729"
-      ],
-      "references": [
-        {
-          "source_id": "CASELLA",
-          "ref": "8",
-          "level": "toc_only",
-          "why": "8: Hypothesis Testing · printed p. 373"
-        },
-        {
-          "source_id": "CASELLA",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "9: Interval Estimation · printed p. 417"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:STRUCTURE:0:2",
-      "question": "Why can two sets with the same number of elements still have different mathematical structure?",
-      "context": "These objects look alike · What mathematical structure must a transformation preserve?",
-      "answer": [
-        "Equality of counts does not imply structural equivalence."
-      ],
-      "target_ids": [
-        "MATH-SETS"
-      ],
-      "term_ids": [
-        "math-t-0762",
-        "math-t-0366",
-        "math-t-0745",
-        "math-t-0764",
-        "math-t-0001",
-        "math-t-0007",
-        "math-t-0011"
-      ],
-      "references": [
-        {
-          "source_id": "HALMOS-LIN",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "9: Isomorphism · printed p. 14"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "2.6",
-          "level": "toc_only",
-          "why": "2.6: Isomorphisms"
-        },
-        {
-          "source_id": "HALMOS-SET",
-          "ref": "1",
-          "level": "toc_only",
-          "why": "1: The Axiom of Extension · printed p. 1"
-        },
-        {
-          "source_id": "HALMOS-SET",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: The Axiom of Specification · printed p. 4"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:STRUCTURE:0:3",
-      "question": "Why can two sets with the same number of elements still have different mathematical structure?",
-      "context": "These objects look alike · What mathematical structure must a transformation preserve?",
-      "answer": [
-        "Equality of counts does not imply structural equivalence."
-      ],
-      "target_ids": [
-        "MATH-MAPS"
-      ],
-      "term_ids": [
-        "math-t-0762",
-        "math-t-0366",
-        "math-t-0745",
-        "math-t-0764",
-        "math-t-0001",
-        "math-t-0007",
-        "math-t-0011"
-      ],
-      "references": [
-        {
-          "source_id": "HALMOS-LIN",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "9: Isomorphism · printed p. 14"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "2.6",
-          "level": "toc_only",
-          "why": "2.6: Isomorphisms"
-        },
-        {
-          "source_id": "HALMOS-SET",
-          "ref": "1",
-          "level": "toc_only",
-          "why": "1: The Axiom of Extension · printed p. 1"
-        },
-        {
-          "source_id": "HALMOS-SET",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: The Axiom of Specification · printed p. 4"
-        }
-      ]
-    },
-    {
       "id": "mathematics:LINEAR-SYSTEMS:0",
       "question": "Which operations preserve the solution set, and what do pivots reveal about consistency and free variables?",
       "context": "Reduce a coefficient or augmented matrix · Elementary row operations, pivots and solution structure · How can elementary row operations reveal the solution structure of linear systems?",
@@ -4011,144 +3755,6 @@
           "ref": "50",
           "level": "inspected",
           "why": "Rank and nullity · printed p. 90"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:STRUCTURE:1:2",
-      "question": "How can treating symmetric objects as equivalent simplify a mathematical problem?",
-      "context": "The problem contains symmetries · What mathematical structure must a transformation preserve?",
-      "answer": [
-        "The action, not appearance, defines equivalent configurations."
-      ],
-      "target_ids": [
-        "MATH-GROUP"
-      ],
-      "term_ids": [
-        "math-t-0110",
-        "math-t-0129",
-        "math-t-0127",
-        "math-t-0150",
-        "math-t-0120",
-        "math-t-0121",
-        "math-t-0122"
-      ],
-      "references": [
-        {
-          "source_id": "ARTIN",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: Groups"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "7",
-          "level": "toc_only",
-          "why": "7: More Group Theory"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "6: Symmetry"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "7.1",
-          "level": "toc_only",
-          "why": "7.1: Cayley's Theorem"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:STRUCTURE:1:3",
-      "question": "How can treating symmetric objects as equivalent simplify a mathematical problem?",
-      "context": "The problem contains symmetries · What mathematical structure must a transformation preserve?",
-      "answer": [
-        "The action, not appearance, defines equivalent configurations."
-      ],
-      "target_ids": [
-        "MATH-SYMMETRY"
-      ],
-      "term_ids": [
-        "math-t-0110",
-        "math-t-0129",
-        "math-t-0127",
-        "math-t-0150",
-        "math-t-0120",
-        "math-t-0121",
-        "math-t-0122"
-      ],
-      "references": [
-        {
-          "source_id": "ARTIN",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: Groups"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "7",
-          "level": "toc_only",
-          "why": "7: More Group Theory"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "6: Symmetry"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "7.1",
-          "level": "toc_only",
-          "why": "7.1: Cayley's Theorem"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:STRUCTURE:2:2",
-      "question": "What happens to arithmetic when I identify some numbers or algebraic expressions as equivalent?",
-      "context": "An unfamiliar number system factors strangely · What mathematical structure must a transformation preserve?",
-      "answer": [
-        "Prime elements and prime ideals are different objects."
-      ],
-      "target_ids": [
-        "MATH-RINGS"
-      ],
-      "term_ids": [
-        "math-t-0159",
-        "math-t-0164",
-        "math-t-0173",
-        "math-t-0167",
-        "math-t-0188",
-        "math-t-0194",
-        "math-t-0197"
-      ],
-      "references": [
-        {
-          "source_id": "ARTIN",
-          "ref": "11",
-          "level": "toc_only",
-          "why": "11: Rings"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "12",
-          "level": "toc_only",
-          "why": "12: Factoring"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "15",
-          "level": "toc_only",
-          "why": "15: Fields"
-        },
-        {
-          "source_id": "ARTIN",
-          "ref": "16",
-          "level": "inspected",
-          "why": "16: Galois Theory"
         }
       ]
     },
@@ -4395,140 +4001,6 @@
       ]
     },
     {
-      "id": "mathematics:CONTINUOUS:0:2",
-      "question": "Why does a sequence of functions converging at every point not guarantee that their integrals converge?",
-      "context": "An integral and pointwise limit disagree · Which limit, norm or completeness assumption matters?",
-      "answer": [
-        "No unrestricted interchange theorem exists."
-      ],
-      "target_ids": [
-        "MATH-LIMITS"
-      ],
-      "term_ids": [
-        "math-t-0424",
-        "math-t-0423",
-        "math-t-0449",
-        "math-t-0466",
-        "math-t-0470",
-        "math-t-0468"
-      ],
-      "references": [
-        {
-          "source_id": "RUDIN",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Sequences and Series of Functions · printed p. 132"
-        },
-        {
-          "source_id": "ROYDEN",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Lebesgue Integration · printed p. 62"
-        },
-        {
-          "source_id": "ROYDEN",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Lebesgue Integration · printed p. 62"
-        },
-        {
-          "source_id": "RUDIN",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Sequences and Series of Functions · printed p. 132"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:CONTINUOUS:0:3",
-      "question": "Why does a sequence of functions converging at every point not guarantee that their integrals converge?",
-      "context": "An integral and pointwise limit disagree · Which limit, norm or completeness assumption matters?",
-      "answer": [
-        "No unrestricted interchange theorem exists."
-      ],
-      "target_ids": [
-        "MATH-INTEGRAL"
-      ],
-      "term_ids": [
-        "math-t-0424",
-        "math-t-0423",
-        "math-t-0449",
-        "math-t-0466",
-        "math-t-0470",
-        "math-t-0468"
-      ],
-      "references": [
-        {
-          "source_id": "RUDIN",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Sequences and Series of Functions · printed p. 132"
-        },
-        {
-          "source_id": "ROYDEN",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Lebesgue Integration · printed p. 62"
-        },
-        {
-          "source_id": "ROYDEN",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Lebesgue Integration · printed p. 62"
-        },
-        {
-          "source_id": "RUDIN",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Sequences and Series of Functions · printed p. 132"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:CONTINUOUS:1:2",
-      "question": "Why might a sequence of increasingly close approximations never reach an object in the original space?",
-      "context": "Iterates approach a value outside the domain · Which limit, norm or completeness assumption matters?",
-      "answer": [
-        "Small successive differences are insufficient."
-      ],
-      "target_ids": [
-        "MATH-COMPLETE"
-      ],
-      "term_ids": [
-        "math-t-0375",
-        "math-t-0376",
-        "math-t-0498",
-        "math-t-0518",
-        "math-t-0442"
-      ],
-      "references": [
-        {
-          "source_id": "RUDIN",
-          "ref": "3",
-          "level": "toc_only",
-          "why": "3: Numerical Sequences and Series · printed p. 43"
-        },
-        {
-          "source_id": "KREYSZIG",
-          "ref": "1.4",
-          "level": "toc_only",
-          "why": "1.4: Convergence, Cauchy Sequence, Completeness · printed p. 25"
-        },
-        {
-          "source_id": "KREYSZIG",
-          "ref": "5.1",
-          "level": "inspected",
-          "why": "5.1: Banach Fixed Point Theorem · printed p. 299"
-        },
-        {
-          "source_id": "RUDIN",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "9: Functions of Several Variables · printed p. 190"
-        }
-      ]
-    },
-    {
       "id": "mathematics:CONTINUOUS:2:2",
       "question": "Can functions converge in one mathematical sense but fail to converge in another?",
       "context": "Functions converge in one sense but not another · Which limit, norm or completeness assumption matters?",
@@ -4570,140 +4042,6 @@
           "ref": "10",
           "level": "toc_only",
           "why": "10: Unbounded Linear Operators in Hilbert Space finer §10.1 unverified, showing chapter 10"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:CONTINUOUS:1:3",
-      "question": "Why might a sequence of increasingly close approximations never reach an object in the original space?",
-      "context": "Iterates approach a value outside the domain · Which limit, norm or completeness assumption matters?",
-      "answer": [
-        "Small successive differences are insufficient."
-      ],
-      "target_ids": [
-        "MATH-FIXED"
-      ],
-      "term_ids": [
-        "math-t-0375",
-        "math-t-0376",
-        "math-t-0498",
-        "math-t-0518",
-        "math-t-0442"
-      ],
-      "references": [
-        {
-          "source_id": "RUDIN",
-          "ref": "3",
-          "level": "toc_only",
-          "why": "3: Numerical Sequences and Series · printed p. 43"
-        },
-        {
-          "source_id": "KREYSZIG",
-          "ref": "1.4",
-          "level": "toc_only",
-          "why": "1.4: Convergence, Cauchy Sequence, Completeness · printed p. 25"
-        },
-        {
-          "source_id": "KREYSZIG",
-          "ref": "5.1",
-          "level": "inspected",
-          "why": "5.1: Banach Fixed Point Theorem · printed p. 299"
-        },
-        {
-          "source_id": "RUDIN",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "9: Functions of Several Variables · printed p. 190"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:SPACE:2:2",
-      "question": "How can an integral around a closed curve reveal information about singularities inside it?",
-      "context": "Complex differentiability restricts possible maps · What global geometric structure is invisible locally?",
-      "answer": [
-        "Analyticity and contour topology matter."
-      ],
-      "target_ids": [
-        "MATH-RESIDUES"
-      ],
-      "term_ids": [
-        "math-t-0545",
-        "math-t-0556",
-        "math-t-0547",
-        "math-t-0567",
-        "math-t-0565",
-        "math-t-0563"
-      ],
-      "references": [
-        {
-          "source_id": "AHLFORS",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: Complex Functions"
-        },
-        {
-          "source_id": "AHLFORS",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Complex Integration"
-        },
-        {
-          "source_id": "AHLFORS",
-          "ref": "4",
-          "level": "inspected",
-          "why": "4: Complex Integration"
-        },
-        {
-          "source_id": "AHLFORS",
-          "ref": "5",
-          "level": "toc_only",
-          "why": "5: Series and Product Developments · printed p. 175"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:SPACE:0:2",
-      "question": "How can a loop reveal a hole in a space even when I cannot draw the space?",
-      "context": "Two spaces seem locally similar but differ globally · What global geometric structure is invisible locally?",
-      "answer": [
-        "A local chart does not classify global holes."
-      ],
-      "target_ids": [
-        "MATH-TOPOLOGY"
-      ],
-      "term_ids": [
-        "math-t-0355",
-        "math-t-0365",
-        "math-t-0366",
-        "math-t-0401",
-        "math-t-0399",
-        "math-t-0402"
-      ],
-      "references": [
-        {
-          "source_id": "MUNKRES",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: Topological Spaces and Continuous Functions · printed p. 73"
-        },
-        {
-          "source_id": "MUNKRES",
-          "ref": "3",
-          "level": "toc_only",
-          "why": "3: Connectedness and Compactness · printed p. 145"
-        },
-        {
-          "source_id": "MUNKRES",
-          "ref": "9",
-          "level": "inspected",
-          "why": "9: The Fundamental Group · printed p. 317"
-        },
-        {
-          "source_id": "MUNKRES",
-          "ref": "11",
-          "level": "toc_only",
-          "why": "11: The Seifert-van Kampen Theorem · printed p. 403"
         }
       ]
     },
@@ -4750,141 +4088,6 @@
           "ref": "2.5",
           "level": "toc_only",
           "why": "2.5: Compactness and Finite Dimension · printed p. 77"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:SPACE:0:3",
-      "question": "How can a loop reveal a hole in a space even when I cannot draw the space?",
-      "context": "Two spaces seem locally similar but differ globally · What global geometric structure is invisible locally?",
-      "answer": [
-        "A local chart does not classify global holes."
-      ],
-      "target_ids": [
-        "MATH-LOOPS"
-      ],
-      "term_ids": [
-        "math-t-0355",
-        "math-t-0365",
-        "math-t-0366",
-        "math-t-0401",
-        "math-t-0399",
-        "math-t-0402"
-      ],
-      "references": [
-        {
-          "source_id": "MUNKRES",
-          "ref": "2",
-          "level": "toc_only",
-          "why": "2: Topological Spaces and Continuous Functions · printed p. 73"
-        },
-        {
-          "source_id": "MUNKRES",
-          "ref": "3",
-          "level": "toc_only",
-          "why": "3: Connectedness and Compactness · printed p. 145"
-        },
-        {
-          "source_id": "MUNKRES",
-          "ref": "9",
-          "level": "inspected",
-          "why": "9: The Fundamental Group · printed p. 317"
-        },
-        {
-          "source_id": "MUNKRES",
-          "ref": "11",
-          "level": "toc_only",
-          "why": "11: The Seifert-van Kampen Theorem · printed p. 403"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:SPACE:1:2",
-      "question": "How can measuring curvature locally tell me something about an entire surface?",
-      "context": "A curved surface has surprising lengths or total curvature · What global geometric structure is invisible locally?",
-      "answer": [
-        "Local geodesicity is not global minimality."
-      ],
-      "target_ids": [
-        "MATH-CURVATURE"
-      ],
-      "term_ids": [
-        "math-t-0606",
-        "math-t-0613",
-        "math-t-0626",
-        "math-t-0622",
-        "math-t-0620",
-        "math-t-0625"
-      ],
-      "references": [
-        {
-          "source_id": "DOCARMO",
-          "ref": "2-5",
-          "level": "toc_only",
-          "why": "2-5: The First Fundamental Form; Area · printed p. 94"
-        },
-        {
-          "source_id": "DOCARMO",
-          "ref": "4-5",
-          "level": "inspected",
-          "why": "4-5: The Gauss-Bonnet Theorem and Its Applications · printed p. 267"
-        },
-        {
-          "source_id": "DOCARMO",
-          "ref": "4-4",
-          "level": "toc_only",
-          "why": "4-4: Parallel Transport. Geodesics. · printed p. 241"
-        },
-        {
-          "source_id": "DOCARMO",
-          "ref": "5-3",
-          "level": "toc_only",
-          "why": "5-3: Complete Surfaces. Theorem of Hopf-Rinow · printed p. 331"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:SPACE:1:3",
-      "question": "How can measuring curvature locally tell me something about an entire surface?",
-      "context": "A curved surface has surprising lengths or total curvature · What global geometric structure is invisible locally?",
-      "answer": [
-        "Local geodesicity is not global minimality."
-      ],
-      "target_ids": [
-        "MATH-GEODESIC"
-      ],
-      "term_ids": [
-        "math-t-0606",
-        "math-t-0613",
-        "math-t-0626",
-        "math-t-0622",
-        "math-t-0620",
-        "math-t-0625"
-      ],
-      "references": [
-        {
-          "source_id": "DOCARMO",
-          "ref": "2-5",
-          "level": "toc_only",
-          "why": "2-5: The First Fundamental Form; Area · printed p. 94"
-        },
-        {
-          "source_id": "DOCARMO",
-          "ref": "4-5",
-          "level": "inspected",
-          "why": "4-5: The Gauss-Bonnet Theorem and Its Applications · printed p. 267"
-        },
-        {
-          "source_id": "DOCARMO",
-          "ref": "4-4",
-          "level": "toc_only",
-          "why": "4-4: Parallel Transport. Geodesics. · printed p. 241"
-        },
-        {
-          "source_id": "DOCARMO",
-          "ref": "5-3",
-          "level": "toc_only",
-          "why": "5-3: Complete Surfaces. Theorem of Hopf-Rinow · printed p. 331"
         }
       ]
     },
@@ -4981,96 +4184,6 @@
       ]
     },
     {
-      "id": "mathematics:RANDOM:1:2",
-      "question": "How can I decide whether my data contains all the information needed to estimate a parameter?",
-      "context": "I want a useful parameter estimate · Which statement follows from a probability model versus actual data?",
-      "answer": [
-        "One good-looking estimate cannot establish low risk."
-      ],
-      "target_ids": [
-        "MATH-ESTIMATE"
-      ],
-      "term_ids": [
-        "math-t-0690",
-        "math-t-0695",
-        "math-t-0698",
-        "math-t-0696",
-        "math-t-0703",
-        "math-t-0708"
-      ],
-      "references": [
-        {
-          "source_id": "CASELLA",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "6: Principles of Data Reduction · printed p. 271"
-        },
-        {
-          "source_id": "CASELLA",
-          "ref": "7",
-          "level": "toc_only",
-          "why": "7: Point Estimation · printed p. 311"
-        },
-        {
-          "source_id": "CASELLA",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Point Estimation · printed p. 311"
-        },
-        {
-          "source_id": "CASELLA",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "6: Principles of Data Reduction · printed p. 271"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:RANDOM:1:3",
-      "question": "How can I decide whether my data contains all the information needed to estimate a parameter?",
-      "context": "I want a useful parameter estimate · Which statement follows from a probability model versus actual data?",
-      "answer": [
-        "One good-looking estimate cannot establish low risk."
-      ],
-      "target_ids": [
-        "MATH-STAT"
-      ],
-      "term_ids": [
-        "math-t-0690",
-        "math-t-0695",
-        "math-t-0698",
-        "math-t-0696",
-        "math-t-0703",
-        "math-t-0708"
-      ],
-      "references": [
-        {
-          "source_id": "CASELLA",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "6: Principles of Data Reduction · printed p. 271"
-        },
-        {
-          "source_id": "CASELLA",
-          "ref": "7",
-          "level": "toc_only",
-          "why": "7: Point Estimation · printed p. 311"
-        },
-        {
-          "source_id": "CASELLA",
-          "ref": "7",
-          "level": "inspected",
-          "why": "7: Point Estimation · printed p. 311"
-        },
-        {
-          "source_id": "CASELLA",
-          "ref": "6",
-          "level": "toc_only",
-          "why": "6: Principles of Data Reduction · printed p. 271"
-        }
-      ]
-    },
-    {
       "id": "mathematics:DISCRETE:3:4",
       "question": "How can I prove that no assignment or route satisfying a set of constraints exists?",
       "context": "A network cannot sustain sufficient throughput · How can combinatorial scale be compressed into manageable operators?",
@@ -5114,51 +4227,6 @@
           "ref": "6",
           "level": "toc_only",
           "why": "6: Flows · printed p. 155"
-        }
-      ]
-    },
-    {
-      "id": "mathematics:PROOF:0:2",
-      "question": "Can a proof show that something exists without telling me how to find it?",
-      "context": "It seems obvious something exists · Where does the mathematical argument require an additional hypothesis?",
-      "answer": [
-        "Maximality proofs need not provide a feasible algorithm."
-      ],
-      "target_ids": [
-        "MATH-FIXED"
-      ],
-      "term_ids": [
-        "math-t-0034",
-        "math-t-0035",
-        "math-t-0037",
-        "math-t-0518",
-        "math-t-0442",
-        "math-t-0376"
-      ],
-      "references": [
-        {
-          "source_id": "HALMOS-SET",
-          "ref": "15",
-          "level": "inspected",
-          "why": "15: The Axiom of Choice · printed p. 49"
-        },
-        {
-          "source_id": "HALMOS-SET",
-          "ref": "18",
-          "level": "inspected",
-          "why": "18: Transfinite Recursion · printed p. 58"
-        },
-        {
-          "source_id": "KREYSZIG",
-          "ref": "5.1",
-          "level": "inspected",
-          "why": "5.1: Banach Fixed Point Theorem · printed p. 299"
-        },
-        {
-          "source_id": "RUDIN",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "9: Functions of Several Variables · printed p. 190"
         }
       ]
     }
