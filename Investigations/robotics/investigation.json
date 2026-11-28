@@ -4054,7 +4054,7 @@
     {
       "id": "robotics:question:geometry",
       "entry": true,
-      "question": "How do bodies, joints and motion constraints fit together?",
+      "question": "Why can a robot know where it wants to go and still be unable to move there?",
       "context": "Distinguish representation, reachable configurations, feasible instantaneous velocities and dynamically achievable motion.",
       "target_ids": [
         "ROB-CURI-frames",
@@ -4147,7 +4147,7 @@
     {
       "id": "robotics:question:action",
       "entry": true,
-      "question": "How do plans become physically valid stable movements?",
+      "question": "Why can a robot follow a path on paper but fail when it tries to move?",
       "context": "Compose collision avoidance, timing, trajectory control, actuator dynamics and contact-mode choice.",
       "target_ids": [
         "ROB-CURI-path-v-speed",
@@ -4193,7 +4193,7 @@
     {
       "id": "robotics:question:flight",
       "entry": true,
-      "question": "How does a fixed-wing autonomous mission actually work?",
+      "question": "How could a fixed-wing aircraft find its way to a destination and fly there on its own?",
       "context": "Air/ground relative physics → trim → estimated flight state → inner loops → guidance/path manager → flight test envelope.",
       "target_ids": [
         "ROB-CURI-trim",
@@ -4235,7 +4235,7 @@
     {
       "id": "robotics:question:uncertainty",
       "entry": true,
-      "question": "How can uncertainty change what a robot should do next?",
+      "question": "When should a robot move somewhere just to find out more?",
       "context": "From recursive beliefs through alternative inference representations to information-seeking control and exploration.",
       "target_ids": [
         "ROB-CURI-distance",
@@ -4282,7 +4282,7 @@
     {
       "id": "robotics:question:manipulation",
       "entry": true,
-      "question": "How do robots move, grasp and assemble objects?",
+      "question": "How can a robot pick up and manipulate objects without knowing their exact shape or position?",
       "context": "Link joint reachability, spatial force propagation, force closure and compliant interaction.",
       "target_ids": [
         "ROB-CURI-build-rover",
@@ -4332,7 +4332,7 @@
     {
       "id": "robotics:question:diagnosis",
       "entry": true,
-      "question": "Why does an apparently correct robotics system fail?",
+      "question": "Why can a robot that works perfectly in simulation fail on the real machine?",
       "context": "Use mismatched predictions, observability, frame conventions, saturation, false correspondence, contact constraints, timing and recovery as competing explanations.",
       "target_ids": [
         "ROB-CURI-distance",
@@ -7552,7 +7552,7 @@
     },
     {
       "id": "robotics:GEOMETRY:0",
-      "question": "Check transform direction, frame ordering, units and timing",
+      "question": "Why can a robot reach for the wrong place even when the coordinate calculations look right?",
       "context": "The coordinate answer is wrong even though the math is right · How does robot geometry change the answer?",
       "answer": [
         "An inconsistent frame convention breaks calibration and commands."
@@ -7597,7 +7597,7 @@
     },
     {
       "id": "robotics:GEOMETRY:1",
-      "question": "Compare reachability, motion constraints and collision space",
+      "question": "Why can a robot reach a point but be unable to find a collision-free way to get there?",
       "context": "A robot can touch the target but cannot get there · How does robot geometry change the answer?",
       "answer": [
         "Separate algebraic IK from geometric and kinematic feasibility."
@@ -7655,7 +7655,7 @@
     },
     {
       "id": "robotics:GEOMETRY:2",
-      "question": "Check nonholonomic rolling or fixed-wing minimum-radius motion",
+      "question": "Why can't a wheeled robot or a fixed-wing aircraft simply move sideways?",
       "context": "Wheels or wings forbid a sideways shortcut · How does robot geometry change the answer?",
       "answer": [
         "The embodiment determines admissible paths."
@@ -7700,7 +7700,7 @@
     },
     {
       "id": "robotics:ESTIMATION:0",
-      "question": "Audit noise, calibration and Kalman assumptions",
+      "question": "Why can a robot become increasingly certain of the wrong position?",
       "context": "Sensors disagree, but there is one plausible pose · Why is the robot unsure where it is?",
       "answer": [
         "Local Gaussian filtering may be sufficient if modeling is credible."
@@ -7758,7 +7758,7 @@
     },
     {
       "id": "robotics:ESTIMATION:1",
-      "question": "Preserve multiple hypotheses with samples or a grid",
+      "question": "How can a robot keep several possible locations in mind at once?",
       "context": "Several locations look identical · Why is the robot unsure where it is?",
       "answer": [
         "A single Gaussian can prematurely rule out the right pose."
@@ -7803,7 +7803,7 @@
     },
     {
       "id": "robotics:ESTIMATION:2",
-      "question": "Recover globally rather than only track locally",
+      "question": "If I pick up a robot and move it, how can it find itself again?",
       "context": "Robot teleports or loses localization · Why is the robot unsure where it is?",
       "answer": [
         "Force global hypotheses or recovery behavior to re-enter."
@@ -7848,7 +7848,7 @@
     },
     {
       "id": "robotics:MAPPING:0",
-      "question": "Distinguish occupancy update from pose uncertainty",
+      "question": "How can a robot build a map if it is not sure where it is?",
       "context": "Each range scan seems believable but walls smear · Why does the map diverge or contradict the world?",
       "answer": [
         "Beam endpoints depend on uncertain pose and measurement model."
@@ -7893,7 +7893,7 @@
     },
     {
       "id": "robotics:MAPPING:1",
-      "question": "Investigate loop closure and association confidence",
+      "question": "How can a robot recognize a place it has visited before and correct its map?",
       "context": "The robot returns to the start but doesn't recognize it · Why does the map diverge or contradict the world?",
       "answer": [
         "The graph needs valid evidence that the two observations represent one place."
@@ -7939,7 +7939,7 @@
     },
     {
       "id": "robotics:MAPPING:2",
-      "question": "Test false correspondence and factorization assumptions",
+      "question": "What happens to a robot's map if it mistakes one place for another?",
       "context": "The map gets worse after an apparent loop closure · Why does the map diverge or contradict the world?",
       "answer": [
         "Backend optimization is not a detector of true identity."
@@ -7985,7 +7985,7 @@
     },
     {
       "id": "robotics:MOTION:0",
-      "question": "Examine Jacobian rank, singularity and rates",
+      "question": "Why can moving a robot's hand a little require enormous joint speeds?",
       "context": "Joint positions are valid but arm speeds explode · Why doesn't a feasible-looking motion work?",
       "answer": [
         "A kinematic solution can require unbounded rates or excessive torque."
@@ -8030,7 +8030,7 @@
     },
     {
       "id": "robotics:MOTION:1",
-      "question": "Expand geometry into C-space, then collision check",
+      "question": "How can a robot plan a route that accounts for the shape of its entire body?",
       "context": "The robot hits an obstacle despite a drawn free line · Why doesn't a feasible-looking motion work?",
       "answer": [
         "Path points must encode whole-body clearance."
@@ -8075,7 +8075,7 @@
     },
     {
       "id": "robotics:MOTION:2",
-      "question": "Separate geometric path, timing and vehicle curvature",
+      "question": "Why can a path be geometrically possible but impossible to follow at the desired speed?",
       "context": "The planned maneuver is too fast or tight · Why doesn't a feasible-looking motion work?",
       "answer": [
         "Speed and turn limits are different constraints on the same route."
@@ -8121,7 +8121,7 @@
     },
     {
       "id": "robotics:INTEGRATE:0",
-      "question": "Integrate delayed/noisy sensors, filtering, control and simulator",
+      "question": "How can a robot remain controllable when its sensors are noisy and delayed?",
       "context": "The ideal-state controller passes but full robot fails · How do I establish useful competence instead of an ideal-world demo?",
       "answer": [
         "Subcomponent correctness does not establish closed-loop task success."
@@ -8167,7 +8167,7 @@
     },
     {
       "id": "robotics:INTEGRATE:1",
-      "question": "Test trim, saturation, payload and disturbance sensitivity",
+      "question": "Why does adding a payload or a gust of wind make a previously stable robot fail?",
       "context": "The model works only at one nominal operating point · How do I establish useful competence instead of an ideal-world demo?",
       "answer": [
         "An operational envelope is more useful than one ideal pass."
@@ -8225,7 +8225,7 @@
     },
     {
       "id": "robotics:INTEGRATE:2",
-      "question": "Start with frames/dynamics/state estimation then one goal and one failure case",
+      "question": "What is the smallest experiment that would show whether my autonomous robot can work?",
       "context": "I want a minimal simulator that teaches transferable robotics · How do I establish useful competence instead of an ideal-world demo?",
       "answer": [
         "Build an integration boundary whose result can contradict your model."
@@ -8272,7 +8272,7 @@
     },
     {
       "id": "robotics:CONTROL:0",
-      "question": "Test actuator saturation, delay and plant models",
+      "question": "Why does a robot oscillate or stop tracking when its motors cannot deliver enough force?",
       "context": "Tracking fails when commands become large · Why does the robot wobble, overshoot or push too hard?",
       "answer": [
         "A commanded acceleration or angle may exceed physical authority."
@@ -8318,7 +8318,7 @@
     },
     {
       "id": "robotics:CONTROL:1",
-      "question": "Distinguish motion control from force/impedance control",
+      "question": "How can a robot press against an object without crushing it or losing contact?",
       "context": "The robot maintains pose but damages a contacted object · Why does the robot wobble, overshoot or push too hard?",
       "answer": [
         "Contact changes which variable should be imposed versus allowed to respond."
@@ -8363,7 +8363,7 @@
     },
     {
       "id": "robotics:CONTROL:2",
-      "question": "Check bandwidth separation and inner-loop recovery",
+      "question": "Why can asking a robot to change direction too quickly defeat an otherwise stable controller?",
       "context": "The outer controller works in isolation, not in flight · Why does the robot wobble, overshoot or push too hard?",
       "answer": [
         "The inner loop is a physical dependency, not a transparent actuator."
@@ -8408,7 +8408,7 @@
     },
     {
       "id": "robotics:FLIGHT:0",
-      "question": "Separate airspeed from ground speed and aerodynamic envelope",
+      "question": "Why can an aircraft be moving quickly over the ground and still be close to stalling?",
       "context": "Ground track looks fine but the wing loses lift · Why can an aircraft navigate correctly and still fail to fly?",
       "answer": [
         "Wind and airspeed, not GPS ground speed alone, determine dynamic pressure."
@@ -8466,7 +8466,7 @@
     },
     {
       "id": "robotics:FLIGHT:1",
-      "question": "Check trim, bank/turn constraints and cascaded control",
+      "question": "Why does turning an aircraft require more than pointing its nose toward the destination?",
       "context": "Course tracking fails during turns · Why can an aircraft navigate correctly and still fail to fly?",
       "answer": [
         "A geometric orbit must fit the aircraft's controllable turn envelope."
@@ -8524,7 +8524,7 @@
     },
     {
       "id": "robotics:FLIGHT:2",
-      "question": "Apply heading-constrained Dubins transition, not point-to-point chords",
+      "question": "How can a fixed-wing aircraft reach a waypoint with the right heading if it cannot turn sharply?",
       "context": "Waypoints are reached but path transitions are awkward · Why can an aircraft navigate correctly and still fail to fly?",
       "answer": [
         "A path manager must preserve turn feasibility."
@@ -8569,7 +8569,7 @@
     },
     {
       "id": "robotics:VISION:0",
-      "question": "Separate bearing/scale ambiguity from metric geolocation",
+      "question": "Why can a camera tell which direction an object lies in but not how far away it is?",
       "context": "A target moves in pixels yet range remains unknown · Why can a camera see a target but not know how far away it is?",
       "answer": [
         "A monocular projection needs extra geometry or scale information."
@@ -8614,7 +8614,7 @@
     },
     {
       "id": "robotics:VISION:1",
-      "question": "Check camera/gimbal extrinsics and timestamps",
+      "question": "Why can a moving camera point to the wrong place even when its image recognition is correct?",
       "context": "Images and body state disagree · Why can a camera see a target but not know how far away it is?",
       "answer": [
         "Changing frames or sensor delay can masquerade as moving targets."
@@ -8660,7 +8660,7 @@
     },
     {
       "id": "robotics:DECIDE:0",
-      "question": "Use a belief-state policy rather than a state-perfect path",
+      "question": "How can a robot choose its next move when it is unsure where it is?",
       "context": "A fast route may be dangerous because location is uncertain · When should an autonomous robot look, move or explore?",
       "answer": [
         "Information about hidden state is an action value."
@@ -8705,7 +8705,7 @@
     },
     {
       "id": "robotics:DECIDE:1",
-      "question": "Compare information gain against travel cost and mission risk",
+      "question": "When is it worth taking a detour to gather information rather than moving directly toward a goal?",
       "context": "The robot should learn before committing · When should an autonomous robot look, move or explore?",
       "answer": [
         "The best sensor action can differ from the shortest route."
@@ -8750,7 +8750,7 @@
     },
     {
       "id": "robotics:DECIDE:2",
-      "question": "Choose approximations under measurable belief/action cost",
+      "question": "How can a robot make a useful decision before it has computed every possible future?",
       "context": "Exhaustive planning is too slow · When should an autonomous robot look, move or explore?",
       "answer": [
         "Tractability and decision quality trade off."
@@ -8795,7 +8795,7 @@
     },
     {
       "id": "robotics:GEOMETRY:1:2",
-      "question": "Compare reachability, motion constraints and collision space",
+      "question": "Why can a robot reach a point but be unable to find a collision-free way to get there?",
       "context": "A robot can touch the target but cannot get there · How does robot geometry change the answer?",
       "answer": [
         "Separate algebraic IK from geometric and kinematic feasibility."
@@ -8851,7 +8851,7 @@
     },
     {
       "id": "robotics:ESTIMATION:0:2",
-      "question": "Audit noise, calibration and Kalman assumptions",
+      "question": "Why can a robot become increasingly certain of the wrong position?",
       "context": "Sensors disagree, but there is one plausible pose · Why is the robot unsure where it is?",
       "answer": [
         "Local Gaussian filtering may be sufficient if modeling is credible."
@@ -8938,7 +8938,7 @@
     },
     {
       "id": "robotics:MAPPING:0:2",
-      "question": "Distinguish occupancy update from pose uncertainty",
+      "question": "How can a robot build a map if it is not sure where it is?",
       "context": "Each range scan seems believable but walls smear · Why does the map diverge or contradict the world?",
       "answer": [
         "Beam endpoints depend on uncertain pose and measurement model."
@@ -8982,7 +8982,7 @@
     },
     {
       "id": "robotics:DECIDE:1:2",
-      "question": "Compare information gain against travel cost and mission risk",
+      "question": "When is it worth taking a detour to gather information rather than moving directly toward a goal?",
       "context": "The robot should learn before committing · When should an autonomous robot look, move or explore?",
       "answer": [
         "The best sensor action can differ from the shortest route."
@@ -9026,7 +9026,7 @@
     },
     {
       "id": "robotics:DECIDE:2:2",
-      "question": "Choose approximations under measurable belief/action cost",
+      "question": "How can a robot make a useful decision before it has computed every possible future?",
       "context": "Exhaustive planning is too slow · When should an autonomous robot look, move or explore?",
       "answer": [
         "Tractability and decision quality trade off."
@@ -9070,7 +9070,7 @@
     },
     {
       "id": "robotics:GEOMETRY:1:3",
-      "question": "Compare reachability, motion constraints and collision space",
+      "question": "Why can a robot reach a point but be unable to find a collision-free way to get there?",
       "context": "A robot can touch the target but cannot get there · How does robot geometry change the answer?",
       "answer": [
         "Separate algebraic IK from geometric and kinematic feasibility."
@@ -9127,7 +9127,7 @@
     },
     {
       "id": "robotics:GEOMETRY:2:2",
-      "question": "Check nonholonomic rolling or fixed-wing minimum-radius motion",
+      "question": "Why can't a wheeled robot or a fixed-wing aircraft simply move sideways?",
       "context": "Wheels or wings forbid a sideways shortcut · How does robot geometry change the answer?",
       "answer": [
         "The embodiment determines admissible paths."
@@ -9171,7 +9171,7 @@
     },
     {
       "id": "robotics:MOTION:1:2",
-      "question": "Expand geometry into C-space, then collision check",
+      "question": "How can a robot plan a route that accounts for the shape of its entire body?",
       "context": "The robot hits an obstacle despite a drawn free line · Why doesn't a feasible-looking motion work?",
       "answer": [
         "Path points must encode whole-body clearance."
@@ -9215,7 +9215,7 @@
     },
     {
       "id": "robotics:MOTION:2:2",
-      "question": "Separate geometric path, timing and vehicle curvature",
+      "question": "Why can a path be geometrically possible but impossible to follow at the desired speed?",
       "context": "The planned maneuver is too fast or tight · Why doesn't a feasible-looking motion work?",
       "answer": [
         "Speed and turn limits are different constraints on the same route."
@@ -9260,7 +9260,7 @@
     },
     {
       "id": "robotics:ESTIMATION:1:2",
-      "question": "Preserve multiple hypotheses with samples or a grid",
+      "question": "How can a robot keep several possible locations in mind at once?",
       "context": "Several locations look identical · Why is the robot unsure where it is?",
       "answer": [
         "A single Gaussian can prematurely rule out the right pose."
@@ -9304,7 +9304,7 @@
     },
     {
       "id": "robotics:ESTIMATION:2:2",
-      "question": "Recover globally rather than only track locally",
+      "question": "If I pick up a robot and move it, how can it find itself again?",
       "context": "Robot teleports or loses localization · Why is the robot unsure where it is?",
       "answer": [
         "Force global hypotheses or recovery behavior to re-enter."
@@ -9348,7 +9348,7 @@
     },
     {
       "id": "robotics:FLIGHT:2:2",
-      "question": "Apply heading-constrained Dubins transition, not point-to-point chords",
+      "question": "How can a fixed-wing aircraft reach a waypoint with the right heading if it cannot turn sharply?",
       "context": "Waypoints are reached but path transitions are awkward · Why can an aircraft navigate correctly and still fail to fly?",
       "answer": [
         "A path manager must preserve turn feasibility."
@@ -9392,7 +9392,7 @@
     },
     {
       "id": "robotics:CONTROL:0:2",
-      "question": "Test actuator saturation, delay and plant models",
+      "question": "Why does a robot oscillate or stop tracking when its motors cannot deliver enough force?",
       "context": "Tracking fails when commands become large · Why does the robot wobble, overshoot or push too hard?",
       "answer": [
         "A commanded acceleration or angle may exceed physical authority."
@@ -9437,7 +9437,7 @@
     },
     {
       "id": "robotics:MOTION:2:3",
-      "question": "Separate geometric path, timing and vehicle curvature",
+      "question": "Why can a path be geometrically possible but impossible to follow at the desired speed?",
       "context": "The planned maneuver is too fast or tight · Why doesn't a feasible-looking motion work?",
       "answer": [
         "Speed and turn limits are different constraints on the same route."
@@ -9481,7 +9481,7 @@
     },
     {
       "id": "robotics:CONTROL:0:3",
-      "question": "Test actuator saturation, delay and plant models",
+      "question": "Why does a robot oscillate or stop tracking when its motors cannot deliver enough force?",
       "context": "Tracking fails when commands become large · Why does the robot wobble, overshoot or push too hard?",
       "answer": [
         "A commanded acceleration or angle may exceed physical authority."
@@ -9525,7 +9525,7 @@
     },
     {
       "id": "robotics:CONTROL:1:2",
-      "question": "Distinguish motion control from force/impedance control",
+      "question": "How can a robot press against an object without crushing it or losing contact?",
       "context": "The robot maintains pose but damages a contacted object · Why does the robot wobble, overshoot or push too hard?",
       "answer": [
         "Contact changes which variable should be imposed versus allowed to respond."
