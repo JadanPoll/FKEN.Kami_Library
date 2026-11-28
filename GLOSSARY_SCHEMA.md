@@ -2,26 +2,17 @@
 
 Most domains have **one canonical `investigation.json` for evidence, questions and mechanisms** and **one adjacent `glossary.json` for persistent vocabulary identities**. Mathematics instead composes five family-owned files into a small root atlas; its glossary contains independent vocabulary, whether or not linked to an existing question. They are distinct data lifecycles: changing how a term is spelled or discovered should not copy or rewrite its technical explanations.
 
-| Domain | Vocabulary | Research |
-| --- | --- | --- |
-| Manufacturing | [glossary](Investigations/manufacturing-orientation/glossary.json) | [investigation](Investigations/manufacturing-orientation/investigation.json) |
-| Operating systems | [glossary](Investigations/operating-systems/glossary.json) | [investigation](Investigations/operating-systems/investigation.json) |
-| Human–AI collaboration | [glossary](Investigations/human-ai-symbiosis/glossary.json) | [investigation](Investigations/human-ai-symbiosis/investigation.json) |
-| FPGA / VLSI | [glossary](Investigations/digital-hardware-design/glossary.json) | [investigation](Investigations/digital-hardware-design/investigation.json) |
-| Robotics | [glossary](Investigations/robotics/glossary.json) | [investigation](Investigations/robotics/investigation.json) |
-| Mathematics | [glossary](Investigations/mathematics/glossary.json) | [investigation](Investigations/mathematics/investigation.json) |
-
 ## Contract
 
 A `glossary.json` owns the following properties:
 
 - `schema_version: "1.0"`, `domain_id`, `title`, `terms`, and optional `redirects`.
-- A term has a **permanent** `id`, preferred `label`, `aliases: []`, a retrieval `category`, and `related_ids: []`. Optional supplementary fields may be introduced only when they materially improve search or understanding.
+- A term has a **permanent** `id`, preferred `label`, optional `aliases`, an optional retrieval `category`, and optional `related_ids`. Optional supplementary fields may be introduced only when they materially improve search or understanding.
 - Term IDs, such as `dhw-t-0082` for **metastability** and `dhw-t-0080` for **clock-domain crossing**, are **opaque identities**, not hashes of a mutable display name. Renaming, reclassifying, reordering, adding or removing an alias **must not change the ID**.
 - `related_ids` means a **real, non-equivalent conceptual relation** (e.g. metastability relates to clock-domain crossing). Do not use it to merge distinct concepts into synonyms, or to imply that two phenomena share the same cause.
 - A true synonym or acronym belongs in the **same term's `aliases`**. If a former term is merged, keep its old ID as a `redirects` mapping to the survivor. Never reuse retired IDs for other meanings.
 - Domain IDs are namespaced. An OS **register** and an FPGA **register** need not be the same concept. Cross-domain relationships should be explicit and sense-aware rather than inferred from spelling.
-- Original [FKEN glossaries](https://github.com/JadanPoll/FKEN_Ecosystem/tree/main/Glossaries) are vocabulary seed sources, not another live dependency or second owner of the domain's terminology. Some seed-list groups describe related **different** words, not equivalent spellings.
+- Original [FKEN domain vocabularies](https://github.com/JadanPoll/FKEN.Ecosystem/tree/main/Domains) are vocabulary seed sources, not another live dependency or second owner of the domain's terminology. Some seed-list groups describe related **different** words, not equivalent spellings.
 
 A canonical `investigation.json` references these IDs with optional `term_ids: ["dhw-t-0082", "dhw-t-0080"]` on:
 

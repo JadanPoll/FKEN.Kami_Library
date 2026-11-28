@@ -6,89 +6,50 @@
       "id": "os-curiosities",
       "title": "Operating systems — Explore questions and investigations",
       "short_title": "Operating systems",
-      "shared_reader_id": "operating-systems",
-      "file": "Investigations/operating-systems/investigation.json",
-      "projection": {
-        "shape": "curiosities"
-      },
-      "glossary_file": "Investigations/operating-systems/glossary.json"
+      "file": "Investigations/operating-systems/investigation.json"
     },
     {
       "id": "manufacturing-curiosities",
       "title": "Manufacturing — Explore questions and question sets",
       "short_title": "Curiosities",
       "shared_reader_id": "manufacturing",
-      "file": "Investigations/manufacturing-orientation/investigation.json",
-      "projection": {
-        "shape": "curiosities"
-      },
-      "glossary_file": "Investigations/manufacturing-orientation/glossary.json"
+      "file": "Investigations/manufacturing-orientation/investigation.json"
     },
     {
       "id": "human-ai-curiosities",
       "title": "Human–AI collaboration — Explore questions and working examples",
       "short_title": "Human–AI collaboration",
-      "shared_reader_id": "human-ai-symbiosis",
-      "file": "Investigations/human-ai-symbiosis/investigation.json",
-      "projection": {
-        "shape": "curiosities"
-      },
-      "glossary_file": "Investigations/human-ai-symbiosis/glossary.json"
+      "file": "Investigations/human-ai-symbiosis/investigation.json"
     },
     {
       "id": "digital-hardware-curiosities",
       "title": "Digital hardware — Explore FPGA, Verilog and VLSI",
       "short_title": "FPGA & VLSI",
-      "shared_reader_id": "digital-hardware-design",
-      "file": "Investigations/digital-hardware-design/investigation.json",
-      "projection": {
-        "shape": "curiosities"
-      },
-      "glossary_file": "Investigations/digital-hardware-design/glossary.json"
+      "file": "Investigations/digital-hardware-design/investigation.json"
     },
     {
       "id": "neuromorphic-curiosities",
       "title": "Neuromorphic engineering — Explore physical neural computation",
       "short_title": "Neuromorphic engineering",
-      "shared_reader_id": "neuromorphic-engineering",
-      "file": "Investigations/neuromorphic-engineering/investigation.json",
-      "glossary_file": "Investigations/neuromorphic-engineering/glossary.json",
-      "projection": {
-        "shape": "curiosities"
-      }
+      "file": "Investigations/neuromorphic-engineering/investigation.json"
     },
     {
       "id": "electronics-curiosities",
       "title": "Electronics engineering — Explore circuits, power and signal integrity",
       "short_title": "Electronics engineering",
-      "shared_reader_id": "electronics-engineering",
-      "file": "Investigations/electronics-engineering/investigation.json",
-      "glossary_file": "Investigations/electronics-engineering/glossary.json",
-      "projection": {
-        "shape": "curiosities"
-      }
+      "file": "Investigations/electronics-engineering/investigation.json"
     },
     {
       "id": "robotics-curiosities",
       "title": "Robotics — Explore mechanisms, uncertainty and embodied autonomy",
       "short_title": "Robotics",
-      "shared_reader_id": "robotics",
-      "file": "Investigations/robotics/investigation.json",
-      "glossary_file": "Investigations/robotics/glossary.json",
-      "projection": {
-        "shape": "curiosities"
-      }
+      "file": "Investigations/robotics/investigation.json"
     },
     {
       "id": "mathematics-curiosities",
       "title": "Mathematics — Explore operational capabilities, proofs and conceptual investigations",
       "short_title": "Mathematics",
-      "shared_reader_id": "mathematics",
-      "file": "Investigations/mathematics/investigation.json",
-      "glossary_file": "Investigations/mathematics/glossary.json",
-      "projection": {
-        "shape": "curiosities"
-      }
+      "file": "Investigations/mathematics/investigation.json"
     },
     {
       "id": "mathematics-foundations-and-algebra",
@@ -149,12 +110,7 @@
       "id": "nvidia-ptx-curiosities",
       "title": "NVIDIA PTX — Explore GPU execution, memory and tensor computation",
       "short_title": "NVIDIA / PTX",
-      "shared_reader_id": "nvidia-ptx",
-      "file": "Investigations/nvidia-ptx/investigation.json",
-      "projection": {
-        "shape": "curiosities"
-      },
-      "glossary_file": "Investigations/nvidia-ptx/glossary.json"
+      "file": "Investigations/nvidia-ptx/investigation.json"
     }
   ]
 }

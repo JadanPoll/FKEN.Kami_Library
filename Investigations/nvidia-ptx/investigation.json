@@ -3950,10 +3950,6 @@
         "id": "PTX-CURI-PORT",
         "family_id": "execution",
         "question": "Why can the same GPU program survive a new generation of NVIDIA chips?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-PORT"
-        ],
         "target_ids": [
           "PTX-PORT"
         ],
@@ -3975,10 +3971,6 @@
         "id": "PTX-CURI-THREAD",
         "family_id": "execution",
         "question": "How do a million pixels get assigned to GPU threads without a million separate programs?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-THREAD"
-        ],
         "target_ids": [
           "PTX-THREAD"
         ],
@@ -4000,10 +3992,6 @@
         "id": "PTX-CURI-DIVERGE",
         "family_id": "execution",
         "question": "What happens when half the threads in a warp take a different branch?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-DIVERGE"
-        ],
         "target_ids": [
           "PTX-DIVERGE"
         ],
@@ -4025,10 +4013,6 @@
         "id": "PTX-CURI-REG",
         "family_id": "execution",
         "question": "Why can giving each GPU thread more temporary variables make the whole kernel slower?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-REG"
-        ],
         "target_ids": [
           "PTX-REG"
         ],
@@ -4049,10 +4033,6 @@
         "id": "PTX-CURI-ADDR",
         "family_id": "memory",
         "question": "Can the same pointer refer to global memory in one call and shared memory in another?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-ADDR"
-        ],
         "target_ids": [
           "PTX-ADDR"
         ],
@@ -4075,10 +4055,6 @@
         "id": "PTX-CURI-LAYOUT",
         "family_id": "memory",
         "question": "Why can reading the same matrix sideways be much slower than reading it row by row?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-LAYOUT"
-        ],
         "target_ids": [
           "PTX-LAYOUT"
         ],
@@ -4100,10 +4076,6 @@
         "id": "PTX-CURI-CACHE",
         "family_id": "memory",
         "question": "Can I fix a stale GPU read by changing the cache modifier on a load?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-CACHE"
-        ],
         "target_ids": [
           "PTX-CACHE"
         ],
@@ -4124,10 +4096,6 @@
         "id": "PTX-CURI-TENSOR",
         "family_id": "memory",
         "question": "Could a GPU fetch a whole convolution window without every thread computing its own addresses?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-TENSOR"
-        ],
         "target_ids": [
           "PTX-TENSOR"
         ],
@@ -4150,10 +4118,6 @@
         "id": "PTX-CURI-SHUFFLE",
         "family_id": "communication",
         "question": "Can 32 threads sum their numbers without writing them all into shared memory?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-SHUFFLE"
-        ],
         "target_ids": [
           "PTX-SHUFFLE"
         ],
@@ -4174,10 +4138,6 @@
         "id": "PTX-CURI-HIST",
         "family_id": "communication",
         "question": "What happens if a thousand threads try to increment the same histogram bin?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-HIST"
-        ],
         "target_ids": [
           "PTX-HIST"
         ],
@@ -4198,10 +4158,6 @@
         "id": "PTX-CURI-ORDER",
         "family_id": "communication",
         "question": "How can a GPU thread know that another thread's data is actually ready?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-ORDER"
-        ],
         "target_ids": [
           "PTX-ORDER"
         ],
@@ -4224,10 +4180,6 @@
         "id": "PTX-CURI-NUM",
         "family_id": "arithmetic",
         "question": "Why can two GPUs produce slightly different answers to the same dot product?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-NUM"
-        ],
         "target_ids": [
           "PTX-NUM"
         ],
@@ -4250,10 +4202,6 @@
         "id": "PTX-CURI-PIPE",
         "family_id": "pipeline",
         "question": "Can the GPU load tomorrow's tile while it computes today's tile?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-PIPE"
-        ],
         "target_ids": [
           "PTX-PIPE"
         ],
@@ -4275,10 +4223,6 @@
         "id": "PTX-CURI-MMA",
         "family_id": "pipeline",
         "question": "How can one matrix multiply instruction involve dozens of threads?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-MMA"
-        ],
         "target_ids": [
           "PTX-MMA"
         ],
@@ -4302,10 +4246,6 @@
         "id": "PTX-CURI-SPARSE",
         "family_id": "pipeline",
         "question": "Can a GPU avoid multiplying by zeros without becoming slower from bookkeeping?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-SPARSE"
-        ],
         "target_ids": [
           "PTX-SPARSE"
         ],
@@ -4326,12 +4266,6 @@
         "id": "PTX-TACIT-TRANSPOSE",
         "family_id": "memory",
         "question": "My image processing pipeline needs a fast transpose of a 4097 × 4099 float image. How do I make reads and writes efficient without corrupting the edges?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-LAYOUT",
-          "PTX-ROUTE-THREAD",
-          "PTX-ROUTE-ADDR"
-        ],
         "target_ids": [
           "PTX-LAYOUT",
           "PTX-THREAD",
@@ -4370,12 +4304,6 @@
         "id": "PTX-TACIT-HISTOGRAM",
         "family_id": "communication",
         "question": "A live vision histogram is fast on random images but stalls when a frame is nearly one color. How would I redesign it?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-HIST",
-          "PTX-ROUTE-SHUFFLE",
-          "PTX-ROUTE-ORDER"
-        ],
         "target_ids": [
           "PTX-HIST",
           "PTX-SHUFFLE",
@@ -4411,13 +4339,6 @@
         "id": "PTX-TACIT-PIPELINE",
         "family_id": "pipeline",
         "question": "My tiled GEMM spends as long loading data as multiplying it. Can I keep its arithmetic unit busy?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-PIPE",
-          "PTX-ROUTE-MMA",
-          "PTX-ROUTE-LAYOUT",
-          "PTX-ROUTE-REG"
-        ],
         "target_ids": [
           "PTX-PIPE",
           "PTX-MMA",
@@ -4462,12 +4383,6 @@
         "id": "PTX-TACIT-MAILBOX",
         "family_id": "communication",
         "question": "Can one GPU block publish a work item to another without the consumer ever reading half-written data?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-ORDER",
-          "PTX-ROUTE-CACHE",
-          "PTX-ROUTE-HIST"
-        ],
         "target_ids": [
           "PTX-ORDER",
           "PTX-CACHE",
@@ -4501,12 +4416,6 @@
         "id": "PTX-TACIT-PRECISION",
         "family_id": "arithmetic",
         "question": "I want a smaller, faster matrix kernel without losing an application's numerical accuracy. How do I choose the precision?",
-        "aliases": [],
-        "bridge_ids": [
-          "PTX-ROUTE-NUM",
-          "PTX-ROUTE-MMA",
-          "PTX-ROUTE-SPARSE"
-        ],
         "target_ids": [
           "PTX-NUM",
           "PTX-MMA",
@@ -4551,7 +4460,6 @@
       "question": "How do we turn parallel work into correct, efficient GPU machine code?",
       "status": "active_question",
       "evidence_status": "active_question",
-      "source_sections": [],
       "term_ids": [],
       "mechanism_explanation": "Separate the virtual-machine contract, execution geometry, memory movement, communication, arithmetic and target-specific accelerator paths."
     },
@@ -4563,7 +4471,14 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "PTX is a contract between code generators and the target-specific compiler, not the binary instruction stream the GPU executes. A compiler can emit virtual registers, arithmetic and memory operations, then another stage chooses native instructions and physical registers for a particular target. That is why a PTX listing is valuable even when the final machine code looks different.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0001",
+        "ptx-t-0002",
+        "ptx-t-0003",
+        "ptx-t-0004",
+        "ptx-t-0005"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "1.2",
@@ -4594,13 +4509,6 @@
           "level": "toc_only",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0001",
-        "ptx-t-0002",
-        "ptx-t-0003",
-        "ptx-t-0004",
-        "ptx-t-0005"
       ]
     },
     {
@@ -4611,7 +4519,14 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "Each thread runs the same kernel but reads its position in the launch hierarchy. In a one-dimensional launch, i = blockIdx.x × blockDim.x + threadIdx.x; in PTX the corresponding registers are %ctaid.x, %ntid.x and %tid.x. For 1,000 pixels with blocks of 256, four blocks cover 1,024 positions; guard i < 1000 so the surplus threads do not touch invalid pixels.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0006",
+        "ptx-t-0007",
+        "ptx-t-0008",
+        "ptx-t-0014",
+        "ptx-t-0009"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "2.2",
@@ -4672,13 +4587,6 @@
           "level": "toc_only",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0006",
-        "ptx-t-0007",
-        "ptx-t-0008",
-        "ptx-t-0014",
-        "ptx-t-0009"
       ]
     },
     {
@@ -4689,7 +4597,14 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "Picture 32 lanes thresholding pixels. If sixteen take an expensive branch and sixteen do not, SIMT hardware may issue instructions for different active subsets; useful work per issued instruction can fall. Predication expresses conditional execution without necessarily branching, but does not make disabled lanes perform useful work.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0009",
+        "ptx-t-0010",
+        "ptx-t-0012",
+        "ptx-t-0013",
+        "ptx-t-0011"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "3.1",
@@ -4730,13 +4645,6 @@
           "level": "toc_only",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0009",
-        "ptx-t-0010",
-        "ptx-t-0012",
-        "ptx-t-0013",
-        "ptx-t-0011"
       ]
     },
     {
@@ -4747,7 +4655,13 @@
       "status": "source_indexed",
       "evidence_status": "toc_lead_only",
       "mechanism_explanation": "PTX registers are virtual. The native compiler allocates finite physical registers; a kernel that needs many live values per thread can limit how many warps reside on an SM. If values spill, accesses to thread-private local memory can add traffic. More registers can also remove recomputation or enable reuse, so reducing register count is not automatically beneficial.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0016",
+        "ptx-t-0017",
+        "ptx-t-0022",
+        "ptx-t-0025"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "5.1.1",
@@ -4788,12 +4702,6 @@
           "level": "toc_only",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0016",
-        "ptx-t-0017",
-        "ptx-t-0022",
-        "ptx-t-0025"
       ]
     },
     {
@@ -4804,7 +4712,15 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "PTX has explicit state spaces as well as generic addresses. Generic addressing maps ranges of addresses to different state spaces; cvta can convert between generic and state-space representations when the address belongs to that space. This makes generic device functions possible while preserving the option to use specific load/store operations.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0026",
+        "ptx-t-0027",
+        "ptx-t-0020",
+        "ptx-t-0021",
+        "ptx-t-0022",
+        "ptx-t-0024"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "5.1",
@@ -4835,14 +4751,6 @@
           "level": "inspected",
           "locator_level": "inspected"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0026",
-        "ptx-t-0027",
-        "ptx-t-0020",
-        "ptx-t-0021",
-        "ptx-t-0022",
-        "ptx-t-0024"
       ]
     },
     {
@@ -4853,7 +4761,14 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "The computation may be identical while addresses presented by neighboring lanes differ. With row-major 32-bit elements, adjacent lanes reading adjacent columns access a compact 128-byte span; reading down a column with a wide row stride scatters addresses. The precise global transaction count depends on the hardware and alignment.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0030",
+        "ptx-t-0031",
+        "ptx-t-0028",
+        "ptx-t-0034",
+        "ptx-t-0032"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "2.3",
@@ -4904,13 +4819,6 @@
           "level": "inspected",
           "locator_level": "inspected"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0030",
-        "ptx-t-0031",
-        "ptx-t-0028",
-        "ptx-t-0034",
-        "ptx-t-0032"
       ]
     },
     {
@@ -4921,7 +4829,13 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "Cache modifiers express performance preferences, not a new memory-consistency contract. A producer writing a payload and then a flag needs an appropriate release/acquire relationship with the consumer, including compatible scope and an observation of the published flag. Changing .ca to .cg is not a general correctness fix.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0032",
+        "ptx-t-0048",
+        "ptx-t-0049",
+        "ptx-t-0054"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.1",
@@ -4952,12 +4866,6 @@
           "level": "toc_only",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0032",
-        "ptx-t-0048",
-        "ptx-t-0049",
-        "ptx-t-0054"
       ]
     },
     {
@@ -4968,7 +4876,15 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "Tensor maps describe multidimensional data, including layout and supported access parameters. Tensor copy operations can express a tile or an im2col-style view, so the movement operation can generate a structured set of addresses rather than relying on every consumer to calculate its own scalar load.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0033",
+        "ptx-t-0035",
+        "ptx-t-0036",
+        "ptx-t-0037",
+        "ptx-t-0034",
+        "ptx-t-0077"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "5.5.3",
@@ -5019,14 +4935,6 @@
           "level": "inspected",
           "locator_level": "inspected"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0033",
-        "ptx-t-0035",
-        "ptx-t-0036",
-        "ptx-t-0037",
-        "ptx-t-0034",
-        "ptx-t-0077"
       ]
     },
     {
@@ -5037,7 +4945,13 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "Within a full warp, each lane can exchange register values through shfl.sync. To sum 32 numbers, use offsets 16, 8, 4, 2 and 1 with downward shuffles and add only valid partner values. Lane zero then holds the total. The data moves between lane registers without the programmer staging every step in shared memory.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0040",
+        "ptx-t-0015",
+        "ptx-t-0013",
+        "ptx-t-0043"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.6",
@@ -5058,12 +4972,6 @@
           "level": "inspected",
           "locator_level": "inspected"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0040",
-        "ptx-t-0015",
-        "ptx-t-0013",
-        "ptx-t-0043"
       ]
     },
     {
@@ -5074,7 +4982,13 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "A read-add-write sequence can lose updates when two threads read the same old count. An atomic add makes the update indivisible at the required scope. Correctness does not eliminate contention: a popular bin is still a shared destination.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0046",
+        "ptx-t-0042",
+        "ptx-t-0021",
+        "ptx-t-0047"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.13.5",
@@ -5115,12 +5029,6 @@
           "level": "inspected",
           "locator_level": "inspected"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0046",
-        "ptx-t-0042",
-        "ptx-t-0021",
-        "ptx-t-0047"
       ]
     },
     {
@@ -5131,7 +5039,15 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "A flag is not enough merely because its source-code write follows the payload write. A release operation on the flag and a compatible acquire observing the publication establish the required ordering in the specified scope, assuming the other memory-model conditions hold. A .cta scope is insufficient for unrelated CTAs.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0047",
+        "ptx-t-0048",
+        "ptx-t-0049",
+        "ptx-t-0050",
+        "ptx-t-0053",
+        "ptx-t-0051"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "8.5",
@@ -5202,14 +5118,6 @@
           "level": "toc_only",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0047",
-        "ptx-t-0048",
-        "ptx-t-0049",
-        "ptx-t-0050",
-        "ptx-t-0053",
-        "ptx-t-0051"
       ]
     },
     {
@@ -5220,7 +5128,15 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "Floating-point addition is not associative. A parallel reduction changes grouping, and fused multiply-add rounds the combined product and sum once rather than rounding two separate operations. Lower-precision inputs, accumulator format, subnormal handling and conversion modes can further change results.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0058",
+        "ptx-t-0059",
+        "ptx-t-0060",
+        "ptx-t-0061",
+        "ptx-t-0072",
+        "ptx-t-0067"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "5.2.3",
@@ -5271,14 +5187,6 @@
           "level": "toc_only",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0058",
-        "ptx-t-0059",
-        "ptx-t-0060",
-        "ptx-t-0061",
-        "ptx-t-0072",
-        "ptx-t-0067"
       ]
     },
     {
@@ -5289,7 +5197,14 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "An asynchronous copy starts a transfer while the issuing thread continues. Two disjoint buffers let computation consume tile k while a transfer fills tile k+1. In an ideal steady state, per-tile time approaches max(copy time, compute time) rather than their sum.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0075",
+        "ptx-t-0076",
+        "ptx-t-0052",
+        "ptx-t-0080",
+        "ptx-t-0079"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.9.25",
@@ -5320,13 +5235,6 @@
           "level": "toc_only",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0075",
-        "ptx-t-0076",
-        "ptx-t-0052",
-        "ptx-t-0080",
-        "ptx-t-0079"
       ]
     },
     {
@@ -5337,7 +5245,16 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "A matrix instruction is a collective contract: participating lanes hold defined fragments of input and accumulator matrices, or use the prescribed shared/tensor-memory descriptors. Together they issue an operation corresponding to D = A×B+C. The arrangement of values across lanes matters; a lane does not necessarily own a full output row.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0081",
+        "ptx-t-0089",
+        "ptx-t-0083",
+        "ptx-t-0086",
+        "ptx-t-0087",
+        "ptx-t-0088",
+        "ptx-t-0090"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.14.5",
@@ -5378,15 +5295,6 @@
           "level": "inspected",
           "locator_level": "inspected"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0081",
-        "ptx-t-0089",
-        "ptx-t-0083",
-        "ptx-t-0086",
-        "ptx-t-0087",
-        "ptx-t-0088",
-        "ptx-t-0090"
       ]
     },
     {
@@ -5397,7 +5305,13 @@
       "status": "source_indexed",
       "evidence_status": "source_section_inspected",
       "mechanism_explanation": "Sparse matrix acceleration depends on the representation. The sparse MMA family expects a supported structured sparsity pattern and associated metadata; arbitrary zeros in a dense array do not automatically make the instruction skip work. Compressing the supported operand and supplying position metadata allows the instruction to reconstruct the intended products.",
-      "source_sections": [
+      "term_ids": [
+        "ptx-t-0085",
+        "ptx-t-0089",
+        "ptx-t-0073",
+        "ptx-t-0072"
+      ],
+      "references": [
         {
           "source_id": "PTX-9.2",
           "ref": "9.7.14.6",
@@ -5418,425 +5332,9 @@
           "level": "toc_only",
           "locator_level": "toc_only"
         }
-      ],
-      "term_ids": [
-        "ptx-t-0085",
-        "ptx-t-0089",
-        "ptx-t-0073",
-        "ptx-t-0072"
       ]
     }
   ],
-  "navigation_bridges": [
-    {
-      "id": "PTX-ROUTE-PORT",
-      "question": "Virtual ISA and native target compatibility",
-      "choices": [
-        {
-          "label": "Virtual ISA and native target compatibility",
-          "technical_title": "Virtual ISA and native target compatibility",
-          "targets": [
-            "PTX-PORT"
-          ],
-          "term_ids": [
-            "ptx-t-0001",
-            "ptx-t-0002",
-            "ptx-t-0003",
-            "ptx-t-0004",
-            "ptx-t-0005"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0001",
-        "ptx-t-0002",
-        "ptx-t-0003",
-        "ptx-t-0004",
-        "ptx-t-0005"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-THREAD",
-      "question": "Thread coordinates and launch hierarchy",
-      "choices": [
-        {
-          "label": "Thread coordinates and launch hierarchy",
-          "technical_title": "Thread coordinates and launch hierarchy",
-          "targets": [
-            "PTX-THREAD"
-          ],
-          "term_ids": [
-            "ptx-t-0006",
-            "ptx-t-0007",
-            "ptx-t-0008",
-            "ptx-t-0014",
-            "ptx-t-0009"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0006",
-        "ptx-t-0007",
-        "ptx-t-0008",
-        "ptx-t-0014",
-        "ptx-t-0009"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-DIVERGE",
-      "question": "SIMT, predication and divergence",
-      "choices": [
-        {
-          "label": "SIMT, predication and divergence",
-          "technical_title": "SIMT, predication and divergence",
-          "targets": [
-            "PTX-DIVERGE"
-          ],
-          "term_ids": [
-            "ptx-t-0009",
-            "ptx-t-0010",
-            "ptx-t-0012",
-            "ptx-t-0013",
-            "ptx-t-0011"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0009",
-        "ptx-t-0010",
-        "ptx-t-0012",
-        "ptx-t-0013",
-        "ptx-t-0011"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-REG",
-      "question": "Virtual registers and allocation limits",
-      "choices": [
-        {
-          "label": "Virtual registers and allocation limits",
-          "technical_title": "Virtual registers and allocation limits",
-          "targets": [
-            "PTX-REG"
-          ],
-          "term_ids": [
-            "ptx-t-0016",
-            "ptx-t-0017",
-            "ptx-t-0022",
-            "ptx-t-0025"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0016",
-        "ptx-t-0017",
-        "ptx-t-0022",
-        "ptx-t-0025"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-ADDR",
-      "question": "State spaces and generic addressing",
-      "choices": [
-        {
-          "label": "State spaces and generic addressing",
-          "technical_title": "State spaces and generic addressing",
-          "targets": [
-            "PTX-ADDR"
-          ],
-          "term_ids": [
-            "ptx-t-0026",
-            "ptx-t-0027",
-            "ptx-t-0020",
-            "ptx-t-0021",
-            "ptx-t-0022",
-            "ptx-t-0024"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0026",
-        "ptx-t-0027",
-        "ptx-t-0020",
-        "ptx-t-0021",
-        "ptx-t-0022",
-        "ptx-t-0024"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-LAYOUT",
-      "question": "Memory access layout and tile staging",
-      "choices": [
-        {
-          "label": "Memory access layout and tile staging",
-          "technical_title": "Memory access layout and tile staging",
-          "targets": [
-            "PTX-LAYOUT"
-          ],
-          "term_ids": [
-            "ptx-t-0030",
-            "ptx-t-0031",
-            "ptx-t-0028",
-            "ptx-t-0034",
-            "ptx-t-0032"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0030",
-        "ptx-t-0031",
-        "ptx-t-0028",
-        "ptx-t-0034",
-        "ptx-t-0032"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-CACHE",
-      "question": "Cache hints versus ordering guarantees",
-      "choices": [
-        {
-          "label": "Cache hints versus ordering guarantees",
-          "technical_title": "Cache hints versus ordering guarantees",
-          "targets": [
-            "PTX-CACHE"
-          ],
-          "term_ids": [
-            "ptx-t-0032",
-            "ptx-t-0048",
-            "ptx-t-0049",
-            "ptx-t-0054"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0032",
-        "ptx-t-0048",
-        "ptx-t-0049",
-        "ptx-t-0054"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-TENSOR",
-      "question": "Tensor descriptors and structured transfers",
-      "choices": [
-        {
-          "label": "Tensor descriptors and structured transfers",
-          "technical_title": "Tensor descriptors and structured transfers",
-          "targets": [
-            "PTX-TENSOR"
-          ],
-          "term_ids": [
-            "ptx-t-0033",
-            "ptx-t-0035",
-            "ptx-t-0036",
-            "ptx-t-0037",
-            "ptx-t-0034",
-            "ptx-t-0077"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0033",
-        "ptx-t-0035",
-        "ptx-t-0036",
-        "ptx-t-0037",
-        "ptx-t-0034",
-        "ptx-t-0077"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-SHUFFLE",
-      "question": "Register exchange across warp lanes",
-      "choices": [
-        {
-          "label": "Register exchange across warp lanes",
-          "technical_title": "Register exchange across warp lanes",
-          "targets": [
-            "PTX-SHUFFLE"
-          ],
-          "term_ids": [
-            "ptx-t-0040",
-            "ptx-t-0015",
-            "ptx-t-0013",
-            "ptx-t-0043"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0040",
-        "ptx-t-0015",
-        "ptx-t-0013",
-        "ptx-t-0043"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-HIST",
-      "question": "Atomics, matching lanes and local aggregation",
-      "choices": [
-        {
-          "label": "Atomics, matching lanes and local aggregation",
-          "technical_title": "Atomics, matching lanes and local aggregation",
-          "targets": [
-            "PTX-HIST"
-          ],
-          "term_ids": [
-            "ptx-t-0046",
-            "ptx-t-0042",
-            "ptx-t-0021",
-            "ptx-t-0047"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0046",
-        "ptx-t-0042",
-        "ptx-t-0021",
-        "ptx-t-0047"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-ORDER",
-      "question": "Publication, scope and memory ordering",
-      "choices": [
-        {
-          "label": "Publication, scope and memory ordering",
-          "technical_title": "Publication, scope and memory ordering",
-          "targets": [
-            "PTX-ORDER"
-          ],
-          "term_ids": [
-            "ptx-t-0047",
-            "ptx-t-0048",
-            "ptx-t-0049",
-            "ptx-t-0050",
-            "ptx-t-0053",
-            "ptx-t-0051"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0047",
-        "ptx-t-0048",
-        "ptx-t-0049",
-        "ptx-t-0050",
-        "ptx-t-0053",
-        "ptx-t-0051"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-NUM",
-      "question": "Floating-point format and rounding semantics",
-      "choices": [
-        {
-          "label": "Floating-point format and rounding semantics",
-          "technical_title": "Floating-point format and rounding semantics",
-          "targets": [
-            "PTX-NUM"
-          ],
-          "term_ids": [
-            "ptx-t-0058",
-            "ptx-t-0059",
-            "ptx-t-0060",
-            "ptx-t-0061",
-            "ptx-t-0072",
-            "ptx-t-0067"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0058",
-        "ptx-t-0059",
-        "ptx-t-0060",
-        "ptx-t-0061",
-        "ptx-t-0072",
-        "ptx-t-0067"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-PIPE",
-      "question": "Asynchronous transfer completion and buffer ownership",
-      "choices": [
-        {
-          "label": "Asynchronous transfer completion and buffer ownership",
-          "technical_title": "Asynchronous transfer completion and buffer ownership",
-          "targets": [
-            "PTX-PIPE"
-          ],
-          "term_ids": [
-            "ptx-t-0075",
-            "ptx-t-0076",
-            "ptx-t-0052",
-            "ptx-t-0080",
-            "ptx-t-0079"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0075",
-        "ptx-t-0076",
-        "ptx-t-0052",
-        "ptx-t-0080",
-        "ptx-t-0079"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-MMA",
-      "question": "Matrix fragments and target-specific tensor interfaces",
-      "choices": [
-        {
-          "label": "Matrix fragments and target-specific tensor interfaces",
-          "technical_title": "Matrix fragments and target-specific tensor interfaces",
-          "targets": [
-            "PTX-MMA"
-          ],
-          "term_ids": [
-            "ptx-t-0081",
-            "ptx-t-0089",
-            "ptx-t-0083",
-            "ptx-t-0086",
-            "ptx-t-0087",
-            "ptx-t-0088",
-            "ptx-t-0090"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0081",
-        "ptx-t-0089",
-        "ptx-t-0083",
-        "ptx-t-0086",
-        "ptx-t-0087",
-        "ptx-t-0088",
-        "ptx-t-0090"
-      ]
-    },
-    {
-      "id": "PTX-ROUTE-SPARSE",
-      "question": "Structured sparsity and metadata",
-      "choices": [
-        {
-          "label": "Structured sparsity and metadata",
-          "technical_title": "Structured sparsity and metadata",
-          "targets": [
-            "PTX-SPARSE"
-          ],
-          "term_ids": [
-            "ptx-t-0085",
-            "ptx-t-0089",
-            "ptx-t-0073",
-            "ptx-t-0072"
-          ]
-        }
-      ],
-      "term_ids": [
-        "ptx-t-0085",
-        "ptx-t-0089",
-        "ptx-t-0073",
-        "ptx-t-0072"
-      ]
-    }
-  ],
-  "relations": [],
   "source_coverage": {
     "PTX-9.2": "473 printed TOC entries; article routes point to numbered sections, with selected extracted body passages inspected and other routes marked TOC-only. PTX specifies semantics, not target-specific performance or measured challenge results."
   },
