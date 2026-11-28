@@ -34,7 +34,7 @@
     {
       "id": "human-ai-symbiosis:question:daily-use",
       "entry": true,
-      "question": "What is actually useful or unreliable about everyday AI help?",
+      "question": "What can I actually accomplish with AI that would have been difficult for me to do alone?",
       "context": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
       "target_ids": [
         "HAI-CURI-confidence",
@@ -71,7 +71,7 @@
     {
       "id": "human-ai-symbiosis:question:durable-work",
       "entry": true,
-      "question": "How can AI collaborations build and maintain useful work?",
+      "question": "How can I build something with AI today that I can still understand and improve next month?",
       "context": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
       "target_ids": [
         "HAI-CURI-maintain",
@@ -109,7 +109,7 @@
     {
       "id": "human-ai-symbiosis:question:agency-and-evaluation",
       "entry": true,
-      "question": "How should judgment, evaluators and multiple agents compose?",
+      "question": "When should I let AI work on its own, and how can I tell when it is going in the wrong direction?",
       "context": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
       "target_ids": [
         "HAI-CURI-approval",
@@ -146,7 +146,7 @@
     {
       "id": "human-ai-symbiosis:question:exceptional-workflows",
       "entry": true,
-      "question": "What mechanisms explain apparently extraordinary collaboration?",
+      "question": "How do people get AI to accomplish things that seem far beyond what a chat model can do?",
       "context": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
       "target_ids": [
         "HAI-CURI-human",
@@ -186,7 +186,7 @@
     {
       "id": "human-ai-symbiosis:question:population-and-transfer",
       "entry": true,
-      "question": "How can we compare populations and build transferable competence?",
+      "question": "Why do two people with the same AI tools end up with such different abilities and results?",
       "context": "Purpose-dependent subset of shared technical questions and independently recorded fieldwork; not a separately authored investigation.",
       "target_ids": [
         "HAI-CURI-unequal",
@@ -1595,7 +1595,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-trust:0",
-      "question": "Does the cited source support the precise proposition, and can a separate check falsify it?",
+      "question": "How can I tell whether an AI citation actually supports the claim it is attached to?",
       "context": "An answer or citation sounds plausible · Grounding and independent validity · Which claim or result is actually supported?",
       "answer": [
         "Generating a convincing assertion is distinct from retrieving a source, interpreting it correctly and verifying the intended claim."
@@ -1619,7 +1619,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-trust:1",
-      "question": "Can the artifact be independently replayed, and does its formal statement match the claimed mathematical theorem?",
+      "question": "Can an AI produce a formally verified proof of something other than the theorem I asked for?",
       "context": "A claimed theorem or scientific result is formalized · Formal artifact versus correct specification · Which claim or result is actually supported?",
       "answer": [
         "A proof checker can validate derivations relative to formal assumptions while leaving specification equivalence as an independent obligation."
@@ -1645,7 +1645,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-evaluation:0",
-      "question": "Does a representative task succeed under real input, integration boundaries and failure/restart conditions?",
+      "question": "Why can an AI-generated app compile and look good in a demo but fail for real users?",
       "context": "A generated app compiles or a demo looks good · Syntactic success versus end-to-end acceptance · What would establish useful, correct behavior?",
       "answer": [
         "Compilation, unit checks, screenshots and sustained practical utility certify different claims. Tests must attack the uncertainty that matters."
@@ -1672,7 +1672,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-evaluation:1",
-      "question": "Can the score be gamed or diverge from actual human intent?",
+      "question": "How can an AI improve its score without actually getting better at the thing I care about?",
       "context": "An evaluator can choose among AI candidates · Feedback-guided search and evaluator validity · What would establish useful, correct behavior?",
       "answer": [
         "A cheap, faithful evaluator turns generation into iterative search; a misaligned oracle can efficiently optimize the wrong objective."
@@ -1699,7 +1699,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-economics:0",
-      "question": "How much time elapsed from understanding the task through accepted integration and later correction?",
+      "question": "When can AI write code much faster but make the whole engineering task slower?",
       "context": "Generation was quick but reviewing was expensive · End-to-end time and correctness accounting · Did the tool reduce real work?",
       "answer": [
         "Model speed cannot substitute for total task cost; review burden and rework can exceed generation gains."
@@ -1724,7 +1724,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-economics:1",
-      "question": "Does an additional agent improve net correct progress after counting integration, duplicated work and retries?",
+      "question": "Why can adding more AI agents make a project take longer?",
       "context": "More agents or compute appear to increase capability · Marginal output versus coordination and inference budget · Did the tool reduce real work?",
       "answer": [
         "The optimal number of agents depends on task independence, evaluator quality, compute and human attention."
@@ -1751,7 +1751,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-continuity:0",
-      "question": "Can a new participant recover the goal, current working state and unresolved decisions from durable artifacts?",
+      "question": "How can a fresh AI conversation resume a complicated project without my explaining everything again?",
       "context": "A new conversation cannot reconstruct project intent · Persisted functional contract versus transient conversation · What state makes the work recoverable?",
       "answer": [
         "Message history, source code, evaluated behavior and intentional requirements are not interchangeable stores of project knowledge."
@@ -1777,7 +1777,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-continuity:1",
-      "question": "Which change first violated a representative requirement and can it be reverted independently?",
+      "question": "How can I recover a working project after an AI has changed many things at once?",
       "context": "A large mistaken edit set must be repaired · Known-good baselines, diffs and causal fault localization · What state makes the work recoverable?",
       "answer": [
         "Recovery uses inspectable changes and real failure evidence; blind retries add states without explaining the break."
@@ -1804,7 +1804,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-demystify:0",
-      "question": "Which hidden dependencies, failed attempts, expert interventions and external tools were necessary?",
+      "question": "What did a person actually have to do to achieve an apparently impossible result with AI?",
       "context": "An achievement seems far beyond ordinary users · Reconstructable action trace and skill/resource factoring · What made the extraordinary result possible?",
       "answer": [
         "A claim becomes learnable when observable decisions and causal mechanisms replace prestige labels, without pretending expertise disappears."
@@ -1833,7 +1833,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-demystify:1",
-      "question": "What observable score or test made a candidate meaningfully better, and how was that score validated?",
+      "question": "Could a better way of testing candidates make AI capable of solving a problem it previously could not?",
       "context": "The project improved through iterative generation · Objective evaluators and composable search · What made the extraordinary result possible?",
       "answer": [
         "Evaluation can amplify search but only where the objective represents the real goal; uncaptured expertise and invalid benchmarks remain limits."
@@ -1860,7 +1860,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-learning:0",
-      "question": "Can the person solve a meaningfully different task without identical AI scaffolding?",
+      "question": "How can I tell whether solving a problem with AI taught me to solve a different one?",
       "context": "AI helped complete today's task · Assisted performance versus independent transfer · Did the user acquire transferable capability?",
       "answer": [
         "Task completion is not proof of retained competence; discriminate assistance, operational understanding and reusable tacit skill."
@@ -1886,7 +1886,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-learning:1",
-      "question": "What smaller project preserves the essential causal mechanism while removing unrelated scale?",
+      "question": "Could I reproduce the interesting part of an expensive AI research demonstration on ordinary hardware?",
       "context": "A famous system used unusual resources · Minimal transferable mechanism · Did the user acquire transferable capability?",
       "answer": [
         "Copying an entire system can be less informative than reproducing its evaluator, coordination contract or domain-specific insight."
@@ -1912,7 +1912,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-agency:0",
-      "question": "Are decisions reversible, independently checkable and consistent with the user's functional intent?",
+      "question": "When should an AI stop and ask me before making a consequential change?",
       "context": "The agent could continue, but the consequences matter · Delegation and escalation as a control policy · Which decisions require human authority or expertise?",
       "answer": [
         "More autonomy is not automatically more useful; escalation can be the correct behavior at consequential uncertainty."
@@ -1939,7 +1939,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-agency:1",
-      "question": "Which problem choices, analogies, rejections and corrections materially changed the trajectory?",
+      "question": "Which human decisions changed the outcome of an AI-assisted project?",
       "context": "A result depended on expert intervention · Human causal contribution versus model generation · Which decisions require human authority or expertise?",
       "answer": [
         "The final artifact alone cannot identify who supplied each decisive constraint or whether another person could reproduce it."
@@ -1965,7 +1965,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-parallel:0",
-      "question": "Can results be developed and evaluated independently, then integrated without ambiguous ownership?",
+      "question": "How can several AI agents work on one project without undoing one another's work?",
       "context": "Tasks have separable contracts and cheap tests · Parallel search and integration boundaries · Can agents work independently without destructive interference?",
       "answer": [
         "Parallel work pays off when dependency edges are sparse enough and the verification cost is controlled."
@@ -1991,7 +1991,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-parallel:1",
-      "question": "Does changing one part invalidate assumptions and observations elsewhere?",
+      "question": "When is it better to let one investigator debug a whole system than divide it among agents?",
       "context": "Errors share state and need one causal explanation · Sequential debugging of coupled systems · Can agents work independently without destructive interference?",
       "answer": [
         "Strongly coupled faults require a coherent evolving model; spawning agents can multiply inconsistent local fixes."
@@ -2018,7 +2018,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-population:0",
-      "question": "Does the evidence count conversations, self-reported activity, completed tasks or independently verified outcomes?",
+      "question": "How can a survey of millions of AI conversations tell us very little about what users actually accomplished?",
       "context": "Many people use AI but few outcomes are measured · Usage population versus independently measured performance · Who is being compared, on what task, with what measurement?",
       "answer": [
         "Aggregate message proportions cannot establish an individual's ability or rank in real engineering performance."
@@ -2045,7 +2045,7 @@
     },
     {
       "id": "human-ai-symbiosis:HAI-BRG-population:1",
-      "question": "What would the result be with equal task difficulty, compute, prior expertise and verification?",
+      "question": "Would an exceptional AI workflow still be exceptional if everyone had the same resources and expertise?",
       "context": "Exceptional examples dominate the discussion · Selection bias and resource-confounded comparisons · Who is being compared, on what task, with what measurement?",
       "answer": [
         "Visible frontier accomplishments are selected samples; apparent percentiles have no meaning without a defined cohort and metric."
