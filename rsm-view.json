@@ -144,6 +144,17 @@
       },
       "atlas_file": "Investigations/mathematics/investigation.json",
       "glossary_file": "Investigations/mathematics/glossary.json"
+    },
+    {
+      "id": "nvidia-ptx-curiosities",
+      "title": "NVIDIA PTX — Explore GPU execution, memory and tensor computation",
+      "short_title": "NVIDIA / PTX",
+      "shared_reader_id": "nvidia-ptx",
+      "file": "Investigations/nvidia-ptx/investigation.json",
+      "projection": {
+        "shape": "curiosities"
+      },
+      "glossary_file": "Investigations/nvidia-ptx/glossary.json"
     }
   ]
 }

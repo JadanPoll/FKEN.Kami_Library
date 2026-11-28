@@ -64,6 +64,14 @@
       "glossary_path": "Investigations/mathematics/glossary.json",
       "status": "14 source books indexed; source-inspected mechanisms and questions active; practical navigation not user-certified",
       "updated": "2026-11-22"
+    },
+    {
+      "id": "nvidia-ptx",
+      "title": "NVIDIA PTX — GPU execution, memory and tensor computation",
+      "path": "Investigations/nvidia-ptx/investigation.json",
+      "glossary_path": "Investigations/nvidia-ptx/glossary.json",
+      "status": "source-indexed; selected mechanisms inspected; applied challenges not GPU-tested",
+      "updated": "2026-11-28"
     }
   ]
 }
