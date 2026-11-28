@@ -311,7 +311,7 @@
     {
       "id": "manufacturing-orientation:question:production",
       "entry": true,
-      "question": "Why might the best way to make one part be a terrible way to make ten thousand?",
+      "question": "How can a factory make thousands of parts that fit and work alike without making each one by hand?",
       "context": "Compare tooling and digital processes under specified volume, required geometry, part variation, yield, assembly and total lifetime cost.",
       "target_ids": [
         "MFG-SCALE-TOOL",
@@ -1257,13 +1257,22 @@
       "task_scope": "conceptual",
       "answer": [
         "A paper clip that springs back has mostly deformed elastically. If you bend it far enough that it stays bent, the outer fibers have exceeded their elastic limit. Bending it back does not simply undo the microscopic rearrangements: repeated plastic strain accumulates damage, and tiny cracks can initiate and grow near the bend.",
-        "For a round wire of diameter d bent around a radius R measured to its centerline, the outer-fiber strain is roughly d/(2R) when d is small relative to R. Making the bend radius larger or spreading deformation along a longer length reduces peak strain. This is why a spring-shaped wire can survive many movements that would break a sharp kink."
+        "For a round wire of diameter d bent around a radius R measured to its centerline, the outer-fiber strain is roughly d/(2R) when d is small relative to R. Making the bend radius larger or spreading deformation along a longer length reduces peak strain. This is why a spring-shaped wire can survive many movements that would break a sharp kink.",
+        "Repeated bending of a metal wire can initiate and propagate a crack; the exact mechanism and lifetime depend on stress/strain amplitude, geometry and material. This is not the same as failure along printed plastic layers."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:METAL:0",
+        "MFG-FAILURE-CYCLIC",
         "manufacturing-orientation:METAL:1",
-        "manufacturing-orientation:METAL:2"
+        "MFG-FUNC-COMPLIANT"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-SHIGLEY",
+          "ref": "6",
+          "why": "Fatigue failure from variable loading, printed chapter starts p. 297; substantive section not yet inspected",
+          "level": "toc_only"
+        }
       ]
     },
     {
@@ -1298,13 +1307,28 @@
       "task_scope": "conceptual",
       "answer": [
         "A filament-printed clip can fail even when its polymer would survive the same deformation in a molded part. The printed object is assembled from deposited tracks and interfaces between layers; a load pulling those interfaces apart can be very different from one carried along a continuous track.",
-        "Look at where the crack starts: a sharp root raises local stress, a layer boundary may offer a weak fracture path, and repeated bending can grow damage even if one bend succeeds. Printing the clip flat rather than upright may align continuous tracks with the tensile load. A larger fillet and longer compliant arm can reduce local strain without changing the required tip motion."
+        "Look at where the crack starts: a sharp root raises local stress, a layer boundary may offer a weak fracture path, and repeated bending can grow damage even if one bend succeeds. Printing the clip flat rather than upright may align continuous tracks with the tensile load. A larger fillet and longer compliant arm can reduce local strain without changing the required tip motion.",
+        "Interlayer strength depends on orientation, fusion and load direction; try a different orientation or geometry before attributing failure to material alone."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:SNAP:0",
+        "MFG-FFM-ORIENT",
         "manufacturing-orientation:SNAP:1",
         "manufacturing-orientation:SNAP:2"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-FFF",
+          "ref": "I",
+          "why": "Anisotropy: printed p. 18, examined",
+          "level": "inspected"
+        },
+        {
+          "source_id": "BOOK-FFF",
+          "ref": "III",
+          "why": "Strength under stress: printed p. 76, chapter locator",
+          "level": "toc_only"
+        }
       ]
     },
     {
@@ -1338,16 +1362,23 @@
       "task_scope": "conceptual",
       "answer": [
         "Stiffness measures how much a part deforms under a load; strength measures how much stress it can withstand before a specified failure. A long thin steel strip can be easy to bend and still tolerate a substantial load in tension. Geometry changes the stiffness without changing the material's strength.",
-        "For a rectangular cantilever, I=bt³/12 and tip stiffness is 3EI/L³. Doubling thickness makes it eight times stiffer, while doubling length makes it eight times more compliant. A tape measure adds curvature to a thin strip so it resists bending in one direction and coils readily in another. Clever geometry can provide very different behavior from the same material."
+        "For a rectangular cantilever, I=bt³/12 and tip stiffness is 3EI/L³. Doubling thickness makes it eight times stiffer, while doubling length makes it eight times more compliant. A tape measure adds curvature to a thin strip so it resists bending in one direction and coils readily in another. Clever geometry can provide very different behavior from the same material.",
+        "A flexible mechanism may be strong without being stiff. Structural geometry and allowable strain must be distinguished from material strength."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:FLEX:0",
-        "manufacturing-orientation:FLEX:1",
-        "manufacturing-orientation:FLEX:2",
-        "manufacturing-orientation:METAL:0",
-        "manufacturing-orientation:METAL:1",
-        "manufacturing-orientation:METAL:2"
+        "MFG-FUNC-COMPLIANT",
+        "MFG-FUNC-DOF",
+        "MFG-FAILURE-CYCLIC",
+        "manufacturing-orientation:METAL:1"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-COMPLIANT",
+          "ref": "1",
+          "why": "Stiffness versus strength, pp. 8–11; inspected",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -1381,13 +1412,22 @@
       "task_scope": "open_goal",
       "answer": [
         "A thin region joining two thicker pieces can bend elastically instead of rotating on a pin. In a living hinge, motion is distributed through a flexible material region; in a metal flexure, beams can guide a platform through a small rotation or translation with no sliding surfaces.",
-        "The advantage is little backlash, friction or assembly. The cost is limited travel and stress: the hinge must accommodate strain every cycle. A carefully shaped compliant mechanism can move its effective pivot away from any physical joint. A small hinge in a plastic lid and a precision flexure stage are examples of the same design opportunity at different scales."
+        "The advantage is little backlash, friction or assembly. The cost is limited travel and stress: the hinge must accommodate strain every cycle. A carefully shaped compliant mechanism can move its effective pivot away from any physical joint. A small hinge in a plastic lid and a precision flexure stage are examples of the same design opportunity at different scales.",
+        "Flexural replacement reduces some joint issues but introduces elastic strain, restoring forces and limited travel."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:FLEX:0",
-        "manufacturing-orientation:FLEX:1",
-        "manufacturing-orientation:FLEX:2"
+        "MFG-FUNC-COMPLIANT",
+        "MFG-FUNC-DOF",
+        "MFG-FAILURE-CYCLIC"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-COMPLIANT",
+          "ref": "8",
+          "why": "Rigid-body replacement synthesis, pp. 111–120, examined",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -1423,16 +1463,29 @@
       "task_scope": "conceptual",
       "answer": [
         "A part can survive a load once and fail after many repetitions at a stress below its static strength. Surface defects, notches and microstructural boundaries can initiate fatigue cracks; each cycle can extend a crack until the remaining material can no longer carry the load.",
-        "A useful design distinguishes the mean stress, alternating stress and local concentration. Smoothing a sharp transition or increasing the bend radius can improve life without changing nominal loading. An accelerated fatigue test is informative only when it reproduces the important failure mechanism; overheating a polymer to speed the test may introduce a different one."
+        "A useful design distinguishes the mean stress, alternating stress and local concentration. Smoothing a sharp transition or increasing the bend radius can improve life without changing nominal loading. An accelerated fatigue test is informative only when it reproduces the important failure mechanism; overheating a polymer to speed the test may introduce a different one.",
+        "Strength and stiffness are different; a design can work once yet fail through fatigue."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:FLEX:0",
-        "manufacturing-orientation:FLEX:1",
-        "manufacturing-orientation:FLEX:2",
-        "manufacturing-orientation:METAL:0",
-        "manufacturing-orientation:METAL:1",
-        "manufacturing-orientation:METAL:2"
+        "MFG-FUNC-COMPLIANT",
+        "MFG-FUNC-DOF",
+        "MFG-FAILURE-CYCLIC",
+        "manufacturing-orientation:METAL:1"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-COMPLIANT",
+          "ref": "1",
+          "why": "Stiffness and strength, pp. 8–11, examined",
+          "level": "inspected"
+        },
+        {
+          "source_id": "BOOK-SHIGLEY",
+          "ref": "6",
+          "why": "Fatigue failure, printed p. 297, candidate reading",
+          "level": "toc_only"
+        }
       ]
     },
     {
@@ -1463,13 +1516,22 @@
       "question_type": "diagnosis",
       "task_scope": "conceptual",
       "answer": [
-        "CAD treats a nominal 10 mm pin and 10 mm hole as perfect boundaries; actual parts have size, shape and position variation. Even conforming parts can interfere if the pin is oversize and hole undersize. For a sliding fit, start with the smallest possible hole minus the largest possible pin, then consider ovality, alignment, roughness and temperature. One lucky prototype does not establish repeatability."
+        "CAD treats a nominal 10 mm pin and 10 mm hole as perfect boundaries; actual parts have size, shape and position variation. Even conforming parts can interfere if the pin is oversize and hole undersize. For a sliding fit, start with the smallest possible hole minus the largest possible pin, then consider ovality, alignment, roughness and temperature. One lucky prototype does not establish repeatability.",
+        "Measure the printer and compensation behavior before adjusting nominal clearances."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:FIT:0",
+        "MFG-TOLERANCE",
         "manufacturing-orientation:FIT:1",
         "manufacturing-orientation:FIT:2"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-FFF",
+          "ref": "V",
+          "why": "Mating clearance and slicer correction, starting p. 116, examined",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -1505,7 +1567,7 @@
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:FIT:0",
+        "MFG-TOLERANCE",
         "manufacturing-orientation:FIT:1",
         "manufacturing-orientation:FIT:2"
       ]
@@ -1543,13 +1605,23 @@
       "task_scope": "conceptual",
       "answer": [
         "If a shaft rotates about an axis that does not pass through its center of mass, its unbalanced mass produces a rotating force proportional to m r ω². Doubling speed quadruples that force. Even a geometrically balanced rotor can wobble if bearings are loose, a coupling is misaligned or the structure has a natural frequency near the forcing frequency.",
-        "Run at several speeds and observe whether vibration follows rotation, grows sharply at one frequency, or changes when load direction changes. Balance, alignment, stiffness and damping attack different causes. Adding a stronger motor may make a resonance much worse."
+        "Run at several speeds and observe whether vibration follows rotation, grows sharply at one frequency, or changes when load direction changes. Balance, alignment, stiffness and damping attack different causes. Adding a stronger motor may make a resonance much worse.",
+        "Freedom/constraint analysis can reveal a missing or weak constraint before attempting tighter machining."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:WOBBLE:0",
+        "MFG-FUNC-DOF",
         "manufacturing-orientation:WOBBLE:1",
-        "manufacturing-orientation:WOBBLE:2"
+        "MFG-FUNC-RIGID",
+        "MFG-FUNC-COMPLIANT"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-COMPLIANT",
+          "ref": "6",
+          "why": "Freedom and constraint topology, pp. 82–89, examined",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -1580,19 +1652,42 @@
         "mfg-t-0128",
         "mfg-t-0129",
         "mfg-t-0132",
-        "mfg-t-0133"
+        "mfg-t-0133",
+        "mfg-t-0067",
+        "mfg-t-0046",
+        "mfg-t-0047",
+        "mfg-t-0048",
+        "mfg-t-0050",
+        "mfg-t-0044",
+        "mfg-t-0013"
       ],
       "question_type": "diagnosis",
       "task_scope": "conceptual",
       "answer": [
         "A lead screw can reverse its motor direction without moving the carriage immediately: the nut must cross the clearance between opposing thread faces. This lost motion is backlash. Elastic deformation under load, friction, thermal expansion and step loss can produce other forms of position error.",
-        "Approach the same target from opposite directions and compare actual position using an independent indicator. A repeatable direction-dependent difference suggests backlash; a load-dependent error suggests compliance; cumulative missed steps suggest loss of drive synchronization. A preloaded nut reduces clearance, while feedback measures the actual output rather than merely trusting motor steps."
+        "Approach the same target from opposite directions and compare actual position using an independent indicator. A repeatable direction-dependent difference suggests backlash; a load-dependent error suggests compliance; cumulative missed steps suggest loss of drive synchronization. A preloaded nut reduces clearance, while feedback measures the actual output rather than merely trusting motor steps.",
+        "A reversible ideal kinematic diagram does not certify repeatability under real loads."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:WOBBLE:0",
+        "MFG-FUNC-DOF",
         "manufacturing-orientation:WOBBLE:1",
-        "manufacturing-orientation:WOBBLE:2"
+        "MFG-FUNC-RIGID",
+        "MFG-FUNC-COMPLIANT"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-MECHANISMS",
+          "ref": "1",
+          "why": "Mechanism basics and losses, printed pp. 2–8, examined",
+          "level": "inspected"
+        },
+        {
+          "source_id": "BOOK-COMPLIANT",
+          "ref": "5",
+          "why": "Pseudo-rigid body approximations, printed p. 55, candidate reading",
+          "level": "toc_only"
+        }
       ]
     },
     {
@@ -1629,11 +1724,11 @@
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:FIT:0",
+        "MFG-TOLERANCE",
         "manufacturing-orientation:FIT:1",
         "manufacturing-orientation:FIT:2",
-        "manufacturing-orientation:QUANTITY:0",
-        "manufacturing-orientation:QUANTITY:1",
+        "MFG-PROC-LAYERS",
+        "MFG-PROC-INJECTION",
         "manufacturing-orientation:QUANTITY:2"
       ]
     },
@@ -1668,7 +1763,7 @@
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:STEP:0",
+        "MFG-FUNC-INDEX",
         "manufacturing-orientation:STEP:1",
         "manufacturing-orientation:STEP:2"
       ]
@@ -1693,12 +1788,21 @@
       "task_scope": "conceptual",
       "answer": [
         "A lever trades displacement for force. If a person pushes 10 times farther from the pivot than the load acts, an ideal lever can multiply the input force by ten while moving the load only one tenth as far. A hydraulic cylinder makes a similar trade through different piston areas: equal pressure acts on unequal areas.",
-        "Neither creates energy. Raising a 1000 N load by 1 cm requires at least 10 J, regardless of mechanism. Friction, bending and seal leakage increase the input work. A screw jack can multiply force and sometimes hold position without continuous motor power, but self-locking is conditional on friction and thread geometry."
+        "Neither creates energy. Raising a 1000 N load by 1 cm requires at least 10 J, regardless of mechanism. Friction, bending and seal leakage increase the input work. A screw jack can multiply force and sometimes hold position without continuous motor power, but self-locking is conditional on friction and thread geometry.",
+        "Work conservation and losses constrain leverage, gears and screw mechanisms."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:FORCE:0",
+        "MFG-FUNC-RIGID",
         "manufacturing-orientation:FORCE:1"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-MECHANISMS",
+          "ref": "1",
+          "why": "Mechanical advantage and work, pp. 2–8, examined",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -1729,13 +1833,22 @@
       "task_scope": "conceptual",
       "answer": [
         "Imagine filling bottles: each bottle must stand still under a nozzle, then advance. A Geneva mechanism encodes this sequence in geometry. A pin on a continuously rotating wheel enters a slot in a second wheel, advances it, and exits; a curved locking surface holds the output stationary between engagements. Four slots give a quarter turn per cycle without stopping the motor.",
-        "A cam can encode a chosen motion profile including dwell, a ratchet advances without reversing on the return stroke, and a clutch and brake control coupling to the load. These are different ways of creating intermittent motion. Doubling input speed with unchanged geometry doubles velocities and quadruples accelerations, making impact and wear more important. Could you extend the dwell without slowing the motor? This explanation follows Operational2B's calibration."
+        "A cam can encode a chosen motion profile including dwell, a ratchet advances without reversing on the return stroke, and a clutch and brake control coupling to the load. These are different ways of creating intermittent motion. Doubling input speed with unchanged geometry doubles velocities and quadruples accelerations, making impact and wear more important. Could you extend the dwell without slowing the motor? This explanation follows Operational2B's calibration.",
+        "Geneva mechanisms inherently alternate engagement and dwell, but acceleration and locking geometry constrain speed."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:STEP:0",
+        "MFG-FUNC-INDEX",
         "manufacturing-orientation:STEP:1",
         "manufacturing-orientation:STEP:2"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-MECHANISMS",
+          "ref": "7",
+          "why": "Geneva mechanism variants, pp. 192–197, examined",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -1769,16 +1882,24 @@
       "task_scope": "open_goal",
       "answer": [
         "A mechanism guides motion by constraining unwanted degrees of freedom. Two separated bearings on a shaft prevent many transverse and angular motions while permitting rotation. A dovetail or linear rail constrains a carriage to translation; parallelogram flexures can approximate translation without sliding contact.",
-        "More constraints are not always better. Two independently mounted rails can bind if their axes are not parallel; a redundant constraint turns small alignment error into internal force. Exact constraint design deliberately controls which freedoms each contact removes, rather than relying on every surface to be perfect."
+        "More constraints are not always better. Two independently mounted rails can bind if their axes are not parallel; a redundant constraint turns small alignment error into internal force. Exact constraint design deliberately controls which freedoms each contact removes, rather than relying on every surface to be perfect.",
+        "Choose constraints based on function instead of copying a particular flexure shape."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:WOBBLE:0",
+        "MFG-FUNC-DOF",
         "manufacturing-orientation:WOBBLE:1",
-        "manufacturing-orientation:WOBBLE:2",
-        "manufacturing-orientation:FLEX:0",
-        "manufacturing-orientation:FLEX:1",
-        "manufacturing-orientation:FLEX:2"
+        "MFG-FUNC-RIGID",
+        "MFG-FUNC-COMPLIANT",
+        "MFG-FAILURE-CYCLIC"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-COMPLIANT",
+          "ref": "6",
+          "why": "FACT synthesis, pp. 82–89, examined",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -1806,7 +1927,7 @@
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:FORCE:0",
+        "MFG-FUNC-RIGID",
         "manufacturing-orientation:FORCE:1"
       ]
     },
@@ -1839,12 +1960,28 @@
       "task_scope": "conceptual",
       "answer": [
         "A closed hollow object cannot always be produced by cutting material away from a solid block, because a tool must reach the internal surfaces. Casting can use a removable sand or soluble core; blow molding expands a heated tube or preform against a mold; two open shells can be joined after forming.",
-        "Additive manufacturing can create internal cavities directly, but uncured resin, loose powder or supports must still escape. Compare access for tooling, core removal, wall thickness control and inspection. The shape that seems easy in CAD may be difficult because of the sequence of physical operations needed to create it."
+        "Additive manufacturing can create internal cavities directly, but uncured resin, loose powder or supports must still escape. Compare access for tooling, core removal, wall thickness control and inspection. The shape that seems easy in CAD may be difficult because of the sequence of physical operations needed to create it.",
+        "Shape access, support and release determine whether internal features are realizable."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:CAVITY:0",
+        "MFG-PROC-LAYERS",
+        "MFG-PROC-SAND",
         "manufacturing-orientation:CAVITY:1"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-MFG-PROCESSES",
+          "ref": "Part 1",
+          "why": "SLA/SLS rapid prototyping, PDF pp. 239–241, examined",
+          "level": "inspected"
+        },
+        {
+          "source_id": "BOOK-MFG-PROCESSES",
+          "ref": "Part 1",
+          "why": "Sand casting and expendable mold, PDF pp. 127–129, examined",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -1865,12 +2002,21 @@
       "task_scope": "open_goal",
       "answer": [
         "A waterjet transfers momentum from a high-speed jet, often carrying abrasive particles, to erode material. It avoids the thermal cutting mechanism of a laser or plasma arc, so the edge need not pass through a large heat-affected zone. Mechanical milling and sawing offer other routes when tool access and forces are acceptable.",
-        "The trade changes from heat to jet taper, surface striations, cutting speed, fixturing and material behavior. A thin flexible sheet can deflect under a cutting force, even if it never gets hot. Choose the process based on the property that must survive the cut, not merely whether the tool is hot."
+        "The trade changes from heat to jet taper, surface striations, cutting speed, fixturing and material behavior. A thin flexible sheet can deflect under a cutting force, even if it never gets hot. Choose the process based on the property that must survive the cut, not merely whether the tool is hot.",
+        "Abrasive-waterjet cutting can avoid thermal damage but creates kerf, taper and edge-quality constraints."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:HEAT:0",
+        "MFG-PROC-WATERJET",
         "manufacturing-orientation:HEAT:1"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-MFG-PROCESSES",
+          "ref": "Part 2",
+          "why": "Waterjet cutting, PDF pp. 279–281, examined",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -1902,13 +2048,20 @@
       "task_scope": "conceptual",
       "answer": [
         "A fresh extrusion is a soft strand whose shape depends on where it is anchored and how quickly it cools. A short bridge can span between two supports while under tension; an isolated extrusion has nothing to hold its position. An overhang is possible when each layer overlaps enough of the previous one.",
-        "Orienting the part can turn an impossible unsupported wall into a sequence of supported layers. Supports, soluble materials and bridging settings extend the possible geometry at the cost of removal, surface quality and time. Powder-bed processes can support some shapes with surrounding powder, but that does not eliminate all constraints on heat, distortion or powder removal."
+        "Orienting the part can turn an impossible unsupported wall into a sequence of supported layers. Supports, soluble materials and bridging settings extend the possible geometry at the cost of removal, surface quality and time. Powder-bed processes can support some shapes with surrounding powder, but that does not eliminate all constraints on heat, distortion or powder removal.",
+        "Changing orientation, using designed supports or redesigning the overhang changes whether filament can be placed reliably."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:SUPPORT:0",
-        "manufacturing-orientation:SUPPORT:1",
-        "manufacturing-orientation:SUPPORT:2"
+        "MFG-FFM-ORIENT"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-FFF",
+          "ref": "II",
+          "why": "Overhangs and support structures, printed chapter II pp. 50–61, selected material inspected",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -1936,13 +2089,20 @@
       "task_scope": "conceptual",
       "answer": [
         "A filament bridge behaves more like a hot viscous strand than a rigid beam during deposition. Gravity pulls it downward while its ends are anchored; cooling and tension determine when its shape becomes stable. A longer span gives more opportunity to sag before solidifying.",
-        "Compare a series of bridges while varying cooling, speed and extrusion amount one at a time. More cooling may help the bridge but weaken bonding elsewhere; a slower pass can deposit more heat or give more cooling time depending on the process. If the span is critical, reorient the design or provide a sacrificial support rather than assuming settings alone can remove the geometric limitation."
+        "Compare a series of bridges while varying cooling, speed and extrusion amount one at a time. More cooling may help the bridge but weaken bonding elsewhere; a slower pass can deposit more heat or give more cooling time depending on the process. If the span is critical, reorient the design or provide a sacrificial support rather than assuming settings alone can remove the geometric limitation.",
+        "Bridging is not equivalent to an overhang: the deposited filament spans unsupported space and can sag depending on distance, material, temperature and cooling."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:SUPPORT:0",
-        "manufacturing-orientation:SUPPORT:1",
-        "manufacturing-orientation:SUPPORT:2"
+        "MFG-FFM-ORIENT"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-FFF",
+          "ref": "II",
+          "why": "Bridging and overhanging structures, selected pages in chapter II; candidate targeted reading",
+          "level": "toc_only"
+        }
       ]
     },
     {
@@ -1971,13 +2131,20 @@
       "task_scope": "conceptual",
       "answer": [
         "A tall narrow print is a lever attached to a small footprint. A small sideways nozzle force near its top generates a large moment at the bed. Cooling shrinkage can lift a corner and reduce the effective contact area, making collisions and tipping more likely.",
-        "Increase adhesion or footprint with a brim, reduce acceleration, improve first-layer consistency, or reorient the part. A taller print that fails only at certain moves suggests dynamic collision or oscillation rather than simply bad initial adhesion. Inspect the first visible displacement instead of only the final pile of filament."
+        "Increase adhesion or footprint with a brim, reduce acceleration, improve first-layer consistency, or reorient the part. A taller print that fails only at certain moves suggests dynamic collision or oscillation rather than simply bad initial adhesion. Inspect the first visible displacement instead of only the final pile of filament.",
+        "A tall or narrow build can fail despite viable upper geometry if its first-layer contact and support are insufficient; this is a process-stability problem rather than a strength calculation alone."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:SUPPORT:0",
-        "manufacturing-orientation:SUPPORT:1",
-        "manufacturing-orientation:SUPPORT:2"
+        "MFG-FFM-ORIENT"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-FFF",
+          "ref": "II",
+          "why": "Bed adhesion and orientation, printed pp. 46–53, selected sections inspected",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -2008,13 +2175,22 @@
       "task_scope": "open_goal",
       "answer": [
         "A manufacturing method has setup costs and per-part costs. A 3D printer may produce the first part cheaply with almost no tooling, while injection molding requires an expensive mold but can make subsequent parts quickly. Compare total cost C(N)=setup+N·unit cost, not unit cost at an unspecified volume.",
-        "If tooling costs $10,000 and molded parts cost $1 each versus $8 printed, the simplistic crossover is about 1,429 parts. But tooling lead time, design changes, yield and inventory can shift the decision. The same design may need a prototype process, a bridge process and a production process as demand becomes clearer."
+        "If tooling costs $10,000 and molded parts cost $1 each versus $8 printed, the simplistic crossover is about 1,429 parts. But tooling lead time, design changes, yield and inventory can shift the decision. The same design may need a prototype process, a bridge process and a production process as demand becomes clearer.",
+        "Reusable hard tooling may amortize across many copies. The break-even quantity must be estimated from actual quotations."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:QUANTITY:0",
-        "manufacturing-orientation:QUANTITY:1",
+        "MFG-PROC-LAYERS",
+        "MFG-PROC-INJECTION",
         "manufacturing-orientation:QUANTITY:2"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-MFG-PROCESSES",
+          "ref": "Part 1",
+          "why": "Injection molding, PDF pp. 57–59, examined",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -2040,19 +2216,45 @@
         "mfg-t-0187",
         "mfg-t-0071",
         "mfg-t-0117",
-        "mfg-t-0114"
+        "mfg-t-0114",
+        "mfg-t-0079",
+        "mfg-t-0133",
+        "mfg-t-0080",
+        "mfg-t-0085",
+        "mfg-t-0087",
+        "mfg-t-0152",
+        "mfg-t-0124",
+        "mfg-t-0128",
+        "mfg-t-0129",
+        "mfg-t-0131"
       ],
       "question_type": "decomposition",
       "task_scope": "open_goal",
       "answer": [
         "Owning machines is different from having access to manufacturing capability. A design can be factored into commodity parts, printed or laser-cut custom pieces, and features requiring an outside supplier. Fasteners, shafts, bearings and motors can remove much of the need to fabricate precision components yourself.",
-        "Start from interfaces: which dimensions actually control function, and which can be delegated to a supplier? Use local prototyping to discover the geometry and outside fabrication for the difficult material or tolerance. A design that uses standard bearings and a purchased shaft can be more capable than a completely custom assembly made on inadequate equipment."
+        "Start from interfaces: which dimensions actually control function, and which can be delegated to a supplier? Use local prototyping to discover the geometry and outside fabrication for the difficult material or tolerance. A design that uses standard bearings and a purchased shaft can be more capable than a completely custom assembly made on inadequate equipment.",
+        "You may acquire fabrication as a service; tools for inspecting results and specifying interfaces remain a bottleneck."
       ],
       "entry": true,
       "target_ids": [
         "manufacturing-orientation:OUTSOURCE:0",
         "manufacturing-orientation:OUTSOURCE:1",
-        "manufacturing-orientation:OUTSOURCE:2"
+        "MFG-PROC-SAND",
+        "MFG-TOLERANCE"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-MFG-PROCESSES",
+          "ref": "Part 1",
+          "why": "Sand casting and patternmaking, PDF pp. 127–129, examined",
+          "level": "inspected"
+        },
+        {
+          "source_id": "BOOK-SHIGLEY",
+          "ref": "20",
+          "why": "Geometric tolerancing, p. 995 onwards, examined",
+          "level": "inspected"
+        }
       ]
     },
     {
@@ -2091,8 +2293,8 @@
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:QUANTITY:0",
-        "manufacturing-orientation:QUANTITY:1",
+        "MFG-PROC-LAYERS",
+        "MFG-PROC-INJECTION",
         "manufacturing-orientation:QUANTITY:2"
       ]
     },
@@ -2124,13 +2326,28 @@
       "task_scope": "conceptual",
       "answer": [
         "A molded part is tied to a physical cavity. Removing plastic from the product may require adding steel to the mold, which can be much harder than cutting steel away. Changing a wall or boss can also affect filling, cooling, ejector locations and the way the part shrinks.",
-        "This asymmetry motivates replaceable inserts and delaying irreversible tooling decisions until fit and function are demonstrated. A printed prototype is cheap to revise but does not reproduce every production property. Choose tests that retire the uncertainty which would be expensive to discover after committing tooling."
+        "This asymmetry motivates replaceable inserts and delaying irreversible tooling decisions until fit and function are demonstrated. A printed prototype is cheap to revise but does not reproduce every production property. Choose tests that retire the uncertainty which would be expensive to discover after committing tooling.",
+        "Digital instructions often reduce shape-revision setup, but production speed and postprocessing still matter."
       ],
       "entry": true,
       "target_ids": [
-        "manufacturing-orientation:QUANTITY:0",
-        "manufacturing-orientation:QUANTITY:1",
+        "MFG-PROC-LAYERS",
+        "MFG-PROC-INJECTION",
         "manufacturing-orientation:QUANTITY:2"
+      ],
+      "references": [
+        {
+          "source_id": "BOOK-MFG-PROCESSES",
+          "ref": "Part 1",
+          "why": "Contrast molding's tooling with alternatives, source has part locator only",
+          "level": "toc_only"
+        },
+        {
+          "source_id": "BOOK-FFF",
+          "ref": "VIII",
+          "why": "Slicer and settings, printed p. 154, not yet analyzed",
+          "level": "toc_only"
+        }
       ]
     },
     {
@@ -2141,7 +2358,7 @@
       "question_type": "execution",
       "task_scope": "capability_family",
       "target_ids": [
-        "manufacturing-orientation:FIT:0",
+        "MFG-TOLERANCE",
         "manufacturing-orientation:FIT:1"
       ],
       "success_criterion": "For provided nominal dimensions and tolerances, compute worst-case fit limits and verify the sign and direction of the stack.",
@@ -2160,7 +2377,7 @@
       "question_type": "design",
       "task_scope": "capability_family",
       "target_ids": [
-        "manufacturing-orientation:SNAP:0"
+        "MFG-FFM-ORIENT"
       ],
       "success_criterion": "Choose an orientation, explain anticipated inter-layer failure and support tradeoffs, and compare it against an alternative using the specified constraints.",
       "term_ids": [
@@ -2181,7 +2398,7 @@
       ],
       "context": "Compare load transfer, alignment, assembly access, serviceability and tolerance before choosing fastening, bonding or an integral design.",
       "target_ids": [
-        "manufacturing-orientation:JOIN:0"
+        "MFG-JOINING"
       ],
       "term_ids": [
         "mfg-t-0109",
@@ -2195,9 +2412,30 @@
       "task_scope": "open_goal",
       "answer": [
         "A screw joint can clamp two parts and transmit shear through friction; a rivet creates a permanent mechanical connection; welding joins material through local melting or solid-state processes; adhesive spreads load across an area. These alternatives differ in how they transmit force and whether they can be disassembled.",
-        "A joint can fail in the fastener, the surrounding material, the bond interface or by fatigue as parts slip. A thin plastic boss may fail before a strong steel screw. Start from the load path, access for assembly, serviceability and environment; then compare the joint's failure modes rather than selecting a method by strength alone."
+        "A joint can fail in the fastener, the surrounding material, the bond interface or by fatigue as parts slip. A thin plastic boss may fail before a strong steel screw. Start from the load path, access for assembly, serviceability and environment; then compare the joint's failure modes rather than selecting a method by strength alone.",
+        "Splitting a part can remove fabrication constraints while introducing joint strength, alignment and assembly obligations. These chapters are targeted reading leads."
       ],
-      "entry": true
+      "entry": true,
+      "references": [
+        {
+          "source_id": "BOOK-FFF",
+          "ref": "VI",
+          "level": "toc_only",
+          "why": "Fastening and Joinery · printed p. 124"
+        },
+        {
+          "source_id": "BOOK-SHIGLEY",
+          "ref": "8",
+          "level": "toc_only",
+          "why": "Removable joints · printed p. 433"
+        },
+        {
+          "source_id": "BOOK-SHIGLEY",
+          "ref": "9",
+          "level": "toc_only",
+          "why": "Permanent joints · printed p. 497"
+        }
+      ]
     },
     {
       "id": "MFG-TACIT-sliding-guide",
@@ -2225,11 +2463,10 @@
         "Reduce variation, finish mating surfaces, selectively assemble, or use a compliant preload to suppress play without demanding a tight dimensional fit. Preload introduces friction and wear. Print representative coupons in the same orientation and measure and assemble mismatched extremes. The bounds are illustrative, not measured printer tolerances."
       ],
       "target_ids": [
-        "manufacturing-orientation:FIT:0",
+        "MFG-TOLERANCE",
         "manufacturing-orientation:FIT:1",
         "manufacturing-orientation:FIT:2",
-        "manufacturing-orientation:FLEX:0",
-        "manufacturing-orientation:FLEX:2:2"
+        "MFG-FUNC-COMPLIANT"
       ],
       "entry": true
     },
@@ -2265,11 +2502,11 @@
         "If a replaceable insert lets a likely-changing feature vary cheaply, compare its tooling premium against the avoided retooling cost. The decision is about the value of flexibility as well as the nominal crossover."
       ],
       "target_ids": [
-        "manufacturing-orientation:QUANTITY:0",
-        "manufacturing-orientation:QUANTITY:1",
+        "MFG-PROC-LAYERS",
+        "MFG-PROC-INJECTION",
         "manufacturing-orientation:OUTSOURCE:1:2",
-        "manufacturing-orientation:OUTSOURCE:2:2",
-        "manufacturing-orientation:JOIN:0"
+        "MFG-TOLERANCE",
+        "MFG-JOINING"
       ],
       "entry": true
     },
@@ -2308,9 +2545,9 @@
         "Repeat a grid of positions from both directions under representative loads. Report maximum deviation and same-direction repeatability separately. The numerical observations are hypothetical, so the solution is a diagnosis and test plan, not a measured claim."
       ],
       "target_ids": [
-        "manufacturing-orientation:WOBBLE:0",
+        "MFG-FUNC-DOF",
         "manufacturing-orientation:WOBBLE:1",
-        "manufacturing-orientation:WOBBLE:2:2"
+        "MFG-FUNC-RIGID"
       ],
       "entry": true
     },
@@ -2348,41 +2585,13 @@
         "Print several specimens and cycle them at the intended displacement, monitoring force and cracks at the root. The beam formula assumes linear small-deflection behavior and an ideal clamp; contact, large deflection, fatigue and printed anisotropy require physical checks."
       ],
       "target_ids": [
-        "manufacturing-orientation:FLEX:0",
-        "manufacturing-orientation:FLEX:2",
-        "manufacturing-orientation:SNAP:0",
+        "MFG-FUNC-COMPLIANT",
+        "MFG-FAILURE-CYCLIC",
+        "MFG-FFM-ORIENT",
         "manufacturing-orientation:SNAP:1",
         "manufacturing-orientation:SNAP:2"
       ],
       "entry": true
-    },
-    {
-      "id": "manufacturing-orientation:METAL:0",
-      "question": "Why does a metal wire break at the bend after being bent back and forth?",
-      "context": "It snaps after I bend it back and forth · Cyclic plastic bending and fatigue crack propagation",
-      "answer": [
-        "Repeated bending of a metal wire can initiate and propagate a crack; the exact mechanism and lifetime depend on stress/strain amplitude, geometry and material. This is not the same as failure along printed plastic layers."
-      ],
-      "target_ids": [
-        "MFG-FAILURE-CYCLIC"
-      ],
-      "term_ids": [
-        "mfg-t-0001",
-        "mfg-t-0002",
-        "mfg-t-0004",
-        "mfg-t-0013",
-        "mfg-t-0005",
-        "mfg-t-0011",
-        "mfg-t-0012"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-SHIGLEY",
-          "ref": "6",
-          "why": "Fatigue failure from variable loading, printed chapter starts p. 297; substantive section not yet inspected",
-          "level": "toc_only"
-        }
-      ]
     },
     {
       "id": "manufacturing-orientation:METAL:1",
@@ -2411,71 +2620,6 @@
           "source_id": "BOOK-SHIGLEY",
           "ref": "5",
           "why": "Static-load failure, printed p. 253; candidate reading",
-          "level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:METAL:2",
-      "question": "How can a part bend repeatedly without breaking while still carrying a load?",
-      "context": "I want a bendable design that survives · Strength versus stiffness under deliberate flexure",
-      "answer": [
-        "A flexible mechanism may be strong without being stiff. Structural geometry and allowable strain must be distinguished from material strength."
-      ],
-      "target_ids": [
-        "MFG-FUNC-COMPLIANT"
-      ],
-      "term_ids": [
-        "mfg-t-0025",
-        "mfg-t-0026",
-        "mfg-t-0041",
-        "mfg-t-0044",
-        "mfg-t-0013",
-        "mfg-t-0068",
-        "mfg-t-0001",
-        "mfg-t-0011",
-        "mfg-t-0012",
-        "mfg-t-0133"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-COMPLIANT",
-          "ref": "1",
-          "why": "Stiffness versus strength, pp. 8–11; inspected",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:SNAP:0",
-      "question": "Why can a 3D-printed part split along its layers rather than through the solid material?",
-      "context": "It splits across printed layers · Interlayer adhesion and anisotropic failure",
-      "answer": [
-        "Interlayer strength depends on orientation, fusion and load direction; try a different orientation or geometry before attributing failure to material alone."
-      ],
-      "target_ids": [
-        "MFG-FFM-ORIENT"
-      ],
-      "term_ids": [
-        "mfg-t-0071",
-        "mfg-t-0117",
-        "mfg-t-0114",
-        "mfg-t-0032",
-        "mfg-t-0140",
-        "mfg-t-0077",
-        "mfg-t-0109"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-FFF",
-          "ref": "I",
-          "why": "Anisotropy: printed p. 18, examined",
-          "level": "inspected"
-        },
-        {
-          "source_id": "BOOK-FFF",
-          "ref": "III",
-          "why": "Strength under stress: printed p. 76, chapter locator",
           "level": "toc_only"
         }
       ]
@@ -2552,133 +2696,6 @@
       ]
     },
     {
-      "id": "manufacturing-orientation:FLEX:0",
-      "question": "Can I make a hinge or joint with no separate moving pieces?",
-      "context": "I want motion without pin joints or backlash · Compliant kinematic substitution for pin joints",
-      "answer": [
-        "Flexural replacement reduces some joint issues but introduces elastic strain, restoring forces and limited travel."
-      ],
-      "target_ids": [
-        "MFG-FUNC-COMPLIANT"
-      ],
-      "term_ids": [
-        "mfg-t-0060",
-        "mfg-t-0041",
-        "mfg-t-0044",
-        "mfg-t-0013",
-        "mfg-t-0068",
-        "mfg-t-0001",
-        "mfg-t-0011",
-        "mfg-t-0012",
-        "mfg-t-0025",
-        "mfg-t-0026",
-        "mfg-t-0133"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-COMPLIANT",
-          "ref": "8",
-          "why": "Rigid-body replacement synthesis, pp. 111–120, examined",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:FLEX:1",
-      "question": "How can a flexible piece move in one direction while resisting motion in another?",
-      "context": "The hinge needs a very specific allowed direction · Degrees of freedom and off-axis constraints",
-      "answer": [
-        "Choose constraints based on function instead of copying a particular flexure shape."
-      ],
-      "target_ids": [
-        "MFG-FUNC-DOF"
-      ],
-      "term_ids": [
-        "mfg-t-0038",
-        "mfg-t-0039",
-        "mfg-t-0041",
-        "mfg-t-0011",
-        "mfg-t-0025",
-        "mfg-t-0026",
-        "mfg-t-0040"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-COMPLIANT",
-          "ref": "6",
-          "why": "FACT synthesis, pp. 82–89, examined",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:FLEX:2",
-      "question": "How can I tell whether a flexible joint will survive repeated motion?",
-      "context": "It will flex many times or carry significant weight · Strain, load capacity and fatigue design",
-      "answer": [
-        "Strength and stiffness are different; a design can work once yet fail through fatigue."
-      ],
-      "target_ids": [
-        "MFG-FUNC-COMPLIANT",
-        "MFG-FAILURE-CYCLIC"
-      ],
-      "term_ids": [
-        "mfg-t-0001",
-        "mfg-t-0011",
-        "mfg-t-0012",
-        "mfg-t-0041",
-        "mfg-t-0044",
-        "mfg-t-0013",
-        "mfg-t-0068",
-        "mfg-t-0025",
-        "mfg-t-0026",
-        "mfg-t-0133",
-        "mfg-t-0004"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-COMPLIANT",
-          "ref": "1",
-          "why": "Stiffness and strength, pp. 8–11, examined",
-          "level": "inspected"
-        },
-        {
-          "source_id": "BOOK-SHIGLEY",
-          "ref": "6",
-          "why": "Fatigue failure, printed p. 297, candidate reading",
-          "level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:FIT:0",
-      "question": "Why do two parts that fit in CAD fail to fit when manufactured?",
-      "context": "The printed dimensions differ from the model · Dimensional deviation and process compensation",
-      "answer": [
-        "Measure the printer and compensation behavior before adjusting nominal clearances."
-      ],
-      "target_ids": [
-        "MFG-TOLERANCE"
-      ],
-      "term_ids": [
-        "mfg-t-0128",
-        "mfg-t-0129",
-        "mfg-t-0131",
-        "mfg-t-0132",
-        "mfg-t-0126",
-        "mfg-t-0133",
-        "mfg-t-0139"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-FFF",
-          "ref": "V",
-          "why": "Mating clearance and slicer correction, starting p. 116, examined",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
       "id": "manufacturing-orientation:FIT:1",
       "question": "Which surfaces actually determine where two assembled parts end up?",
       "context": "Each part looks close, but the assembly jams · Geometric tolerancing of mating interfaces",
@@ -2743,34 +2760,6 @@
       ]
     },
     {
-      "id": "manufacturing-orientation:WOBBLE:0",
-      "question": "Why does a mechanism move in directions I never intended?",
-      "context": "It moves in extra directions · Parasitic degrees of freedom and insufficient constraints",
-      "answer": [
-        "Freedom/constraint analysis can reveal a missing or weak constraint before attempting tighter machining."
-      ],
-      "target_ids": [
-        "MFG-FUNC-DOF"
-      ],
-      "term_ids": [
-        "mfg-t-0038",
-        "mfg-t-0039",
-        "mfg-t-0041",
-        "mfg-t-0011",
-        "mfg-t-0025",
-        "mfg-t-0026",
-        "mfg-t-0040"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-COMPLIANT",
-          "ref": "6",
-          "why": "Freedom and constraint topology, pp. 82–89, examined",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
       "id": "manufacturing-orientation:WOBBLE:1",
       "question": "How can a small error at a joint make an entire mechanism wobble?",
       "context": "There is clearance or misalignment at a joint · Clearance, datum error and joint alignment",
@@ -2801,107 +2790,6 @@
           "ref": "8",
           "why": "Nonpermanent joints, chapter locator p. 433",
           "level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:WOBBLE:2",
-      "question": "Why does a mechanism end up in different positions depending on which direction it approached from?",
-      "context": "It returns differently after load reverses · Backlash, hysteresis and elastic recovery",
-      "answer": [
-        "A reversible ideal kinematic diagram does not certify repeatability under real loads."
-      ],
-      "target_ids": [
-        "MFG-FUNC-RIGID",
-        "MFG-FUNC-COMPLIANT"
-      ],
-      "term_ids": [
-        "mfg-t-0060",
-        "mfg-t-0061",
-        "mfg-t-0067",
-        "mfg-t-0046",
-        "mfg-t-0047",
-        "mfg-t-0048",
-        "mfg-t-0050",
-        "mfg-t-0040",
-        "mfg-t-0041",
-        "mfg-t-0044",
-        "mfg-t-0013"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-MECHANISMS",
-          "ref": "1",
-          "why": "Mechanism basics and losses, printed pp. 2–8, examined",
-          "level": "inspected"
-        },
-        {
-          "source_id": "BOOK-COMPLIANT",
-          "ref": "5",
-          "why": "Pseudo-rigid body approximations, printed p. 55, candidate reading",
-          "level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:QUANTITY:0",
-      "question": "When is it a mistake to pay for a mold before a design is finalized?",
-      "context": "I expect to revise the design frequently · Revision economics and digitally defined geometry",
-      "answer": [
-        "Digital instructions often reduce shape-revision setup, but production speed and postprocessing still matter."
-      ],
-      "target_ids": [
-        "MFG-PROC-LAYERS"
-      ],
-      "term_ids": [
-        "mfg-t-0084",
-        "mfg-t-0070",
-        "mfg-t-0102",
-        "mfg-t-0103",
-        "mfg-t-0118",
-        "mfg-t-0083",
-        "mfg-t-0187"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-MFG-PROCESSES",
-          "ref": "Part 1",
-          "why": "Contrast molding's tooling with alternatives, source has part locator only",
-          "level": "toc_only"
-        },
-        {
-          "source_id": "BOOK-FFF",
-          "ref": "VIII",
-          "why": "Slicer and settings, printed p. 154, not yet analyzed",
-          "level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:QUANTITY:1",
-      "question": "At what production quantity does expensive tooling begin to save money?",
-      "context": "I need thousands of repeatable copies · Reusable tooling, cycle time and amortization",
-      "answer": [
-        "Reusable hard tooling may amortize across many copies. The break-even quantity must be estimated from actual quotations."
-      ],
-      "target_ids": [
-        "MFG-PROC-INJECTION"
-      ],
-      "term_ids": [
-        "mfg-t-0084",
-        "mfg-t-0150",
-        "mfg-t-0164",
-        "mfg-t-0078",
-        "mfg-t-0083",
-        "mfg-t-0152",
-        "mfg-t-0086"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-MFG-PROCESSES",
-          "ref": "Part 1",
-          "why": "Injection molding, PDF pp. 57–59, examined",
-          "level": "inspected"
         }
       ]
     },
@@ -2939,31 +2827,6 @@
           "source_id": "BOOK-MFG-PROCESSES",
           "ref": "Part 2",
           "why": "Waterjet cutting, PDF pp. 279–281, examined",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:STEP:0",
-      "question": "How can a machine move in steps and remain still between them?",
-      "context": "I need a mechanical rest between movements · Intermittent kinematic indexing and dwell",
-      "answer": [
-        "Geneva mechanisms inherently alternate engagement and dwell, but acceleration and locking geometry constrain speed."
-      ],
-      "target_ids": [
-        "MFG-FUNC-INDEX"
-      ],
-      "term_ids": [
-        "mfg-t-0055",
-        "mfg-t-0057",
-        "mfg-t-0054",
-        "mfg-t-0056"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-MECHANISMS",
-          "ref": "7",
-          "why": "Geneva mechanism variants, pp. 192–197, examined",
           "level": "inspected"
         }
       ]
@@ -3024,32 +2887,6 @@
       ]
     },
     {
-      "id": "manufacturing-orientation:FORCE:0",
-      "question": "How can a mechanism multiply force, and what movement do I give up?",
-      "context": "I need to multiply force over short motion · Work-conserving force/displacement transformation",
-      "answer": [
-        "Work conservation and losses constrain leverage, gears and screw mechanisms."
-      ],
-      "target_ids": [
-        "MFG-FUNC-RIGID"
-      ],
-      "term_ids": [
-        "mfg-t-0046",
-        "mfg-t-0047",
-        "mfg-t-0048",
-        "mfg-t-0050",
-        "mfg-t-0040"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-MECHANISMS",
-          "ref": "1",
-          "why": "Mechanical advantage and work, pp. 2–8, examined",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
       "id": "manufacturing-orientation:FORCE:1",
       "question": "When is changing the motor a better idea than adding mechanical advantage?",
       "context": "I need both travel and force at the same time · Power constraints and actuator sizing",
@@ -3072,43 +2909,6 @@
           "ref": "18",
           "why": "Power transmission case, beginning p. 953, candidate reading",
           "level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:CAVITY:0",
-      "question": "How can I make a hollow shape that cannot be pulled out of a reusable mold?",
-      "context": "I cannot remove a rigid tool or core from inside · Tool-release constraints and sacrificial supports",
-      "answer": [
-        "Shape access, support and release determine whether internal features are realizable."
-      ],
-      "target_ids": [
-        "MFG-PROC-LAYERS",
-        "MFG-PROC-SAND"
-      ],
-      "term_ids": [
-        "mfg-t-0083",
-        "mfg-t-0085",
-        "mfg-t-0070",
-        "mfg-t-0102",
-        "mfg-t-0103",
-        "mfg-t-0118",
-        "mfg-t-0187",
-        "mfg-t-0080",
-        "mfg-t-0087"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-MFG-PROCESSES",
-          "ref": "Part 1",
-          "why": "SLA/SLS rapid prototyping, PDF pp. 239–241, examined",
-          "level": "inspected"
-        },
-        {
-          "source_id": "BOOK-MFG-PROCESSES",
-          "ref": "Part 1",
-          "why": "Sand casting and expendable mold, PDF pp. 127–129, examined",
-          "level": "inspected"
         }
       ]
     },
@@ -3151,30 +2951,6 @@
       ]
     },
     {
-      "id": "manufacturing-orientation:HEAT:0",
-      "question": "How can I cut a material without damaging the region next to the cut with heat?",
-      "context": "The material is sensitive to heating while cutting · Cold erosion versus heat-affected material removal",
-      "answer": [
-        "Abrasive-waterjet cutting can avoid thermal damage but creates kerf, taper and edge-quality constraints."
-      ],
-      "target_ids": [
-        "MFG-PROC-WATERJET"
-      ],
-      "term_ids": [
-        "mfg-t-0091",
-        "mfg-t-0095",
-        "mfg-t-0094"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-MFG-PROCESSES",
-          "ref": "Part 2",
-          "why": "Waterjet cutting, PDF pp. 279–281, examined",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
       "id": "manufacturing-orientation:HEAT:1",
       "question": "Why can a workpiece deform or move while it is being cut?",
       "context": "The part distorts from force, supports, or finishing · Cutting forces, fixturing and secondary finishing",
@@ -3194,93 +2970,6 @@
           "source_id": "BOOK-MFG-PROCESSES",
           "ref": "Part 2",
           "why": "Waterjet workholding and finishing example, PDF pp. 279–281, examined",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:SUPPORT:0",
-      "question": "Why does a 3D printer fail when it tries to print into empty space?",
-      "context": "The plastic droops where there is nothing underneath · Overhang geometry and temporary support generation",
-      "answer": [
-        "Changing orientation, using designed supports or redesigning the overhang changes whether filament can be placed reliably."
-      ],
-      "target_ids": [
-        "MFG-FFM-ORIENT"
-      ],
-      "term_ids": [
-        "mfg-t-0119",
-        "mfg-t-0071",
-        "mfg-t-0117",
-        "mfg-t-0114",
-        "mfg-t-0032",
-        "mfg-t-0140",
-        "mfg-t-0077",
-        "mfg-t-0109"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-FFF",
-          "ref": "II",
-          "why": "Overhangs and support structures, printed chapter II pp. 50–61, selected material inspected",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:SUPPORT:1",
-      "question": "How far can a printer bridge a gap without support?",
-      "context": "It sags when it prints across a gap · Unsupported bridging and cooling during deposition",
-      "answer": [
-        "Bridging is not equivalent to an overhang: the deposited filament spans unsupported space and can sag depending on distance, material, temperature and cooling."
-      ],
-      "target_ids": [
-        "MFG-FFM-ORIENT"
-      ],
-      "term_ids": [
-        "mfg-t-0120",
-        "mfg-t-0187",
-        "mfg-t-0071",
-        "mfg-t-0117",
-        "mfg-t-0114",
-        "mfg-t-0032",
-        "mfg-t-0140",
-        "mfg-t-0077",
-        "mfg-t-0109"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-FFF",
-          "ref": "II",
-          "why": "Bridging and overhanging structures, selected pages in chapter II; candidate targeted reading",
-          "level": "toc_only"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:SUPPORT:2",
-      "question": "Why does an otherwise printable part detach from the print bed?",
-      "context": "The whole print tips over or detaches · Bed-contact geometry and adhesion stability",
-      "answer": [
-        "A tall or narrow build can fail despite viable upper geometry if its first-layer contact and support are insufficient; this is a process-stability problem rather than a strength calculation alone."
-      ],
-      "target_ids": [
-        "MFG-FFM-ORIENT"
-      ],
-      "term_ids": [
-        "mfg-t-0071",
-        "mfg-t-0117",
-        "mfg-t-0114",
-        "mfg-t-0032",
-        "mfg-t-0140",
-        "mfg-t-0077",
-        "mfg-t-0109"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-FFF",
-          "ref": "II",
-          "why": "Bed adhesion and orientation, printed pp. 46–53, selected sections inspected",
           "level": "inspected"
         }
       ]
@@ -3347,122 +3036,6 @@
       ]
     },
     {
-      "id": "manufacturing-orientation:OUTSOURCE:2",
-      "question": "How much of a complex product could I make by commissioning parts and assembling them myself?",
-      "context": "The shape must be molded, cast, or assembled · Casting, assembly and verification contracts",
-      "answer": [
-        "You may acquire fabrication as a service; tools for inspecting results and specifying interfaces remain a bottleneck."
-      ],
-      "target_ids": [
-        "MFG-PROC-SAND",
-        "MFG-TOLERANCE"
-      ],
-      "term_ids": [
-        "mfg-t-0079",
-        "mfg-t-0133",
-        "mfg-t-0080",
-        "mfg-t-0085",
-        "mfg-t-0087",
-        "mfg-t-0152",
-        "mfg-t-0083",
-        "mfg-t-0124",
-        "mfg-t-0128",
-        "mfg-t-0129",
-        "mfg-t-0131"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-MFG-PROCESSES",
-          "ref": "Part 1",
-          "why": "Sand casting and patternmaking, PDF pp. 127–129, examined",
-          "level": "inspected"
-        },
-        {
-          "source_id": "BOOK-SHIGLEY",
-          "ref": "20",
-          "why": "Geometric tolerancing, p. 995 onwards, examined",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:JOIN:0",
-      "question": "How do I choose a joint that carries the load but can still be assembled or taken apart?",
-      "context": "Separate parts must transmit load and remain serviceable · Joint geometry, fasteners and bonding · How can separately manufactured parts become a reliable assembly?",
-      "answer": [
-        "Splitting a part can remove fabrication constraints while introducing joint strength, alignment and assembly obligations. These chapters are targeted reading leads."
-      ],
-      "target_ids": [
-        "MFG-JOINING"
-      ],
-      "term_ids": [
-        "mfg-t-0109",
-        "mfg-t-0110",
-        "mfg-t-0111",
-        "mfg-t-0128",
-        "mfg-t-0133",
-        "mfg-t-0141"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-FFF",
-          "ref": "VI",
-          "level": "toc_only",
-          "why": "Fastening and Joinery · printed p. 124"
-        },
-        {
-          "source_id": "BOOK-SHIGLEY",
-          "ref": "8",
-          "level": "toc_only",
-          "why": "Removable joints · printed p. 433"
-        },
-        {
-          "source_id": "BOOK-SHIGLEY",
-          "ref": "9",
-          "level": "toc_only",
-          "why": "Permanent joints · printed p. 497"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:FLEX:2:2",
-      "question": "How can I tell whether a flexible joint will survive repeated motion?",
-      "context": "It will flex many times or carry significant weight · Strain, load capacity and fatigue design",
-      "answer": [
-        "Strength and stiffness are different; a design can work once yet fail through fatigue."
-      ],
-      "target_ids": [
-        "MFG-FUNC-COMPLIANT"
-      ],
-      "term_ids": [
-        "mfg-t-0001",
-        "mfg-t-0011",
-        "mfg-t-0012",
-        "mfg-t-0041",
-        "mfg-t-0044",
-        "mfg-t-0013",
-        "mfg-t-0068",
-        "mfg-t-0025",
-        "mfg-t-0026",
-        "mfg-t-0133",
-        "mfg-t-0004"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-COMPLIANT",
-          "ref": "1",
-          "why": "Stiffness and strength, pp. 8–11, examined",
-          "level": "inspected"
-        },
-        {
-          "source_id": "BOOK-SHIGLEY",
-          "ref": "6",
-          "why": "Fatigue failure, printed p. 297, candidate reading",
-          "level": "toc_only"
-        }
-      ]
-    },
-    {
       "id": "manufacturing-orientation:OUTSOURCE:1:2",
       "question": "When is a digitally fabricated part good enough to substitute for a machined one?",
       "context": "I need a bespoke 3D part with changes · Digital fabrication as a service",
@@ -3495,82 +3068,6 @@
           "ref": "Part 1",
           "why": "Additive rapid prototyping, PDF pp. 239–241, examined",
           "level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:OUTSOURCE:2:2",
-      "question": "How much of a complex product could I make by commissioning parts and assembling them myself?",
-      "context": "The shape must be molded, cast, or assembled · Casting, assembly and verification contracts",
-      "answer": [
-        "You may acquire fabrication as a service; tools for inspecting results and specifying interfaces remain a bottleneck."
-      ],
-      "target_ids": [
-        "MFG-TOLERANCE"
-      ],
-      "term_ids": [
-        "mfg-t-0079",
-        "mfg-t-0133",
-        "mfg-t-0080",
-        "mfg-t-0085",
-        "mfg-t-0087",
-        "mfg-t-0152",
-        "mfg-t-0083",
-        "mfg-t-0124",
-        "mfg-t-0128",
-        "mfg-t-0129",
-        "mfg-t-0131"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-MFG-PROCESSES",
-          "ref": "Part 1",
-          "why": "Sand casting and patternmaking, PDF pp. 127–129, examined",
-          "level": "inspected"
-        },
-        {
-          "source_id": "BOOK-SHIGLEY",
-          "ref": "20",
-          "why": "Geometric tolerancing, p. 995 onwards, examined",
-          "level": "inspected"
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-orientation:WOBBLE:2:2",
-      "question": "Why does a mechanism end up in different positions depending on which direction it approached from?",
-      "context": "It returns differently after load reverses · Backlash, hysteresis and elastic recovery",
-      "answer": [
-        "A reversible ideal kinematic diagram does not certify repeatability under real loads."
-      ],
-      "target_ids": [
-        "MFG-FUNC-RIGID"
-      ],
-      "term_ids": [
-        "mfg-t-0060",
-        "mfg-t-0061",
-        "mfg-t-0067",
-        "mfg-t-0046",
-        "mfg-t-0047",
-        "mfg-t-0048",
-        "mfg-t-0050",
-        "mfg-t-0040",
-        "mfg-t-0041",
-        "mfg-t-0044",
-        "mfg-t-0013"
-      ],
-      "references": [
-        {
-          "source_id": "BOOK-MECHANISMS",
-          "ref": "1",
-          "why": "Mechanism basics and losses, printed pp. 2–8, examined",
-          "level": "inspected"
-        },
-        {
-          "source_id": "BOOK-COMPLIANT",
-          "ref": "5",
-          "why": "Pseudo-rigid body approximations, printed p. 55, candidate reading",
-          "level": "toc_only"
         }
       ]
     }
@@ -5386,113 +4883,136 @@
       "MFG-ISSUE-FORCE"
     ],
     "redirects": {
-      "MFG-CURI-paperclip:METAL:0": "manufacturing-orientation:METAL:0",
+      "MFG-CURI-paperclip:METAL:0": "MFG-FAILURE-CYCLIC",
       "MFG-CURI-paperclip:METAL:1": "manufacturing-orientation:METAL:1",
-      "MFG-CURI-paperclip:METAL:2": "manufacturing-orientation:METAL:2",
-      "MFG-CURI-printed-clip:SNAP:0": "manufacturing-orientation:SNAP:0",
+      "MFG-CURI-paperclip:METAL:2": "MFG-FUNC-COMPLIANT",
+      "MFG-CURI-printed-clip:SNAP:0": "MFG-FFM-ORIENT",
       "MFG-CURI-printed-clip:SNAP:1": "manufacturing-orientation:SNAP:1",
       "MFG-CURI-printed-clip:SNAP:2": "manufacturing-orientation:SNAP:2",
-      "MFG-CURI-bend-strong:FLEX:0": "manufacturing-orientation:FLEX:0",
-      "MFG-CURI-bend-strong:FLEX:1": "manufacturing-orientation:FLEX:1",
-      "MFG-CURI-bend-strong:FLEX:2": "manufacturing-orientation:FLEX:2",
-      "MFG-CURI-bend-strong:METAL:0": "manufacturing-orientation:METAL:0",
+      "MFG-CURI-bend-strong:FLEX:0": "MFG-FUNC-COMPLIANT",
+      "MFG-CURI-bend-strong:FLEX:1": "MFG-FUNC-DOF",
+      "MFG-CURI-bend-strong:FLEX:2": "MFG-CURI-repeated-spring",
+      "MFG-CURI-bend-strong:METAL:0": "MFG-FAILURE-CYCLIC",
       "MFG-CURI-bend-strong:METAL:1": "manufacturing-orientation:METAL:1",
-      "MFG-CURI-bend-strong:METAL:2": "manufacturing-orientation:METAL:2",
-      "MFG-CURI-pinless-hinge:FLEX:0": "manufacturing-orientation:FLEX:0",
-      "MFG-CURI-pinless-hinge:FLEX:1": "manufacturing-orientation:FLEX:1",
-      "MFG-CURI-pinless-hinge:FLEX:2": "manufacturing-orientation:FLEX:2",
-      "MFG-CURI-repeated-spring:FLEX:0": "manufacturing-orientation:FLEX:0",
-      "MFG-CURI-repeated-spring:FLEX:1": "manufacturing-orientation:FLEX:1",
-      "MFG-CURI-repeated-spring:FLEX:2": "manufacturing-orientation:FLEX:2",
-      "MFG-CURI-repeated-spring:METAL:0": "manufacturing-orientation:METAL:0",
+      "MFG-CURI-bend-strong:METAL:2": "MFG-FUNC-COMPLIANT",
+      "MFG-CURI-pinless-hinge:FLEX:0": "MFG-FUNC-COMPLIANT",
+      "MFG-CURI-pinless-hinge:FLEX:1": "MFG-FUNC-DOF",
+      "MFG-CURI-pinless-hinge:FLEX:2": "MFG-CURI-repeated-spring",
+      "MFG-CURI-repeated-spring:FLEX:0": "MFG-FUNC-COMPLIANT",
+      "MFG-CURI-repeated-spring:FLEX:1": "MFG-FUNC-DOF",
+      "MFG-CURI-repeated-spring:FLEX:2": "MFG-CURI-repeated-spring",
+      "MFG-CURI-repeated-spring:METAL:0": "MFG-FAILURE-CYCLIC",
       "MFG-CURI-repeated-spring:METAL:1": "manufacturing-orientation:METAL:1",
-      "MFG-CURI-repeated-spring:METAL:2": "manufacturing-orientation:METAL:2",
-      "MFG-CURI-cad-fit:FIT:0": "manufacturing-orientation:FIT:0",
+      "MFG-CURI-repeated-spring:METAL:2": "MFG-FUNC-COMPLIANT",
+      "MFG-CURI-cad-fit:FIT:0": "MFG-TOLERANCE",
       "MFG-CURI-cad-fit:FIT:1": "manufacturing-orientation:FIT:1",
       "MFG-CURI-cad-fit:FIT:2": "manufacturing-orientation:FIT:2",
-      "MFG-CURI-holes-small:FIT:0": "manufacturing-orientation:FIT:0",
+      "MFG-CURI-holes-small:FIT:0": "MFG-TOLERANCE",
       "MFG-CURI-holes-small:FIT:1": "manufacturing-orientation:FIT:1",
       "MFG-CURI-holes-small:FIT:2": "manufacturing-orientation:FIT:2",
-      "MFG-CURI-wobble:WOBBLE:0": "manufacturing-orientation:WOBBLE:0",
+      "MFG-CURI-wobble:WOBBLE:0": "MFG-FUNC-DOF",
       "MFG-CURI-wobble:WOBBLE:1": "manufacturing-orientation:WOBBLE:1",
-      "MFG-CURI-wobble:WOBBLE:2": "manufacturing-orientation:WOBBLE:2",
-      "MFG-CURI-return-drift:WOBBLE:0": "manufacturing-orientation:WOBBLE:0",
+      "MFG-CURI-wobble:WOBBLE:2": "MFG-CURI-return-drift",
+      "MFG-CURI-return-drift:WOBBLE:0": "MFG-FUNC-DOF",
       "MFG-CURI-return-drift:WOBBLE:1": "manufacturing-orientation:WOBBLE:1",
-      "MFG-CURI-return-drift:WOBBLE:2": "manufacturing-orientation:WOBBLE:2",
-      "MFG-CURI-identical:FIT:0": "manufacturing-orientation:FIT:0",
+      "MFG-CURI-return-drift:WOBBLE:2": "MFG-CURI-return-drift",
+      "MFG-CURI-identical:FIT:0": "MFG-TOLERANCE",
       "MFG-CURI-identical:FIT:1": "manufacturing-orientation:FIT:1",
       "MFG-CURI-identical:FIT:2": "manufacturing-orientation:FIT:2",
-      "MFG-CURI-identical:QUANTITY:0": "manufacturing-orientation:QUANTITY:0",
-      "MFG-CURI-identical:QUANTITY:1": "manufacturing-orientation:QUANTITY:1",
+      "MFG-CURI-identical:QUANTITY:0": "MFG-PROC-LAYERS",
+      "MFG-CURI-identical:QUANTITY:1": "MFG-PROC-INJECTION",
       "MFG-CURI-identical:QUANTITY:2": "manufacturing-orientation:QUANTITY:2",
-      "MFG-CURI-one-step:STEP:0": "manufacturing-orientation:STEP:0",
+      "MFG-CURI-one-step:STEP:0": "MFG-FUNC-INDEX",
       "MFG-CURI-one-step:STEP:1": "manufacturing-orientation:STEP:1",
       "MFG-CURI-one-step:STEP:2": "manufacturing-orientation:STEP:2",
-      "MFG-CURI-heavy-load:FORCE:0": "manufacturing-orientation:FORCE:0",
+      "MFG-CURI-heavy-load:FORCE:0": "MFG-FUNC-RIGID",
       "MFG-CURI-heavy-load:FORCE:1": "manufacturing-orientation:FORCE:1",
-      "MFG-CURI-machine-pause:STEP:0": "manufacturing-orientation:STEP:0",
+      "MFG-CURI-machine-pause:STEP:0": "MFG-FUNC-INDEX",
       "MFG-CURI-machine-pause:STEP:1": "manufacturing-orientation:STEP:1",
       "MFG-CURI-machine-pause:STEP:2": "manufacturing-orientation:STEP:2",
-      "MFG-CURI-smooth-direction:WOBBLE:0": "manufacturing-orientation:WOBBLE:0",
+      "MFG-CURI-smooth-direction:WOBBLE:0": "MFG-FUNC-DOF",
       "MFG-CURI-smooth-direction:WOBBLE:1": "manufacturing-orientation:WOBBLE:1",
-      "MFG-CURI-smooth-direction:WOBBLE:2": "manufacturing-orientation:WOBBLE:2",
-      "MFG-CURI-smooth-direction:FLEX:0": "manufacturing-orientation:FLEX:0",
-      "MFG-CURI-smooth-direction:FLEX:1": "manufacturing-orientation:FLEX:1",
-      "MFG-CURI-smooth-direction:FLEX:2": "manufacturing-orientation:FLEX:2",
-      "MFG-CURI-gears-power:FORCE:0": "manufacturing-orientation:FORCE:0",
+      "MFG-CURI-smooth-direction:WOBBLE:2": "MFG-CURI-return-drift",
+      "MFG-CURI-smooth-direction:FLEX:0": "MFG-FUNC-COMPLIANT",
+      "MFG-CURI-smooth-direction:FLEX:1": "MFG-FUNC-DOF",
+      "MFG-CURI-smooth-direction:FLEX:2": "MFG-CURI-repeated-spring",
+      "MFG-CURI-gears-power:FORCE:0": "MFG-FUNC-RIGID",
       "MFG-CURI-gears-power:FORCE:1": "manufacturing-orientation:FORCE:1",
-      "MFG-CURI-hollow-shape:CAVITY:0": "manufacturing-orientation:CAVITY:0",
+      "MFG-CURI-hollow-shape:CAVITY:0": "MFG-CURI-hollow-shape",
       "MFG-CURI-hollow-shape:CAVITY:1": "manufacturing-orientation:CAVITY:1",
-      "MFG-CURI-no-heat:HEAT:0": "manufacturing-orientation:HEAT:0",
+      "MFG-CURI-no-heat:HEAT:0": "MFG-PROC-WATERJET",
       "MFG-CURI-no-heat:HEAT:1": "manufacturing-orientation:HEAT:1",
-      "MFG-CURI-print-air:SUPPORT:0": "manufacturing-orientation:SUPPORT:0",
-      "MFG-CURI-print-air:SUPPORT:1": "manufacturing-orientation:SUPPORT:1",
-      "MFG-CURI-print-air:SUPPORT:2": "manufacturing-orientation:SUPPORT:2",
-      "MFG-CURI-sagging:SUPPORT:0": "manufacturing-orientation:SUPPORT:0",
-      "MFG-CURI-sagging:SUPPORT:1": "manufacturing-orientation:SUPPORT:1",
-      "MFG-CURI-sagging:SUPPORT:2": "manufacturing-orientation:SUPPORT:2",
-      "MFG-CURI-tipping:SUPPORT:0": "manufacturing-orientation:SUPPORT:0",
-      "MFG-CURI-tipping:SUPPORT:1": "manufacturing-orientation:SUPPORT:1",
-      "MFG-CURI-tipping:SUPPORT:2": "manufacturing-orientation:SUPPORT:2",
-      "MFG-CURI-one-or-many:QUANTITY:0": "manufacturing-orientation:QUANTITY:0",
-      "MFG-CURI-one-or-many:QUANTITY:1": "manufacturing-orientation:QUANTITY:1",
+      "MFG-CURI-print-air:SUPPORT:0": "MFG-FFM-ORIENT",
+      "MFG-CURI-print-air:SUPPORT:1": "MFG-FFM-ORIENT",
+      "MFG-CURI-print-air:SUPPORT:2": "MFG-FFM-ORIENT",
+      "MFG-CURI-sagging:SUPPORT:0": "MFG-FFM-ORIENT",
+      "MFG-CURI-sagging:SUPPORT:1": "MFG-FFM-ORIENT",
+      "MFG-CURI-sagging:SUPPORT:2": "MFG-FFM-ORIENT",
+      "MFG-CURI-tipping:SUPPORT:0": "MFG-FFM-ORIENT",
+      "MFG-CURI-tipping:SUPPORT:1": "MFG-FFM-ORIENT",
+      "MFG-CURI-tipping:SUPPORT:2": "MFG-FFM-ORIENT",
+      "MFG-CURI-one-or-many:QUANTITY:0": "MFG-PROC-LAYERS",
+      "MFG-CURI-one-or-many:QUANTITY:1": "MFG-PROC-INJECTION",
       "MFG-CURI-one-or-many:QUANTITY:2": "manufacturing-orientation:QUANTITY:2",
       "MFG-CURI-no-shop:OUTSOURCE:0": "manufacturing-orientation:OUTSOURCE:0",
       "MFG-CURI-no-shop:OUTSOURCE:1": "manufacturing-orientation:OUTSOURCE:1",
-      "MFG-CURI-no-shop:OUTSOURCE:2": "manufacturing-orientation:OUTSOURCE:2",
-      "MFG-CURI-factory-molds:QUANTITY:0": "manufacturing-orientation:QUANTITY:0",
-      "MFG-CURI-factory-molds:QUANTITY:1": "manufacturing-orientation:QUANTITY:1",
+      "MFG-CURI-no-shop:OUTSOURCE:2": "MFG-CURI-no-shop",
+      "MFG-CURI-factory-molds:QUANTITY:0": "MFG-PROC-LAYERS",
+      "MFG-CURI-factory-molds:QUANTITY:1": "MFG-PROC-INJECTION",
       "MFG-CURI-factory-molds:QUANTITY:2": "manufacturing-orientation:QUANTITY:2",
-      "MFG-CURI-change-design:QUANTITY:0": "manufacturing-orientation:QUANTITY:0",
-      "MFG-CURI-change-design:QUANTITY:1": "manufacturing-orientation:QUANTITY:1",
+      "MFG-CURI-change-design:QUANTITY:0": "MFG-PROC-LAYERS",
+      "MFG-CURI-change-design:QUANTITY:1": "MFG-PROC-INJECTION",
       "MFG-CURI-change-design:QUANTITY:2": "manufacturing-orientation:QUANTITY:2",
-      "MFG-CAP-tolerance-stack:FIT:0": "manufacturing-orientation:FIT:0",
+      "MFG-CAP-tolerance-stack:FIT:0": "MFG-TOLERANCE",
       "MFG-CAP-tolerance-stack:FIT:1": "manufacturing-orientation:FIT:1",
-      "MFG-CAP-print-orientation:SNAP:0": "manufacturing-orientation:SNAP:0",
-      "MFG-CURI-joining:JOIN:0": "manufacturing-orientation:JOIN:0",
-      "MFG-TACIT-sliding-guide:FIT:0": "manufacturing-orientation:FIT:0",
+      "MFG-CAP-print-orientation:SNAP:0": "MFG-FFM-ORIENT",
+      "MFG-CURI-joining:JOIN:0": "MFG-JOINING",
+      "MFG-TACIT-sliding-guide:FIT:0": "MFG-TOLERANCE",
       "MFG-TACIT-sliding-guide:FIT:1": "manufacturing-orientation:FIT:1",
       "MFG-TACIT-sliding-guide:FIT:2": "manufacturing-orientation:FIT:2",
-      "MFG-TACIT-sliding-guide:FLEX:0": "manufacturing-orientation:FLEX:0",
-      "MFG-TACIT-sliding-guide:FLEX:2": "manufacturing-orientation:FLEX:2:2",
-      "MFG-TACIT-production-route:QUANTITY:0": "manufacturing-orientation:QUANTITY:0",
-      "MFG-TACIT-production-route:QUANTITY:1": "manufacturing-orientation:QUANTITY:1",
+      "MFG-TACIT-sliding-guide:FLEX:0": "MFG-FUNC-COMPLIANT",
+      "MFG-TACIT-sliding-guide:FLEX:2": "MFG-FUNC-COMPLIANT",
+      "MFG-TACIT-production-route:QUANTITY:0": "MFG-PROC-LAYERS",
+      "MFG-TACIT-production-route:QUANTITY:1": "MFG-PROC-INJECTION",
       "MFG-TACIT-production-route:OUTSOURCE:1": "manufacturing-orientation:OUTSOURCE:1:2",
-      "MFG-TACIT-production-route:OUTSOURCE:2": "manufacturing-orientation:OUTSOURCE:2:2",
-      "MFG-TACIT-production-route:JOIN:0": "manufacturing-orientation:JOIN:0",
-      "MFG-TACIT-repeatable-stage:WOBBLE:0": "manufacturing-orientation:WOBBLE:0",
+      "MFG-TACIT-production-route:OUTSOURCE:2": "MFG-TOLERANCE",
+      "MFG-TACIT-production-route:JOIN:0": "MFG-JOINING",
+      "MFG-TACIT-repeatable-stage:WOBBLE:0": "MFG-FUNC-DOF",
       "MFG-TACIT-repeatable-stage:WOBBLE:1": "manufacturing-orientation:WOBBLE:1",
-      "MFG-TACIT-repeatable-stage:WOBBLE:2": "manufacturing-orientation:WOBBLE:2:2",
-      "MFG-TACIT-compliant-latch:FLEX:0": "manufacturing-orientation:FLEX:0",
-      "MFG-TACIT-compliant-latch:FLEX:2": "manufacturing-orientation:FLEX:2",
-      "MFG-TACIT-compliant-latch:SNAP:0": "manufacturing-orientation:SNAP:0",
+      "MFG-TACIT-repeatable-stage:WOBBLE:2": "MFG-FUNC-RIGID",
+      "MFG-TACIT-compliant-latch:FLEX:0": "MFG-FUNC-COMPLIANT",
+      "MFG-TACIT-compliant-latch:FLEX:2": "MFG-CURI-repeated-spring",
+      "MFG-TACIT-compliant-latch:SNAP:0": "MFG-FFM-ORIENT",
       "MFG-TACIT-compliant-latch:SNAP:1": "manufacturing-orientation:SNAP:1",
       "MFG-TACIT-compliant-latch:SNAP:2": "manufacturing-orientation:SNAP:2",
       "set:possibilities": "MFG-Q1",
       "set:make": "manufacturing-orientation:question:make",
       "set:mechanisms": "manufacturing-orientation:question:mechanisms",
       "set:production": "manufacturing-orientation:question:production",
-      "set:bootstrap": "MFG-Q5"
+      "set:bootstrap": "MFG-Q5",
+      "manufacturing-orientation:METAL:0": "MFG-FAILURE-CYCLIC",
+      "manufacturing-orientation:METAL:2": "MFG-FUNC-COMPLIANT",
+      "manufacturing-orientation:SNAP:0": "MFG-FFM-ORIENT",
+      "manufacturing-orientation:FLEX:0": "MFG-FUNC-COMPLIANT",
+      "manufacturing-orientation:FLEX:1": "MFG-FUNC-DOF",
+      "manufacturing-orientation:FLEX:2": "MFG-CURI-repeated-spring",
+      "manufacturing-orientation:FIT:0": "MFG-TOLERANCE",
+      "manufacturing-orientation:WOBBLE:0": "MFG-FUNC-DOF",
+      "manufacturing-orientation:WOBBLE:2": "MFG-CURI-return-drift",
+      "manufacturing-orientation:QUANTITY:0": "MFG-PROC-LAYERS",
+      "manufacturing-orientation:QUANTITY:1": "MFG-PROC-INJECTION",
+      "manufacturing-orientation:STEP:0": "MFG-FUNC-INDEX",
+      "manufacturing-orientation:FORCE:0": "MFG-FUNC-RIGID",
+      "manufacturing-orientation:CAVITY:0": "MFG-CURI-hollow-shape",
+      "manufacturing-orientation:HEAT:0": "MFG-PROC-WATERJET",
+      "manufacturing-orientation:SUPPORT:0": "MFG-FFM-ORIENT",
+      "manufacturing-orientation:SUPPORT:1": "MFG-FFM-ORIENT",
+      "manufacturing-orientation:SUPPORT:2": "MFG-FFM-ORIENT",
+      "manufacturing-orientation:OUTSOURCE:2": "MFG-CURI-no-shop",
+      "manufacturing-orientation:JOIN:0": "MFG-JOINING",
+      "manufacturing-orientation:FLEX:2:2": "MFG-FUNC-COMPLIANT",
+      "manufacturing-orientation:OUTSOURCE:2:2": "MFG-TOLERANCE",
+      "manufacturing-orientation:WOBBLE:2:2": "MFG-FUNC-RIGID"
     }
   },
   "glossary_path": "glossary.json",
