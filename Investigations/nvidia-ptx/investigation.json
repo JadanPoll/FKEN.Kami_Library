@@ -25,82 +25,82 @@
     {
       "source_id": "PTX-9.2",
       "page_scheme": "Printed page starts from the PDF contents",
-      "source_navigation_status": "Machine-parsed single-line TOC entries; multiline headings may be absent. Selected body passages examined separately.",
+      "source_navigation_status": "Parsed chapter and numbered subsection headings, including multiline entries, from the contents before the list of tables. Selected body passages examined separately.",
       "sections": [
         {
           "ref": "1",
-          "title": "PTX Directives",
-          "printed_page_start": 24,
+          "title": "Introduction",
+          "printed_page_start": 9,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
           "ref": "2",
-          "title": "Reserved Instruction Keywords",
-          "printed_page_start": 25,
+          "title": "Programming Model",
+          "printed_page_start": 13,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
           "ref": "3",
-          "title": "Predefined Identifiers",
-          "printed_page_start": 26,
+          "title": "PTX Machine Model",
+          "printed_page_start": 19,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
           "ref": "4",
-          "title": "Operator Precedence",
-          "printed_page_start": 29,
+          "title": "Syntax",
+          "printed_page_start": 23,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
           "ref": "5",
-          "title": "Constant Expression Evaluation Rules",
-          "printed_page_start": 31,
-          "locator_status": "table_of_contents_inspected",
-          "entry_node_ids": []
-        },
-        {
-          "ref": "6",
-          "title": "State Spaces",
+          "title": "State Spaces, Types, and Variables",
           "printed_page_start": 33,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
+          "ref": "6",
+          "title": "Instruction Operands",
+          "printed_page_start": 91,
+          "locator_status": "table_of_contents_inspected",
+          "entry_node_ids": []
+        },
+        {
           "ref": "7",
-          "title": "Properties of State Spaces",
-          "printed_page_start": 34,
+          "title": "Abstracting the ABI",
+          "printed_page_start": 99,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
           "ref": "8",
-          "title": "Fundamental Type Specifiers",
-          "printed_page_start": 41,
+          "title": "Memory Consistency Model",
+          "printed_page_start": 103,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
           "ref": "9",
-          "title": "Operand types for packed floating point instruction type.",
-          "printed_page_start": 44,
+          "title": "Instruction Set",
+          "printed_page_start": 121,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
           "ref": "10",
-          "title": "Opaque Type Fields in Unified Texture Mode",
-          "printed_page_start": 46,
+          "title": "Special Registers",
+          "printed_page_start": 775,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
           "ref": "11",
-          "title": "Opaque Type Fields in Independent Texture Mode",
-          "printed_page_start": 47,
+          "title": "Directives",
+          "printed_page_start": 807,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": [
             "PTX-PORT",
@@ -109,22 +109,22 @@
         },
         {
           "ref": "12",
-          "title": "OpenCL 1.0 Channel Data Type Definition",
-          "printed_page_start": 48,
+          "title": "Descriptions of .pragma Strings",
+          "printed_page_start": 849,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
           "ref": "13",
-          "title": "OpenCL 1.0 Channel Order Definition",
-          "printed_page_start": 49,
+          "title": "Release Notes",
+          "printed_page_start": 855,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         },
         {
           "ref": "14",
-          "title": "Valid combination of swizzle-atomicity with swizzling-mode",
-          "printed_page_start": 89,
+          "title": "Notices",
+          "printed_page_start": 889,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": []
         }
@@ -2215,6 +2215,14 @@
           "chapter": "9"
         },
         {
+          "ref": "9.7.9.14",
+          "title": "Data Movement and Conversion Instructions: multimem.ld_reduce, multimem.st, multimem.red",
+          "printed_page_start": 284,
+          "locator_status": "table_of_contents_inspected",
+          "entry_node_ids": [],
+          "chapter": "9"
+        },
+        {
           "ref": "9.7.9.15",
           "title": "Data Movement and Conversion Instructions: prefetch, prefetchu",
           "printed_page_start": 288,
@@ -2590,6 +2598,30 @@
           "chapter": "9"
         },
         {
+          "ref": "9.7.13.16",
+          "title": "Parallel Synchronization and Communication Instructions: tensormap. cp_fenceproxy",
+          "printed_page_start": 429,
+          "locator_status": "table_of_contents_inspected",
+          "entry_node_ids": [],
+          "chapter": "9"
+        },
+        {
+          "ref": "9.7.13.17",
+          "title": "Parallel Synchronization and Communication Instructions: clusterlaunchcontrol.try_cancel",
+          "printed_page_start": 430,
+          "locator_status": "table_of_contents_inspected",
+          "entry_node_ids": [],
+          "chapter": "9"
+        },
+        {
+          "ref": "9.7.13.18",
+          "title": "Parallel Synchronization and Communication Instructions: clusterlaunchcontrol.query_cancel",
+          "printed_page_start": 433,
+          "locator_status": "table_of_contents_inspected",
+          "entry_node_ids": [],
+          "chapter": "9"
+        },
+        {
           "ref": "9.7.14",
           "title": "Warp Level Matrix Multiply-Accumulate Instructions",
           "printed_page_start": 434,
@@ -2642,6 +2674,16 @@
           "chapter": "9"
         },
         {
+          "ref": "9.7.14.6",
+          "title": "Matrix multiply-accumulate operation using mma.sp instruction with sparse matrix A",
+          "printed_page_start": 538,
+          "locator_status": "table_of_contents_inspected",
+          "entry_node_ids": [
+            "PTX-SPARSE"
+          ],
+          "chapter": "9"
+        },
+        {
           "ref": "9.7.15",
           "title": "Asynchronous Warpgroup Level Matrix Multiply-Accumulate Instructions",
           "printed_page_start": 574,
@@ -2679,6 +2721,22 @@
           "ref": "9.7.15.4",
           "title": "Async Proxy",
           "printed_page_start": 577,
+          "locator_status": "table_of_contents_inspected",
+          "entry_node_ids": [],
+          "chapter": "9"
+        },
+        {
+          "ref": "9.7.15.5",
+          "title": "Asynchronous Warpgroup Level Matrix Multiply-Accumulate Operation using wgmma.mma_async instruction",
+          "printed_page_start": 577,
+          "locator_status": "table_of_contents_inspected",
+          "entry_node_ids": [],
+          "chapter": "9"
+        },
+        {
+          "ref": "9.7.15.6",
+          "title": "Asynchronous Warpgroup Level Multiply-and-Accumulate Operation using wgmma.mma_async.sp instruction",
+          "printed_page_start": 609,
           "locator_status": "table_of_contents_inspected",
           "entry_node_ids": [],
           "chapter": "9"
@@ -4458,8 +4516,8 @@
         },
         {
           "source_id": "PTX-9.2",
-          "section": "11 · Opaque Type Fields in Independent Texture Mode",
-          "pages": "Printed p. 47",
+          "section": "11 · Directives",
+          "pages": "Printed p. 807",
           "page_scheme": "printed",
           "locator_level": "table_of_contents_inspected"
         }
@@ -4603,8 +4661,8 @@
         },
         {
           "source_id": "PTX-9.2",
-          "section": "11 · Opaque Type Fields in Independent Texture Mode",
-          "pages": "Printed p. 47",
+          "section": "11 · Directives",
+          "pages": "Printed p. 807",
           "page_scheme": "printed",
           "locator_level": "table_of_contents_inspected"
         }
@@ -5062,8 +5120,8 @@
       "source_sections": [
         {
           "source_id": "PTX-9.2",
-          "section": "9.7.14.6",
-          "pages": "Section heading (printed start not parsed)",
+          "section": "9.7.14.6 · Matrix multiply-accumulate operation using mma.sp instruction with sparse matrix A",
+          "pages": "Printed p. 538",
           "page_scheme": "printed",
           "locator_level": "table_of_contents_inspected"
         },
@@ -5093,11 +5151,11 @@
   "navigation_bridges": [],
   "relations": [],
   "source_coverage": {
-    "PTX-9.2": "466 single-line printed TOC entries parsed; selected body passages on virtual ISA, scheduling, generic addressing, cache modifiers, release/acquire, async copy, fence, atomics, barriers, half arithmetic, matrix fragments and tensor memory inspected."
+    "PTX-9.2": "473 printed TOC entries parsed; selected body passages on virtual ISA, scheduling, generic addressing, cache modifiers, release/acquire, async copy, fence, atomics, barriers, half arithmetic, matrix fragments and tensor memory inspected."
   },
   "research_boundaries": [
     "Models and worked designs are illustrative, not GPU measurements.",
     "Only the specified PDF was used; performance hypotheses require hardware and profiler evidence.",
-    "Exact PDF viewer offsets and multiline TOC entries remain unverified."
+    "Exact PDF viewer offsets and completeness of the extracted contents remain unverified."
   ]
 }
