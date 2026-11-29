@@ -1,6 +1,7 @@
 {
   "id": "operating-systems",
   "title": "Operating systems — curiosity, technical investigations, and book navigation",
+  "source_folder": "https://drive.google.com/drive/folders/1cIv2hj5vmrohtneuPG9uALVkDHLqWVGC",
   "sources": [
     {
       "id": "OSTEP",
@@ -8,7 +9,6 @@
       "authors": "Remzi H. Arpaci-Dusseau; Andrea C. Arpaci-Dusseau",
       "edition": "version 1.00 (2018)",
       "url": "https://drive.google.com/file/d/1jyZtuBGG6C9WdbX6gT7ACTp5OQcICsDt/view?usp=drivesdk",
-      "source_id": "OSTEP",
       "page_scheme": "Printed pages from table of contents, inclusive; PDF page positions not verified",
       "sections": [
         {
@@ -2393,18 +2393,7 @@
   "nodes": [
     {
       "id": "operating-systems:question:systems-as-experience",
-      "entry": true,
       "question": "How much operating system do I need to turn a piece of hardware into a usable computer?",
-      "target_ids": [
-        "OS-CURI-browser-os",
-        "OS-CURI-small-os",
-        "OS-CURI-robot",
-        "OS-CURI-boot",
-        "OS-01",
-        "OS-06",
-        "OS-07",
-        "OS-08"
-      ],
       "term_ids": [
         "os-t-0199",
         "os-t-0001",
@@ -2423,24 +2412,23 @@
         "os-t-0143",
         "os-t-0144"
       ],
+      "target_ids": [
+        "OS-CURI-browser-os",
+        "OS-CURI-small-os",
+        "OS-CURI-robot",
+        "OS-CURI-boot",
+        "OS-01",
+        "OS-06",
+        "OS-07",
+        "OS-08"
+      ],
       "aliases": [
         "Experiences"
       ]
     },
     {
       "id": "operating-systems:question:programs-and-resources",
-      "entry": true,
       "question": "How can several programs share one computer without bringing each other down?",
-      "target_ids": [
-        "OS-CURI-freeze",
-        "OS-CURI-memory",
-        "OS-CURI-same-address",
-        "OS-CURI-permission",
-        "OS-02",
-        "OS-03",
-        "OS-04",
-        "OS-07"
-      ],
       "term_ids": [
         "os-t-0199",
         "os-t-0007",
@@ -2458,6 +2446,16 @@
         "os-t-0089",
         "os-t-0095",
         "os-t-0046"
+      ],
+      "target_ids": [
+        "OS-CURI-freeze",
+        "OS-CURI-memory",
+        "OS-CURI-same-address",
+        "OS-CURI-permission",
+        "OS-02",
+        "OS-03",
+        "OS-04",
+        "OS-07"
       ],
       "aliases": [
         "Sharing"
@@ -2556,20 +2554,7 @@
     },
     {
       "id": "operating-systems:question:failures-and-recovery",
-      "entry": true,
       "question": "What can a computer lose when it crashes, and what can it recover?",
-      "target_ids": [
-        "OS-CURI-save",
-        "OS-CURI-recovery",
-        "OS-CURI-remote",
-        "OS-CURI-restart",
-        "OS-02",
-        "OS-04",
-        "OS-05",
-        "OS-06",
-        "OS-07",
-        "OS-08"
-      ],
       "term_ids": [
         "os-t-0199",
         "os-t-0007",
@@ -2588,23 +2573,25 @@
         "os-t-0025",
         "os-t-0026"
       ],
+      "target_ids": [
+        "OS-CURI-save",
+        "OS-CURI-recovery",
+        "OS-CURI-remote",
+        "OS-CURI-restart",
+        "OS-02",
+        "OS-04",
+        "OS-05",
+        "OS-06",
+        "OS-07",
+        "OS-08"
+      ],
       "aliases": [
         "Recovery"
       ]
     },
     {
       "id": "operating-systems:question:connected-computers",
-      "entry": true,
       "question": "Can several computers behave like one computer even when their connections break?",
-      "target_ids": [
-        "OS-CURI-remote",
-        "OS-CURI-distributed",
-        "OS-CURI-restart",
-        "OS-02",
-        "OS-05",
-        "OS-07",
-        "OS-08"
-      ],
       "term_ids": [
         "os-t-0007",
         "os-t-0008",
@@ -2623,22 +2610,31 @@
         "os-t-0121",
         "os-t-0142"
       ],
+      "target_ids": [
+        "OS-CURI-remote",
+        "OS-CURI-distributed",
+        "OS-CURI-restart",
+        "OS-02",
+        "OS-05",
+        "OS-07",
+        "OS-08"
+      ],
       "aliases": [
         "Distribution"
       ]
     },
     {
       "id": "OS-00",
-      "parent_id": null,
       "question": "How can operating systems make computation usable, shareable, safe, persistent, and composable?",
-      "status": "open",
-      "why": "Unifies purposes without assuming today's kernel structures are logically necessary\n\nI want to build an OS! What do I actually want to make, and what would count as an OS?\n\nChoose whether the purpose is to understand the computer, build an OS that remains useful, create a different computing experience, or gain the ability to build and modify components. A complete new kernel is only one possible means.",
       "term_ids": [
         "os-t-0001",
         "os-t-0002",
         "os-t-0005",
         "os-t-0007",
         "os-t-0199"
+      ],
+      "answer": [
+        "Unifies purposes without assuming today's kernel structures are logically necessary\n\nI want to build an OS! What do I actually want to make, and what would count as an OS?\n\nChoose whether the purpose is to understand the computer, build an OS that remains useful, create a different computing experience, or gain the ability to build and modify components. A complete new kernel is only one possible means."
       ],
       "references": [
         {
@@ -2653,31 +2649,13 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "certificate"
         }
-      ],
-      "entry": true
+      ]
     },
     {
       "id": "OS-01",
-      "parent_id": "OS-00",
       "question": "What is an OS fundamentally for, and which functions are necessary versus historically contingent?",
-      "why": "Distinguish a functional contract from a particular monolithic implementation",
-      "status": "open",
-      "candidate_answers": [
-        "Resource abstraction, sharing and isolation could be the central services",
-        "The meaningful boundary of an OS may depend on the computing environment"
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "OS purpose versus familiar implementation",
-          "mechanism": "A usable operating environment is a service contract; a protected monolithic kernel, microkernel, embedded runtime or existing OS with a custom shell are different ways to realize parts of it.",
-          "discriminating_observation": "Does the intended result require new privileged code, or only a new interface and resource policy?"
-        },
-        {
-          "contrast": "Bare metal versus shared computing",
-          "mechanism": "A single program can run directly on hardware. Scheduling, isolation, durable naming and third-party application support become valuable when multiple independently failing activities must coexist.",
-          "discriminating_observation": "Which requirements appear only when the second independent task or device is introduced?"
-        }
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0001",
         "os-t-0002",
@@ -2685,6 +2663,17 @@
         "os-t-0042",
         "os-t-0043",
         "os-t-0039"
+      ],
+      "answer": [
+        "Distinguish a functional contract from a particular monolithic implementation",
+        "OS purpose versus familiar implementation",
+        "A usable operating environment is a service contract; a protected monolithic kernel, microkernel, embedded runtime or existing OS with a custom shell are different ways to realize parts of it.",
+        "Discriminating check: Does the intended result require new privileged code, or only a new interface and resource policy?",
+        "Bare metal versus shared computing",
+        "A single program can run directly on hardware. Scheduling, isolation, durable naming and third-party application support become valuable when multiple independently failing activities must coexist.",
+        "Discriminating check: Which requirements appear only when the second independent task or device is introduced?",
+        "Possible explanation: Resource abstraction, sharing and isolation could be the central services",
+        "Possible explanation: The meaningful boundary of an OS may depend on the computing environment"
       ],
       "references": [
         {
@@ -2715,37 +2704,9 @@
     },
     {
       "id": "OS-02",
-      "parent_id": "OS-00",
       "question": "How can multiple programs safely and efficiently share computation?",
-      "why": "Separates mechanism from policies and hardware supports",
-      "status": "open",
-      "subquestions": [
-        {
-          "id": "OS-02a",
-          "question": "How is execution isolated and controlled?"
-        },
-        {
-          "id": "OS-02b",
-          "question": "What should determine who runs next?"
-        }
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Program, process and scheduled thread",
-          "mechanism": "A program is executable description; a process owns an execution environment; threads share resources yet have schedulable execution states.",
-          "discriminating_observation": "Can two runnable threads make progress without one blocking the entire process?"
-        },
-        {
-          "contrast": "Mechanism versus policy",
-          "mechanism": "Timer interrupts and privilege transitions make preemption possible; a scheduling policy determines fairness, latency and throughput.",
-          "discriminating_observation": "If one task hogs the CPU, does the system regain control, and which runnable task runs next?"
-        },
-        {
-          "contrast": "CPU busy versus work accomplished",
-          "mechanism": "CPU use may reflect productive execution, busy waiting, lock contention or repeated retries.",
-          "discriminating_observation": "Can the workload demonstrate completed work per second rather than only CPU occupancy?"
-        }
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0007",
         "os-t-0008",
@@ -2755,6 +2716,18 @@
         "os-t-0022",
         "os-t-0019",
         "os-t-0199"
+      ],
+      "answer": [
+        "Separates mechanism from policies and hardware supports",
+        "Program, process and scheduled thread",
+        "A program is executable description; a process owns an execution environment; threads share resources yet have schedulable execution states.",
+        "Discriminating check: Can two runnable threads make progress without one blocking the entire process?",
+        "Mechanism versus policy",
+        "Timer interrupts and privilege transitions make preemption possible; a scheduling policy determines fairness, latency and throughput.",
+        "Discriminating check: If one task hogs the CPU, does the system regain control, and which runnable task runs next?",
+        "CPU busy versus work accomplished",
+        "CPU use may reflect productive execution, busy waiting, lock contention or repeated retries.",
+        "Discriminating check: Can the workload demonstrate completed work per second rather than only CPU occupancy?"
       ],
       "references": [
         {
@@ -2821,37 +2794,9 @@
     },
     {
       "id": "OS-03",
-      "parent_id": "OS-00",
       "question": "How can programs have isolated, flexible views of memory?",
-      "why": "Connect software abstraction to address translation, allocation, caching and resource limits",
-      "status": "open",
-      "subquestions": [
-        {
-          "id": "OS-03a",
-          "question": "What is an address space, and what guarantees should it provide?"
-        },
-        {
-          "id": "OS-03b",
-          "question": "What happens when physical memory is insufficient?"
-        }
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Virtual address versus physical page",
-          "mechanism": "Equal virtual addresses in different processes can map to different physical memory; mappings enforce protection and enable sharing.",
-          "discriminating_observation": "What does the page-table translation of a suspicious address actually resolve to?"
-        },
-        {
-          "contrast": "Allocation versus residency",
-          "mechanism": "Reserved address space, committed memory, resident pages and swap backing are different quantities. Memory pressure can induce reclaim and page-fault thrashing.",
-          "discriminating_observation": "Is the failure a virtual allocation limit, physical memory exhaustion or excessive page-in/page-out?"
-        },
-        {
-          "contrast": "Isolation versus sharing",
-          "mechanism": "Read-only mappings, shared memory and copy-on-write change which writes are visible across processes; the correct mechanism depends on ownership and synchronization.",
-          "discriminating_observation": "Which specific write should be observable by another process, and when?"
-        }
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0078",
         "os-t-0012",
@@ -2861,6 +2806,18 @@
         "os-t-0089",
         "os-t-0095",
         "os-t-0199"
+      ],
+      "answer": [
+        "Connect software abstraction to address translation, allocation, caching and resource limits",
+        "Virtual address versus physical page",
+        "Equal virtual addresses in different processes can map to different physical memory; mappings enforce protection and enable sharing.",
+        "Discriminating check: What does the page-table translation of a suspicious address actually resolve to?",
+        "Allocation versus residency",
+        "Reserved address space, committed memory, resident pages and swap backing are different quantities. Memory pressure can induce reclaim and page-fault thrashing.",
+        "Discriminating check: Is the failure a virtual allocation limit, physical memory exhaustion or excessive page-in/page-out?",
+        "Isolation versus sharing",
+        "Read-only mappings, shared memory and copy-on-write change which writes are visible across processes; the correct mechanism depends on ownership and synchronization.",
+        "Discriminating check: Which specific write should be observable by another process, and when?"
       ],
       "references": [
         {
@@ -2915,37 +2872,9 @@
     },
     {
       "id": "OS-04",
-      "parent_id": "OS-00",
       "question": "How can concurrent activities coordinate without violating correctness or losing progress?",
-      "why": "Separates mutual exclusion, ordering, liveness and alternative concurrency structures",
-      "status": "open",
-      "subquestions": [
-        {
-          "id": "OS-04a",
-          "question": "Which shared-state assumptions produce races and why?"
-        },
-        {
-          "id": "OS-04b",
-          "question": "When are locks, condition variables, semaphores or event loops appropriate?"
-        }
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Race versus data race",
-          "mechanism": "A race is dependence on event order; a data race is unsynchronized conflicting access under a given memory model. A system can have logically incorrect races even with no data race.",
-          "discriminating_observation": "Which interleaving violates an application invariant?"
-        },
-        {
-          "contrast": "Deadlock, livelock and starvation",
-          "mechanism": "Deadlock has blocked cyclic dependency, livelock continues activity without useful progress, and starvation denies a runnable participant adequate service.",
-          "discriminating_observation": "Is there a wait-for cycle, futile retry or unfair selection?"
-        },
-        {
-          "contrast": "Locks versus messages",
-          "mechanism": "A lock protects shared-state invariants; message passing transfers responsibility through a protocol. Neither automatically guarantees liveness or correct ordering.",
-          "discriminating_observation": "What ownership model eliminates the disputed shared mutation?"
-        }
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0046",
         "os-t-0054",
@@ -2958,6 +2887,18 @@
         "os-t-0026",
         "os-t-0049",
         "os-t-0199"
+      ],
+      "answer": [
+        "Separates mutual exclusion, ordering, liveness and alternative concurrency structures",
+        "Race versus data race",
+        "A race is dependence on event order; a data race is unsynchronized conflicting access under a given memory model. A system can have logically incorrect races even with no data race.",
+        "Discriminating check: Which interleaving violates an application invariant?",
+        "Deadlock, livelock and starvation",
+        "Deadlock has blocked cyclic dependency, livelock continues activity without useful progress, and starvation denies a runnable participant adequate service.",
+        "Discriminating check: Is there a wait-for cycle, futile retry or unfair selection?",
+        "Locks versus messages",
+        "A lock protects shared-state invariants; message passing transfers responsibility through a protocol. Neither automatically guarantees liveness or correct ordering.",
+        "Discriminating check: What ownership model eliminates the disputed shared mutation?"
       ],
       "references": [
         {
@@ -3012,37 +2953,9 @@
     },
     {
       "id": "OS-05",
-      "parent_id": "OS-00",
       "question": "How can information survive failures while remaining efficiently accessible and trustworthy?",
-      "why": "Investigate the gap between abstraction of a file and physical devices, caches, write order and crashes",
-      "status": "open",
-      "subquestions": [
-        {
-          "id": "OS-05a",
-          "question": "What does storing a file require beneath the interface?"
-        },
-        {
-          "id": "OS-05b",
-          "question": "What guarantees survive power loss and partial writes?"
-        }
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Successful write versus durable state",
-          "mechanism": "The write interface may acknowledge cached bytes before the device commits them. Durability needs an explicitly defined synchronization and storage contract.",
-          "discriminating_observation": "What exactly survives power removal immediately after the acknowledged operation?"
-        },
-        {
-          "contrast": "Atomicity versus crash consistency",
-          "mechanism": "An individually atomic update does not prove a multi-step filesystem operation survives a torn sequence. Journaling, copy-on-write and careful ordering preserve different invariants.",
-          "discriminating_observation": "Which crash point can leave directory metadata or file contents inconsistent?"
-        },
-        {
-          "contrast": "Recovery versus uninterrupted execution",
-          "mechanism": "Restarting a service does not imply preserved work; useful recovery needs durable checkpoints, idempotent operations or reconstruction from a log.",
-          "discriminating_observation": "After restart, which application-level invariant is still true?"
-        }
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0105",
         "os-t-0119",
@@ -3052,6 +2965,18 @@
         "os-t-0113",
         "os-t-0121",
         "os-t-0199"
+      ],
+      "answer": [
+        "Investigate the gap between abstraction of a file and physical devices, caches, write order and crashes",
+        "Successful write versus durable state",
+        "The write interface may acknowledge cached bytes before the device commits them. Durability needs an explicitly defined synchronization and storage contract.",
+        "Discriminating check: What exactly survives power removal immediately after the acknowledged operation?",
+        "Atomicity versus crash consistency",
+        "An individually atomic update does not prove a multi-step filesystem operation survives a torn sequence. Journaling, copy-on-write and careful ordering preserve different invariants.",
+        "Discriminating check: Which crash point can leave directory metadata or file contents inconsistent?",
+        "Recovery versus uninterrupted execution",
+        "Restarting a service does not imply preserved work; useful recovery needs durable checkpoints, idempotent operations or reconstruction from a log.",
+        "Discriminating check: After restart, which application-level invariant is still true?"
       ],
       "references": [
         {
@@ -3106,37 +3031,9 @@
     },
     {
       "id": "OS-06",
-      "parent_id": "OS-00",
       "question": "How does software safely coordinate devices, events and physical resources?",
-      "why": "Connects OS behavior to external asynchronous reality and device models",
-      "status": "open",
-      "subquestions": [
-        {
-          "id": "OS-06a",
-          "question": "How are device events communicated to software?"
-        },
-        {
-          "id": "OS-06b",
-          "question": "Which I/O work should execute synchronously, asynchronously or deferred?"
-        }
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Polling versus interrupt versus DMA",
-          "mechanism": "Polling checks device readiness, interrupts signal events, and DMA transfers buffers with less CPU copying; each has separate scheduling and coherency implications.",
-          "discriminating_observation": "Where does the CPU wait, who owns the buffer, and what event signals completion?"
-        },
-        {
-          "contrast": "Device completion versus driver correctness",
-          "mechanism": "An interrupt merely signals a condition; a driver still must interpret status, obey ordering, handle timeouts and recover from unexpected hardware behavior.",
-          "discriminating_observation": "What happens when the device never responds or reports a partial transfer?"
-        },
-        {
-          "contrast": "Physical timing versus throughput",
-          "mechanism": "For controllers and robots, worst-case response time and safe fallback can matter more than aggregate operations per second.",
-          "discriminating_observation": "Can the system guarantee its actuator remains safe when its scheduling deadline is missed?"
-        }
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0124",
         "os-t-0028",
@@ -3144,6 +3041,18 @@
         "os-t-0077",
         "os-t-0126",
         "os-t-0128"
+      ],
+      "answer": [
+        "Connects OS behavior to external asynchronous reality and device models",
+        "Polling versus interrupt versus DMA",
+        "Polling checks device readiness, interrupts signal events, and DMA transfers buffers with less CPU copying; each has separate scheduling and coherency implications.",
+        "Discriminating check: Where does the CPU wait, who owns the buffer, and what event signals completion?",
+        "Device completion versus driver correctness",
+        "An interrupt merely signals a condition; a driver still must interpret status, obey ordering, handle timeouts and recover from unexpected hardware behavior.",
+        "Discriminating check: What happens when the device never responds or reports a partial transfer?",
+        "Physical timing versus throughput",
+        "For controllers and robots, worst-case response time and safe fallback can matter more than aggregate operations per second.",
+        "Discriminating check: Can the system guarantee its actuator remains safe when its scheduling deadline is missed?"
       ],
       "references": [
         {
@@ -3198,37 +3107,9 @@
     },
     {
       "id": "OS-07",
-      "parent_id": "OS-00",
       "question": "Where should privilege, isolation and responsibility boundaries lie?",
-      "why": "Contrast public APIs and protected mechanisms, and reveal which boundaries are design choices",
-      "status": "open",
-      "subquestions": [
-        {
-          "id": "OS-07a",
-          "question": "What guarantees separate application execution from trusted kernel work?"
-        },
-        {
-          "id": "OS-07b",
-          "question": "Which policies must be privileged and which can be moved outside the kernel?"
-        }
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Privilege versus authorization",
-          "mechanism": "CPU modes enforce privileged execution; credentials, capabilities, ACLs and sandbox policy decide which requests to accept. These are different boundaries.",
-          "discriminating_observation": "Which component checks access, and can an untrusted caller bypass it?"
-        },
-        {
-          "contrast": "Kernel code versus trusted computing base",
-          "mechanism": "Moving a service outside the kernel may reduce privileged code, but security also depends on IPC protocols and the privileges granted to that service.",
-          "discriminating_observation": "What is the smallest set of components whose compromise violates the promise?"
-        },
-        {
-          "contrast": "Fault isolation versus full recovery",
-          "mechanism": "Preventing a component from corrupting peers is distinct from restoring correct application state and making future requests succeed.",
-          "discriminating_observation": "Can the failed component be restarted without violating another component's invariants?"
-        }
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0142",
         "os-t-0143",
@@ -3236,6 +3117,18 @@
         "os-t-0139",
         "os-t-0140",
         "os-t-0137"
+      ],
+      "answer": [
+        "Contrast public APIs and protected mechanisms, and reveal which boundaries are design choices",
+        "Privilege versus authorization",
+        "CPU modes enforce privileged execution; credentials, capabilities, ACLs and sandbox policy decide which requests to accept. These are different boundaries.",
+        "Discriminating check: Which component checks access, and can an untrusted caller bypass it?",
+        "Kernel code versus trusted computing base",
+        "Moving a service outside the kernel may reduce privileged code, but security also depends on IPC protocols and the privileges granted to that service.",
+        "Discriminating check: What is the smallest set of components whose compromise violates the promise?",
+        "Fault isolation versus full recovery",
+        "Preventing a component from corrupting peers is distinct from restoring correct application state and making future requests succeed.",
+        "Discriminating check: Can the failed component be restarted without violating another component's invariants?"
       ],
       "references": [
         {
@@ -3290,37 +3183,9 @@
     },
     {
       "id": "OS-08",
-      "parent_id": "OS-00",
       "question": "How do OS abstractions compose into larger cooperating and distributed systems?",
-      "why": "Connect local capabilities, IPC, networking and remote resources",
-      "status": "open",
-      "subquestions": [
-        {
-          "id": "OS-08a",
-          "question": "What communication and coordination mechanisms can connect isolated processes?"
-        },
-        {
-          "id": "OS-08b",
-          "question": "What changes when the system crosses machine and failure boundaries?"
-        }
-      ],
-      "technical_distinctions": [
-        {
-          "contrast": "Remote UI versus remote execution",
-          "mechanism": "A remote display does not transfer the running process to the client. Browser/tab, transport, login session, process and file state have separate owners.",
-          "discriminating_observation": "Does closing the viewer destroy the process or merely the transport?"
-        },
-        {
-          "contrast": "Timeout versus proof of failure",
-          "mechanism": "A missing reply cannot distinguish an unexecuted remote operation from an executed operation whose response was lost; retries can duplicate effects.",
-          "discriminating_observation": "Is the action idempotent, or can the system deduplicate repeated requests?"
-        },
-        {
-          "contrast": "Shared experience versus distributed consistency",
-          "mechanism": "Multiple devices can present one interface without sharing a synchronous view of storage, identity or time; partial failures cannot be treated as local function calls.",
-          "discriminating_observation": "Which data must agree immediately, which can converge later, and what occurs during network partition?"
-        }
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0153",
         "os-t-0156",
@@ -3329,6 +3194,18 @@
         "os-t-0159",
         "os-t-0167",
         "os-t-0063"
+      ],
+      "answer": [
+        "Connect local capabilities, IPC, networking and remote resources",
+        "Remote UI versus remote execution",
+        "A remote display does not transfer the running process to the client. Browser/tab, transport, login session, process and file state have separate owners.",
+        "Discriminating check: Does closing the viewer destroy the process or merely the transport?",
+        "Timeout versus proof of failure",
+        "A missing reply cannot distinguish an unexecuted remote operation from an executed operation whose response was lost; retries can duplicate effects.",
+        "Discriminating check: Is the action idempotent, or can the system deduplicate repeated requests?",
+        "Shared experience versus distributed consistency",
+        "Multiple devices can present one interface without sharing a synchronous view of storage, identity or time; partial failures cannot be treated as local function calls.",
+        "Discriminating check: Which data must agree immediately, which can converge later, and what occurs during network partition?"
       ],
       "references": [
         {
@@ -3384,12 +3261,6 @@
     {
       "id": "OS-CURI-freeze",
       "question": "Why does one frozen app not always freeze the whole computer?",
-      "aliases": [
-        "program not responding",
-        "unresponsive app",
-        "computer hangs"
-      ],
-      "context": "Distinguish a blocked process from global liveness loss.",
       "term_ids": [
         "os-t-0007",
         "os-t-0010",
@@ -3408,17 +3279,22 @@
         "os-t-0082",
         "os-t-0078"
       ],
-      "answer": [
-        "A frozen app can be a thread waiting for an event that never arrives, or a thread consuming all the CPU it can get. Neither need stop the processor from running other threads. Timer interrupts give the kernel a chance to preempt a running thread, and page tables normally prevent it from overwriting other processes' memory.",
-        "But isolation is not absolute. If the frozen task holds a shared lock, consumes all available memory, or gets stuck in a kernel path needed by other programs, the failure can spread. A responsive mouse alongside a frozen window tells you something different from a system in which interrupts or storage requests no longer progress.",
-        "An unresponsive window can coexist with a healthy scheduler. CPU saturation, sleeping on I/O and starvation require different observations."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-02",
         "OS-04",
         "operating-systems:OS-BRG-runtime:1",
         "operating-systems:OS-BRG-coordination:1"
+      ],
+      "aliases": [
+        "program not responding",
+        "unresponsive app",
+        "computer hangs"
+      ],
+      "answer": [
+        "A frozen app can be a thread waiting for an event that never arrives, or a thread consuming all the CPU it can get. Neither need stop the processor from running other threads. Timer interrupts give the kernel a chance to preempt a running thread, and page tables normally prevent it from overwriting other processes' memory.",
+        "But isolation is not absolute. If the frozen task holds a shared lock, consumes all available memory, or gets stuck in a kernel path needed by other programs, the failure can spread. A responsive mouse alongside a frozen window tells you something different from a system in which interrupts or storage requests no longer progress.",
+        "An unresponsive window can coexist with a healthy scheduler. CPU saturation, sleeping on I/O and starvation require different observations.",
+        "Distinguish a blocked process from global liveness loss."
       ],
       "references": [
         {
@@ -3434,11 +3310,6 @@
     {
       "id": "OS-CURI-busy",
       "question": "Why is the computer busy even when nothing useful gets done?",
-      "aliases": [
-        "100 percent CPU",
-        "high utilization low progress"
-      ],
-      "context": "CPU utilization is not a correctness or progress metric.",
       "term_ids": [
         "os-t-0022",
         "os-t-0026",
@@ -3457,27 +3328,25 @@
         "os-t-0078",
         "os-t-0115"
       ],
-      "answer": [
-        "Imagine two threads repeatedly polling for each other's work. They can spend every available CPU cycle checking a flag without producing a result. A lock convoy can similarly wake many threads only for most to block again. CPU utilization measures scheduled activity, not useful progress.",
-        "Distinguish runnable time, blocked time and completed work. A profile showing spinning in a lock suggests contention; many blocked threads with low CPU utilization suggest a different bottleneck. Replacing a poll with a blocking wait can free the core for real work, but an incorrect wakeup protocol can lose the event entirely."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-02",
         "OS-04",
         "operating-systems:OS-BRG-runtime:1",
         "operating-systems:OS-BRG-coordination:1"
+      ],
+      "aliases": [
+        "100 percent CPU",
+        "high utilization low progress"
+      ],
+      "answer": [
+        "Imagine two threads repeatedly polling for each other's work. They can spend every available CPU cycle checking a flag without producing a result. A lock convoy can similarly wake many threads only for most to block again. CPU utilization measures scheduled activity, not useful progress.",
+        "Distinguish runnable time, blocked time and completed work. A profile showing spinning in a lock suggests contention; many blocked threads with low CPU utilization suggest a different bottleneck. Replacing a poll with a blocking wait can free the core for real work, but an incorrect wakeup protocol can lose the event entirely.",
+        "CPU utilization is not a correctness or progress metric."
       ]
     },
     {
       "id": "OS-CURI-memory",
       "question": "Why does running out of memory slow everything down or kill one app?",
-      "aliases": [
-        "out of memory",
-        "swap",
-        "ram full"
-      ],
-      "context": "Differentiate address-space mappings, reclaim and process quotas.",
       "term_ids": [
         "os-t-0007",
         "os-t-0012",
@@ -3496,11 +3365,6 @@
         "os-t-0008",
         "os-t-0026"
       ],
-      "answer": [
-        "A computer can promise each process a large virtual address space without immediately supplying physical RAM for every page. When active pages exceed available memory, the system may reclaim file-cache pages or move anonymous pages to swap. If it repeatedly evicts pages that are needed again immediately, useful execution is replaced by page faults and storage traffic.",
-        "This is why adding another small process can suddenly make the whole machine slow: the combined working sets cross a capacity boundary. If reclaim cannot satisfy allocations, the kernel may reject them or select a process to terminate. Free memory alone is a poor indicator; look at fault rates, reclaim activity and actual application latency."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-03",
         "OS-07",
@@ -3508,16 +3372,21 @@
         "OS-02",
         "OS-04",
         "operating-systems:OS-BRG-runtime:1"
+      ],
+      "aliases": [
+        "out of memory",
+        "swap",
+        "ram full"
+      ],
+      "answer": [
+        "A computer can promise each process a large virtual address space without immediately supplying physical RAM for every page. When active pages exceed available memory, the system may reclaim file-cache pages or move anonymous pages to swap. If it repeatedly evicts pages that are needed again immediately, useful execution is replaced by page faults and storage traffic.",
+        "This is why adding another small process can suddenly make the whole machine slow: the combined working sets cross a capacity boundary. If reclaim cannot satisfy allocations, the kernel may reject them or select a process to terminate. Free memory alone is a poor indicator; look at fault rates, reclaim activity and actual application latency.",
+        "Differentiate address-space mappings, reclaim and process quotas."
       ]
     },
     {
       "id": "OS-CURI-same-address",
       "question": "How can two programs use the same memory address without colliding?",
-      "aliases": [
-        "virtual memory",
-        "address translation"
-      ],
-      "context": "Numeric addresses acquire meaning through their process mapping.",
       "term_ids": [
         "os-t-0007",
         "os-t-0078",
@@ -3533,16 +3402,20 @@
         "os-t-0092",
         "os-t-0008"
       ],
-      "answer": [
-        "Two programs can both load virtual address 0x1000 because the number is interpreted through the current address space. Page tables map virtual pages to physical frames; the offset is preserved. Different processes can map the same virtual page to different frames or intentionally share a frame.",
-        "The memory-management unit translates and enforces access permissions; the OS chooses mappings and keeps cached translations consistent. A valid-looking address can fault because it is unmapped, disallowed or not resident.",
-        "An address is meaningful only relative to its address-space mapping; equality of numeric addresses does not imply aliasing."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-03",
         "OS-07",
         "operating-systems:OS-BRG-memory:1"
+      ],
+      "aliases": [
+        "virtual memory",
+        "address translation"
+      ],
+      "answer": [
+        "Two programs can both load virtual address 0x1000 because the number is interpreted through the current address space. Page tables map virtual pages to physical frames; the offset is preserved. Different processes can map the same virtual page to different frames or intentionally share a frame.",
+        "The memory-management unit translates and enforces access permissions; the OS chooses mappings and keeps cached translations consistent. A valid-looking address can fault because it is unmapped, disallowed or not resident.",
+        "An address is meaningful only relative to its address-space mapping; equality of numeric addresses does not imply aliasing.",
+        "Numeric addresses acquire meaning through their process mapping."
       ],
       "references": [
         {
@@ -3554,12 +3427,6 @@
     {
       "id": "OS-CURI-permission",
       "question": "Why can an app read one thing but not a camera, another app or a remote service?",
-      "aliases": [
-        "app sandbox",
-        "camera permission",
-        "file permissions"
-      ],
-      "context": "Find the responsible authorization mechanism rather than treating permission as universal.",
       "term_ids": [
         "os-t-0140",
         "os-t-0143",
@@ -3578,17 +3445,22 @@
         "os-t-0141",
         "os-t-0142"
       ],
-      "answer": [
-        "An address, pathname or device name identifies a resource; it does not grant the right to use it. Opening a file can require filesystem permissions, opening a camera can require a sandbox or user-consent decision, and accessing a remote service can require a credential recognized by another machine.",
-        "A process can possess a file descriptor that grants a particular operation without being allowed to open arbitrary files. This makes delegation possible: give a helper access to one opened file rather than the entire directory. To diagnose a failure, identify the boundary that rejected the request instead of treating all denials as one generic permission problem.",
-        "Isolation and authorization are implemented at multiple layers; kernel privilege by itself does not explain who is allowed to use a camera or file."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-03",
         "OS-06",
         "OS-07",
         "operating-systems:OS-BRG-boundary:1"
+      ],
+      "aliases": [
+        "app sandbox",
+        "camera permission",
+        "file permissions"
+      ],
+      "answer": [
+        "An address, pathname or device name identifies a resource; it does not grant the right to use it. Opening a file can require filesystem permissions, opening a camera can require a sandbox or user-consent decision, and accessing a remote service can require a credential recognized by another machine.",
+        "A process can possess a file descriptor that grants a particular operation without being allowed to open arbitrary files. This makes delegation possible: give a helper access to one opened file rather than the entire directory. To diagnose a failure, identify the boundary that rejected the request instead of treating all denials as one generic permission problem.",
+        "Isolation and authorization are implemented at multiple layers; kernel privilege by itself does not explain who is allowed to use a camera or file.",
+        "Find the responsible authorization mechanism rather than treating permission as universal."
       ],
       "references": [
         {
@@ -3608,12 +3480,6 @@
     {
       "id": "OS-CURI-device",
       "question": "Why does plugging in a device sometimes need a driver or cause a freeze?",
-      "aliases": [
-        "USB driver",
-        "device interrupt",
-        "hardware"
-      ],
-      "context": "Hardware events, driver code and scheduling interact.",
       "term_ids": [
         "os-t-0028",
         "os-t-0131",
@@ -3632,11 +3498,6 @@
         "os-t-0022",
         "os-t-0082"
       ],
-      "answer": [
-        "A USB device advertises identifiers and interfaces, but the host still needs software that knows how to configure it, submit transfers and interpret completions. A driver translates a generic OS operation into a device-specific protocol, often involving interrupts, DMA buffers and asynchronous requests.",
-        "A driver bug can be more consequential than an ordinary app bug because it may execute with kernel authority or hold resources other devices need. A timeout, missing interrupt and incorrect DMA address can all look like a frozen device. Log submission and completion separately; do not assume successful enumeration proves data transfer works."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-02",
         "OS-04",
@@ -3645,17 +3506,21 @@
         "OS-06",
         "OS-07",
         "operating-systems:OS-BRG-boundary:1"
+      ],
+      "aliases": [
+        "USB driver",
+        "device interrupt",
+        "hardware"
+      ],
+      "answer": [
+        "A USB device advertises identifiers and interfaces, but the host still needs software that knows how to configure it, submit transfers and interpret completions. A driver translates a generic OS operation into a device-specific protocol, often involving interrupts, DMA buffers and asynchronous requests.",
+        "A driver bug can be more consequential than an ordinary app bug because it may execute with kernel authority or hold resources other devices need. A timeout, missing interrupt and incorrect DMA address can all look like a frozen device. Log submission and completion separately; do not assume successful enumeration proves data transfer works.",
+        "Hardware events, driver code and scheduling interact."
       ]
     },
     {
       "id": "OS-CURI-save",
       "question": "Why can a file be lost even though I pressed Save?",
-      "aliases": [
-        "power loss",
-        "write cache",
-        "data durability"
-      ],
-      "context": "A successful write may not be a durable commit.",
       "term_ids": [
         "os-t-0101",
         "os-t-0118",
@@ -3670,14 +3535,19 @@
         "os-t-0142",
         "os-t-0143"
       ],
-      "answer": [
-        "A successful write may mean bytes reached the OS page cache rather than durable storage. File bytes and the directory entry naming them have distinct persistence obligations. Atomic visibility and durability are different properties; killing a process and cutting power test different failures.",
-        "A successful write call may establish availability in a cache without guaranteeing survival of sudden power loss."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-05",
         "OS-07"
+      ],
+      "aliases": [
+        "power loss",
+        "write cache",
+        "data durability"
+      ],
+      "answer": [
+        "A successful write may mean bytes reached the OS page cache rather than durable storage. File bytes and the directory entry naming them have distinct persistence obligations. Atomic visibility and durability are different properties; killing a process and cutting power test different failures.",
+        "A successful write call may establish availability in a cache without guaranteeing survival of sudden power loss.",
+        "A successful write may not be a durable commit."
       ],
       "references": [
         {
@@ -3693,12 +3563,6 @@
     {
       "id": "OS-CURI-recovery",
       "question": "What must a computer do to recover safely after a crash?",
-      "aliases": [
-        "journaling",
-        "crash consistency",
-        "restart supervision"
-      ],
-      "context": "Correct recovery preserves invariants and progress, not merely rebootability.",
       "term_ids": [
         "os-t-0026",
         "os-t-0114",
@@ -3717,18 +3581,23 @@
         "os-t-0157",
         "os-t-0174"
       ],
-      "answer": [
-        "Suppose a filesystem changes the directory entry and allocation bitmap for a new file, then loses power halfway through. Each individual write may be valid while the combination is inconsistent. Recovery needs a rule for deciding which sets of changes count as committed.",
-        "A journal can record intended updates and a commit marker before applying them to their final locations; replay completed transactions and discard incomplete ones. Copy-on-write takes a different route: construct new metadata without overwriting old state, then publish a new root. Both require assumptions about write ordering and durability; neither guarantees that arbitrary application data was synchronized.",
-        "Protecting individual writes is different from preserving filesystem-wide invariants through a crash."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-05",
         "OS-07",
         "OS-02",
         "OS-08",
         "operating-systems:OS-BRG-lifetime:1"
+      ],
+      "aliases": [
+        "journaling",
+        "crash consistency",
+        "restart supervision"
+      ],
+      "answer": [
+        "Suppose a filesystem changes the directory entry and allocation bitmap for a new file, then loses power halfway through. Each individual write may be valid while the combination is inconsistent. Recovery needs a rule for deciding which sets of changes count as committed.",
+        "A journal can record intended updates and a commit marker before applying them to their final locations; replay completed transactions and discard incomplete ones. Copy-on-write takes a different route: construct new metadata without overwriting old state, then publish a new root. Both require assumptions about write ordering and durability; neither guarantees that arbitrary application data was synchronized.",
+        "Protecting individual writes is different from preserving filesystem-wide invariants through a crash.",
+        "Correct recovery preserves invariants and progress, not merely rebootability."
       ],
       "references": [
         {
@@ -3744,12 +3613,6 @@
     {
       "id": "OS-CURI-remote",
       "question": "Why can I disconnect from a computer and find my programs still running?",
-      "aliases": [
-        "remote desktop",
-        "disconnect versus sign out",
-        "session"
-      ],
-      "context": "A client connection can disappear without ending the server-side process.",
       "term_ids": [
         "os-t-0007",
         "os-t-0154",
@@ -3775,18 +3638,23 @@
         "os-t-0167",
         "os-t-0063"
       ],
-      "answer": [
-        "The program is executing on the remote machine, while your local device is receiving its display and transmitting input. Disconnecting the viewer may only remove that transport. The server can retain the session, processes, memory and open files, so a new connection attaches to the same state.",
-        "Do not confuse a reconnecting viewer with a new login or a surviving machine. A server may log off idle users, restart the host, or attach the same profile to a different machine. To tell them apart, compare a running process identity, boot identity and a deliberately unsaved in-memory value before and after reconnecting.",
-        "A remote screen can look local without sharing its process, filesystem or failure domain."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-02",
         "OS-08",
         "operating-systems:OS-BRG-lifetime:1",
         "OS-05",
         "operating-systems:OS-BRG-distribution:1"
+      ],
+      "aliases": [
+        "remote desktop",
+        "disconnect versus sign out",
+        "session"
+      ],
+      "answer": [
+        "The program is executing on the remote machine, while your local device is receiving its display and transmitting input. Disconnecting the viewer may only remove that transport. The server can retain the session, processes, memory and open files, so a new connection attaches to the same state.",
+        "Do not confuse a reconnecting viewer with a new login or a surviving machine. A server may log off idle users, restart the host, or attach the same profile to a different machine. To tell them apart, compare a running process identity, boot identity and a deliberately unsaved in-memory value before and after reconnecting.",
+        "A remote screen can look local without sharing its process, filesystem or failure domain.",
+        "A client connection can disappear without ending the server-side process."
       ],
       "references": [
         {
@@ -3802,12 +3670,6 @@
     {
       "id": "OS-CURI-restart",
       "question": "What is the difference between closing a window, logging out and restarting?",
-      "aliases": [
-        "process lifecycle",
-        "login session",
-        "volatile state"
-      ],
-      "context": "Identify which state owner each action destroys.",
       "term_ids": [
         "os-t-0007",
         "os-t-0157",
@@ -3826,18 +3688,23 @@
         "os-t-0118",
         "os-t-0101"
       ],
-      "answer": [
-        "Closing a window is usually a request to an application; it may leave its process or background service running. Logging out ends a user session and normally terminates its session processes. Restarting ends the running kernel and clears volatile machine state. The exact lifecycle depends on the OS and session manager.",
-        "A file stored durably can survive all three, while an unsaved editor buffer may survive only a disconnected viewer. A process that appears again after reboot might have been started by a service manager, not preserved in RAM. Distinguish reconstruction from continuity.",
-        "The visible client is not necessarily the owner of the running application, and remote display transport can disappear while computation continues."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-02",
         "OS-08",
         "operating-systems:OS-BRG-lifetime:1",
         "OS-05",
         "OS-07"
+      ],
+      "aliases": [
+        "process lifecycle",
+        "login session",
+        "volatile state"
+      ],
+      "answer": [
+        "Closing a window is usually a request to an application; it may leave its process or background service running. Logging out ends a user session and normally terminates its session processes. Restarting ends the running kernel and clears volatile machine state. The exact lifecycle depends on the OS and session manager.",
+        "A file stored durably can survive all three, while an unsaved editor buffer may survive only a disconnected viewer. A process that appears again after reboot might have been started by a service manager, not preserved in RAM. Distinguish reconstruction from continuity.",
+        "The visible client is not necessarily the owner of the running application, and remote display transport can disappear while computation continues.",
+        "Identify which state owner each action destroys."
       ],
       "references": [
         {
@@ -3853,12 +3720,6 @@
     {
       "id": "OS-CURI-boot",
       "question": "How does a computer get from turning on to running my own code?",
-      "aliases": [
-        "bootloader",
-        "firmware",
-        "bare metal"
-      ],
-      "context": "Identify firmware, loader, privileged runtime and their handoff contracts.",
       "term_ids": [
         "os-t-0037",
         "os-t-0039",
@@ -3877,11 +3738,6 @@
         "os-t-0007",
         "os-t-0008"
       ],
-      "answer": [
-        "At reset the processor begins executing at a defined address or firmware entry point, not inside the program you eventually want to run. Firmware establishes enough hardware state to locate a bootloader or kernel. The kernel configures memory, interrupts and devices, creates its first execution contexts, then starts user programs.",
-        "A small board can bypass much of the desktop boot chain and run code directly from ROM or flash. Each stage exists because the next assumes services the previous stage establishes. To find a boot failure, put observable milestones before and after each transition; a black screen alone tells you little."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-01",
         "OS-07",
@@ -3890,17 +3746,21 @@
         "OS-03",
         "OS-06",
         "operating-systems:OS-BRG-boundary:1"
+      ],
+      "aliases": [
+        "bootloader",
+        "firmware",
+        "bare metal"
+      ],
+      "answer": [
+        "At reset the processor begins executing at a defined address or firmware entry point, not inside the program you eventually want to run. Firmware establishes enough hardware state to locate a bootloader or kernel. The kernel configures memory, interrupts and devices, creates its first execution contexts, then starts user programs.",
+        "A small board can bypass much of the desktop boot chain and run code directly from ROM or flash. Each stage exists because the next assumes services the previous stage establishes. To find a boot failure, put observable milestones before and after each transition; a black screen alone tells you little.",
+        "Identify firmware, loader, privileged runtime and their handoff contracts."
       ]
     },
     {
       "id": "OS-CURI-browser-os",
       "question": "Could I make a browser, console or robot into the computer's entire interface?",
-      "aliases": [
-        "browser OS",
-        "robot operating environment",
-        "game console"
-      ],
-      "context": "Separate what users experience from what trusted system services supply.",
       "term_ids": [
         "os-t-0002",
         "os-t-0199",
@@ -3918,27 +3778,26 @@
         "os-t-0008",
         "os-t-0014"
       ],
-      "answer": [
-        "If a browser is the only interface people see, it can act like an application shell: launch tools, manage documents and dispatch work to local or remote services. The browser still relies on another system for scheduling, storage, networking and devices. The interesting choice is which of those capabilities belong in your own layer.",
-        "For a kiosk or robot, start with the workflows you actually want: select an application, resume its state, access a device, recover from a failure. A web interface plus a small privileged service can be enough. Building a new kernel is warranted only when the existing platform cannot meet a consequential requirement."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-01",
         "OS-07",
         "OS-08",
         "operating-systems:OS-BRG-platform:1"
+      ],
+      "aliases": [
+        "browser OS",
+        "robot operating environment",
+        "game console"
+      ],
+      "answer": [
+        "If a browser is the only interface people see, it can act like an application shell: launch tools, manage documents and dispatch work to local or remote services. The browser still relies on another system for scheduling, storage, networking and devices. The interesting choice is which of those capabilities belong in your own layer.",
+        "For a kiosk or robot, start with the workflows you actually want: select an application, resume its state, access a device, recover from a failure. A web interface plus a small privileged service can be enough. Building a new kernel is warranted only when the existing platform cannot meet a consequential requirement.",
+        "Separate what users experience from what trusted system services supply."
       ]
     },
     {
       "id": "OS-CURI-small-os",
       "question": "What is the smallest useful OS I could build without reinventing everything?",
-      "aliases": [
-        "minimal operating system",
-        "build a kernel",
-        "borrow bootloader"
-      ],
-      "context": "Choose the minimal capability set and identify reusable infrastructure.",
       "term_ids": [
         "os-t-0001",
         "os-t-0002",
@@ -3957,12 +3816,6 @@
         "os-t-0008",
         "os-t-0014"
       ],
-      "answer": [
-        "A useful minimal OS is defined by a workload, not by a checklist of textbook subsystems. A sensor logger might need a timer, serial I/O, storage and reliable recovery, but no graphical interface or separate address spaces. A machine that runs untrusted programs has much stronger isolation requirements.",
-        "On a teaching board, start with a single known execution path, add interrupts and a driver, then give two tasks a scheduling and memory contract. Once you can run a meaningful workload, you can identify what must be added rather than copying every feature of Linux.",
-        "Replacing the user experience is often possible without rewriting the kernel; the motivation determines the minimal useful system boundary."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-01",
         "OS-07",
@@ -3971,6 +3824,17 @@
         "OS-04",
         "OS-02",
         "operating-systems:OS-BRG-coordination:1"
+      ],
+      "aliases": [
+        "minimal operating system",
+        "build a kernel",
+        "borrow bootloader"
+      ],
+      "answer": [
+        "A useful minimal OS is defined by a workload, not by a checklist of textbook subsystems. A sensor logger might need a timer, serial I/O, storage and reliable recovery, but no graphical interface or separate address spaces. A machine that runs untrusted programs has much stronger isolation requirements.",
+        "On a teaching board, start with a single known execution path, add interrupts and a driver, then give two tasks a scheduling and memory contract. Once you can run a meaningful workload, you can identify what must be added rather than copying every feature of Linux.",
+        "Replacing the user experience is often possible without rewriting the kernel; the motivation determines the minimal useful system boundary.",
+        "Choose the minimal capability set and identify reusable infrastructure."
       ],
       "references": [
         {
@@ -3986,12 +3850,6 @@
     {
       "id": "OS-CURI-distributed",
       "question": "Can several computers behave like one coherent system?",
-      "aliases": [
-        "distributed operating system",
-        "remote applications",
-        "shared storage"
-      ],
-      "context": "Shared experience does not imply shared failure, identity or consistency guarantees.",
       "term_ids": [
         "os-t-0001",
         "os-t-0141",
@@ -4010,27 +3868,26 @@
         "os-t-0046",
         "os-t-0054"
       ],
-      "answer": [
-        "Several computers can present one namespace or service, but their independent memories and clocks do not magically become shared. A network request can be delayed, lost, duplicated, or completed just before its reply disappears. The caller cannot always tell whether the remote operation happened.",
-        "For example, retrying an increment after a timeout can increment twice. Give operations identities and preserve their outcomes at the server if retries must be idempotent. Replication adds another question: which replicas may accept a write during a partition? A seamless interface must specify what it sacrifices when communication fails."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-08",
         "OS-02",
         "OS-05",
         "operating-systems:OS-BRG-distribution:1"
+      ],
+      "aliases": [
+        "distributed operating system",
+        "remote applications",
+        "shared storage"
+      ],
+      "answer": [
+        "Several computers can present one namespace or service, but their independent memories and clocks do not magically become shared. A network request can be delayed, lost, duplicated, or completed just before its reply disappears. The caller cannot always tell whether the remote operation happened.",
+        "For example, retrying an increment after a timeout can increment twice. Give operations identities and preserve their outcomes at the server if retries must be idempotent. Replication adds another question: which replicas may accept a write during a partition? A seamless interface must specify what it sacrifices when communication fails.",
+        "Shared experience does not imply shared failure, identity or consistency guarantees."
       ]
     },
     {
       "id": "OS-CURI-robot",
       "question": "What should happen when software controlling a real device gets stuck?",
-      "aliases": [
-        "real time system",
-        "robot control",
-        "watchdog"
-      ],
-      "context": "Physical deadlines and safe failure states can matter more than general-purpose throughput.",
       "term_ids": [
         "os-t-0023",
         "os-t-0045",
@@ -4049,11 +3906,6 @@
         "os-t-0022",
         "os-t-0028"
       ],
-      "answer": [
-        "When a robot controller freezes, continuing its last motor command can be dangerous. Treat the absence of timely updates as a detectable event: a separate watchdog or motor controller can withdraw authority when valid commands stop arriving.",
-        "But stopping is not always physically safe; an aircraft, suspended load or moving vehicle may require a controlled degraded mode. Design the safety behavior from the plant's actual dynamics. Test loss of communication and stalled computation in a bounded setup, before letting an unverified controller operate freely."
-      ],
-      "entry": true,
       "target_ids": [
         "OS-02",
         "OS-04",
@@ -4062,22 +3914,31 @@
         "OS-07",
         "OS-08",
         "operating-systems:OS-BRG-platform:1"
+      ],
+      "aliases": [
+        "real time system",
+        "robot control",
+        "watchdog"
+      ],
+      "answer": [
+        "When a robot controller freezes, continuing its last motor command can be dangerous. Treat the absence of timely updates as a detectable event: a separate watchdog or motor controller can withdraw authority when valid commands stop arriving.",
+        "But stopping is not always physically safe; an aircraft, suspended load or moving vehicle may require a controlled degraded mode. Design the safety behavior from the plant's actual dynamics. Test loss of communication and stalled computation in a bounded setup, before letting an unverified controller operate freely.",
+        "Physical deadlines and safe failure states can matter more than general-purpose throughput."
       ]
     },
     {
       "id": "OS-CAP-page-translation",
       "question": "Can you translate a virtual address through page-table entries and determine access permissions?",
-      "task_scope": "capability_family",
-      "target_ids": [
-        "OS-03"
-      ],
-      "success_criterion": "Given a page-table layout and access type, compute the physical address or appropriate fault; verify index and permission checks.",
       "term_ids": [
         "os-t-0078",
         "os-t-0012",
         "os-t-0083"
       ],
-      "entry": true,
+      "target_ids": [
+        "OS-03"
+      ],
+      "task_scope": "capability_family",
+      "success_criterion": "Given a page-table layout and access type, compute the physical address or appropriate fault; verify index and permission checks.",
       "answer": [
         "Use the supplied architecture's page-table format, split the address into indices and offset, follow the mappings, and distinguish an invalid or denied access from a successful translation. OSTEP chapters are conceptual leads, not a target-specific ISA specification."
       ],
@@ -4099,17 +3960,16 @@
     {
       "id": "OS-CAP-round-robin-scheduling",
       "question": "Can you trace a round-robin scheduler and calculate waiting and response times?",
-      "task_scope": "capability_family",
-      "target_ids": [
-        "OS-02"
-      ],
-      "success_criterion": "Given arrival times, time quantum and process bursts, derive the execution timeline and verify waiting and response metrics.",
       "term_ids": [
         "os-t-0007",
         "os-t-0008",
         "os-t-0014"
       ],
-      "entry": true,
+      "target_ids": [
+        "OS-02"
+      ],
+      "task_scope": "capability_family",
+      "success_criterion": "Given arrival times, time quantum and process bursts, derive the execution timeline and verify waiting and response metrics.",
       "answer": [
         "Track ready-queue changes and quantum expiry; derive response and waiting times under declared arrival and tie-breaking rules."
       ],
@@ -4125,16 +3985,6 @@
     {
       "id": "OS-CURI-concurrency-correctness",
       "question": "How can concurrent programs coordinate shared state without races or deadlock?",
-      "aliases": [
-        "Two threads update the same variable",
-        "How do I prevent a race condition?",
-        "locks semaphores condition variables"
-      ],
-      "context": "Distinguish exclusion and ordering from progress; compare locks, messages and event loops using the invariant each must preserve.",
-      "target_ids": [
-        "OS-04",
-        "operating-systems:OS-BRG-coordination:1:2"
-      ],
       "term_ids": [
         "os-t-0046",
         "os-t-0054",
@@ -4149,12 +3999,21 @@
         "os-t-0199",
         "os-t-0115"
       ],
+      "target_ids": [
+        "OS-04",
+        "operating-systems:OS-BRG-coordination:1:2"
+      ],
+      "aliases": [
+        "Two threads update the same variable",
+        "How do I prevent a race condition?",
+        "locks semaphores condition variables"
+      ],
       "answer": [
         "Consider two threads incrementing the same variable. Each can load 5, compute 6, and store 6; two requests produce one increment because the read-modify-write sequence was not atomic. A mutex or atomic operation can protect this particular invariant.",
         "But locking two resources can create a new problem: thread A holds one and waits for the other while B holds the second and waits for the first. Consistent lock ordering eliminates that cycle; ownership or message passing can avoid shared mutation altogether. The right abstraction depends on which state must change together and how long competing tasks can wait.",
-        "Mutual exclusion protects a critical invariant, not arbitrary application correctness. A reproducible interleaving reveals the missing synchronization."
+        "Mutual exclusion protects a critical invariant, not arbitrary application correctness. A reproducible interleaving reveals the missing synchronization.",
+        "Distinguish exclusion and ordering from progress; compare locks, messages and event loops using the invariant each must preserve."
       ],
-      "entry": true,
       "references": [
         {
           "source_id": "OSTEP",
@@ -4187,19 +4046,17 @@
         "os-t-0114",
         "os-t-0116"
       ],
-      "applied_challenge": true,
+      "target_ids": [
+        "OS-05",
+        "OS-07"
+      ],
       "answer": [
         "A local editor writes documents. A crash may occur during any write; sudden power loss is a stronger failure model. Design a replacement protocol and a test that distinguishes atomic visibility from durable recovery."
       ],
       "worked_solution": [
         "Create a temporary file in the same directory, write all bytes while checking short writes and errors, synchronize the file, then atomically rename over the original. On an appropriate local POSIX filesystem, synchronize the containing directory when durability of rename is required. Atomic rename does not alone guarantee power-loss recovery.",
         "Inject failures at each stage while writing distinctive complete versions; after recovery require a complete old or new version. Distinguish process-kill tests from storage fault injection or controlled power loss. Check actual filesystem and device guarantees; this protocol is not a universal certificate."
-      ],
-      "target_ids": [
-        "OS-05",
-        "OS-07"
-      ],
-      "entry": true
+      ]
     },
     {
       "id": "OS-TACIT-session-continuity",
@@ -4222,15 +4079,6 @@
         "os-t-0118",
         "os-t-0141"
       ],
-      "applied_challenge": true,
-      "answer": [
-        "A remote desktop loses its network connection. After reconnecting, the same files and desktop appear. Design a test distinguishing viewer reconnection, session reconstruction on the same host, and attachment to a different machine."
-      ],
-      "worked_solution": [
-        "Before disconnecting, record a boot identifier, host identifier, process ID plus process start time, and a random token held only in the process's memory. Save a different token to durable storage. Record time and connection state. A process ID alone is not sufficient because IDs can be reused.",
-        "After reconnecting, compare these independent observations. Same boot and in-memory token indicate continuity of that process; same durable file but missing process token is consistent with profile persistence or reconstruction. A different boot identifier does not by itself prove a different physical host. Compare explicit viewer disconnect, session logoff and reboot as distinct operations.",
-        "Use a disposable process, not unsaved important work. If access to boot or host identity is restricted, narrow the conclusion to what you can observe. A reappearing desktop screenshot is weak evidence because a profile manager can reconstruct it."
-      ],
       "target_ids": [
         "OS-02",
         "OS-08",
@@ -4238,7 +4086,14 @@
         "OS-05",
         "operating-systems:OS-BRG-distribution:1:2"
       ],
-      "entry": true
+      "answer": [
+        "A remote desktop loses its network connection. After reconnecting, the same files and desktop appear. Design a test distinguishing viewer reconnection, session reconstruction on the same host, and attachment to a different machine."
+      ],
+      "worked_solution": [
+        "Before disconnecting, record a boot identifier, host identifier, process ID plus process start time, and a random token held only in the process's memory. Save a different token to durable storage. Record time and connection state. A process ID alone is not sufficient because IDs can be reused.",
+        "After reconnecting, compare these independent observations. Same boot and in-memory token indicate continuity of that process; same durable file but missing process token is consistent with profile persistence or reconstruction. A different boot identifier does not by itself prove a different physical host. Compare explicit viewer disconnect, session logoff and reboot as distinct operations.",
+        "Use a disposable process, not unsaved important work. If access to boot or host identity is restricted, narrow the conclusion to what you can observe. A reappearing desktop screenshot is weak evidence because a profile manager can reconstruct it."
+      ]
     },
     {
       "id": "OS-TACIT-buffer-shutdown",
@@ -4256,7 +4111,11 @@
         "os-t-0049",
         "os-t-0199"
       ],
-      "applied_challenge": true,
+      "target_ids": [
+        "OS-04",
+        "OS-02",
+        "operating-systems:OS-BRG-coordination:1"
+      ],
       "answer": [
         "A logger accepts records from two worker threads and writes them from one background thread. The queue is bounded. When shutdown begins, every accepted record must either be written or explicitly reported failed. How do you avoid lost wakeups, duplicate records and shutdown deadlocks?"
       ],
@@ -4264,13 +4123,7 @@
         "Define the contract before selecting locks: accepting a record transfers ownership to the queue, and shutdown closes admission atomically with respect to enqueue. Under one mutex, producers wait while the queue is full and admission is open; the writer waits while empty and admission is open. Condition-variable waits must recheck predicates.",
         "On shutdown set closed under the mutex and wake all waiters. Producers reject new records; the writer drains queued records before returning. Do not hold the queue mutex across slow I/O. If storage fails, preserve a failure result for accepted records rather than silently claiming completion. Durable persistence requires additional synchronization beyond successful writes.",
         "Test with a small queue, delayed writer, simultaneous producers and shutdown at each boundary. Tag jobs uniquely and compare accepted IDs against written and failed IDs; require no duplication and a bounded termination time. This tests the real ownership and lifecycle contract, not merely whether threads can be started."
-      ],
-      "target_ids": [
-        "OS-04",
-        "OS-02",
-        "operating-systems:OS-BRG-coordination:1"
-      ],
-      "entry": true
+      ]
     },
     {
       "id": "OS-TACIT-device-liveness",
@@ -4293,15 +4146,6 @@
         "os-t-0022",
         "os-t-0028"
       ],
-      "applied_challenge": true,
-      "answer": [
-        "A low-voltage bench motor controller receives commands every 20 ms over a serial connection. A desktop process can hang, disconnect or resume with stale commands. Design a safe timeout protocol and a bounded test without using a free-moving robot."
-      ],
-      "worked_solution": [
-        "Place the freshness check on the controller, independent of the host event loop. Give each command a sequence number, define an expiration interval from the physical hazard and communication jitter, and invalidate stale commands after reconnect. A watchdog that merely checks whether the host process exists cannot establish useful control progress.",
-        "For a restrained bench rig, define the timeout action and measure command-to-output latency; confirm that the independent controller reaches the specified safe state when updates stop. The safe action is plant-dependent: disabling a motor may be unsafe for suspended loads. Separate the actuator safety mechanism from ordinary application recovery.",
-        "Inject dropped messages, a frozen host, repeated old packets and restart. Record the output and timeout timing. A successful test on an unloaded rig is not certification for a mobile vehicle, but establishes whether the protocol's failure response matches its intended contract."
-      ],
       "target_ids": [
         "OS-02",
         "OS-04",
@@ -4309,19 +4153,19 @@
         "OS-08",
         "operating-systems:OS-BRG-platform:1:2"
       ],
-      "entry": true
+      "answer": [
+        "A low-voltage bench motor controller receives commands every 20 ms over a serial connection. A desktop process can hang, disconnect or resume with stale commands. Design a safe timeout protocol and a bounded test without using a free-moving robot."
+      ],
+      "worked_solution": [
+        "Place the freshness check on the controller, independent of the host event loop. Give each command a sequence number, define an expiration interval from the physical hazard and communication jitter, and invalidate stale commands after reconnect. A watchdog that merely checks whether the host process exists cannot establish useful control progress.",
+        "For a restrained bench rig, define the timeout action and measure command-to-output latency; confirm that the independent controller reaches the specified safe state when updates stop. The safe action is plant-dependent: disabling a motor may be unsafe for suspended loads. Separate the actuator safety mechanism from ordinary application recovery.",
+        "Inject dropped messages, a frozen host, repeated old packets and restart. Record the output and timeout timing. A successful test on an unloaded rig is not certification for a mobile vehicle, but establishes whether the protocol's failure response matches its intended contract."
+      ]
     },
     {
       "id": "operating-systems:OS-BRG-runtime:1",
       "question": "Why might a computer become slow even when its CPU is not busy?",
-      "context": "Devices or memory pressure stall the whole system · Page faults, reclaim, interrupt and device paths · Which part of the system is still making progress?",
-      "answer": [
-        "A fast CPU cannot hide a bottleneck that forces most progress to wait on memory or device completion."
-      ],
-      "target_ids": [
-        "OS-03",
-        "OS-06"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0028",
         "os-t-0082",
@@ -4334,6 +4178,14 @@
         "os-t-0095",
         "os-t-0199",
         "os-t-0124"
+      ],
+      "target_ids": [
+        "OS-03",
+        "OS-06"
+      ],
+      "answer": [
+        "A fast CPU cannot hide a bottleneck that forces most progress to wait on memory or device completion.",
+        "Devices or memory pressure stall the whole system · Page faults, reclaim, interrupt and device paths · Which part of the system is still making progress?"
       ],
       "references": [
         {
@@ -4349,14 +4201,7 @@
     {
       "id": "operating-systems:OS-BRG-coordination:1",
       "question": "Why can several running programs all stop making useful progress?",
-      "context": "Tasks wait forever or starve · Deadlock, livelock and scheduling fairness · What actually prevents concurrent work from finishing?",
-      "answer": [
-        "Deadlock, livelock and starvation can all look like a freeze but require different interventions."
-      ],
-      "target_ids": [
-        "OS-04",
-        "OS-02"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0018",
         "os-t-0057",
@@ -4369,6 +4214,14 @@
         "os-t-0060",
         "os-t-0025",
         "os-t-0026"
+      ],
+      "target_ids": [
+        "OS-04",
+        "OS-02"
+      ],
+      "answer": [
+        "Deadlock, livelock and starvation can all look like a freeze but require different interventions.",
+        "Tasks wait forever or starve · Deadlock, livelock and scheduling fairness · What actually prevents concurrent work from finishing?"
       ],
       "references": [
         {
@@ -4392,14 +4245,7 @@
     {
       "id": "operating-systems:OS-BRG-memory:1",
       "question": "Why can a program run out of memory even when the computer seems to have memory left?",
-      "context": "Memory is exhausted or slow · Allocation limits, paging and replacement · Which resource or address-space contract failed?",
-      "answer": [
-        "Allocated, mapped, committed and resident bytes are not interchangeable. Repeated page faults can dominate elapsed time."
-      ],
-      "target_ids": [
-        "OS-03",
-        "OS-02"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0007",
         "os-t-0092",
@@ -4412,6 +4258,14 @@
         "os-t-0095",
         "os-t-0199",
         "os-t-0008"
+      ],
+      "target_ids": [
+        "OS-03",
+        "OS-02"
+      ],
+      "answer": [
+        "Allocated, mapped, committed and resident bytes are not interchangeable. Repeated page faults can dominate elapsed time.",
+        "Memory is exhausted or slow · Allocation limits, paging and replacement · Which resource or address-space contract failed?"
       ],
       "references": [
         {
@@ -4427,14 +4281,7 @@
     {
       "id": "operating-systems:OS-BRG-boundary:1",
       "question": "Who decides whether a program can use a resource on another computer?",
-      "context": "A request fails across computers · Remote identity, authentication and failure boundaries · Where is the actual trust or ownership boundary?",
-      "answer": [
-        "Local permissions do not automatically grant remote access; the other machine has its own identities, policies and failure modes."
-      ],
-      "target_ids": [
-        "OS-07",
-        "OS-08"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0139",
         "os-t-0141",
@@ -4448,6 +4295,14 @@
         "os-t-0160",
         "os-t-0162"
       ],
+      "target_ids": [
+        "OS-07",
+        "OS-08"
+      ],
+      "answer": [
+        "Local permissions do not automatically grant remote access; the other machine has its own identities, policies and failure modes.",
+        "A request fails across computers · Remote identity, authentication and failure boundaries · Where is the actual trust or ownership boundary?"
+      ],
       "references": [
         {
           "source_id": "TLPI",
@@ -4458,15 +4313,7 @@
     {
       "id": "operating-systems:OS-BRG-lifetime:1",
       "question": "Which parts of my work survive if a program exits or a login session ends?",
-      "context": "Logging out, killing a process or restarting · Process ownership, persistence and restart · What survived the event?",
-      "answer": [
-        "A session teardown may terminate processes without affecting saved files; a machine restart removes volatile state even when durable profiles remain."
-      ],
-      "target_ids": [
-        "OS-02",
-        "OS-05",
-        "OS-08"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0007",
         "os-t-0008",
@@ -4479,6 +4326,15 @@
         "os-t-0105",
         "os-t-0119",
         "os-t-0118"
+      ],
+      "target_ids": [
+        "OS-02",
+        "OS-05",
+        "OS-08"
+      ],
+      "answer": [
+        "A session teardown may terminate processes without affecting saved files; a machine restart removes volatile state even when durable profiles remain.",
+        "Logging out, killing a process or restarting · Process ownership, persistence and restart · What survived the event?"
       ],
       "references": [
         {
@@ -4494,15 +4350,7 @@
     {
       "id": "operating-systems:OS-BRG-distribution:1",
       "question": "How can retrying a network request accidentally do the same work twice?",
-      "context": "Several machines cooperate on one result · Distributed coordination and partial failure · Where is shared state actually located?",
-      "answer": [
-        "A crashed remote task and a lost reply are observationally similar; retrying without idempotency can execute an operation twice."
-      ],
-      "target_ids": [
-        "OS-08",
-        "OS-04",
-        "OS-05"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0160",
         "os-t-0170",
@@ -4515,6 +4363,15 @@
         "os-t-0046",
         "os-t-0054",
         "os-t-0050"
+      ],
+      "target_ids": [
+        "OS-08",
+        "OS-04",
+        "OS-05"
+      ],
+      "answer": [
+        "A crashed remote task and a lost reply are observationally similar; retrying without idempotency can execute an operation twice.",
+        "Several machines cooperate on one result · Distributed coordination and partial failure · Where is shared state actually located?"
       ],
       "references": [
         {
@@ -4530,16 +4387,7 @@
     {
       "id": "operating-systems:OS-BRG-platform:1",
       "question": "When would reusing an existing OS prevent a device from meeting its timing or safety requirements?",
-      "context": "I need unusual timing, devices or isolation · Embedded runtime versus general-purpose OS · Which computing experience do I actually need to own?",
-      "answer": [
-        "A single-function device may simplify process and storage requirements while making deadlines and physical recovery more stringent."
-      ],
-      "target_ids": [
-        "OS-01",
-        "OS-02",
-        "OS-06",
-        "OS-07"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0024",
         "os-t-0001",
@@ -4552,6 +4400,16 @@
         "os-t-0008",
         "os-t-0014",
         "os-t-0013"
+      ],
+      "target_ids": [
+        "OS-01",
+        "OS-02",
+        "OS-06",
+        "OS-07"
+      ],
+      "answer": [
+        "A single-function device may simplify process and storage requirements while making deadlines and physical recovery more stringent.",
+        "I need unusual timing, devices or isolation · Embedded runtime versus general-purpose OS · Which computing experience do I actually need to own?"
       ],
       "references": [
         {
@@ -4571,13 +4429,7 @@
     {
       "id": "operating-systems:OS-BRG-coordination:1:2",
       "question": "Why can several running programs all stop making useful progress?",
-      "context": "Tasks wait forever or starve · Deadlock, livelock and scheduling fairness · What actually prevents concurrent work from finishing?",
-      "answer": [
-        "Deadlock, livelock and starvation can all look like a freeze but require different interventions."
-      ],
-      "target_ids": [
-        "OS-04"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0018",
         "os-t-0057",
@@ -4590,6 +4442,13 @@
         "os-t-0060",
         "os-t-0025",
         "os-t-0026"
+      ],
+      "target_ids": [
+        "OS-04"
+      ],
+      "answer": [
+        "Deadlock, livelock and starvation can all look like a freeze but require different interventions.",
+        "Tasks wait forever or starve · Deadlock, livelock and scheduling fairness · What actually prevents concurrent work from finishing?"
       ],
       "references": [
         {
@@ -4613,14 +4472,7 @@
     {
       "id": "operating-systems:OS-BRG-distribution:1:2",
       "question": "How can retrying a network request accidentally do the same work twice?",
-      "context": "Several machines cooperate on one result · Distributed coordination and partial failure · Where is shared state actually located?",
-      "answer": [
-        "A crashed remote task and a lost reply are observationally similar; retrying without idempotency can execute an operation twice."
-      ],
-      "target_ids": [
-        "OS-08",
-        "OS-05"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0160",
         "os-t-0170",
@@ -4633,6 +4485,14 @@
         "os-t-0046",
         "os-t-0054",
         "os-t-0050"
+      ],
+      "target_ids": [
+        "OS-08",
+        "OS-05"
+      ],
+      "answer": [
+        "A crashed remote task and a lost reply are observationally similar; retrying without idempotency can execute an operation twice.",
+        "Several machines cooperate on one result · Distributed coordination and partial failure · Where is shared state actually located?"
       ],
       "references": [
         {
@@ -4648,13 +4508,7 @@
     {
       "id": "operating-systems:OS-BRG-runtime:1:2",
       "question": "Why might a computer become slow even when its CPU is not busy?",
-      "context": "Devices or memory pressure stall the whole system · Page faults, reclaim, interrupt and device paths · Which part of the system is still making progress?",
-      "answer": [
-        "A fast CPU cannot hide a bottleneck that forces most progress to wait on memory or device completion."
-      ],
-      "target_ids": [
-        "OS-06"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0028",
         "os-t-0082",
@@ -4667,6 +4521,13 @@
         "os-t-0095",
         "os-t-0199",
         "os-t-0124"
+      ],
+      "target_ids": [
+        "OS-06"
+      ],
+      "answer": [
+        "A fast CPU cannot hide a bottleneck that forces most progress to wait on memory or device completion.",
+        "Devices or memory pressure stall the whole system · Page faults, reclaim, interrupt and device paths · Which part of the system is still making progress?"
       ],
       "references": [
         {
@@ -4682,14 +4543,7 @@
     {
       "id": "operating-systems:OS-BRG-platform:1:2",
       "question": "When would reusing an existing OS prevent a device from meeting its timing or safety requirements?",
-      "context": "I need unusual timing, devices or isolation · Embedded runtime versus general-purpose OS · Which computing experience do I actually need to own?",
-      "answer": [
-        "A single-function device may simplify process and storage requirements while making deadlines and physical recovery more stringent."
-      ],
-      "target_ids": [
-        "OS-02",
-        "OS-06"
-      ],
+      "entry": false,
       "term_ids": [
         "os-t-0024",
         "os-t-0001",
@@ -4702,6 +4556,14 @@
         "os-t-0008",
         "os-t-0014",
         "os-t-0013"
+      ],
+      "target_ids": [
+        "OS-02",
+        "OS-06"
+      ],
+      "answer": [
+        "A single-function device may simplify process and storage requirements while making deadlines and physical recovery more stringent.",
+        "I need unusual timing, devices or isolation · Embedded runtime versus general-purpose OS · Which computing experience do I actually need to own?"
       ],
       "references": [
         {
@@ -4720,11 +4582,17 @@
     },
     {
       "id": "OS-Q01",
-      "parent_id": "OS-00",
       "question": "What even is an OS?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0002"
+      ],
+      "answer": [
+        "Do I need to write a kernel, or would something else satisfy the reason I want to build one?\n\nReading focus: Get oriented without assuming a particular architecture; Dialogue chapters and summaries.",
+        "Possible explanation: Maybe I don't need a conventional OS at all.; (unverified possibility); What am I actually trying to control or learn, and can a bare-metal program do it?",
+        "Possible explanation: Yes, I need an OS, but perhaps not a new kernel.; (unverified possibility); What would an existing kernel plus my own user-facing system let me accomplish?",
+        "Possible explanation: Yes, I specifically want to build the kernel.; (unverified possibility); Which services would justify writing that part myself?"
       ],
       "references": [
         {
@@ -4929,33 +4797,22 @@
           "status": "toc_verified",
           "kind": "candidate"
         }
-      ],
-      "why": "Do I need to write a kernel, or would something else satisfy the reason I want to build one?\n\nReading focus: Get oriented without assuming a particular architecture; Dialogue chapters and summaries.",
-      "candidate_answers": [
-        {
-          "answer": "Maybe I don't need a conventional OS at all.",
-          "follow_up": "What am I actually trying to control or learn, and can a bare-metal program do it?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, I need an OS, but perhaps not a new kernel.",
-          "follow_up": "What would an existing kernel plus my own user-facing system let me accomplish?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, I specifically want to build the kernel.",
-          "follow_up": "Which services would justify writing that part myself?",
-          "epistemic_status": "unverified possibility"
-        }
       ]
     },
     {
       "id": "OS-Q02",
-      "parent_id": "OS-00",
       "question": "Can I really make one myself?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0199"
+      ],
+      "answer": [
+        "What can one person realistically build, and what would I have to borrow from existing work?",
+        "Possible explanation: Yes, I could build a tiny one.; (unverified possibility); What would count as a convincing first working version?",
+        "Possible explanation: Yes, but not a modern general-purpose replacement by myself.; (unverified possibility); Which features create the largest gap, and could I borrow or omit them?",
+        "Possible explanation: No, not with my current tools or environment.; (unverified possibility); What is actually missing: machine access, debugging, knowledge, or time?",
+        "Possible explanation: No, unless I use existing components.; (unverified possibility); Would using them still satisfy my original purpose?"
       ],
       "references": [
         {
@@ -4982,38 +4839,21 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "What can one person realistically build, and what would I have to borrow from existing work?",
-      "candidate_answers": [
-        {
-          "answer": "Yes, I could build a tiny one.",
-          "follow_up": "What would count as a convincing first working version?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, but not a modern general-purpose replacement by myself.",
-          "follow_up": "Which features create the largest gap, and could I borrow or omit them?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, not with my current tools or environment.",
-          "follow_up": "What is actually missing: machine access, debugging, knowledge, or time?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, unless I use existing components.",
-          "follow_up": "Would using them still satisfy my original purpose?",
-          "epistemic_status": "unverified possibility"
-        }
       ]
     },
     {
       "id": "OS-Q03",
-      "parent_id": "OS-00",
       "question": "What should it actually do?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0010"
+      ],
+      "answer": [
+        "Would it be enough to run a program, or do I want several programs, files, devices, a screen, or a usable computer?\n\nReading focus: Get oriented without assuming a particular architecture.",
+        "Possible explanation: Yes, booting and running one program might already count.; (unverified possibility); What else would make it useful rather than merely demonstrable?",
+        "Possible explanation: Yes, but I want something I could actually keep using.; (unverified possibility); What features does a normal session require, and which can be deferred?",
+        "Possible explanation: No, an OS without protected processes or persistent files isn't the OS I mean.; (unverified possibility); Which of those features is really essential to my goal?"
       ],
       "references": [
         {
@@ -5057,33 +4897,18 @@
           "ref": "2",
           "level": "toc_only"
         }
-      ],
-      "why": "Would it be enough to run a program, or do I want several programs, files, devices, a screen, or a usable computer?\n\nReading focus: Get oriented without assuming a particular architecture.",
-      "candidate_answers": [
-        {
-          "answer": "Yes, booting and running one program might already count.",
-          "follow_up": "What else would make it useful rather than merely demonstrable?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, but I want something I could actually keep using.",
-          "follow_up": "What features does a normal session require, and which can be deferred?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, an OS without protected processes or persistent files isn't the OS I mean.",
-          "follow_up": "Which of those features is really essential to my goal?",
-          "epistemic_status": "unverified possibility"
-        }
       ]
     },
     {
       "id": "OS-Q04",
-      "parent_id": "OS-00",
       "question": "How does a computer start running my OS?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0010"
+      ],
+      "answer": [
+        "What runs first, who loads my code, and when does my program become the thing in control?\n\nReading focus: Distinguish bootstrapping from the process execution model."
       ],
       "references": [
         {
@@ -5204,16 +5029,18 @@
           "status": "toc_verified",
           "kind": "candidate"
         }
-      ],
-      "why": "What runs first, who loads my code, and when does my program become the thing in control?\n\nReading focus: Distinguish bootstrapping from the process execution model."
+      ]
     },
     {
       "id": "OS-Q05",
-      "parent_id": "OS-00",
       "question": "How do I get it to run programs?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0010"
+      ],
+      "answer": [
+        "What counts as a program, and what must the OS do to start, pause, resume, and stop one?\n\nReading focus: Process abstraction, process API and controlled execution."
       ],
       "references": [
         {
@@ -5339,16 +5166,18 @@
           "ref": "5",
           "level": "toc_only"
         }
-      ],
-      "why": "What counts as a program, and what must the OS do to start, pause, resume, and stop one?\n\nReading focus: Process abstraction, process API and controlled execution."
+      ]
     },
     {
       "id": "OS-Q06",
-      "parent_id": "OS-00",
       "question": "What if two programs want to run at once?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0199"
+      ],
+      "answer": [
+        "Can they take turns without corrupting one another, and who decides?\n\nReading focus: Single- and multi-processor scheduling, including workload tradeoffs."
       ],
       "references": [
         {
@@ -5479,17 +5308,19 @@
           "status": "toc_verified",
           "kind": "candidate"
         }
-      ],
-      "why": "Can they take turns without corrupting one another, and who decides?\n\nReading focus: Single- and multi-processor scheduling, including workload tradeoffs."
+      ]
     },
     {
       "id": "OS-Q07",
-      "parent_id": "OS-00",
       "question": "How does a program get memory?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0010",
         "os-t-0199"
+      ],
+      "answer": [
+        "Why can't programs simply use whatever memory addresses they like?\n\nReading focus: Address-space model, translation and segmentation; Allocation, page tables, translation caches and table size; Replacement, swapping and complete VM designs."
       ],
       "references": [
         {
@@ -5745,16 +5576,18 @@
           "status": "chapter_verified_pages_unverified",
           "kind": "candidate"
         }
-      ],
-      "why": "Why can't programs simply use whatever memory addresses they like?\n\nReading focus: Address-space model, translation and segmentation; Allocation, page tables, translation caches and table size; Replacement, swapping and complete VM designs."
+      ]
     },
     {
       "id": "OS-Q08",
-      "parent_id": "OS-00",
       "question": "How does my OS talk to a keyboard, screen, or disk?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0232"
+      ],
+      "answer": [
+        "What makes hardware events visible to software, and what does a driver actually do?\n\nReading focus: I/O and disk models."
       ],
       "references": [
         {
@@ -5916,14 +5749,16 @@
           "status": "chapter_verified_pages_unverified",
           "kind": "candidate"
         }
-      ],
-      "why": "What makes hardware events visible to software, and what does a driver actually do?\n\nReading focus: I/O and disk models."
+      ]
     },
     {
       "id": "OS-Q09",
-      "parent_id": "OS-00",
       "question": "How do I keep a file after turning the computer off?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
+      "answer": [
+        "What has to happen between writing bytes and those bytes surviving a restart?\n\nReading focus: File API, filesystem structures and locality; Journaling, log structuring, SSDs, integrity and protection."
+      ],
       "references": [
         {
           "source_id": "OSTEP",
@@ -6080,17 +5915,19 @@
           "ref": "16",
           "level": "toc_only"
         }
-      ],
-      "why": "What has to happen between writing bytes and those bytes surviving a restart?\n\nReading focus: File API, filesystem structures and locality; Journaling, log structuring, SSDs, integrity and protection."
+      ]
     },
     {
       "id": "OS-Q10",
-      "parent_id": "OS-00",
       "question": "How do I stop a bad program from breaking everything?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0010",
         "os-t-0199"
+      ],
+      "answer": [
+        "What can hardware enforce, and what must my OS check?"
       ],
       "references": [
         {
@@ -6189,16 +6026,18 @@
           "status": "chapter_verified_pages_unverified",
           "kind": "candidate"
         }
-      ],
-      "why": "What can hardware enforce, and what must my OS check?"
+      ]
     },
     {
       "id": "OS-Q11",
-      "parent_id": "OS-00",
       "question": "Could I build the OS differently?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0010"
+      ],
+      "answer": [
+        "What could be removed, reused, pushed into a program, or handled by another machine?\n\nReading focus: Event-based concurrency; Remote communication, distributed and network filesystems."
       ],
       "references": [
         {
@@ -6347,16 +6186,22 @@
           "ref": "60",
           "level": "toc_only"
         }
-      ],
-      "why": "What could be removed, reused, pushed into a program, or handled by another machine?\n\nReading focus: Event-based concurrency; Remote communication, distributed and network filesystems."
+      ]
     },
     {
       "id": "OS-Q12",
-      "parent_id": "OS-00",
       "question": "How would I know it really works?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0199"
+      ],
+      "answer": [
+        "Can it survive a representative session, failure and restart—not just print hello once?",
+        "Possible explanation: Yes, a tiny smoke test passes.; (unverified possibility); What important behavior did the test not exercise?",
+        "Possible explanation: Yes, but only until I add concurrency or devices.; (unverified possibility); Which interface breaks first and why?",
+        "Possible explanation: No, the system hangs or loses state.; (unverified possibility); Can I tell whether the failure is in the boot path, scheduler, memory, device or storage path?",
+        "Possible explanation: No, unless I reuse a known working component.; (unverified possibility); Does that component solve the original obstruction or only hide it?"
       ],
       "references": [
         {
@@ -6467,39 +6312,19 @@
           "status": "chapter_verified_pages_unverified",
           "kind": "candidate"
         }
-      ],
-      "why": "Can it survive a representative session, failure and restart—not just print hello once?",
-      "candidate_answers": [
-        {
-          "answer": "Yes, a tiny smoke test passes.",
-          "follow_up": "What important behavior did the test not exercise?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, but only until I add concurrency or devices.",
-          "follow_up": "Which interface breaks first and why?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, the system hangs or loses state.",
-          "follow_up": "Can I tell whether the failure is in the boot path, scheduler, memory, device or storage path?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, unless I reuse a known working component.",
-          "follow_up": "Does that component solve the original obstruction or only hide it?",
-          "epistemic_status": "unverified possibility"
-        }
       ]
     },
     {
       "id": "OS-Q01a",
-      "parent_id": "OS-Q01",
       "question": "Why do computers need an OS at all?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q01",
       "term_ids": [
         "os-t-0010",
         "os-t-0199"
+      ],
+      "answer": [
+        "What can a program do on bare hardware, and where does that approach become awkward?"
       ],
       "references": [
         {
@@ -6574,16 +6399,18 @@
           "status": "toc_verified",
           "kind": "candidate"
         }
-      ],
-      "why": "What can a program do on bare hardware, and where does that approach become awkward?"
+      ]
     },
     {
       "id": "OS-Q01b",
-      "parent_id": "OS-Q01",
       "question": "What makes my OS different from an ordinary program?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q01",
       "term_ids": [
         "os-t-0010"
+      ],
+      "answer": [
+        "Is the difference privilege, controlling resources, supplying useful services, or something else?"
       ],
       "references": [
         {
@@ -6634,17 +6461,19 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "Is the difference privilege, controlling resources, supplying useful services, or something else?"
+      ]
     },
     {
       "id": "OS-Q02a",
-      "parent_id": "OS-Q02",
       "question": "Do I have to make everything from scratch?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q02",
       "term_ids": [
         "os-t-0002",
         "os-t-0037"
+      ],
+      "answer": [
+        "What would I learn from using an existing bootloader, libraries, or kernel?"
       ],
       "references": [
         {
@@ -6671,16 +6500,18 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "What would I learn from using an existing bootloader, libraries, or kernel?"
+      ]
     },
     {
       "id": "OS-Q03a",
-      "parent_id": "OS-Q03",
       "question": "What is the smallest OS I would be happy to call mine?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q03",
       "term_ids": [
         "os-t-0010"
+      ],
+      "answer": [
+        "Does it only need to run a program or does the experience matter more?"
       ],
       "references": [
         {
@@ -6695,16 +6526,18 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "Does it only need to run a program or does the experience matter more?"
+      ]
     },
     {
       "id": "OS-Q04a",
-      "parent_id": "OS-Q04",
       "question": "What is running before my OS starts?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q04",
       "term_ids": [
         "os-t-0039"
+      ],
+      "answer": [
+        "How does control pass from firmware and boot code to my own code?\n\nReading focus: Distinguish bootstrapping from the process execution model."
       ],
       "references": [
         {
@@ -6825,16 +6658,18 @@
           "status": "toc_verified",
           "kind": "candidate"
         }
-      ],
-      "why": "How does control pass from firmware and boot code to my own code?\n\nReading focus: Distinguish bootstrapping from the process execution model."
+      ]
     },
     {
       "id": "OS-Q05a",
-      "parent_id": "OS-Q05",
       "question": "What happens when a program asks the OS to do something?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q05",
       "term_ids": [
         "os-t-0010"
+      ],
+      "answer": [
+        "Why doesn't the program just access the hardware directly?\n\nReading focus: Process abstraction, process API and controlled execution."
       ],
       "references": [
         {
@@ -6996,16 +6831,22 @@
           "status": "chapter_verified_pages_unverified",
           "kind": "candidate"
         }
-      ],
-      "why": "Why doesn't the program just access the hardware directly?\n\nReading focus: Process abstraction, process API and controlled execution."
+      ]
     },
     {
       "id": "OS-Q06a",
-      "parent_id": "OS-Q06",
       "question": "What if one program never gives the CPU back?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q06",
       "term_ids": [
         "os-t-0010"
+      ],
+      "answer": [
+        "How would the OS regain control without trusting the program?\n\nReading focus: Single- and multi-processor scheduling, including workload tradeoffs.",
+        "Possible explanation: Yes, programs can cooperatively return control.; (unverified possibility); What happens if one loops forever?",
+        "Possible explanation: Yes, but only if I trust every program.; (unverified possibility); Do I want to support arbitrary or faulty programs?",
+        "Possible explanation: No, I must be able to interrupt them.; (unverified possibility); What timer and privilege mechanisms could accomplish that?",
+        "Possible explanation: No, unless I limit what a program is allowed to do.; (unverified possibility); Would those limits still let me run the programs I care about?"
       ],
       "references": [
         {
@@ -7160,39 +7001,19 @@
           "status": "chapter_verified_pages_unverified",
           "kind": "candidate"
         }
-      ],
-      "why": "How would the OS regain control without trusting the program?\n\nReading focus: Single- and multi-processor scheduling, including workload tradeoffs.",
-      "candidate_answers": [
-        {
-          "answer": "Yes, programs can cooperatively return control.",
-          "follow_up": "What happens if one loops forever?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, but only if I trust every program.",
-          "follow_up": "Do I want to support arbitrary or faulty programs?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, I must be able to interrupt them.",
-          "follow_up": "What timer and privilege mechanisms could accomplish that?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, unless I limit what a program is allowed to do.",
-          "follow_up": "Would those limits still let me run the programs I care about?",
-          "epistemic_status": "unverified possibility"
-        }
       ]
     },
     {
       "id": "OS-Q06b",
-      "parent_id": "OS-Q06",
       "question": "Can two programs change the same thing safely?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q06",
       "term_ids": [
         "os-t-0199",
         "os-t-0277"
+      ],
+      "answer": [
+        "When do shared data and timing turn into bugs?\n\nReading focus: Thread APIs, races, locks and concurrent data structures; Condition variables, semaphores and common bugs; Event-based concurrency."
       ],
       "references": [
         {
@@ -7421,16 +7242,21 @@
           "status": "toc_verified",
           "kind": "candidate"
         }
-      ],
-      "why": "When do shared data and timing turn into bugs?\n\nReading focus: Thread APIs, races, locks and concurrent data structures; Condition variables, semaphores and common bugs; Event-based concurrency."
+      ]
     },
     {
       "id": "OS-Q07a",
-      "parent_id": "OS-Q07",
       "question": "Can two programs use the same address without colliding?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q07",
       "term_ids": [
         "os-t-0199"
+      ],
+      "answer": [
+        "What would have to translate or isolate those addresses?\n\nReading focus: Address-space model, translation and segmentation; Allocation, page tables, translation caches and table size.",
+        "Possible explanation: Yes, hardware could translate addresses.; (unverified possibility); What does the OS have to configure and what does the hardware guarantee?",
+        "Possible explanation: Yes, but translation has costs.; (unverified possibility); When does protection justify those costs?",
+        "Possible explanation: No, not without suitable memory protection.; (unverified possibility); What kinds of useful systems can still be built without it?"
       ],
       "references": [
         {
@@ -7593,33 +7419,18 @@
           "status": "toc_verified",
           "kind": "candidate"
         }
-      ],
-      "why": "What would have to translate or isolate those addresses?\n\nReading focus: Address-space model, translation and segmentation; Allocation, page tables, translation caches and table size.",
-      "candidate_answers": [
-        {
-          "answer": "Yes, hardware could translate addresses.",
-          "follow_up": "What does the OS have to configure and what does the hardware guarantee?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, but translation has costs.",
-          "follow_up": "When does protection justify those costs?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, not without suitable memory protection.",
-          "follow_up": "What kinds of useful systems can still be built without it?",
-          "epistemic_status": "unverified possibility"
-        }
       ]
     },
     {
       "id": "OS-Q08a",
-      "parent_id": "OS-Q08",
       "question": "What if a device needs attention while something else is running?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q08",
       "term_ids": [
         "os-t-0199"
+      ],
+      "answer": [
+        "Can the OS notice without constantly checking?\n\nReading focus: I/O and disk models."
       ],
       "references": [
         {
@@ -7829,14 +7640,20 @@
           "status": "chapter_verified_pages_unverified",
           "kind": "candidate"
         }
-      ],
-      "why": "Can the OS notice without constantly checking?\n\nReading focus: I/O and disk models."
+      ]
     },
     {
       "id": "OS-Q09a",
-      "parent_id": "OS-Q09",
       "question": "If my write succeeds, is my file safe?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q09",
+      "answer": [
+        "What if the computer loses power the very next moment?\n\nReading focus: Journaling, log structuring, SSDs, integrity and protection.",
+        "Possible explanation: Yes, a successful write implies durability.; (unverified possibility); What exact software and hardware guarantees would have to be true?",
+        "Possible explanation: Yes, but only after another operation or barrier.; (unverified possibility); What does that operation guarantee, and where can it fail?",
+        "Possible explanation: No, it might only be cached.; (unverified possibility); How can I distinguish accepted data from persisted data?",
+        "Possible explanation: No, unless I change the storage design.; (unverified possibility); Would journaling, copy-on-write or another scheme meet the actual need?"
+      ],
       "references": [
         {
           "source_id": "OSTEP",
@@ -7942,38 +7759,22 @@
           "ref": "16",
           "level": "toc_only"
         }
-      ],
-      "why": "What if the computer loses power the very next moment?\n\nReading focus: Journaling, log structuring, SSDs, integrity and protection.",
-      "candidate_answers": [
-        {
-          "answer": "Yes, a successful write implies durability.",
-          "follow_up": "What exact software and hardware guarantees would have to be true?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, but only after another operation or barrier.",
-          "follow_up": "What does that operation guarantee, and where can it fail?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, it might only be cached.",
-          "follow_up": "How can I distinguish accepted data from persisted data?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, unless I change the storage design.",
-          "follow_up": "Would journaling, copy-on-write or another scheme meet the actual need?",
-          "epistemic_status": "unverified possibility"
-        }
       ]
     },
     {
       "id": "OS-Q10a",
-      "parent_id": "OS-Q10",
       "question": "Could I have an OS without a protected kernel?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q10",
       "term_ids": [
         "os-t-0002"
+      ],
+      "answer": [
+        "Would it still satisfy my expectations about safety?",
+        "Possible explanation: Yes, I can make a useful system with little or no isolation.; (unverified possibility); Who is trusted to run on it, and what is the failure cost?",
+        "Possible explanation: Yes, but only in a constrained environment.; (unverified possibility); Which constraints matter when the environment changes?",
+        "Possible explanation: No, I need a protected boundary.; (unverified possibility); What is the minimum trusted mechanism?",
+        "Possible explanation: No, unless hardware or a runtime enforces equivalent guarantees.; (unverified possibility); Which guarantees would be equivalent and which would still be missing?"
       ],
       "references": [
         {
@@ -8072,38 +7873,18 @@
           "status": "toc_verified",
           "kind": "candidate"
         }
-      ],
-      "why": "Would it still satisfy my expectations about safety?",
-      "candidate_answers": [
-        {
-          "answer": "Yes, I can make a useful system with little or no isolation.",
-          "follow_up": "Who is trusted to run on it, and what is the failure cost?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, but only in a constrained environment.",
-          "follow_up": "Which constraints matter when the environment changes?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, I need a protected boundary.",
-          "follow_up": "What is the minimum trusted mechanism?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, unless hardware or a runtime enforces equivalent guarantees.",
-          "follow_up": "Which guarantees would be equivalent and which would still be missing?",
-          "epistemic_status": "unverified possibility"
-        }
       ]
     },
     {
       "id": "OS-Q11a",
-      "parent_id": "OS-Q11",
       "question": "Can I use another computer to do part of the work?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q11",
       "term_ids": [
         "os-t-0199"
+      ],
+      "answer": [
+        "Where does the OS end if storage, computation or applications are remote?\n\nReading focus: Remote communication, distributed and network filesystems."
       ],
       "references": [
         {
@@ -8211,14 +7992,16 @@
           "ref": "60",
           "level": "toc_only"
         }
-      ],
-      "why": "Where does the OS end if storage, computation or applications are remote?\n\nReading focus: Remote communication, distributed and network filesystems."
+      ]
     },
     {
       "id": "OS-Q12a",
-      "parent_id": "OS-Q12",
       "question": "What could fool me into thinking the OS works?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q12",
+      "answer": [
+        "What happens after an hour, a device error, many launches, or an unexpected shutdown?\n\nReading focus: Journaling, log structuring, SSDs, integrity and protection."
+      ],
       "references": [
         {
           "source_id": "OSTEP",
@@ -8324,16 +8107,22 @@
           "status": "chapter_verified_pages_unverified",
           "kind": "candidate"
         }
-      ],
-      "why": "What happens after an hour, a device error, many launches, or an unexpected shutdown?\n\nReading focus: Journaling, log structuring, SSDs, integrity and protection."
+      ]
     },
     {
       "id": "OS-Q13",
-      "parent_id": "OS-00",
       "question": "Why do I want to build an OS?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0199"
+      ],
+      "answer": [
+        "Maybe I care about learning how computers work, making something I can use, inventing a different computing experience, or gaining the ability to modify operating systems.\n\nReading focus: Dialogue chapters and summaries.",
+        "Possible explanation: I mainly want to understand computers.; (unverified possibility); What would I need to build myself to gain that understanding, and what would only distract me?",
+        "Possible explanation: I want a system I can use.; (unverified possibility); Which requirements matter after the first successful boot?",
+        "Possible explanation: I want to explore a different OS idea.; (unverified possibility); Which existing pieces can I reuse without losing what makes the idea different?",
+        "Possible explanation: I'm not sure yet.; (unverified possibility); What kinds of OS and example experiences would help me discover which purpose I actually care about?"
       ],
       "references": [
         {
@@ -8461,36 +8250,16 @@
           "ref": "20",
           "level": "toc_only"
         }
-      ],
-      "why": "Maybe I care about learning how computers work, making something I can use, inventing a different computing experience, or gaining the ability to modify operating systems.\n\nReading focus: Dialogue chapters and summaries.",
-      "candidate_answers": [
-        {
-          "answer": "I mainly want to understand computers.",
-          "follow_up": "What would I need to build myself to gain that understanding, and what would only distract me?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "I want a system I can use.",
-          "follow_up": "Which requirements matter after the first successful boot?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "I want to explore a different OS idea.",
-          "follow_up": "Which existing pieces can I reuse without losing what makes the idea different?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "I'm not sure yet.",
-          "follow_up": "What kinds of OS and example experiences would help me discover which purpose I actually care about?",
-          "epistemic_status": "unverified possibility"
-        }
       ]
     },
     {
       "id": "OS-Q13a",
-      "parent_id": "OS-Q13",
       "question": "Do I want to understand computers by building one?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q13",
+      "answer": [
+        "Would building the simplest possible version teach me what I care about, or should I explore a larger working system?"
+      ],
       "references": [
         {
           "source_id": "OSTEP",
@@ -8516,16 +8285,18 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "Would building the simplest possible version teach me what I care about, or should I explore a larger working system?"
+      ]
     },
     {
       "id": "OS-Q13b",
-      "parent_id": "OS-Q13",
       "question": "Do I want an OS I can actually keep using?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q13",
       "term_ids": [
         "os-t-0199"
+      ],
+      "answer": [
+        "What should I be able to do with it a week or month after the first demo?"
       ],
       "references": [
         {
@@ -8540,16 +8311,18 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "What should I be able to do with it a week or month after the first demo?"
+      ]
     },
     {
       "id": "OS-Q13c",
-      "parent_id": "OS-Q13",
       "question": "Do I want computers to work differently?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q13",
       "term_ids": [
         "os-t-0002"
+      ],
+      "answer": [
+        "Would I need a new kernel for that, or could I start with a different user interface or application model?"
       ],
       "references": [
         {
@@ -8600,16 +8373,21 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "Would I need a new kernel for that, or could I start with a different user interface or application model?"
+      ]
     },
     {
       "id": "OS-Q14",
-      "parent_id": "OS-00",
       "question": "What kinds of OS could I build?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0010"
+      ],
+      "answer": [
+        "Could something with one program, a console, a robot, or several machines be a useful OS, even if it looks nothing like a desktop PC?",
+        "Possible explanation: Yes, an OS can be quite small.; (unverified possibility); What must it do before I would distinguish it from a standalone program?",
+        "Possible explanation: Yes, but a specialized OS makes different tradeoffs.; (unverified possibility); What can we safely leave out in a console or robot that a desktop would need?",
+        "Possible explanation: No, I only count a full general-purpose environment.; (unverified possibility); Why is that the criterion, and would building a smaller system still serve my learning goal?"
       ],
       "references": [
         {
@@ -8636,31 +8414,16 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "Could something with one program, a console, a robot, or several machines be a useful OS, even if it looks nothing like a desktop PC?",
-      "candidate_answers": [
-        {
-          "answer": "Yes, an OS can be quite small.",
-          "follow_up": "What must it do before I would distinguish it from a standalone program?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, but a specialized OS makes different tradeoffs.",
-          "follow_up": "What can we safely leave out in a console or robot that a desktop would need?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, I only count a full general-purpose environment.",
-          "follow_up": "Why is that the criterion, and would building a smaller system still serve my learning goal?",
-          "epistemic_status": "unverified possibility"
-        }
       ]
     },
     {
       "id": "OS-Q14a",
-      "parent_id": "OS-Q14",
       "question": "Could I make an OS just for one particular device?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q14",
+      "answer": [
+        "Which parts of a general-purpose OS would I no longer need, and which would remain essential?"
+      ],
       "references": [
         {
           "source_id": "OSTEP",
@@ -8782,14 +8545,16 @@
           "status": "chapter_verified_pages_unverified",
           "kind": "candidate"
         }
-      ],
-      "why": "Which parts of a general-purpose OS would I no longer need, and which would remain essential?"
+      ]
     },
     {
       "id": "OS-Q14b",
-      "parent_id": "OS-Q14",
       "question": "Could my OS run partly on other computers?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q14",
+      "answer": [
+        "Could I treat remote applications, storage or computation as part of the experience, and what happens when a connection fails?"
+      ],
       "references": [
         {
           "source_id": "TLPI",
@@ -8839,17 +8604,23 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "Could I treat remote applications, storage or computation as part of the experience, and what happens when a connection fails?"
+      ]
     },
     {
       "id": "OS-Q15",
-      "parent_id": "OS-00",
       "question": "Which parts do I have to write myself?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0002",
         "os-t-0037"
+      ],
+      "answer": [
+        "If I borrow a bootloader, drivers, a kernel or even an existing user interface, when does the work still satisfy my original curiosity?",
+        "Possible explanation: Yes, I need to write the important parts myself.; (unverified possibility); Which parts would teach me something I can't learn as effectively by modifying an existing implementation?",
+        "Possible explanation: Yes, but using a bootloader or drivers is acceptable.; (unverified possibility); What functional ownership would still make this 'my OS'?",
+        "Possible explanation: No, I can make a new OS experience from existing pieces.; (unverified possibility); What, exactly, must be different to accomplish what I care about?",
+        "Possible explanation: No, unless I define what 'build' means for this project.; (unverified possibility); Would 'build a kernel,' 'design a computing environment,' or 'gain OS engineering competence' be a better description?"
       ],
       "references": [
         {
@@ -8875,37 +8646,17 @@
           "role": "Concrete kernel's perspective",
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
-        }
-      ],
-      "why": "If I borrow a bootloader, drivers, a kernel or even an existing user interface, when does the work still satisfy my original curiosity?",
-      "candidate_answers": [
-        {
-          "answer": "Yes, I need to write the important parts myself.",
-          "follow_up": "Which parts would teach me something I can't learn as effectively by modifying an existing implementation?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "Yes, but using a bootloader or drivers is acceptable.",
-          "follow_up": "What functional ownership would still make this 'my OS'?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, I can make a new OS experience from existing pieces.",
-          "follow_up": "What, exactly, must be different to accomplish what I care about?",
-          "epistemic_status": "unverified possibility"
-        },
-        {
-          "answer": "No, unless I define what 'build' means for this project.",
-          "follow_up": "Would 'build a kernel,' 'design a computing environment,' or 'gain OS engineering competence' be a better description?",
-          "epistemic_status": "unverified possibility"
         }
       ]
     },
     {
       "id": "OS-Q15a",
-      "parent_id": "OS-Q15",
       "question": "Would writing everything from scratch really teach me more?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q15",
+      "answer": [
+        "What would I learn by implementing a piece myself compared with reading, changing or extending a working implementation?"
+      ],
       "references": [
         {
           "source_id": "OSTEP",
@@ -8931,14 +8682,16 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "What would I learn by implementing a piece myself compared with reading, changing or extending a working implementation?"
+      ]
     },
     {
       "id": "OS-Q15b",
-      "parent_id": "OS-Q15",
       "question": "Which parts should I understand even if I don't write them?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-Q15",
+      "answer": [
+        "What hidden dependencies might keep me from confidently modifying or debugging the system?"
+      ],
       "references": [
         {
           "source_id": "OSTEP",
@@ -8964,116 +8717,128 @@
           "verification": "chapter/title and boundary checked against this PDF's contents",
           "kind": "candidate"
         }
-      ],
-      "why": "What hidden dependencies might keep me from confidently modifying or debugging the system?"
+      ]
     },
     {
       "id": "OS-Q16",
-      "parent_id": "OS-00",
       "question": "What stays alive when I close a window, disconnect, log out, or restart?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0007",
         "os-t-0157"
       ],
-      "why": "An app window, a network connection, a login session, a running process, and saved state have different lifetimes. Which event actually ended the work?",
       "target_ids": [
         "OS-02",
         "OS-05",
         "OS-08"
+      ],
+      "answer": [
+        "An app window, a network connection, a login session, a running process, and saved state have different lifetimes. Which event actually ended the work?"
       ]
     },
     {
       "id": "OS-Q17",
-      "parent_id": "OS-00",
       "question": "Why can my computer be busy but make no useful progress?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0009",
         "os-t-0026",
         "os-t-0028",
         "os-t-0199"
       ],
-      "why": "High CPU usage can mean productive work, spinning, contention, reclaim, interrupt load or stalled progress. Which measurable resource is limiting the task?",
       "target_ids": [
         "OS-02",
         "OS-03",
         "OS-04",
         "OS-06"
+      ],
+      "answer": [
+        "High CPU usage can mean productive work, spinning, contention, reclaim, interrupt load or stalled progress. Which measurable resource is limiting the task?"
       ]
     },
     {
       "id": "OS-Q18",
-      "parent_id": "OS-00",
       "question": "Why can one program run out of memory while another still works?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0010",
         "os-t-0093",
         "os-t-0199"
       ],
-      "why": "Virtual addresses, physical pages, allocation limits, swapping and out-of-memory policy are different resources and boundaries.",
       "target_ids": [
         "OS-03",
         "OS-07"
+      ],
+      "answer": [
+        "Virtual addresses, physical pages, allocation limits, swapping and out-of-memory policy are different resources and boundaries."
       ]
     },
     {
       "id": "OS-Q19",
-      "parent_id": "OS-00",
       "question": "Could a browser, robot, or game console be my whole operating environment?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0002",
         "os-t-0199"
       ],
-      "why": "The experience someone uses can differ radically even when a familiar kernel, embedded runtime or remote machine supplies most system services.",
       "target_ids": [
         "OS-01",
         "OS-06",
         "OS-07",
         "OS-08"
+      ],
+      "answer": [
+        "The experience someone uses can differ radically even when a familiar kernel, embedded runtime or remote machine supplies most system services."
       ]
     },
     {
       "id": "OS-Q20",
-      "parent_id": "OS-00",
       "question": "Can a broken component recover without restarting the whole computer?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0147",
         "os-t-0199"
       ],
-      "why": "Fault containment, restart supervision, persistent state and safe recovery are distinct contracts; surviving a crash is not the same as resuming correctly.",
       "target_ids": [
         "OS-04",
         "OS-05",
         "OS-07",
         "OS-08"
+      ],
+      "answer": [
+        "Fault containment, restart supervision, persistent state and safe recovery are distinct contracts; surviving a crash is not the same as resuming correctly."
       ]
     },
     {
       "id": "OS-Q21",
-      "parent_id": "OS-00",
       "question": "Why can an app access a file but not a camera, another app, or a remote service?",
-      "status": "candidate",
+      "entry": false,
+      "parent_id": "OS-00",
       "term_ids": [
         "os-t-0007",
         "os-t-0140",
         "os-t-0199"
       ],
-      "why": "Filesystems, process privileges, device mediation and remote authorization enforce different access boundaries; a single notion of 'permission' hides the mechanism.",
       "target_ids": [
         "OS-03",
         "OS-06",
         "OS-07",
         "OS-08"
+      ],
+      "answer": [
+        "Filesystems, process privileges, device mediation and remote authorization enforce different access boundaries; a single notion of 'permission' hides the mechanism."
       ]
     },
     {
       "id": "OS-SRC-MES-PREFACE",
-      "parent_id": "OS-01",
       "title": "Preface > About This Book / Organization of This Book",
+      "entry": false,
+      "parent_id": "OS-01",
       "answer": [
         "The author describes the book as bare-metal firmware engineering, explicitly distinguishing it from an embedded-OS manual. The preface organizes the book as fourteen capability chapters, including architecture, hardware bring-up, interrupts, activity control, peripherals, debugging, connected devices, optimization, numeric techniques, power and motors.",
         "Read it to understand which tasks software performs without a kernel and which OS facilities may or may not earn their overhead."
@@ -9089,8 +8854,9 @@
     },
     {
       "id": "OS-SRC-MES-INTERRUPTS",
-      "parent_id": "OS-06",
       "title": "Chapter 5 — Interrupts; interrupt latency versus system latency",
+      "entry": false,
+      "parent_id": "OS-06",
       "answer": [
         "The book distinguishes the processor's time from IRQ arrival to ISR start from a worst-case system response bound affected by periods when interrupts are disabled. Interrupt handling and saved context consume cycles, and long handlers increase latency.",
         "An interrupt handler existing does not establish a real-time response guarantee; identify worst-case blocking and execution delays."
@@ -9106,8 +8872,9 @@
     },
     {
       "id": "OS-SRC-ARM-LEGv8",
-      "parent_id": "OS-07",
       "title": "Preface and Chapter 2, instruction set terminology (LEGv8 versus ARMv8)",
+      "entry": false,
+      "parent_id": "OS-07",
       "answer": [
         "The authors introduce LEGv8 as a deliberately restricted pedagogical subset based on ARMv8 and explicitly distinguish its instruction set from real ARMv8.",
         "Do not implement or debug real ARM exception/translation behavior from LEGv8 exercises alone; consult the actual architecture reference and target processor manuals."
@@ -9123,8 +8890,9 @@
     },
     {
       "id": "OS-SRC-RV-PRIV",
-      "parent_id": "OS-03",
       "title": "Further Reading > Chapter 5; references to The RISC-V Instruction Set Manual Volume II: Privileged Architecture",
+      "entry": false,
+      "parent_id": "OS-03",
       "answer": [
         "The architecture book itself directs readers to the privileged architecture manual for layered privilege modes, translation and protection details beyond the introductory Chapter 5 presentation.",
         "Use the architecture book to understand the physical contract, but use privileged ISA specifications for an implementable supervisor trap or page-table design."
@@ -9140,16 +8908,18 @@
     },
     {
       "id": "bare-metal-or-kernel",
-      "parent_id": "OS-00",
       "question": "Which OS functions genuinely need a privileged kernel?",
-      "answer": [
-        "A superloop, finite-state machine, IRQ handlers and peripheral drivers can run directly on hardware; adding multiple independently untrusted programs changes isolation, resource arbitration and recovery requirements."
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "target_ids": [
         "OS-01",
         "OS-02",
         "OS-06",
         "OS-07"
+      ],
+      "answer": [
+        "A superloop, finite-state machine, IRQ handlers and peripheral drivers can run directly on hardware; adding multiple independently untrusted programs changes isolation, resource arbitration and recovery requirements.",
+        "Try: Try satisfying the actual device requirement bare-metal; identify the first unmet contract that justifies a scheduler, protection domain, or service boundary."
       ],
       "references": [
         {
@@ -9197,19 +8967,20 @@
           "ref": "5",
           "level": "toc_only"
         }
-      ],
-      "minimum_reconstruction_probe": "Try satisfying the actual device requirement bare-metal; identify the first unmet contract that justifies a scheduler, protection domain, or service boundary."
+      ]
     },
     {
       "id": "interrupt-to-event",
-      "parent_id": "OS-00",
       "question": "How does a physical event become safe software action?",
-      "answer": [
-        "Hardware raises an event, the processor takes an exception/interrupt path, low-level code saves state and acknowledges it, and deferred work or a main loop completes the operation under timing and concurrency constraints."
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "target_ids": [
         "OS-04",
         "OS-06"
+      ],
+      "answer": [
+        "Hardware raises an event, the processor takes an exception/interrupt path, low-level code saves state and acknowledges it, and deferred work or a main loop completes the operation under timing and concurrency constraints.",
+        "Try: Measure worst-case IRQ-to-useful-response latency, including masking, handler time and deferred work; compare polling and interrupts."
       ],
       "references": [
         {
@@ -9252,19 +9023,20 @@
           "ref": "8",
           "level": "toc_only"
         }
-      ],
-      "minimum_reconstruction_probe": "Measure worst-case IRQ-to-useful-response latency, including masking, handler time and deferred work; compare polling and interrupts."
+      ]
     },
     {
       "id": "memory-stack",
-      "parent_id": "OS-00",
       "question": "What lies beneath a process address and a memory fault?",
-      "answer": [
-        "The instruction set produces virtual addresses; translations and permissions affect access; caches and coherence determine performance/visibility, while the OS supplies mappings, allocation, page-fault and reclaim policies."
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "target_ids": [
         "OS-03",
         "OS-07"
+      ],
+      "answer": [
+        "The instruction set produces virtual addresses; translations and permissions affect access; caches and coherence determine performance/visibility, while the OS supplies mappings, allocation, page-fault and reclaim policies.",
+        "Try: Differentiate translation/permission faults, physical memory pressure, cache misses and shared-memory ordering with their own measurements."
       ],
       "references": [
         {
@@ -9317,20 +9089,21 @@
           "ref": "16",
           "level": "toc_only"
         }
-      ],
-      "minimum_reconstruction_probe": "Differentiate translation/permission faults, physical memory pressure, cache misses and shared-memory ordering with their own measurements."
+      ]
     },
     {
       "id": "build-to-first-instruction",
-      "parent_id": "OS-00",
       "question": "What turns source code into control of a real device?",
-      "answer": [
-        "Compiler, assembler and linker produce an executable image; the processor executes instructions through an implementation, but firmware reset/boot handoff and board-specific peripheral setup remain platform contracts."
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "target_ids": [
         "OS-01",
         "OS-06",
         "OS-07"
+      ],
+      "answer": [
+        "Compiler, assembler and linker produce an executable image; the processor executes instructions through an implementation, but firmware reset/boot handoff and board-specific peripheral setup remain platform contracts.",
+        "Try: Separate a hosted program startup example from reset vector, linker mapping, initialization, trap vector and actual bootloader responsibility."
       ],
       "references": [
         {
@@ -9363,19 +9136,20 @@
           "ref": "9",
           "level": "toc_only"
         }
-      ],
-      "minimum_reconstruction_probe": "Separate a hosted program startup example from reset vector, linker mapping, initialization, trap vector and actual bootloader responsibility."
+      ]
     },
     {
       "id": "shared-work-and-cache",
-      "parent_id": "OS-00",
       "question": "How do multiple cores share memory without silently corrupting progress?",
-      "answer": [
-        "ISA synchronization primitives, memory hierarchy/cache coherence and OS thread synchronization solve different pieces of the shared-memory problem. Coherence does not automatically provide atomicity for an application invariant."
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "target_ids": [
         "OS-02",
         "OS-04"
+      ],
+      "answer": [
+        "ISA synchronization primitives, memory hierarchy/cache coherence and OS thread synchronization solve different pieces of the shared-memory problem. Coherence does not automatically provide atomicity for an application invariant.",
+        "Try: Construct a concurrent operation with well-defined ownership and measure whether the invariant survives interleavings and stalls."
       ],
       "references": [
         {
@@ -9408,21 +9182,22 @@
           "section": "Chs. 29–31",
           "level": "toc_only"
         }
-      ],
-      "minimum_reconstruction_probe": "Construct a concurrent operation with well-defined ownership and measure whether the invariant survives interleavings and stalls."
+      ]
     },
     {
       "id": "firmware-over-time",
-      "parent_id": "OS-00",
       "question": "What makes a useful physical computer persist beyond a successful demo?",
-      "answer": [
-        "The device must bound memory, power, response times, peripheral errors, firmware update and recovery procedures; the OS may simplify services but does not by itself prove a safe physical session."
-      ],
+      "entry": false,
+      "parent_id": "OS-00",
       "target_ids": [
         "OS-04",
         "OS-05",
         "OS-06",
         "OS-08"
+      ],
+      "answer": [
+        "The device must bound memory, power, response times, peripheral errors, firmware update and recovery procedures; the OS may simplify services but does not by itself prove a safe physical session.",
+        "Try: Exercise representative faults, resets, power limits and updates; check that controlled hardware reaches safe states and correctly recovers."
       ],
       "references": [
         {
@@ -9465,10 +9240,179 @@
           "ref": "48",
           "level": "toc_only"
         }
-      ],
-      "minimum_reconstruction_probe": "Exercise representative faults, resets, power limits and updates; check that controlled hardware reaches safe states and correctly recovers."
+      ]
+    },
+    {
+      "id": "OS-02a",
+      "question": "How is execution isolated and controlled?",
+      "parent_id": "OS-02",
+      "entry": false
+    },
+    {
+      "id": "OS-02b",
+      "question": "What should determine who runs next?",
+      "parent_id": "OS-02",
+      "entry": false
+    },
+    {
+      "id": "OS-03a",
+      "question": "What is an address space, and what guarantees should it provide?",
+      "parent_id": "OS-03",
+      "entry": false
+    },
+    {
+      "id": "OS-03b",
+      "question": "What happens when physical memory is insufficient?",
+      "parent_id": "OS-03",
+      "entry": false
+    },
+    {
+      "id": "OS-04a",
+      "question": "Which shared-state assumptions produce races and why?",
+      "parent_id": "OS-04",
+      "entry": false
+    },
+    {
+      "id": "OS-04b",
+      "question": "When are locks, condition variables, semaphores or event loops appropriate?",
+      "parent_id": "OS-04",
+      "entry": false
+    },
+    {
+      "id": "OS-05a",
+      "question": "What does storing a file require beneath the interface?",
+      "parent_id": "OS-05",
+      "entry": false
+    },
+    {
+      "id": "OS-05b",
+      "question": "What guarantees survive power loss and partial writes?",
+      "parent_id": "OS-05",
+      "entry": false
+    },
+    {
+      "id": "OS-06a",
+      "question": "How are device events communicated to software?",
+      "parent_id": "OS-06",
+      "entry": false
+    },
+    {
+      "id": "OS-06b",
+      "question": "Which I/O work should execute synchronously, asynchronously or deferred?",
+      "parent_id": "OS-06",
+      "entry": false
+    },
+    {
+      "id": "OS-07a",
+      "question": "What guarantees separate application execution from trusted kernel work?",
+      "parent_id": "OS-07",
+      "entry": false
+    },
+    {
+      "id": "OS-07b",
+      "question": "Which policies must be privileged and which can be moved outside the kernel?",
+      "parent_id": "OS-07",
+      "entry": false
+    },
+    {
+      "id": "OS-08a",
+      "question": "What communication and coordination mechanisms can connect isolated processes?",
+      "parent_id": "OS-08",
+      "entry": false
+    },
+    {
+      "id": "OS-08b",
+      "question": "What changes when the system crosses machine and failure boundaries?",
+      "parent_id": "OS-08",
+      "entry": false
     }
   ],
+  "redirects": {
+    "OS-CURI-freeze:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-CURI-freeze:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+    "OS-CURI-freeze:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
+    "OS-CURI-freeze:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+    "OS-CURI-busy:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-CURI-busy:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+    "OS-CURI-busy:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
+    "OS-CURI-busy:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+    "OS-CURI-memory:OS-BRG-memory:0": "OS-CURI-same-address",
+    "OS-CURI-memory:OS-BRG-memory:1": "operating-systems:OS-BRG-memory:1",
+    "OS-CURI-memory:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-CURI-memory:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+    "OS-CURI-same-address:OS-BRG-memory:0": "OS-CURI-same-address",
+    "OS-CURI-same-address:OS-BRG-memory:1": "operating-systems:OS-BRG-memory:1",
+    "OS-CURI-permission:OS-BRG-boundary:0": "OS-CURI-permission",
+    "OS-CURI-permission:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
+    "OS-CURI-device:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-CURI-device:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+    "OS-CURI-device:OS-BRG-boundary:0": "OS-CURI-permission",
+    "OS-CURI-device:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
+    "OS-CURI-save:OS-BRG-durability:0": "OS-05",
+    "OS-CURI-save:OS-BRG-durability:1": "OS-CURI-recovery",
+    "OS-CURI-recovery:OS-BRG-durability:0": "OS-05",
+    "OS-CURI-recovery:OS-BRG-durability:1": "OS-CURI-recovery",
+    "OS-CURI-recovery:OS-BRG-lifetime:0": "OS-CURI-restart",
+    "OS-CURI-recovery:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+    "OS-CURI-remote:OS-BRG-lifetime:0": "OS-CURI-restart",
+    "OS-CURI-remote:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+    "OS-CURI-remote:OS-BRG-distribution:0": "OS-CURI-remote",
+    "OS-CURI-remote:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1",
+    "OS-CURI-restart:OS-BRG-lifetime:0": "OS-CURI-restart",
+    "OS-CURI-restart:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+    "OS-CURI-restart:OS-BRG-durability:0": "OS-05",
+    "OS-CURI-restart:OS-BRG-durability:1": "OS-CURI-recovery",
+    "OS-CURI-boot:OS-BRG-platform:0": "OS-CURI-small-os",
+    "OS-CURI-boot:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+    "OS-CURI-boot:OS-BRG-boundary:0": "OS-CURI-permission",
+    "OS-CURI-boot:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
+    "OS-CURI-browser-os:OS-BRG-platform:0": "OS-CURI-small-os",
+    "OS-CURI-browser-os:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+    "OS-CURI-small-os:OS-BRG-platform:0": "OS-CURI-small-os",
+    "OS-CURI-small-os:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+    "OS-CURI-small-os:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
+    "OS-CURI-small-os:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+    "OS-CURI-distributed:OS-BRG-distribution:0": "OS-CURI-remote",
+    "OS-CURI-distributed:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1",
+    "OS-CURI-robot:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-CURI-robot:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
+    "OS-CURI-robot:OS-BRG-platform:0": "OS-CURI-small-os",
+    "OS-CURI-robot:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
+    "OS-CAP-page-translation:OS-BRG-page-walk:0": "OS-03",
+    "OS-CAP-round-robin-scheduling:OS-BRG-scheduler-trace:0": "OS-02",
+    "OS-CURI-concurrency-correctness:OS-BRG-coordination:0": "OS-04",
+    "OS-CURI-concurrency-correctness:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1:2",
+    "OS-TACIT-crash-safe-save:OS-BRG-durability:0": "OS-05",
+    "OS-TACIT-crash-safe-save:OS-BRG-durability:1": "OS-CURI-recovery",
+    "OS-TACIT-session-continuity:OS-BRG-lifetime:0": "OS-CURI-restart",
+    "OS-TACIT-session-continuity:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
+    "OS-TACIT-session-continuity:OS-BRG-distribution:0": "OS-CURI-remote",
+    "OS-TACIT-session-continuity:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1:2",
+    "OS-TACIT-buffer-shutdown:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
+    "OS-TACIT-buffer-shutdown:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
+    "OS-TACIT-device-liveness:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "OS-TACIT-device-liveness:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1:2",
+    "OS-TACIT-device-liveness:OS-BRG-platform:0": "OS-08",
+    "OS-TACIT-device-liveness:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1:2",
+    "set:systems-as-experience": "operating-systems:question:systems-as-experience",
+    "set:programs-and-resources": "operating-systems:question:programs-and-resources",
+    "set:failures-and-recovery": "operating-systems:question:failures-and-recovery",
+    "set:connected-computers": "operating-systems:question:connected-computers",
+    "operating-systems:OS-BRG-runtime:0": "OS-CURI-freeze",
+    "operating-systems:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
+    "operating-systems:OS-BRG-memory:0": "OS-CURI-same-address",
+    "operating-systems:OS-BRG-boundary:0": "OS-CURI-permission",
+    "operating-systems:OS-BRG-durability:0": "OS-05",
+    "operating-systems:OS-BRG-durability:1": "OS-CURI-recovery",
+    "operating-systems:OS-BRG-lifetime:0": "OS-CURI-restart",
+    "operating-systems:OS-BRG-distribution:0": "OS-CURI-remote",
+    "operating-systems:OS-BRG-platform:0": "OS-CURI-small-os",
+    "operating-systems:OS-BRG-page-walk:0": "OS-03",
+    "operating-systems:OS-BRG-scheduler-trace:0": "OS-02",
+    "operating-systems:OS-BRG-coordination:0:2": "OS-04",
+    "operating-systems:OS-BRG-platform:0:2": "OS-08",
+    "set:questions": "OS-00"
+  },
   "relations": [
     {
       "from": "OS-02",
@@ -9825,92 +9769,5 @@
       "to": "OS-Q08",
       "relationship": "related_question"
     }
-  ],
-  "redirects": {
-    "OS-CURI-freeze:OS-BRG-runtime:0": "OS-CURI-freeze",
-    "OS-CURI-freeze:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
-    "OS-CURI-freeze:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
-    "OS-CURI-freeze:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
-    "OS-CURI-busy:OS-BRG-runtime:0": "OS-CURI-freeze",
-    "OS-CURI-busy:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
-    "OS-CURI-busy:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
-    "OS-CURI-busy:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
-    "OS-CURI-memory:OS-BRG-memory:0": "OS-CURI-same-address",
-    "OS-CURI-memory:OS-BRG-memory:1": "operating-systems:OS-BRG-memory:1",
-    "OS-CURI-memory:OS-BRG-runtime:0": "OS-CURI-freeze",
-    "OS-CURI-memory:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
-    "OS-CURI-same-address:OS-BRG-memory:0": "OS-CURI-same-address",
-    "OS-CURI-same-address:OS-BRG-memory:1": "operating-systems:OS-BRG-memory:1",
-    "OS-CURI-permission:OS-BRG-boundary:0": "OS-CURI-permission",
-    "OS-CURI-permission:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
-    "OS-CURI-device:OS-BRG-runtime:0": "OS-CURI-freeze",
-    "OS-CURI-device:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
-    "OS-CURI-device:OS-BRG-boundary:0": "OS-CURI-permission",
-    "OS-CURI-device:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
-    "OS-CURI-save:OS-BRG-durability:0": "OS-05",
-    "OS-CURI-save:OS-BRG-durability:1": "OS-CURI-recovery",
-    "OS-CURI-recovery:OS-BRG-durability:0": "OS-05",
-    "OS-CURI-recovery:OS-BRG-durability:1": "OS-CURI-recovery",
-    "OS-CURI-recovery:OS-BRG-lifetime:0": "OS-CURI-restart",
-    "OS-CURI-recovery:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
-    "OS-CURI-remote:OS-BRG-lifetime:0": "OS-CURI-restart",
-    "OS-CURI-remote:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
-    "OS-CURI-remote:OS-BRG-distribution:0": "OS-CURI-remote",
-    "OS-CURI-remote:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1",
-    "OS-CURI-restart:OS-BRG-lifetime:0": "OS-CURI-restart",
-    "OS-CURI-restart:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
-    "OS-CURI-restart:OS-BRG-durability:0": "OS-05",
-    "OS-CURI-restart:OS-BRG-durability:1": "OS-CURI-recovery",
-    "OS-CURI-boot:OS-BRG-platform:0": "OS-CURI-small-os",
-    "OS-CURI-boot:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
-    "OS-CURI-boot:OS-BRG-boundary:0": "OS-CURI-permission",
-    "OS-CURI-boot:OS-BRG-boundary:1": "operating-systems:OS-BRG-boundary:1",
-    "OS-CURI-browser-os:OS-BRG-platform:0": "OS-CURI-small-os",
-    "OS-CURI-browser-os:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
-    "OS-CURI-small-os:OS-BRG-platform:0": "OS-CURI-small-os",
-    "OS-CURI-small-os:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
-    "OS-CURI-small-os:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
-    "OS-CURI-small-os:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
-    "OS-CURI-distributed:OS-BRG-distribution:0": "OS-CURI-remote",
-    "OS-CURI-distributed:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1",
-    "OS-CURI-robot:OS-BRG-runtime:0": "OS-CURI-freeze",
-    "OS-CURI-robot:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1",
-    "OS-CURI-robot:OS-BRG-platform:0": "OS-CURI-small-os",
-    "OS-CURI-robot:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1",
-    "OS-CAP-page-translation:OS-BRG-page-walk:0": "OS-03",
-    "OS-CAP-round-robin-scheduling:OS-BRG-scheduler-trace:0": "OS-02",
-    "OS-CURI-concurrency-correctness:OS-BRG-coordination:0": "OS-04",
-    "OS-CURI-concurrency-correctness:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1:2",
-    "OS-TACIT-crash-safe-save:OS-BRG-durability:0": "OS-05",
-    "OS-TACIT-crash-safe-save:OS-BRG-durability:1": "OS-CURI-recovery",
-    "OS-TACIT-session-continuity:OS-BRG-lifetime:0": "OS-CURI-restart",
-    "OS-TACIT-session-continuity:OS-BRG-lifetime:1": "operating-systems:OS-BRG-lifetime:1",
-    "OS-TACIT-session-continuity:OS-BRG-distribution:0": "OS-CURI-remote",
-    "OS-TACIT-session-continuity:OS-BRG-distribution:1": "operating-systems:OS-BRG-distribution:1:2",
-    "OS-TACIT-buffer-shutdown:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
-    "OS-TACIT-buffer-shutdown:OS-BRG-coordination:1": "operating-systems:OS-BRG-coordination:1",
-    "OS-TACIT-device-liveness:OS-BRG-runtime:0": "OS-CURI-freeze",
-    "OS-TACIT-device-liveness:OS-BRG-runtime:1": "operating-systems:OS-BRG-runtime:1:2",
-    "OS-TACIT-device-liveness:OS-BRG-platform:0": "OS-08",
-    "OS-TACIT-device-liveness:OS-BRG-platform:1": "operating-systems:OS-BRG-platform:1:2",
-    "set:systems-as-experience": "operating-systems:question:systems-as-experience",
-    "set:programs-and-resources": "operating-systems:question:programs-and-resources",
-    "set:failures-and-recovery": "operating-systems:question:failures-and-recovery",
-    "set:connected-computers": "operating-systems:question:connected-computers",
-    "operating-systems:OS-BRG-runtime:0": "OS-CURI-freeze",
-    "operating-systems:OS-BRG-coordination:0": "OS-CURI-concurrency-correctness",
-    "operating-systems:OS-BRG-memory:0": "OS-CURI-same-address",
-    "operating-systems:OS-BRG-boundary:0": "OS-CURI-permission",
-    "operating-systems:OS-BRG-durability:0": "OS-05",
-    "operating-systems:OS-BRG-durability:1": "OS-CURI-recovery",
-    "operating-systems:OS-BRG-lifetime:0": "OS-CURI-restart",
-    "operating-systems:OS-BRG-distribution:0": "OS-CURI-remote",
-    "operating-systems:OS-BRG-platform:0": "OS-CURI-small-os",
-    "operating-systems:OS-BRG-page-walk:0": "OS-03",
-    "operating-systems:OS-BRG-scheduler-trace:0": "OS-02",
-    "operating-systems:OS-BRG-coordination:0:2": "OS-04",
-    "operating-systems:OS-BRG-platform:0:2": "OS-08",
-    "set:questions": "OS-00"
-  },
-  "source_folder": "https://drive.google.com/drive/folders/1cIv2hj5vmrohtneuPG9uALVkDHLqWVGC"
+  ]
 }

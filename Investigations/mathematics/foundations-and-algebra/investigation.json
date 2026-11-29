@@ -1,9 +1,6 @@
 {
   "id": "mathematics/foundations-and-algebra",
-  "kind": "mathematics_research_family",
   "title": "Mathematics — Foundations and algebra",
-  "parent_atlas": "../investigation.json",
-  "scope": "Definitions, mappings, linear structure, symmetry and algebraic obstructions.",
   "sources": [
     {
       "id": "ARTIN",
@@ -15,47 +12,9 @@
       "role": "Linear algebra, symmetry groups, representation theory, rings, arithmetic and Galois theory",
       "url": "https://drive.google.com/file/d/1r6Y76kY6T36HiBRPEV4IzFj8u24VQqtQ/view",
       "source_folder": "https://drive.google.com/drive/folders/1Qx_V7FAz2EhbmCAijHMr18swPu5GLyZr",
-      "limitations": [
-        "Printed page and PDF index must not be conflated; scanned and retypeset editions vary.",
-        "A TOC title is a retrieval lead, not a read proof or successful calculation."
-      ]
-    },
-    {
-      "id": "HALMOS-LIN",
-      "title": "Finite-Dimensional Vector Spaces",
-      "authors": [
-        "Paul R. Halmos"
-      ],
-      "edition": "Springer reprint, PDF OCR degraded; original work in sections not modern chapters",
-      "role": "Basis-free linear maps, duality, tensors, spectra, orthogonality and finite-dimensional analysis",
-      "url": "https://drive.google.com/file/d/1eFyex_8kmj5ZYSSQlpfQN8i-KGjPoxry/view",
-      "source_folder": "https://drive.google.com/drive/folders/1Qx_V7FAz2EhbmCAijHMr18swPu5GLyZr",
-      "limitations": [
-        "Printed page and PDF index must not be conflated; scanned and retypeset editions vary.",
-        "A TOC title is a retrieval lead, not a read proof or successful calculation."
-      ]
-    },
-    {
-      "id": "HALMOS-SET",
-      "title": "Naive Set Theory",
-      "authors": [
-        "Paul R. Halmos"
-      ],
-      "edition": "Van Nostrand Reinhold edition as connected PDF",
-      "role": "Axiomatic set operations, relations/functions, choice, ordinals, cardinals and recursion",
-      "url": "https://drive.google.com/file/d/1Rai3_jSkyOeFnqDncR2f62Bs2va0a5ZM/view",
-      "source_folder": "https://drive.google.com/drive/folders/1Qx_V7FAz2EhbmCAijHMr18swPu5GLyZr",
-      "limitations": [
-        "Printed page and PDF index must not be conflated; scanned and retypeset editions vary.",
-        "A TOC title is a retrieval lead, not a read proof or successful calculation."
-      ]
-    }
-  ],
-  "book_landscaplets": [
-    {
-      "source_id": "ARTIN",
+      "limitations": "Printed page and PDF index must not be conflated; scanned and retypeset editions vary.\n\nA TOC title is a retrieval lead, not a read proof or successful calculation.\n\nAll main units captured; section extraction varies with scan/OCR quality. Missing printed-page anchors remain unverified, not fabricated.\n\nchapter units: 16 · section locators: 135 · chapters with printed page: 0 · evidence: Table of contents indexed; section OCR candidate vs verified title/page states explicitly identified\n\nChapter 16 geometric constructibility and Galois: Field extension degrees obstruct some ruler-and-compass constructions. (selected passage examined not reproduced)",
       "page_scheme": "Printed page numbers from connected source's contents when reliably recoverable, never assumed equal to PDF viewer page index",
-      "source_navigation_status": "All main units captured; section extraction varies with scan/OCR quality. Missing printed-page anchors remain unverified, not fabricated.",
+      "source_filename": "02_Abstract_Algebra.pdf",
       "sections": [
         {
           "ref": "1",
@@ -152,220 +111,271 @@
           "title": "Galois Theory",
           "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset"
-        }
-      ],
-      "subsections": [
+        },
         {
           "ref": "1.1",
-          "title": "The Basic Operations"
+          "title": "The Basic Operations",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "1.2",
-          "title": "Row Reduction"
+          "title": "Row Reduction",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "1.3",
-          "title": "The Matrix Transpose"
+          "title": "The Matrix Transpose",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "1.4",
-          "title": "Determinants"
+          "title": "Determinants",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "1.5",
-          "title": "Permutations"
+          "title": "Permutations",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "1.6",
-          "title": "Other Formulas for the Determinant"
+          "title": "Other Formulas for the Determinant",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.1",
-          "title": "Laws of Composition"
+          "title": "Laws of Composition",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.2",
-          "title": "Groups and Subgroups"
+          "title": "Groups and Subgroups",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.3",
-          "title": "Subgroups of the Additive Group of Integers"
+          "title": "Subgroups of the Additive Group of Integers",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.4",
-          "title": "Cyclic Groups"
+          "title": "Cyclic Groups",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.5",
-          "title": "Homomorphisms"
+          "title": "Homomorphisms",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.6",
-          "title": "Isomorphisms"
+          "title": "Isomorphisms",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.7",
-          "title": "Equivalence Relations and Partitions"
+          "title": "Equivalence Relations and Partitions",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.8",
-          "title": "Cosets"
+          "title": "Cosets",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.9",
-          "title": "Modular Arithmetic"
+          "title": "Modular Arithmetic",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.10",
-          "title": "The Correspondence Theorem"
+          "title": "The Correspondence Theorem",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.11",
-          "title": "Product Groups"
+          "title": "Product Groups",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "2.12",
-          "title": "Quotient Groups"
+          "title": "Quotient Groups",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "3.1",
-          "title": "Subspaces of !Rn"
+          "title": "Subspaces of !Rn",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "3.2",
-          "title": "Fields"
+          "title": "Fields",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "3.3",
-          "title": "Vector Spaces ."
+          "title": "Vector Spaces .",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "3.4",
-          "title": "Bases and Dimension"
+          "title": "Bases and Dimension",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "3.5",
-          "title": "Computing with Bases"
+          "title": "Computing with Bases",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "3.6",
-          "title": "Direct Sums"
+          "title": "Direct Sums",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "3.7",
-          "title": "Infinite-Dimensional Spaces"
+          "title": "Infinite-Dimensional Spaces",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "4.1",
-          "title": "The Dimension Formula"
+          "title": "The Dimension Formula",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "4.2",
-          "title": "The Matrix of a Linear Transformation"
+          "title": "The Matrix of a Linear Transformation",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "4.3",
-          "title": "Linear Operators"
+          "title": "Linear Operators",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "4.4",
-          "title": "Eigenvectors"
+          "title": "Eigenvectors",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "4.5",
-          "title": "The Characteristic Polynomial"
+          "title": "The Characteristic Polynomial",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "4.6",
-          "title": "Triangular and Diagonal Forms"
+          "title": "Triangular and Diagonal Forms",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "4.7",
-          "title": "Jordan Form"
+          "title": "Jordan Form",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "5.1",
-          "title": "Orthogonal Matrices and Rotations"
+          "title": "Orthogonal Matrices and Rotations",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "5.2",
-          "title": "Using Continuity"
+          "title": "Using Continuity",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "5.3",
-          "title": "Systems of Differential Equations"
+          "title": "Systems of Differential Equations",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "5.4",
-          "title": "The Matrix Exponential"
+          "title": "The Matrix Exponential",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.1",
-          "title": "Symmetry of Plane Figures"
+          "title": "Symmetry of Plane Figures",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.2",
-          "title": "Isometries"
+          "title": "Isometries",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.3",
-          "title": "Isometries of the Plane ."
+          "title": "Isometries of the Plane .",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.4",
-          "title": "Finite Groups of Orthogonal Operators on the Plane"
+          "title": "Finite Groups of Orthogonal Operators on the Plane",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.5",
-          "title": "Discrete Groups of Isometries"
+          "title": "Discrete Groups of Isometries",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.6",
-          "title": "Plane Crystallographic Groups"
+          "title": "Plane Crystallographic Groups",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.7",
-          "title": "Abstract Symmetry: Group Operations"
+          "title": "Abstract Symmetry: Group Operations",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.8",
-          "title": "The Operation on Cosets"
+          "title": "The Operation on Cosets",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.9",
-          "title": "The Counting Formula"
+          "title": "The Counting Formula",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.10",
-          "title": "Operations on Subsets"
+          "title": "Operations on Subsets",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.11",
-          "title": "Permutation Representations"
+          "title": "Permutation Representations",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "6.12",
-          "title": "Finite Subgroups of the Rotation Group"
+          "title": "Finite Subgroups of the Rotation Group",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "7.1",
-          "title": "Cayley's Theorem"
+          "title": "Cayley's Theorem",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "7.2",
-          "title": "The Class Equation"
+          "title": "The Class Equation",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "7.4",
-          "title": "The Class Equation of the Icosahedral Group"
+          "title": "The Class Equation of the Icosahedral Group",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "7.6",
-          "title": "Normalizers"
+          "title": "Normalizers",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "7.7",
-          "title": "The Sylow Theorems"
+          "title": "The Sylow Theorems",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "7.8",
@@ -375,279 +385,348 @@
         },
         {
           "ref": "7.9",
-          "title": "The Free Group"
+          "title": "The Free Group",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "7.10",
-          "title": "Generators and Relations"
+          "title": "Generators and Relations",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "7.11",
-          "title": "The Todd-Coxeter Algorithm"
+          "title": "The Todd-Coxeter Algorithm",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "8.1",
-          "title": "Bilinear Forms"
+          "title": "Bilinear Forms",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "8.2",
-          "title": "Symmetric Forms"
+          "title": "Symmetric Forms",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "8.4",
-          "title": "Orthogonality"
+          "title": "Orthogonality",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "8.5",
-          "title": "Euclidean Spaces and Hermitian Spaces"
+          "title": "Euclidean Spaces and Hermitian Spaces",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "8.6",
-          "title": "The Spectral Theorem"
+          "title": "The Spectral Theorem",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "8.7",
-          "title": "Conics and Quadrics"
+          "title": "Conics and Quadrics",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "8.8",
-          "title": "Skew-Symmetric Forms"
+          "title": "Skew-Symmetric Forms",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "8.9",
-          "title": "Summary"
+          "title": "Summary",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "9.1",
-          "title": "The Classical Groups"
+          "title": "The Classical Groups",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "9.2",
-          "title": "Interlude: Spheres"
+          "title": "Interlude: Spheres",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "9.3",
-          "title": "The Special Unitary Group SU2"
+          "title": "The Special Unitary Group SU2",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "9.4",
-          "title": "The Rotation Group S03"
+          "title": "The Rotation Group S03",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "9.5",
-          "title": "One-Parameter Groups"
+          "title": "One-Parameter Groups",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "9.6",
-          "title": "The Lie Algebra"
+          "title": "The Lie Algebra",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "9.7",
-          "title": "Translation in a Group"
+          "title": "Translation in a Group",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "9.8",
-          "title": "Normal Subgroups of SL2"
+          "title": "Normal Subgroups of SL2",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "10.1",
-          "title": "Definitions"
+          "title": "Definitions",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "10.2",
-          "title": "Irreducible Representations"
+          "title": "Irreducible Representations",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "10.3",
-          "title": "Unitary Representations ."
+          "title": "Unitary Representations .",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "10.4",
-          "title": "Characters"
+          "title": "Characters",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "10.5",
-          "title": "One-Dimensional Characters"
+          "title": "One-Dimensional Characters",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "10.6",
-          "title": "The Regular Representation"
+          "title": "The Regular Representation",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "10.7",
-          "title": "Schur's Lemma"
+          "title": "Schur's Lemma",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "10.8",
-          "title": "Proof of the Orthogonality Relations"
+          "title": "Proof of the Orthogonality Relations",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "10.9",
-          "title": "Representations of SU2"
+          "title": "Representations of SU2",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "11.1",
-          "title": "Definition of a Ring"
+          "title": "Definition of a Ring",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "11.2",
-          "title": "Polynomial Rings"
+          "title": "Polynomial Rings",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "11.3",
-          "title": "Homomorphisms and Ideals"
+          "title": "Homomorphisms and Ideals",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "11.4",
-          "title": "Quotient Rings . ."
+          "title": "Quotient Rings . .",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "11.5",
-          "title": "Adjoining Elements"
+          "title": "Adjoining Elements",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "11.6",
-          "title": "Product Rings ."
+          "title": "Product Rings .",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "11.7",
-          "title": "Fractions"
+          "title": "Fractions",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "11.8",
-          "title": "Maximal Ideals . ."
+          "title": "Maximal Ideals . .",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "11.9",
-          "title": "Algebraic Geometry"
+          "title": "Algebraic Geometry",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "12.1",
-          "title": "Factoring Integers"
+          "title": "Factoring Integers",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "12.2",
-          "title": "Unique Factorization Domains"
+          "title": "Unique Factorization Domains",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "12.3",
-          "title": "Gauss's Lemma"
+          "title": "Gauss's Lemma",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "12.4",
-          "title": "Factoring Integer Polynomials"
+          "title": "Factoring Integer Polynomials",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "12.5",
-          "title": "Gauss Primes"
+          "title": "Gauss Primes",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "13.1",
-          "title": "Algebraic Integers"
+          "title": "Algebraic Integers",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "13.2",
-          "title": "Factoring Algebraiclntegers"
+          "title": "Factoring Algebraiclntegers",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "13.5",
-          "title": "Factoring Ideals"
+          "title": "Factoring Ideals",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "13.6",
-          "title": "Prime Ideals and Prime Integers"
+          "title": "Prime Ideals and Prime Integers",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "13.7",
-          "title": "Ideal Classes"
+          "title": "Ideal Classes",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "13.8",
-          "title": "Computing the Class Group"
+          "title": "Computing the Class Group",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "13.9",
-          "title": "Real Quadratic Fields"
+          "title": "Real Quadratic Fields",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "13.10",
-          "title": "About Lattices"
+          "title": "About Lattices",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "14.1",
-          "title": "Modules"
+          "title": "Modules",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "14.2",
-          "title": "Free Modules"
+          "title": "Free Modules",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "14.3",
-          "title": "Identities"
+          "title": "Identities",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "14.4",
-          "title": "Diagonalizing Integer Matrices"
+          "title": "Diagonalizing Integer Matrices",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "14.5",
-          "title": "Generators and Relations"
+          "title": "Generators and Relations",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "14.6",
-          "title": "Noetherian Rings"
+          "title": "Noetherian Rings",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "14.7",
-          "title": "Structure of Abelian Groups"
+          "title": "Structure of Abelian Groups",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "14.8",
-          "title": "Application to Linear Operators"
+          "title": "Application to Linear Operators",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "14.9",
-          "title": "Polynomial Rings in Several Variables"
+          "title": "Polynomial Rings in Several Variables",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "15.1",
-          "title": "Examples of Fields"
+          "title": "Examples of Fields",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "15.2",
-          "title": "Algebraic and Transcendental Elements"
+          "title": "Algebraic and Transcendental Elements",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "15.3",
-          "title": "The Degree of a Field Extension"
+          "title": "The Degree of a Field Extension",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "15.4",
-          "title": "Finding the Irreducible Polynomial"
+          "title": "Finding the Irreducible Polynomial",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "15.5",
-          "title": "Ruler and Compass Constructions"
+          "title": "Ruler and Compass Constructions",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "15.6",
-          "title": "Adjoining Roots"
+          "title": "Adjoining Roots",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "15.7",
-          "title": "Finite Fields"
+          "title": "Finite Fields",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "15.8",
-          "title": "Primitive Elements"
+          "title": "Primitive Elements",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "15.9",
-          "title": "Function Fields"
+          "title": "Function Fields",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "15.10",
-          "title": "The Fundamental Theorem of Algebra"
+          "title": "The Fundamental Theorem of Algebra",
+          "locator_status": "toc_title_only_page_unverified"
         },
         {
           "ref": "16.1",
@@ -721,14 +800,21 @@
           "locator_status": "ocr_page_candidate_verify_before_use",
           "printed_page_start": 502
         }
-      ],
-      "source_filename": "02_Abstract_Algebra.pdf",
-      "locator_status": "toc_title_only_page_unverified"
+      ]
     },
     {
-      "source_id": "HALMOS-LIN",
+      "id": "HALMOS-LIN",
+      "title": "Finite-Dimensional Vector Spaces",
+      "authors": [
+        "Paul R. Halmos"
+      ],
+      "edition": "Springer reprint, PDF OCR degraded; original work in sections not modern chapters",
+      "role": "Basis-free linear maps, duality, tensors, spectra, orthogonality and finite-dimensional analysis",
+      "url": "https://drive.google.com/file/d/1eFyex_8kmj5ZYSSQlpfQN8i-KGjPoxry/view",
+      "source_folder": "https://drive.google.com/drive/folders/1Qx_V7FAz2EhbmCAijHMr18swPu5GLyZr",
+      "limitations": "Printed page and PDF index must not be conflated; scanned and retypeset editions vary.\n\nA TOC title is a retrieval lead, not a read proof or successful calculation.\n\nAll main units captured; section extraction varies with scan/OCR quality. Missing printed-page anchors remain unverified, not fabricated.\n\nchapter units: 4 · section locators: 85 · chapters with printed page: 4 · evidence: Table of contents indexed; section OCR candidate vs verified title/page states explicitly identified\n\n§50 rank and nullity; §79 spectral theorem: Rank and nullity concern linear maps; spectral conclusions depend on operator assumptions. (selected passage examined not reproduced)",
       "page_scheme": "Printed page numbers from connected source's contents when reliably recoverable, never assumed equal to PDF viewer page index",
-      "source_navigation_status": "All main units captured; section extraction varies with scan/OCR quality. Missing printed-page anchors remain unverified, not fabricated.",
+      "source_filename": "01_Linear_Algebra_Finite-Dimensional Vector Spaces.pdf",
       "sections": [
         {
           "ref": "I",
@@ -757,620 +843,728 @@
           "locator_status": "table_of_contents_inspected",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
           "printed_page_start": 175
-        }
-      ],
-      "subsections": [
+        },
         {
           "ref": "1",
           "title": "Fields",
-          "printed_page_start": 1
+          "printed_page_start": 1,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "2",
           "title": "Vector spaces",
-          "printed_page_start": 3
+          "printed_page_start": 3,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "3",
           "title": "Examples",
-          "printed_page_start": 4
+          "printed_page_start": 4,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "4",
           "title": "Comments",
-          "printed_page_start": 5
+          "printed_page_start": 5,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "5",
           "title": "Linear dependence",
-          "printed_page_start": 7
+          "printed_page_start": 7,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "6",
           "title": "Linear combinations",
-          "printed_page_start": 9
+          "printed_page_start": 9,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "7",
           "title": "Bases",
-          "printed_page_start": 10
+          "printed_page_start": 10,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "8",
           "title": "Dimension",
-          "printed_page_start": 13
+          "printed_page_start": 13,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "9",
           "title": "Isomorphism",
-          "printed_page_start": 14
+          "printed_page_start": 14,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "10",
           "title": "Subspaces",
-          "printed_page_start": 16
+          "printed_page_start": 16,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "11",
           "title": "Cal\u0002cullus of subspaces",
-          "printed_page_start": 17
+          "printed_page_start": 17,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "13",
           "title": "Dua spaces",
-          "printed_page_start": 20
+          "printed_page_start": 20,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "14",
           "title": "Brackets",
-          "printed_page_start": 21
+          "printed_page_start": 21,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "15",
           "title": "Dual bases",
-          "printed_page_start": 23
+          "printed_page_start": 23,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "17",
           "title": "Annihilators",
-          "printed_page_start": 26
+          "printed_page_start": 26,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "18",
           "title": "Direct sums",
-          "printed_page_start": 28
+          "printed_page_start": 28,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "19",
           "title": "Dimension of direct sum",
-          "printed_page_start": 30
+          "printed_page_start": 30,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "20",
           "title": "Dual of a direct sum",
-          "printed_page_start": 31
+          "printed_page_start": 31,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "22",
           "title": "Dimension of a quotient space",
-          "printed_page_start": 34
+          "printed_page_start": 34,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "23",
           "title": "Bilinear forms",
-          "printed_page_start": 35
+          "printed_page_start": 35,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "24",
           "title": "Tensor products",
-          "printed_page_start": 38
+          "printed_page_start": 38,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "25",
           "title": "Product bases",
-          "printed_page_start": 40
+          "printed_page_start": 40,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "26",
           "title": "Permutations",
-          "printed_page_start": 41
+          "printed_page_start": 41,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "27",
           "title": "Cycles",
-          "printed_page_start": 44
+          "printed_page_start": 44,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "28",
           "title": "Parity",
-          "printed_page_start": 46
+          "printed_page_start": 46,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "29",
           "title": "Multilinear forms",
-          "printed_page_start": 48
+          "printed_page_start": 48,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "30",
           "title": "Alternating forms",
-          "printed_page_start": 50
+          "printed_page_start": 50,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "31",
           "title": "Alternating forms of maximal degree",
-          "printed_page_start": 52
+          "printed_page_start": 52,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "32",
           "title": "Linear transformations",
-          "printed_page_start": 55
+          "printed_page_start": 55,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "33",
           "title": "Transformations as vectors",
-          "printed_page_start": 56
+          "printed_page_start": 56,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "34",
           "title": "Products",
-          "printed_page_start": 58
+          "printed_page_start": 58,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "35",
           "title": "Polynomials",
-          "printed_page_start": 59
+          "printed_page_start": 59,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "36",
           "title": "Inverses",
-          "printed_page_start": 61
+          "printed_page_start": 61,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "37",
           "title": "Mat- rices",
-          "printed_page_start": 64
+          "printed_page_start": 64,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "38",
           "title": "Matrices of transformations",
-          "printed_page_start": 67
+          "printed_page_start": 67,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "39",
           "title": "Invariance",
-          "printed_page_start": 71
+          "printed_page_start": 71,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "40",
           "title": "Reducibility",
-          "printed_page_start": 72
+          "printed_page_start": 72,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "41",
           "title": "Projections",
-          "printed_page_start": 73
+          "printed_page_start": 73,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "43",
           "title": "Projections anc invariance",
-          "printed_page_start": 76
+          "printed_page_start": 76,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "44",
           "title": "Adjoints",
-          "printed_page_start": 78
+          "printed_page_start": 78,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "45",
           "title": "Adjoints of projections",
-          "printed_page_start": 80
+          "printed_page_start": 80,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "46",
           "title": "Change of basis",
-          "printed_page_start": 82
+          "printed_page_start": 82,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "47",
           "title": "Similar- ity",
-          "printed_page_start": 84
+          "printed_page_start": 84,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "48",
           "title": "Quotient transformations",
-          "printed_page_start": 87
+          "printed_page_start": 87,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "49",
           "title": "Range anc nul\u0002space",
-          "printed_page_start": 88
+          "printed_page_start": 88,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "50",
           "title": "Rank and nullity",
-          "printed_page_start": 90
+          "printed_page_start": 90,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "51",
           "title": "Transformations of rank one",
-          "printed_page_start": 92
+          "printed_page_start": 92,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "52",
           "title": "Tensor products of transformations",
-          "printed_page_start": 95
+          "printed_page_start": 95,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "53",
           "title": "Determi\u0002nants",
-          "printed_page_start": 98
+          "printed_page_start": 98,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "54",
           "title": "Proper values",
-          "printed_page_start": 102
+          "printed_page_start": 102,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "55",
           "title": "Multiplicity",
-          "printed_page_start": 104
+          "printed_page_start": 104,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "56",
           "title": "Tri- angular form",
-          "printed_page_start": 106
+          "printed_page_start": 106,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "57",
           "title": "Nilpotence",
-          "printed_page_start": 109
+          "printed_page_start": 109,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "58",
           "title": "Jordan form",
-          "printed_page_start": 112
+          "printed_page_start": 112,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "59",
           "title": "Tnner products",
-          "printed_page_start": 118
+          "printed_page_start": 118,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "60",
           "title": "Complex inner products",
-          "printed_page_start": 120
+          "printed_page_start": 120,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "61",
           "title": "Inner product spaces",
-          "printed_page_start": 121
+          "printed_page_start": 121,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "63",
           "title": "Completeness",
-          "printed_page_start": 124
+          "printed_page_start": 124,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "64",
           "title": "Schwarz'e inequality",
-          "printed_page_start": 125
+          "printed_page_start": 125,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "65",
           "title": "Complete orthonormal sets",
-          "printed_page_start": 127
+          "printed_page_start": 127,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "66",
           "title": "Projection theorem",
-          "printed_page_start": 129
+          "printed_page_start": 129,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "68",
           "title": "Paren\u0002theses versus brackets",
-          "printed_page_start": 131
+          "printed_page_start": 131,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "70",
           "title": "Self-adjoint transformations",
-          "printed_page_start": 135
+          "printed_page_start": 135,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "71",
           "title": "Polarization",
-          "printed_page_start": 138
+          "printed_page_start": 138,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "72",
           "title": "Positive transformations",
-          "printed_page_start": 139
+          "printed_page_start": 139,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "73",
           "title": "Isometries",
-          "printed_page_start": 142
+          "printed_page_start": 142,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "74",
           "title": "Change of orthonormal basis",
-          "printed_page_start": 144
+          "printed_page_start": 144,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "75",
           "title": "Perpendicular projections",
-          "printed_page_start": 146
+          "printed_page_start": 146,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "76",
           "title": "Combinations of perpendicular projections",
-          "printed_page_start": 148
+          "printed_page_start": 148,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "77",
           "title": "Com\u0002plexification",
-          "printed_page_start": 150
+          "printed_page_start": 150,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "78",
           "title": "Characterization of spectra",
-          "printed_page_start": 153
+          "printed_page_start": 153,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "79",
           "title": "Spec\u0002tral theorem",
-          "printed_page_start": 155
+          "printed_page_start": 155,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "80",
           "title": "Normal transformations",
-          "printed_page_start": 159
+          "printed_page_start": 159,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "81",
           "title": "Orthogonal transformations",
-          "printed_page_start": 162
+          "printed_page_start": 162,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "83",
           "title": "Polar decomposition",
-          "printed_page_start": 169
+          "printed_page_start": 169,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "84",
           "title": "Commutativity",
-          "printed_page_start": 171
+          "printed_page_start": 171,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "85",
           "title": "Self\u0002adjoint transformations of rank one",
-          "printed_page_start": 172
+          "printed_page_start": 172,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "86",
           "title": "Convergence of vectors",
-          "printed_page_start": 175
+          "printed_page_start": 175,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "87",
           "title": "Norm",
-          "printed_page_start": 176
+          "printed_page_start": 176,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "88",
           "title": "Expressions for the norm",
-          "printed_page_start": 178
+          "printed_page_start": 178,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "89",
           "title": "Bounds of a self-adjoint transformation",
-          "printed_page_start": 179
+          "printed_page_start": 179,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "90",
           "title": "Minimax principle",
-          "printed_page_start": 181
+          "printed_page_start": 181,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "91",
           "title": "Convergence of linear transforma\u0002tions",
-          "printed_page_start": 182
+          "printed_page_start": 182,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "92",
           "title": "Ergodic theorem",
-          "printed_page_start": 184
+          "printed_page_start": 184,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         },
         {
           "ref": "93",
           "title": "Power series",
-          "printed_page_start": 186
+          "printed_page_start": 186,
+          "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
         }
-      ],
-      "source_filename": "01_Linear_Algebra_Finite-Dimensional Vector Spaces.pdf",
-      "locator_status": "ocr_table_of_contents_candidate_verify_before_precision_use"
+      ]
     },
     {
-      "source_id": "HALMOS-SET",
+      "id": "HALMOS-SET",
+      "title": "Naive Set Theory",
+      "authors": [
+        "Paul R. Halmos"
+      ],
+      "edition": "Van Nostrand Reinhold edition as connected PDF",
+      "role": "Axiomatic set operations, relations/functions, choice, ordinals, cardinals and recursion",
+      "url": "https://drive.google.com/file/d/1Rai3_jSkyOeFnqDncR2f62Bs2va0a5ZM/view",
+      "source_folder": "https://drive.google.com/drive/folders/1Qx_V7FAz2EhbmCAijHMr18swPu5GLyZr",
+      "limitations": "Printed page and PDF index must not be conflated; scanned and retypeset editions vary.\n\nA TOC title is a retrieval lead, not a read proof or successful calculation.\n\nAll main units captured; section extraction varies with scan/OCR quality. Missing printed-page anchors remain unverified, not fabricated.\n\nchapter units: 25 · section locators: 0 · chapters with printed page: 25 · evidence: Table of contents indexed; section OCR candidate vs verified title/page states explicitly identified\n\n§15 choice; §18 transfinite recursion: Choice and well-ordering support existential reasoning and generalized recursion. (selected passage examined not reproduced)",
       "page_scheme": "Printed page numbers from connected source's contents when reliably recoverable, never assumed equal to PDF viewer page index",
-      "source_navigation_status": "All main units captured; section extraction varies with scan/OCR quality. Missing printed-page anchors remain unverified, not fabricated.",
+      "source_filename": "12_Set_Theory_Naive Set Theory.pdf",
       "sections": [
         {
           "ref": "1",
           "title": "The Axiom of Extension",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 1
+          "printed_page_start": 1,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "2",
           "title": "The Axiom of Specification",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 4
+          "printed_page_start": 4,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "3",
           "title": "Unordered Pairs",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 7
+          "printed_page_start": 7,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "4",
           "title": "Unions and Intersections",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 10
+          "printed_page_start": 10,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "5",
           "title": "Complements and Powers",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 14
+          "printed_page_start": 14,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "6",
           "title": "Ordered Pairs",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 18
+          "printed_page_start": 18,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "7",
           "title": "Relations",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 22
+          "printed_page_start": 22,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "8",
           "title": "Functions",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 25
+          "printed_page_start": 25,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "9",
           "title": "Families",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 28
+          "printed_page_start": 28,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "10",
           "title": "Inverses and Composites",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 31
+          "printed_page_start": 31,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "11",
           "title": "Numbers",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 34
+          "printed_page_start": 34,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "12",
           "title": "The Peano Axioms",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 38
+          "printed_page_start": 38,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "13",
           "title": "Arithmetic",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 41
+          "printed_page_start": 41,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "14",
           "title": "Order",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 45
+          "printed_page_start": 45,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "15",
           "title": "The Axiom of Choice",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 49
+          "printed_page_start": 49,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "16",
           "title": "Zorn's Lemma",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 52
+          "printed_page_start": 52,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "17",
           "title": "Well Ordering",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 55
+          "printed_page_start": 55,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "18",
           "title": "Transfinite Recursion",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 58
+          "printed_page_start": 58,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "19",
           "title": "Ordinal Numbers",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 61
+          "printed_page_start": 61,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "20",
           "title": "Sets of Ordinal Numbers",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 64
+          "printed_page_start": 64,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "21",
           "title": "Ordinal Arithmetic",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 67
+          "printed_page_start": 67,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "22",
           "title": "The Schroeder–Bernstein Theorem",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 71
+          "printed_page_start": 71,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "23",
           "title": "Countable Sets",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 74
+          "printed_page_start": 74,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "24",
           "title": "Cardinal Arithmetic",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 77
+          "printed_page_start": 77,
+          "locator_status": "table_of_contents_inspected"
         },
         {
           "ref": "25",
           "title": "Cardinal Numbers",
           "page_scheme": "printed_book_page_start_if_verified; not PDF offset",
-          "printed_page_start": 81
+          "printed_page_start": 81,
+          "locator_status": "table_of_contents_inspected"
         }
-      ],
-      "subsections": [],
-      "source_filename": "12_Set_Theory_Naive Set Theory.pdf",
-      "locator_status": "table_of_contents_inspected"
+      ]
     }
   ],
   "nodes": [
     {
       "id": "MATH-SETS",
-      "parent_id": "MATH-ROOT",
-      "kind": "technical_investigation",
       "question": "Why doesn't every describable collection qualify as a legitimate set?",
-      "why": "The permission to define a predicate is not permission to collect all satisfying objects into a set.",
-      "mechanism_explanation": "Set constructions are constrained by foundational axioms. Relations, products, functions and equivalence classes create new objects; unrestricted self-referential comprehension leads to contradiction.",
-      "evidence_status": "table_of_contents_lead",
+      "entry": false,
+      "parent_id": "MATH-ROOT",
       "term_ids": [
         "math-t-0001",
         "math-t-0007",
         "math-t-0011",
         "math-t-0032"
       ],
-      "technical_distinctions": [
-        {
-          "contrast": "The permission to define a predicate is not permission to collect all satisfying objects into a set.",
-          "mechanism": "Set constructions are constrained by foundational axioms. Relations, products, functions and equivalence classes create new objects; unrestricted self-referential comprehension leads to contradiction.",
-          "discriminating_observation": "Attempt Russell's paradox, then identify which restricted construction blocks it."
-        }
+      "answer": [
+        "Set constructions are constrained by foundational axioms. Relations, products, functions and equivalence classes create new objects; unrestricted self-referential comprehension leads to contradiction.",
+        "The permission to define a predicate is not permission to collect all satisfying objects into a set.",
+        "Discriminating check: Attempt Russell's paradox, then identify which restricted construction blocks it.",
+        "Source location is a table-of-contents lead, not a verified passage."
       ],
       "references": [
         {
@@ -1402,23 +1596,19 @@
     },
     {
       "id": "MATH-CHOICE",
-      "parent_id": "MATH-SETS",
-      "kind": "technical_investigation",
       "question": "Can existence be proven without producing a computable example?",
-      "why": "An existential proof by choice need not be an algorithm with a feasible runtime.",
-      "mechanism_explanation": "Choice, well-ordering, Zorn maximality and transfinite recursion support existential arguments. Halmos explicitly distinguishes these foundations; functional-analysis extension theorems use related ideas.",
-      "evidence_status": "source_section_inspected",
+      "entry": false,
+      "parent_id": "MATH-SETS",
       "term_ids": [
         "math-t-0034",
         "math-t-0035",
         "math-t-0037"
       ],
-      "technical_distinctions": [
-        {
-          "contrast": "An existential proof by choice need not be an algorithm with a feasible runtime.",
-          "mechanism": "Choice, well-ordering, Zorn maximality and transfinite recursion support existential arguments. Halmos explicitly distinguishes these foundations; functional-analysis extension theorems use related ideas.",
-          "discriminating_observation": "Identify the first choice/maximal step in a proof, then compare it with finite search."
-        }
+      "answer": [
+        "Choice, well-ordering, Zorn maximality and transfinite recursion support existential arguments. Halmos explicitly distinguishes these foundations; functional-analysis extension theorems use related ideas.",
+        "An existential proof by choice need not be an algorithm with a feasible runtime.",
+        "Discriminating check: Identify the first choice/maximal step in a proof, then compare it with finite search.",
+        "Selected source passage examined; practical reproduction is not established."
       ],
       "references": [
         {
@@ -1427,7 +1617,6 @@
           "section": "15: The Axiom of Choice",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "inspected",
-          "locator_level": "source_section_inspected",
           "why": "15: The Axiom of Choice · printed p. 49"
         },
         {
@@ -1436,7 +1625,6 @@
           "section": "18: Transfinite Recursion",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "inspected",
-          "locator_level": "source_section_inspected",
           "why": "18: Transfinite Recursion · printed p. 58"
         },
         {
@@ -1452,24 +1640,20 @@
     },
     {
       "id": "MATH-MAPS",
-      "parent_id": "MATH-SETS",
-      "kind": "technical_investigation",
       "question": "When are two differently described mathematical objects really the same?",
-      "why": "A continuous bijection need not have a continuous inverse; shared size is not shared structure.",
-      "mechanism_explanation": "Bijections preserve cardinality; linear and group isomorphisms preserve algebraic operations; homeomorphisms preserve topology. Each equality-up-to-structure has different invariants.",
-      "evidence_status": "table_of_contents_lead",
+      "entry": false,
+      "parent_id": "MATH-SETS",
       "term_ids": [
         "math-t-0762",
         "math-t-0366",
         "math-t-0745",
         "math-t-0764"
       ],
-      "technical_distinctions": [
-        {
-          "contrast": "A continuous bijection need not have a continuous inverse; shared size is not shared structure.",
-          "mechanism": "Bijections preserve cardinality; linear and group isomorphisms preserve algebraic operations; homeomorphisms preserve topology. Each equality-up-to-structure has different invariants.",
-          "discriminating_observation": "Produce a continuous bijection with discontinuous inverse."
-        }
+      "answer": [
+        "Bijections preserve cardinality; linear and group isomorphisms preserve algebraic operations; homeomorphisms preserve topology. Each equality-up-to-structure has different invariants.",
+        "A continuous bijection need not have a continuous inverse; shared size is not shared structure.",
+        "Discriminating check: Produce a continuous bijection with discontinuous inverse.",
+        "Source location is a table-of-contents lead, not a verified passage."
       ],
       "references": [
         {
@@ -1502,24 +1686,20 @@
     },
     {
       "id": "MATH-VECTOR",
-      "parent_id": "MATH-ROOT",
-      "kind": "technical_investigation",
       "question": "Why does changing coordinates not change the underlying linear map?",
-      "why": "A matrix and its represented transformation must not be conflated; invertible basis changes preserve rank.",
-      "mechanism_explanation": "Vector spaces support basis-free addition and scaling; a matrix is a representation after choosing bases. Kernel, rank and nullity constrain linear maps independently of coordinate systems.",
-      "evidence_status": "source_section_inspected",
+      "entry": false,
+      "parent_id": "MATH-ROOT",
       "term_ids": [
         "math-t-0055",
         "math-t-0064",
         "math-t-0066",
         "math-t-0072"
       ],
-      "technical_distinctions": [
-        {
-          "contrast": "A matrix and its represented transformation must not be conflated; invertible basis changes preserve rank.",
-          "mechanism": "Vector spaces support basis-free addition and scaling; a matrix is a representation after choosing bases. Kernel, rank and nullity constrain linear maps independently of coordinate systems.",
-          "discriminating_observation": "Represent the same linear map in two bases and verify invariant rank/nullity."
-        }
+      "answer": [
+        "Vector spaces support basis-free addition and scaling; a matrix is a representation after choosing bases. Kernel, rank and nullity constrain linear maps independently of coordinate systems.",
+        "A matrix and its represented transformation must not be conflated; invertible basis changes preserve rank.",
+        "Discriminating check: Represent the same linear map in two bases and verify invariant rank/nullity.",
+        "Selected source passage examined; practical reproduction is not established."
       ],
       "references": [
         {
@@ -1528,7 +1708,6 @@
           "section": "50: Rank and nullity",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "inspected",
-          "locator_level": "source_section_inspected",
           "why": "50: Rank and nullity · printed p. 90"
         },
         {
@@ -1553,24 +1732,20 @@
     },
     {
       "id": "MATH-SPECTRAL",
-      "parent_id": "MATH-VECTOR",
-      "kind": "technical_investigation",
       "question": "When can a transformation be separated into independent modes?",
-      "why": "Diagonalizability is not automatic for a general matrix, let alone an unbounded function operator.",
-      "mechanism_explanation": "Eigenvectors and invariant subspaces expose stable directions. Spectral theorems need normality or self-adjointness; Jordan structure and infinite-dimensional continuous spectra expose limitations.",
-      "evidence_status": "source_section_inspected",
+      "entry": false,
+      "parent_id": "MATH-VECTOR",
       "term_ids": [
         "math-t-0100",
         "math-t-0088",
         "math-t-0096",
         "math-t-0521"
       ],
-      "technical_distinctions": [
-        {
-          "contrast": "Diagonalizability is not automatic for a general matrix, let alone an unbounded function operator.",
-          "mechanism": "Eigenvectors and invariant subspaces expose stable directions. Spectral theorems need normality or self-adjointness; Jordan structure and infinite-dimensional continuous spectra expose limitations.",
-          "discriminating_observation": "Compare a Jordan block with a symmetric matrix of the same size."
-        }
+      "answer": [
+        "Eigenvectors and invariant subspaces expose stable directions. Spectral theorems need normality or self-adjointness; Jordan structure and infinite-dimensional continuous spectra expose limitations.",
+        "Diagonalizability is not automatic for a general matrix, let alone an unbounded function operator.",
+        "Discriminating check: Compare a Jordan block with a symmetric matrix of the same size.",
+        "Selected source passage examined; practical reproduction is not established."
       ],
       "references": [
         {
@@ -1579,7 +1754,6 @@
           "section": "79: Spec\u0002tral theorem",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "inspected",
-          "locator_level": "source_section_inspected",
           "why": "79: Spec\u0002tral theorem · printed p. 155"
         },
         {
@@ -1604,24 +1778,20 @@
     },
     {
       "id": "MATH-GROUP",
-      "parent_id": "MATH-ROOT",
-      "kind": "technical_investigation",
       "question": "How do reversible transformations form reusable algebraic structure?",
-      "why": "Quotients by arbitrary nonnormal subgroups do not inherit well-defined group multiplication.",
-      "mechanism_explanation": "A group is composition with identity and inverses. Homomorphisms preserve operation; cosets/normal subgroups permit quotients, and representations turn transformations into matrices.",
-      "evidence_status": "table_of_contents_lead",
+      "entry": false,
+      "parent_id": "MATH-ROOT",
       "term_ids": [
         "math-t-0110",
         "math-t-0129",
         "math-t-0127",
         "math-t-0150"
       ],
-      "technical_distinctions": [
-        {
-          "contrast": "Quotients by arbitrary nonnormal subgroups do not inherit well-defined group multiplication.",
-          "mechanism": "A group is composition with identity and inverses. Homomorphisms preserve operation; cosets/normal subgroups permit quotients, and representations turn transformations into matrices.",
-          "discriminating_observation": "Test invertibility and normality in permutation subgroups."
-        }
+      "answer": [
+        "A group is composition with identity and inverses. Homomorphisms preserve operation; cosets/normal subgroups permit quotients, and representations turn transformations into matrices.",
+        "Quotients by arbitrary nonnormal subgroups do not inherit well-defined group multiplication.",
+        "Discriminating check: Test invertibility and normality in permutation subgroups.",
+        "Source location is a table-of-contents lead, not a verified passage."
       ],
       "references": [
         {
@@ -1655,24 +1825,20 @@
     },
     {
       "id": "MATH-SYMMETRY",
-      "parent_id": "MATH-GROUP",
-      "kind": "technical_investigation",
       "question": "How can symmetry reduce counting and computation?",
-      "why": "The counted equivalence depends on whether reflections, rotations or relabelings belong to the action.",
-      "mechanism_explanation": "A group action partitions objects into orbits with stabilizers. Representation characters encode transformation behavior; equivalent configurations may be counted once rather than repeatedly.",
-      "evidence_status": "table_of_contents_lead",
+      "entry": false,
+      "parent_id": "MATH-GROUP",
       "term_ids": [
         "math-t-0120",
         "math-t-0121",
         "math-t-0122",
         "math-t-0150"
       ],
-      "technical_distinctions": [
-        {
-          "contrast": "The counted equivalence depends on whether reflections, rotations or relabelings belong to the action.",
-          "mechanism": "A group action partitions objects into orbits with stabilizers. Representation characters encode transformation behavior; equivalent configurations may be counted once rather than repeatedly.",
-          "discriminating_observation": "Count colorings of a ring under rotations, then under all dihedral symmetries."
-        }
+      "answer": [
+        "A group action partitions objects into orbits with stabilizers. Representation characters encode transformation behavior; equivalent configurations may be counted once rather than repeatedly.",
+        "The counted equivalence depends on whether reflections, rotations or relabelings belong to the action.",
+        "Discriminating check: Count colorings of a ring under rotations, then under all dihedral symmetries.",
+        "Source location is a table-of-contents lead, not a verified passage."
       ],
       "references": [
         {
@@ -1706,24 +1872,20 @@
     },
     {
       "id": "MATH-RINGS",
-      "parent_id": "MATH-ROOT",
-      "kind": "technical_investigation",
       "question": "Why might factorization stop being unique when the number system changes?",
-      "why": "Prime elements, irreducibles and prime ideals are different notions unless additional hypotheses hold.",
-      "mechanism_explanation": "Ring multiplication supports ideals, quotient rings and varying notions of primality. Quadratic integer domains can lose unique factorization of elements while ideals recover a structured replacement.",
-      "evidence_status": "table_of_contents_lead",
+      "entry": false,
+      "parent_id": "MATH-ROOT",
       "term_ids": [
         "math-t-0159",
         "math-t-0164",
         "math-t-0173",
         "math-t-0167"
       ],
-      "technical_distinctions": [
-        {
-          "contrast": "Prime elements, irreducibles and prime ideals are different notions unless additional hypotheses hold.",
-          "mechanism": "Ring multiplication supports ideals, quotient rings and varying notions of primality. Quadratic integer domains can lose unique factorization of elements while ideals recover a structured replacement.",
-          "discriminating_observation": "Compare factorization of elements and ideals in a non-UFD."
-        }
+      "answer": [
+        "Ring multiplication supports ideals, quotient rings and varying notions of primality. Quadratic integer domains can lose unique factorization of elements while ideals recover a structured replacement.",
+        "Prime elements, irreducibles and prime ideals are different notions unless additional hypotheses hold.",
+        "Discriminating check: Compare factorization of elements and ideals in a non-UFD.",
+        "Source location is a table-of-contents lead, not a verified passage."
       ],
       "references": [
         {
@@ -1757,23 +1919,19 @@
     },
     {
       "id": "MATH-GALOIS",
-      "parent_id": "MATH-RINGS",
-      "kind": "technical_investigation",
       "question": "How can algebra prove a classical construction cannot be performed?",
-      "why": "Failure to discover a radical expression is not proof of impossibility; allowed operations must be fixed.",
-      "mechanism_explanation": "Field extensions and automorphism groups encode algebraic relations among roots. Artin uses degree restrictions to distinguish constructible lengths from impossible ruler-and-compass requests.",
-      "evidence_status": "source_section_inspected",
+      "entry": false,
+      "parent_id": "MATH-RINGS",
       "term_ids": [
         "math-t-0188",
         "math-t-0194",
         "math-t-0197"
       ],
-      "technical_distinctions": [
-        {
-          "contrast": "Failure to discover a radical expression is not proof of impossibility; allowed operations must be fixed.",
-          "mechanism": "Field extensions and automorphism groups encode algebraic relations among roots. Artin uses degree restrictions to distinguish constructible lengths from impossible ruler-and-compass requests.",
-          "discriminating_observation": "Explain why a field-extension degree condition restricts a proposed construction."
-        }
+      "answer": [
+        "Field extensions and automorphism groups encode algebraic relations among roots. Artin uses degree restrictions to distinguish constructible lengths from impossible ruler-and-compass requests.",
+        "Failure to discover a radical expression is not proof of impossibility; allowed operations must be fixed.",
+        "Discriminating check: Explain why a field-extension degree condition restricts a proposed construction.",
+        "Selected source passage examined; practical reproduction is not established."
       ],
       "references": [
         {
@@ -1792,50 +1950,9 @@
           "pages": "Printed start unverified",
           "page_scheme": "Source-printed book pagination; PDF index unverified",
           "level": "inspected",
-          "locator_level": "source_section_inspected",
           "why": "16: Galois Theory"
         }
       ]
-    }
-  ],
-  "source_coverage": {
-    "ARTIN": {
-      "chapter_units": 16,
-      "section_locators": 135,
-      "chapters_with_printed_page": 0,
-      "evidence": "Table of contents indexed; section OCR candidate vs verified title/page states explicitly identified"
-    },
-    "HALMOS-LIN": {
-      "chapter_units": 4,
-      "section_locators": 85,
-      "chapters_with_printed_page": 4,
-      "evidence": "Table of contents indexed; section OCR candidate vs verified title/page states explicitly identified"
-    },
-    "HALMOS-SET": {
-      "chapter_units": 25,
-      "section_locators": 0,
-      "chapters_with_printed_page": 25,
-      "evidence": "Table of contents indexed; section OCR candidate vs verified title/page states explicitly identified"
-    }
-  },
-  "source_inspection_notes": [
-    {
-      "source_id": "ARTIN",
-      "source_region": "Chapter 16 geometric constructibility and Galois",
-      "observation": "Field extension degrees obstruct some ruler-and-compass constructions.",
-      "status": "selected_passage_examined_not_reproduced"
-    },
-    {
-      "source_id": "HALMOS-LIN",
-      "source_region": "§50 rank and nullity; §79 spectral theorem",
-      "observation": "Rank and nullity concern linear maps; spectral conclusions depend on operator assumptions.",
-      "status": "selected_passage_examined_not_reproduced"
-    },
-    {
-      "source_id": "HALMOS-SET",
-      "source_region": "§15 choice; §18 transfinite recursion",
-      "observation": "Choice and well-ordering support existential reasoning and generalized recursion.",
-      "status": "selected_passage_examined_not_reproduced"
     }
   ],
   "question_ids": [

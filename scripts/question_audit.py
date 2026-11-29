@@ -23,12 +23,14 @@ def scan():
     for path in sorted((ROOT / "Investigations").glob("*/investigation.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
         atlas = data.get("curiosity_atlas", {})
-        entries = [n for n in data.get("nodes", []) if n.get("entry") is True] or atlas.get("entries", [])
-        if not entries and "curiosity_atlas" not in data:
+        records = data.get("nodes", [])
+        legacy = any(n.get("entry") is True for n in records) or "curiosity_atlas" in data
+        entries = ([n for n in records if n.get("entry") is True] or atlas.get("entries", [])) if legacy else [n for n in records if n.get("entry") is not False and isinstance(n.get("question"), str)]
+        if not entries:
             continue
         domain = path.parent.name
         families = {f["id"] for f in atlas.get("families", [])}
-        redirects = atlas.get("redirects", {})
+        redirects = {**data.get("redirects", {}), **atlas.get("redirects", {})}
         entry_ids = {q.get("id") for q in entries}
         technical = {n["id"] for n in data.get("nodes", []) + data.get("fieldwork_nodes", [])}
         source_ids = {src["id"] for src in data.get("sources", [])}
