@@ -1,115 +1,74 @@
 {
-  "mapping_version": "0.1",
-  "name": "RSM question and investigation trees",
-  "views": [
+  "library": [
     {
       "id": "os-curiosities",
-      "title": "Operating systems — Explore questions and investigations",
-      "short_title": "Operating systems",
+      "title": "Operating systems",
       "file": "Investigations/operating-systems/investigation.json"
     },
     {
       "id": "manufacturing-curiosities",
-      "title": "Manufacturing — Explore questions and question sets",
-      "short_title": "Curiosities",
-      "shared_reader_id": "manufacturing",
-      "file": "Investigations/manufacturing-orientation/investigation.json"
+      "title": "Manufacturing",
+      "file": "Investigations/manufacturing-orientation/investigation.json",
+      "shared_reader_id": "manufacturing"
     },
     {
       "id": "human-ai-curiosities",
-      "title": "Human–AI collaboration — Explore questions and working examples",
-      "short_title": "Human–AI collaboration",
+      "title": "Human–AI collaboration",
       "file": "Investigations/human-ai-symbiosis/investigation.json"
     },
     {
       "id": "digital-hardware-curiosities",
-      "title": "Digital hardware — Explore FPGA, Verilog and VLSI",
-      "short_title": "FPGA & VLSI",
+      "title": "FPGA & VLSI",
       "file": "Investigations/digital-hardware-design/investigation.json"
     },
     {
       "id": "neuromorphic-curiosities",
-      "title": "Neuromorphic engineering — Explore physical neural computation",
-      "short_title": "Neuromorphic engineering",
+      "title": "Neuromorphic engineering",
       "file": "Investigations/neuromorphic-engineering/investigation.json"
     },
     {
       "id": "electronics-curiosities",
-      "title": "Electronics engineering — Explore circuits, power and signal integrity",
-      "short_title": "Electronics engineering",
+      "title": "Electronics engineering",
       "file": "Investigations/electronics-engineering/investigation.json"
     },
     {
       "id": "robotics-curiosities",
-      "title": "Robotics — Explore mechanisms, uncertainty and embodied autonomy",
-      "short_title": "Robotics",
+      "title": "Robotics",
       "file": "Investigations/robotics/investigation.json"
     },
     {
       "id": "mathematics-curiosities",
-      "title": "Mathematics — Explore operational capabilities, proofs and conceptual investigations",
-      "short_title": "Mathematics",
+      "title": "Mathematics",
       "file": "Investigations/mathematics/investigation.json"
     },
     {
       "id": "mathematics-foundations-and-algebra",
-      "title": "Mathematics — Foundations and algebra",
-      "short_title": "Foundations and algebra",
-      "file": "Investigations/mathematics/foundations-and-algebra/investigation.json",
-      "projection": {
-        "shape": "curiosities"
-      },
-      "atlas_file": "Investigations/mathematics/investigation.json",
-      "glossary_file": "Investigations/mathematics/glossary.json"
+      "title": "Foundations and algebra",
+      "file": "Investigations/mathematics/foundations-and-algebra/investigation.json"
     },
     {
       "id": "mathematics-analysis-and-dynamics",
-      "title": "Mathematics — Analysis and dynamics",
-      "short_title": "Analysis and dynamics",
-      "file": "Investigations/mathematics/analysis-and-dynamics/investigation.json",
-      "projection": {
-        "shape": "curiosities"
-      },
-      "atlas_file": "Investigations/mathematics/investigation.json",
-      "glossary_file": "Investigations/mathematics/glossary.json"
+      "title": "Analysis and dynamics",
+      "file": "Investigations/mathematics/analysis-and-dynamics/investigation.json"
     },
     {
       "id": "mathematics-geometry-and-topology",
-      "title": "Mathematics — Geometry and topology",
-      "short_title": "Geometry and topology",
-      "file": "Investigations/mathematics/geometry-and-topology/investigation.json",
-      "projection": {
-        "shape": "curiosities"
-      },
-      "atlas_file": "Investigations/mathematics/investigation.json",
-      "glossary_file": "Investigations/mathematics/glossary.json"
+      "title": "Geometry and topology",
+      "file": "Investigations/mathematics/geometry-and-topology/investigation.json"
     },
     {
       "id": "mathematics-probability-and-statistics",
-      "title": "Mathematics — Probability and statistics",
-      "short_title": "Probability and statistics",
-      "file": "Investigations/mathematics/probability-and-statistics/investigation.json",
-      "projection": {
-        "shape": "curiosities"
-      },
-      "atlas_file": "Investigations/mathematics/investigation.json",
-      "glossary_file": "Investigations/mathematics/glossary.json"
+      "title": "Probability and statistics",
+      "file": "Investigations/mathematics/probability-and-statistics/investigation.json"
     },
     {
       "id": "mathematics-discrete-mathematics",
-      "title": "Mathematics — Discrete mathematics",
-      "short_title": "Discrete mathematics",
-      "file": "Investigations/mathematics/discrete-mathematics/investigation.json",
-      "projection": {
-        "shape": "curiosities"
-      },
-      "atlas_file": "Investigations/mathematics/investigation.json",
-      "glossary_file": "Investigations/mathematics/glossary.json"
+      "title": "Discrete mathematics",
+      "file": "Investigations/mathematics/discrete-mathematics/investigation.json"
     },
     {
       "id": "nvidia-ptx-curiosities",
-      "title": "NVIDIA PTX — Explore GPU execution, memory and tensor computation",
-      "short_title": "NVIDIA / PTX",
+      "title": "NVIDIA / PTX",
       "file": "Investigations/nvidia-ptx/investigation.json"
     }
   ]

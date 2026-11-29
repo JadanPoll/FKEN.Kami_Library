@@ -8,7 +8,7 @@ Read [Operational2](https://github.com/JadanPoll/FKEN.REA_CaseStudies/blob/main/
 
 - `Investigations/<slug>/investigation.json`: the canonical questions, answers, applied challenges and source references. Open the existing book and its optional REFERENCE_GUIDE.md first; do not reindex already inspected sources.
 - Adjacent `glossary.json`: independent vocabulary; see [GLOSSARY_SCHEMA.md](GLOSSARY_SCHEMA.md).
-- Register a new book once in `rsm-view.json` with `{"id":"<slug>-curiosities","title":"<Book title>","file":"Investigations/<slug>/investigation.json"}`. Optional short_title; the viewer derives ordinary book projection, reader identity and glossary path. Preserve existing IDs and explicit overrides. No second catalog or README list.
+- Register a new book once in the `library` array of `rsm-view.json` with `{"id":"<slug>-curiosities","title":"<Book title>","file":"Investigations/<slug>/investigation.json"}`. Use a single concise title; the viewer derives ordinary book projection, reader identity, glossary path and nested family links from registered paths. Preserve an explicit reader identity only where saved annotations require it. Preserve existing IDs and explicit overrides. No second catalog or README list.
 
 Minimal investigation example (illustrative, not a finding):
 
