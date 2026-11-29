@@ -18,270 +18,235 @@
           "title": "Introduction",
           "printed_page_start": 3,
           "part": "I · Basics",
-          "use_when": "I · Basics · Introduction",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "I · Basics · Introduction"
         },
         {
           "ref": "2",
           "title": "Eclectronics",
           "printed_page_start": 11,
           "part": "I · Basics",
-          "use_when": "I · Basics · Eclectronics",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "I · Basics · Eclectronics"
         },
         {
           "ref": "3",
           "title": "Transistor Physics",
           "printed_page_start": 27,
           "part": "I · Basics",
-          "use_when": "I · Basics · Transistor Physics",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "I · Basics · Transistor Physics"
         },
         {
           "ref": "4",
           "title": "Neurons",
           "printed_page_start": 43,
           "part": "I · Basics",
-          "use_when": "I · Basics · Neurons",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "I · Basics · Neurons"
         },
         {
           "ref": "5",
           "title": "Transconductance Amplifier",
           "printed_page_start": 67,
           "part": "II · Static functions",
-          "use_when": "II · Static functions · Transconductance Amplifier",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "II · Static functions · Transconductance Amplifier"
         },
         {
           "ref": "6",
           "title": "Elementary Arithmetic Functions",
           "printed_page_start": 83,
           "part": "II · Static functions",
-          "use_when": "II · Static functions · Elementary Arithmetic Functions",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "II · Static functions · Elementary Arithmetic Functions"
         },
         {
           "ref": "7",
           "title": "Aggregating Signals",
           "printed_page_start": 101,
           "part": "II · Static functions",
-          "use_when": "II · Static functions · Aggregating Signals",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "II · Static functions · Aggregating Signals"
         },
         {
           "ref": "8",
           "title": "Time-Varying Signals",
           "printed_page_start": 127,
           "part": "III · Dynamic functions",
-          "use_when": "III · Dynamic functions · Time-Varying Signals",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "III · Dynamic functions · Time-Varying Signals"
         },
         {
           "ref": "9",
           "title": "Follower-Integrator Circuit",
           "printed_page_start": 147,
           "part": "III · Dynamic functions",
-          "use_when": "III · Dynamic functions · Follower-Integrator Circuit",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "III · Dynamic functions · Follower-Integrator Circuit"
         },
         {
           "ref": "10",
           "title": "Differentiators",
           "printed_page_start": 163,
           "part": "III · Dynamic functions",
-          "use_when": "III · Dynamic functions · Differentiators",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "III · Dynamic functions · Differentiators"
         },
         {
           "ref": "11",
           "title": "Second-Order Section",
           "printed_page_start": 179,
           "part": "III · Dynamic functions",
-          "use_when": "III · Dynamic functions · Second-Order Section",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "III · Dynamic functions · Second-Order Section"
         },
         {
           "ref": "12",
           "title": "Axons",
           "printed_page_start": 193,
           "part": "III · Dynamic functions",
-          "use_when": "III · Dynamic functions · Axons",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "III · Dynamic functions · Axons"
         },
         {
           "ref": "13",
           "title": "SeeHear",
           "printed_page_start": 207,
           "part": "IV · System examples",
-          "use_when": "IV · System examples · SeeHear",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "IV · System examples · SeeHear"
         },
         {
           "ref": "14",
           "title": "Optical Motion Sensor",
           "printed_page_start": 229,
           "part": "IV · System examples",
-          "use_when": "IV · System examples · Optical Motion Sensor",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "IV · System examples · Optical Motion Sensor"
         },
         {
           "ref": "15",
           "title": "Silicon Retina",
           "printed_page_start": 257,
           "part": "IV · System examples",
-          "use_when": "IV · System examples · Silicon Retina",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "IV · System examples · Silicon Retina"
         },
         {
           "ref": "16",
           "title": "Electronic Cochlea",
           "printed_page_start": 279,
           "part": "IV · System examples",
-          "use_when": "IV · System examples · Electronic Cochlea",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "IV · System examples · Electronic Cochlea"
         },
         {
           "ref": "A",
           "title": "CMOS Fabrication",
           "printed_page_start": 305,
-          "use_when": "Silicon-gate CMOS, yield and geometric constraints",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Silicon-gate CMOS, yield and geometric constraints"
         },
         {
           "ref": "B",
           "title": "Fine Points of Transistor Physics",
           "printed_page_start": 319,
-          "use_when": "Electrostatics, subthreshold operation and generalized MOS model",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Electrostatics, subthreshold operation and generalized MOS model"
         },
         {
           "ref": "C",
           "title": "Resistive Networks",
           "printed_page_start": 339,
-          "use_when": "Continuous/discrete resistor networks, shunting inhibition and branches",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Continuous/discrete resistor networks, shunting inhibition and branches"
         },
         {
           "ref": "D",
           "title": "Complexity in Neural Systems",
           "printed_page_start": 353,
-          "use_when": "Analog and entropy factors as historical complexity arguments",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Analog and entropy factors as historical complexity arguments"
         },
         {
           "chapter": "3",
           "title": "MOS Transistors",
           "printed_page_start": 33,
-          "ref": "3 · MOS Transistors",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "3 · MOS Transistors"
         },
         {
           "chapter": "3",
           "title": "Circuit Properties of Transistors",
           "printed_page_start": 36,
-          "ref": "3 · Circuit Properties of Transistors",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "3 · Circuit Properties of Transistors"
         },
         {
           "chapter": "3",
           "title": "Current Mirrors",
           "printed_page_start": 39,
-          "ref": "3 · Current Mirrors",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "3 · Current Mirrors"
         },
         {
           "chapter": "5",
           "title": "Transistor Mismatch",
           "printed_page_start": 72,
-          "ref": "5 · Transistor Mismatch",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "5 · Transistor Mismatch"
         },
         {
           "chapter": "6",
           "title": "Exponentials and Logarithms",
           "printed_page_start": 97,
-          "ref": "6 · Exponentials and Logarithms",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "6 · Exponentials and Logarithms"
         },
         {
           "chapter": "7",
           "title": "The Horizontal Resistor (HRes) Circuit",
           "printed_page_start": 116,
-          "ref": "7 · The Horizontal Resistor (HRes) Circuit",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "7 · The Horizontal Resistor (HRes) Circuit"
         },
         {
           "chapter": "8",
           "title": "The Resistor-Capacitor (RC) Circuit",
           "printed_page_start": 129,
-          "ref": "8 · The Resistor-Capacitor (RC) Circuit",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "8 · The Resistor-Capacitor (RC) Circuit"
         },
         {
           "chapter": "9",
           "title": "Follower-Integrator Delay Line",
           "printed_page_start": 152,
-          "ref": "9 · Follower-Integrator Delay Line",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "9 · Follower-Integrator Delay Line"
         },
         {
           "chapter": "10",
           "title": "Hysteretic Differentiator",
           "printed_page_start": 173,
-          "ref": "10 · Hysteretic Differentiator",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "10 · Hysteretic Differentiator"
         },
         {
           "chapter": "11",
           "title": "Stability Limit",
           "printed_page_start": 187,
-          "ref": "11 · Stability Limit",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "11 · Stability Limit"
         },
         {
           "chapter": "12",
           "title": "The Axon-Hillock Circuit",
           "printed_page_start": 194,
-          "ref": "12 · The Axon-Hillock Circuit",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "12 · The Axon-Hillock Circuit"
         },
         {
           "chapter": "12",
           "title": "Self-Resetting Neuron",
           "printed_page_start": 198,
-          "ref": "12 · Self-Resetting Neuron",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "12 · Self-Resetting Neuron"
         },
         {
           "chapter": "14",
           "title": "Solution of Simultaneous Constraints",
           "printed_page_start": 233,
-          "ref": "14 · Solution of Simultaneous Constraints",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "14 · Solution of Simultaneous Constraints"
         },
         {
           "chapter": "15",
           "title": "Photoreceptor Circuit",
           "printed_page_start": 260,
-          "ref": "15 · Photoreceptor Circuit",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "15 · Photoreceptor Circuit"
         },
         {
           "chapter": "16",
           "title": "Silicon Cochlea",
           "printed_page_start": 289,
-          "ref": "16 · Silicon Cochlea",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "16 · Silicon Cochlea"
         },
         {
           "chapter": "16",
           "title": "Transistor Parameter Variation",
           "printed_page_start": 294,
-          "ref": "16 · Transistor Parameter Variation",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "16 · Transistor Parameter Variation"
         }
-      ]
+      ],
+      "locator_status": "table_of_contents_inspected"
     },
     {
       "id": "LIU-2015",
@@ -303,374 +268,322 @@
           "ref": "1",
           "title": "Introduction",
           "printed_page_start": 1,
-          "use_when": "Origins and scope of event-based systems",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Origins and scope of event-based systems"
         },
         {
           "ref": "2",
           "title": "Communication",
           "printed_page_start": 9,
-          "use_when": "AER encoding, arbitration, routing and transport tradeoffs",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "AER encoding, arbitration, routing and transport tradeoffs"
         },
         {
           "ref": "3",
           "title": "Silicon Retinas",
           "printed_page_start": 37,
-          "use_when": "DVS/ATIS, analog front-end, event image sensing and sensor specifications",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "DVS/ATIS, analog front-end, event image sensing and sensor specifications"
         },
         {
           "ref": "4",
           "title": "Silicon Cochleas",
           "printed_page_start": 71,
-          "use_when": "Cascaded filters, active cochlea and spike-based auditory models",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Cascaded filters, active cochlea and spike-based auditory models"
         },
         {
           "ref": "5",
           "title": "Locomotion Motor Control",
           "printed_page_start": 91,
-          "use_when": "Central pattern generators, neuroprostheses and walking robots",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Central pattern generators, neuroprostheses and walking robots"
         },
         {
           "ref": "6",
           "title": "Learning in Neuromorphic Systems",
           "printed_page_start": 119,
-          "use_when": "Memory maintenance, synapse models and attractor circuits",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Memory maintenance, synapse models and attractor circuits"
         },
         {
           "ref": "7",
           "title": "Silicon Neurons",
           "printed_page_start": 155,
-          "use_when": "Conductance dynamics, threshold, refractory and integrate-and-fire circuits",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Conductance dynamics, threshold, refractory and integrate-and-fire circuits"
         },
         {
           "ref": "8",
           "title": "Silicon Synapses",
           "printed_page_start": 185,
-          "use_when": "Conductance and plasticity implementations",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Conductance and plasticity implementations"
         },
         {
           "ref": "9",
           "title": "Silicon Cochlea Building Blocks",
           "printed_page_start": 219,
-          "use_when": "Transconductors, tau cells, filters and hair-cell models",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Transconductors, tau cells, filters and hair-cell models"
         },
         {
           "ref": "10",
           "title": "Programmable and Configurable Analog Neuromorphic ICs",
           "printed_page_start": 237,
-          "use_when": "Floating-gate programming, computing in memory and analog arrays",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Floating-gate programming, computing in memory and analog arrays"
         },
         {
           "ref": "11",
           "title": "Bias Generator Circuits",
           "printed_page_start": 261,
-          "use_when": "Current reference, splitters, startup, bias tuning and power control",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Current reference, splitters, startup, bias tuning and power control"
         },
         {
           "ref": "12",
           "title": "On-Chip AER Communication Circuits",
           "printed_page_start": 285,
-          "use_when": "Transmit arbiters, receivers, handshake and decoders",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Transmit arbiters, receivers, handshake and decoders"
         },
         {
           "ref": "13",
           "title": "Hardware Infrastructure",
           "printed_page_start": 305,
-          "use_when": "Event monitoring, mapping, interfaces, FPGA and multichip systems",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Event monitoring, mapping, interfaces, FPGA and multichip systems"
         },
         {
           "ref": "14",
           "title": "Software Infrastructure",
           "printed_page_start": 349,
-          "use_when": "NeuroML, event streams, jAER and Python/PyNN",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "NeuroML, event streams, jAER and Python/PyNN"
         },
         {
           "ref": "15",
           "title": "Algorithmic Processing of Event Streams",
           "printed_page_start": 365,
-          "use_when": "Noise filters, feature/event tracking and auditory event processing",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Noise filters, feature/event tracking and auditory event processing"
         },
         {
           "ref": "16",
           "title": "Towards Large-Scale Neuromorphic Systems",
           "printed_page_start": 381,
-          "use_when": "Hierarchical event routing, Neurogrid and larger systems",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Hierarchical event routing, Neurogrid and larger systems"
         },
         {
           "ref": "17",
           "title": "The Brain as Potential Technology",
           "printed_page_start": 393,
-          "use_when": "Biological principles and neuromorphic cognition",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Biological principles and neuromorphic cognition"
         },
         {
           "chapter": "2",
           "title": "Address-Event Representation",
           "printed_page_start": 12,
-          "ref": "2 · Address-Event Representation",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "2 · Address-Event Representation"
         },
         {
           "chapter": "2",
           "title": "Arbitration Mechanisms",
           "printed_page_start": 13,
-          "ref": "2 · Arbitration Mechanisms",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "2 · Arbitration Mechanisms"
         },
         {
           "chapter": "2",
           "title": "Routing",
           "printed_page_start": 19,
-          "ref": "2 · Routing",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "2 · Routing"
         },
         {
           "chapter": "2",
           "title": "Queueing versus Dropping Spikes",
           "printed_page_start": 24,
-          "ref": "2 · Queueing versus Dropping Spikes",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "2 · Queueing versus Dropping Spikes"
         },
         {
           "chapter": "2",
           "title": "Predicting Throughput Requirements",
           "printed_page_start": 25,
-          "ref": "2 · Predicting Throughput Requirements",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "2 · Predicting Throughput Requirements"
         },
         {
           "chapter": "3",
           "title": "Asynchronous Event-Based Pixel Output Versus Synchronous Frames",
           "printed_page_start": 40,
-          "ref": "3 · Asynchronous Event-Based Pixel Output Versus Synchronous Frames",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "3 · Asynchronous Event-Based Pixel Output Versus Synchronous Frames"
         },
         {
           "chapter": "3",
           "title": "Dynamic Vision Sensor",
           "printed_page_start": 41,
-          "ref": "3 · Dynamic Vision Sensor",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "3 · Dynamic Vision Sensor"
         },
         {
           "chapter": "3",
           "title": "DVS Background Activity",
           "printed_page_start": 62,
-          "ref": "3 · DVS Background Activity",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "3 · DVS Background Activity"
         },
         {
           "chapter": "3",
           "title": "DVS Latency and Jitter",
           "printed_page_start": 63,
-          "ref": "3 · DVS Latency and Jitter",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "3 · DVS Latency and Jitter"
         },
         {
           "chapter": "4",
           "title": "Spike-Based Cochleas",
           "printed_page_start": 83,
-          "ref": "4 · Spike-Based Cochleas",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "4 · Spike-Based Cochleas"
         },
         {
           "chapter": "5",
           "title": "Basic CPG Construction",
           "printed_page_start": 100,
-          "ref": "5 · Basic CPG Construction",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "5 · Basic CPG Construction"
         },
         {
           "chapter": "5",
           "title": "Walking Robots",
           "printed_page_start": 111,
-          "ref": "5 · Walking Robots",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "5 · Walking Robots"
         },
         {
           "chapter": "6",
           "title": "Problem of Memory Maintenance: Quantitative Analysis",
           "printed_page_start": 122,
-          "ref": "6 · Problem of Memory Maintenance: Quantitative Analysis",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "6 · Problem of Memory Maintenance: Quantitative Analysis"
         },
         {
           "chapter": "6",
           "title": "Attractor States in a Neuromorphic Chip",
           "printed_page_start": 143,
-          "ref": "6 · Attractor States in a Neuromorphic Chip",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "6 · Attractor States in a Neuromorphic Chip"
         },
         {
           "chapter": "6",
           "title": "Learning Visual Stimuli in Real Time",
           "printed_page_start": 145,
-          "ref": "6 · Learning Visual Stimuli in Real Time",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "6 · Learning Visual Stimuli in Real Time"
         },
         {
           "chapter": "7",
           "title": "Spiking Thresholds and Refractory Periods",
           "printed_page_start": 161,
-          "ref": "7 · Spiking Thresholds and Refractory Periods",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "7 · Spiking Thresholds and Refractory Periods"
         },
         {
           "chapter": "7",
           "title": "Compact I&F Circuits for Event-Based Systems",
           "printed_page_start": 169,
-          "ref": "7 · Compact I&F Circuits for Event-Based Systems",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "7 · Compact I&F Circuits for Event-Based Systems"
         },
         {
           "chapter": "8",
           "title": "Short-Term Plasticity",
           "printed_page_start": 201,
-          "ref": "8 · Short-Term Plasticity",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "8 · Short-Term Plasticity"
         },
         {
           "chapter": "8",
           "title": "Long-Term Plasticity",
           "printed_page_start": 203,
-          "ref": "8 · Long-Term Plasticity",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "8 · Long-Term Plasticity"
         },
         {
           "chapter": "9",
           "title": "Translinear Loop",
           "printed_page_start": 227,
-          "ref": "9 · Translinear Loop",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "9 · Translinear Loop"
         },
         {
           "chapter": "10",
           "title": "Modifying Floating-Gate Charge",
           "printed_page_start": 242,
-          "ref": "10 · Modifying Floating-Gate Charge",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "10 · Modifying Floating-Gate Charge"
         },
         {
           "chapter": "10",
           "title": "Analog Computing in Memory",
           "printed_page_start": 249,
-          "ref": "10 · Analog Computing in Memory",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "10 · Analog Computing in Memory"
         },
         {
           "chapter": "11",
           "title": "Master Bias Startup and Power Control",
           "printed_page_start": 266,
-          "ref": "11 · Master Bias Startup and Power Control",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "11 · Master Bias Startup and Power Control"
         },
         {
           "chapter": "11",
           "title": "Current Splitters",
           "printed_page_start": 267,
-          "ref": "11 · Current Splitters",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "11 · Current Splitters"
         },
         {
           "chapter": "12",
           "title": "Arbiter",
           "printed_page_start": 290,
-          "ref": "12 · Arbiter",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "12 · Arbiter"
         },
         {
           "chapter": "12",
           "title": "Decoder",
           "printed_page_start": 299,
-          "ref": "12 · Decoder",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "12 · Decoder"
         },
         {
           "chapter": "13",
           "title": "Monitoring AER Events",
           "printed_page_start": 307,
-          "ref": "13 · Monitoring AER Events",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "13 · Monitoring AER Events"
         },
         {
           "chapter": "13",
           "title": "Mapping AER Events",
           "printed_page_start": 313,
-          "ref": "13 · Mapping AER Events",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "13 · Mapping AER Events"
         },
         {
           "chapter": "13",
           "title": "FPGAs",
           "printed_page_start": 340,
-          "ref": "13 · FPGAs",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "13 · FPGAs"
         },
         {
           "chapter": "14",
           "title": "Bandwidth and Latency",
           "printed_page_start": 353,
-          "ref": "14 · Bandwidth and Latency",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "14 · Bandwidth and Latency"
         },
         {
           "chapter": "14",
           "title": "jAER",
           "printed_page_start": 359,
-          "ref": "14 · jAER",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "14 · jAER"
         },
         {
           "chapter": "14",
           "title": "Python and PyNN",
           "printed_page_start": 360,
-          "ref": "14 · Python and PyNN",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "14 · Python and PyNN"
         },
         {
           "chapter": "15",
           "title": "Noise Reduction Filters",
           "printed_page_start": 370,
-          "ref": "15 · Noise Reduction Filters",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "15 · Noise Reduction Filters"
         },
         {
           "chapter": "15",
           "title": "Visual Trackers",
           "printed_page_start": 374,
-          "ref": "15 · Visual Trackers",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "15 · Visual Trackers"
         },
         {
           "chapter": "16",
           "title": "Hierarchical AER",
           "printed_page_start": 384,
-          "ref": "16 · Hierarchical AER",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "16 · Hierarchical AER"
         },
         {
           "chapter": "16",
           "title": "Neurogrid",
           "printed_page_start": 386,
-          "ref": "16 · Neurogrid",
-          "locator_status": "table_of_contents_inspected"
+          "ref": "16 · Neurogrid"
         }
-      ]
+      ],
+      "locator_status": "table_of_contents_inspected"
     }
   ],
   "nodes": [

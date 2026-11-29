@@ -20,1830 +20,1571 @@
           "ref": "1",
           "title": "Introduction",
           "printed_page_start": 3,
-          "use_when": "Why robot uncertainty matters",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Why robot uncertainty matters"
         },
         {
           "ref": "2",
           "title": "Recursive State Estimation",
           "printed_page_start": 13,
-          "use_when": "Recursive belief updates and probabilistic state",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Recursive belief updates and probabilistic state"
         },
         {
           "ref": "3",
           "title": "Gaussian Filters",
           "printed_page_start": 39,
-          "use_when": "Kalman, EKF, UKF and information filters",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Kalman, EKF, UKF and information filters"
         },
         {
           "ref": "4",
           "title": "Nonparametric Filters",
           "printed_page_start": 85,
-          "use_when": "Grid, histogram, particle and nonparametric inference",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Grid, histogram, particle and nonparametric inference"
         },
         {
           "ref": "5",
           "title": "Robot Motion",
           "printed_page_start": 117,
-          "use_when": "Probabilistic velocity and odometry motion models",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Probabilistic velocity and odometry motion models"
         },
         {
           "ref": "6",
           "title": "Robot Perception",
           "printed_page_start": 149,
-          "use_when": "Range sensor likelihood and landmark measurements",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Range sensor likelihood and landmark measurements"
         },
         {
           "ref": "7",
           "title": "Mobile Robot Localization: Markov and Gaussian",
           "printed_page_start": 191,
-          "use_when": "Markov/EKF localization and correspondence",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Markov/EKF localization and correspondence"
         },
         {
           "ref": "8",
           "title": "Mobile Robot Localization: Grid And Monte Carlo",
           "printed_page_start": 237,
-          "use_when": "Grid and Monte Carlo localization",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Grid and Monte Carlo localization"
         },
         {
           "ref": "9",
           "title": "Occupancy Grid Mapping",
           "printed_page_start": 281,
-          "use_when": "Occupancy mapping and inverse sensor models",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Occupancy mapping and inverse sensor models"
         },
         {
           "ref": "10",
           "title": "Simultaneous Localization and Mapping",
           "printed_page_start": 309,
-          "use_when": "EKF SLAM with known/unknown association",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "EKF SLAM with known/unknown association"
         },
         {
           "ref": "11",
           "title": "The GraphSLAM Algorithm",
           "printed_page_start": 337,
-          "use_when": "Graph constraints and inference for SLAM",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Graph constraints and inference for SLAM"
         },
         {
           "ref": "12",
           "title": "The Sparse Extended Information Filter",
           "printed_page_start": 385,
-          "use_when": "Sparse information representation and map merging",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Sparse information representation and map merging"
         },
         {
           "ref": "13",
           "title": "The FastSLAM Algorithm",
           "printed_page_start": 437,
-          "use_when": "Factored trajectory/landmark inference with FastSLAM",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Factored trajectory/landmark inference with FastSLAM"
         },
         {
           "ref": "14",
           "title": "Markov Decision Processes",
           "printed_page_start": 487,
-          "use_when": "Decision-making with observable state",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Decision-making with observable state"
         },
         {
           "ref": "15",
           "title": "Partially Observable Markov Decision Processes",
           "printed_page_start": 513,
-          "use_when": "Belief-space POMDPs and information-seeking actions",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Belief-space POMDPs and information-seeking actions"
         },
         {
           "ref": "16",
           "title": "Approximate POMDP Techniques",
           "printed_page_start": 547,
-          "use_when": "Approximate partially observable planning",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Approximate partially observable planning"
         },
         {
           "ref": "17",
           "title": "Exploration",
           "printed_page_start": 569,
-          "use_when": "Exploration and entropy/information-gain choices",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Exploration and entropy/information-gain choices"
         },
         {
           "ref": "1.1",
           "title": "Uncertainty in Robotics",
           "printed_page_start": 3,
-          "chapter": "1",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "1"
         },
         {
           "ref": "1.2",
           "title": "Probabilistic Robotics",
           "printed_page_start": 4,
-          "chapter": "1",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "1"
         },
         {
           "ref": "1.3",
           "title": "Implications",
           "printed_page_start": 9,
-          "chapter": "1",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "1"
         },
         {
           "ref": "1.4",
           "title": "Road Map",
           "printed_page_start": 10,
-          "chapter": "1",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "1"
         },
         {
           "ref": "1.5",
           "title": "Teaching Probabilistic Robotics",
           "printed_page_start": 11,
-          "chapter": "1",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "1"
         },
         {
           "ref": "2.1",
           "title": "Introduction",
           "printed_page_start": 13,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.2",
           "title": "Basic Concepts in Probability",
           "printed_page_start": 14,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.3",
           "title": "Robot Environment Interaction",
           "printed_page_start": 19,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.3.1",
           "title": "State",
           "printed_page_start": 20,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.3.2",
           "title": "Environment Interaction",
           "printed_page_start": 22,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.3.3",
           "title": "Probabilistic Generative Laws",
           "printed_page_start": 24,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.3.4",
           "title": "Belief Distributions",
           "printed_page_start": 25,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.4",
           "title": "Bayes Filters",
           "printed_page_start": 26,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.4.1",
           "title": "The Bayes Filter Algorithm",
           "printed_page_start": 26,
           "chapter": "2",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "2.4.2",
           "title": "Example",
           "printed_page_start": 28,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.4.3",
           "title": "Mathematical Derivation of the Bayes Filter",
           "printed_page_start": 31,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.4.4",
           "title": "The Markov Assumption",
           "printed_page_start": 33,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.5",
           "title": "Representation and Computation",
           "printed_page_start": 34,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "3.1",
           "title": "Introduction",
           "printed_page_start": 39,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.2",
           "title": "The Kalman Filter",
           "printed_page_start": 40,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.2.1",
           "title": "Linear Gaussian Systems",
           "printed_page_start": 40,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.2.2",
           "title": "The Kalman Filter Algorithm",
           "printed_page_start": 43,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.2.3",
           "title": "Illustration",
           "printed_page_start": 44,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.2.4",
           "title": "Mathematical Derivation of the KF",
           "printed_page_start": 45,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3",
           "title": "The Extended Kalman Filter",
           "printed_page_start": 54,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3.1",
           "title": "Why Linearize?",
           "printed_page_start": 54,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3.2",
           "title": "Linearization Via Taylor Expansion",
           "printed_page_start": 56,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3.3",
           "title": "The EKF Algorithm",
           "printed_page_start": 59,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3.4",
           "title": "Mathematical Derivation of the EKF",
           "printed_page_start": 59,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3.5",
           "title": "Practical Considerations",
           "printed_page_start": 61,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.4",
           "title": "The Unscented Kalman Filter",
           "printed_page_start": 65,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.4.1",
           "title": "Linearization Via the Unscented Transform",
           "printed_page_start": 65,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.4.2",
           "title": "The UKF Algorithm",
           "printed_page_start": 67,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.5",
           "title": "The Information Filter",
           "printed_page_start": 71,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.5.1",
           "title": "Canonical Parameterization",
           "printed_page_start": 71,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.5.2",
           "title": "The Information Filter Algorithm",
           "printed_page_start": 73,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.5.3",
           "title": "Mathematical Derivation of the Information Filter",
           "printed_page_start": 74,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.5.4",
           "title": "The Extended Information Filter Algorithm",
           "printed_page_start": 75,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.5.5",
           "title": "Mathematical Derivation of the Extended Information Filter",
           "printed_page_start": 76,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.5.6",
           "title": "Practical Considerations",
           "printed_page_start": 77,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "4.1",
           "title": "The Histogram Filter",
           "printed_page_start": 86,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.1.1",
           "title": "The Discrete Bayes Filter Algorithm",
           "printed_page_start": 86,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.1.2",
           "title": "Continuous State",
           "printed_page_start": 87,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.1.3",
           "title": "Mathematical Derivation of the Histogram Approximation",
           "printed_page_start": 89,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.1.4",
           "title": "Decomposition Techniques",
           "printed_page_start": 92,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.2",
           "title": "Binary Bayes Filters with Static State",
           "printed_page_start": 94,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.3",
           "title": "The Particle Filter",
           "printed_page_start": 96,
           "chapter": "4",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "4.3.1",
           "title": "Basic Algorithm",
           "printed_page_start": 96,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.3.2",
           "title": "Importance Sampling",
           "printed_page_start": 100,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.3.3",
           "title": "Mathematical Derivation of the PF",
           "printed_page_start": 103,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.3.4",
           "title": "Practical Considerations and Properties of Particle Filters",
           "printed_page_start": 104,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "5.1",
           "title": "Introduction",
           "printed_page_start": 117,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.2",
           "title": "Preliminaries",
           "printed_page_start": 118,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.2.1",
           "title": "Kinematic Configuration",
           "printed_page_start": 118,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.2.2",
           "title": "Probabilistic Kinematics",
           "printed_page_start": 119,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.3",
           "title": "Velocity Motion Model",
           "printed_page_start": 121,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.3.1",
           "title": "Closed Form Calculation",
           "printed_page_start": 121,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.3.2",
           "title": "Sampling Algorithm",
           "printed_page_start": 122,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.3.3",
           "title": "Mathematical Derivation of the Velocity Motion Model",
           "printed_page_start": 125,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.4",
           "title": "Odometry Motion Model",
           "printed_page_start": 132,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.4.1",
           "title": "Closed Form Calculation",
           "printed_page_start": 133,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.4.2",
           "title": "Sampling Algorithm",
           "printed_page_start": 137,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.4.3",
           "title": "Mathematical Derivation of the Odometry Motion Model",
           "printed_page_start": 137,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.5",
           "title": "Motion and Maps",
           "printed_page_start": 140,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "6.1",
           "title": "Introduction",
           "printed_page_start": 149,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.2",
           "title": "Maps",
           "printed_page_start": 152,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.3",
           "title": "Beam Models of Range Finders",
           "printed_page_start": 153,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.3.1",
           "title": "The Basic Measurement Algorithm",
           "printed_page_start": 153,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.3.2",
           "title": "Adjusting the Intrinsic Model Parameters",
           "printed_page_start": 158,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.3.3",
           "title": "Mathematical Derivation of the Beam Model",
           "printed_page_start": 162,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.3.4",
           "title": "Practical Considerations",
           "printed_page_start": 167,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.3.5",
           "title": "Limitations of the Beam Model",
           "printed_page_start": 168,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.4",
           "title": "Likelihood Fields for Range Finders",
           "printed_page_start": 169,
           "chapter": "6",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "6.4.1",
           "title": "Basic Algorithm",
           "printed_page_start": 169,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.4.2",
           "title": "Extensions",
           "printed_page_start": 172,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.5",
           "title": "Correlation-Based Measurement Models",
           "printed_page_start": 174,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.6",
           "title": "Feature-Based Measurement Models",
           "printed_page_start": 176,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.6.1",
           "title": "Feature Extraction",
           "printed_page_start": 176,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.6.2",
           "title": "Landmark Measurements",
           "printed_page_start": 177,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.6.3",
           "title": "Sensor Model with Known Correspondence",
           "printed_page_start": 178,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.6.4",
           "title": "Sampling Poses",
           "printed_page_start": 179,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.6.5",
           "title": "Further Considerations",
           "printed_page_start": 180,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.7",
           "title": "Practical Considerations",
           "printed_page_start": 182,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "7.1",
           "title": "A Taxonomy of Localization Problems",
           "printed_page_start": 193,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.2",
           "title": "Markov Localization",
           "printed_page_start": 197,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.3",
           "title": "Illustration of Markov Localization",
           "printed_page_start": 200,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.4",
           "title": "EKF Localization",
           "printed_page_start": 201,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.4.1",
           "title": "Illustration",
           "printed_page_start": 201,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.4.2",
           "title": "The EKF Localization Algorithm",
           "printed_page_start": 203,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.4.3",
           "title": "Mathematical Derivation of EKF Localization",
           "printed_page_start": 205,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.4.4",
           "title": "Physical Implementation",
           "printed_page_start": 210,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.5",
           "title": "Estimating Correspondences",
           "printed_page_start": 215,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.5.1",
           "title": "EKF Localization with Unknown Correspondences",
           "printed_page_start": 215,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.5.2",
           "title": "Mathematical Derivation of the ML Data Association",
           "printed_page_start": 216,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.6",
           "title": "Multi-Hypothesis Tracking",
           "printed_page_start": 218,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.7",
           "title": "UKF Localization",
           "printed_page_start": 220,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.7.1",
           "title": "Mathematical Derivation of UKF Localization",
           "printed_page_start": 220,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.7.2",
           "title": "Illustration",
           "printed_page_start": 223,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.8",
           "title": "Practical Considerations",
           "printed_page_start": 229,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "8.1",
           "title": "Introduction",
           "printed_page_start": 237,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.2",
           "title": "Grid Localization",
           "printed_page_start": 238,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.2.1",
           "title": "Basic Algorithm",
           "printed_page_start": 238,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.2.2",
           "title": "Grid Resolutions",
           "printed_page_start": 239,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.2.3",
           "title": "Computational Considerations",
           "printed_page_start": 243,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.2.4",
           "title": "Illustration",
           "printed_page_start": 245,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3",
           "title": "Monte Carlo Localization",
           "printed_page_start": 250,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3.1",
           "title": "Illustration",
           "printed_page_start": 250,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3.2",
           "title": "The MCL Algorithm",
           "printed_page_start": 252,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3.3",
           "title": "Physical Implementations",
           "printed_page_start": 253,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3.4",
           "title": "Properties of MCL",
           "printed_page_start": 253,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3.5",
           "title": "Random Particle MCL: Recovery from Failures",
           "printed_page_start": 256,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3.6",
           "title": "Modifying the Proposal Distribution",
           "printed_page_start": 261,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3.7",
           "title": "KLD-Sampling: Adapting the Size of Sample Sets",
           "printed_page_start": 263,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.4",
           "title": "Localization in Dynamic Environments",
           "printed_page_start": 267,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.5",
           "title": "Practical Considerations",
           "printed_page_start": 273,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "9.1",
           "title": "Introduction",
           "printed_page_start": 281,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.2",
           "title": "The Occupancy Grid Mapping Algorithm",
           "printed_page_start": 284,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.2.1",
           "title": "Multi-Sensor Fusion",
           "printed_page_start": 293,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.3",
           "title": "Learning Inverse Measurement Models",
           "printed_page_start": 294,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.3.1",
           "title": "Inverting the Measurement Model",
           "printed_page_start": 294,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.3.2",
           "title": "Sampling from the Forward Model",
           "printed_page_start": 295,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.3.3",
           "title": "The Error Function",
           "printed_page_start": 296,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.3.4",
           "title": "Examples and Further Considerations",
           "printed_page_start": 298,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.4",
           "title": "Maximum A Posteriori Occupancy Mapping",
           "printed_page_start": 299,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.4.1",
           "title": "The Case for Maintaining Dependencies",
           "printed_page_start": 299,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.4.2",
           "title": "Occupancy Grid Mapping with Forward Models",
           "printed_page_start": 301,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "10.1",
           "title": "Introduction",
           "printed_page_start": 309,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.2",
           "title": "SLAM with Extended Kalman Filters",
           "printed_page_start": 312,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.2.1",
           "title": "Setup and Assumptions",
           "printed_page_start": 312,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.2.2",
           "title": "SLAM with Known Correspondence",
           "printed_page_start": 313,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.2.3",
           "title": "Mathematical Derivation of EKF SLAM",
           "printed_page_start": 317,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.3",
           "title": "EKF SLAM with Unknown Correspondences",
           "printed_page_start": 323,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.3.1",
           "title": "The General EKF SLAM Algorithm",
           "printed_page_start": 323,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.3.2",
           "title": "Examples",
           "printed_page_start": 324,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.3.3",
           "title": "Feature Selection and Map Management",
           "printed_page_start": 328,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "11.1",
           "title": "Introduction",
           "printed_page_start": 337,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.2",
           "title": "Intuitive Description",
           "printed_page_start": 340,
           "chapter": "11",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "11.2.1",
           "title": "Building Up the Graph",
           "printed_page_start": 340,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.2.2",
           "title": "Inference",
           "printed_page_start": 343,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.3",
           "title": "The GraphSLAM Algorithm",
           "printed_page_start": 346,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4",
           "title": "Mathematical Derivation of GraphSLAM",
           "printed_page_start": 353,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4.1",
           "title": "The Full SLAM Posterior",
           "printed_page_start": 353,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4.2",
           "title": "The Negative Log Posterior",
           "printed_page_start": 354,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4.3",
           "title": "Taylor Expansion",
           "printed_page_start": 355,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4.4",
           "title": "Constructing the Information Form",
           "printed_page_start": 357,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4.5",
           "title": "Reducing the Information Form",
           "printed_page_start": 360,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4.6",
           "title": "Recovering the Path and the Map",
           "printed_page_start": 361,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.5",
           "title": "Data Association in GraphSLAM",
           "printed_page_start": 362,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.5.1",
           "title": "The GraphSLAM Algorithm with Unknown Correspondence",
           "printed_page_start": 363,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.5.2",
           "title": "Mathematical Derivation of the Correspondence Test",
           "printed_page_start": 366,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.6",
           "title": "Efficiency Consideration",
           "printed_page_start": 368,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.7",
           "title": "Empirical Implementation",
           "printed_page_start": 370,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.8",
           "title": "Alternative Optimization Techniques",
           "printed_page_start": 376,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "12.1",
           "title": "Introduction",
           "printed_page_start": 385,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.2",
           "title": "Intuitive Description",
           "printed_page_start": 388,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.3",
           "title": "The SEIF SLAM Algorithm",
           "printed_page_start": 391,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.4",
           "title": "Mathematical Derivation of the SEIF",
           "printed_page_start": 395,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.4.1",
           "title": "Motion Update",
           "printed_page_start": 395,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.4.2",
           "title": "Measurement Updates",
           "printed_page_start": 398,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.5",
           "title": "Sparsification",
           "printed_page_start": 398,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.5.1",
           "title": "General Idea",
           "printed_page_start": 398,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.5.2",
           "title": "Sparsification in SEIFs",
           "printed_page_start": 400,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.5.3",
           "title": "Mathematical Derivation of the Sparsification",
           "printed_page_start": 401,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.6",
           "title": "Amortized Approximate Map Recovery",
           "printed_page_start": 402,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.7",
           "title": "How Sparse Should SEIFs Be?",
           "printed_page_start": 405,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.8",
           "title": "Incremental Data Association",
           "printed_page_start": 409,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.8.1",
           "title": "Computing Incremental Data Association Probabilities",
           "printed_page_start": 409,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.8.2",
           "title": "Practical Considerations",
           "printed_page_start": 411,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.9",
           "title": "Branch-and-Bound Data Association",
           "printed_page_start": 415,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.9.1",
           "title": "Recursive Search",
           "printed_page_start": 416,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.9.2",
           "title": "Computing Arbitrary Data Association Probabilities",
           "printed_page_start": 416,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.9.3",
           "title": "Equivalence Constraints",
           "printed_page_start": 419,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.10",
           "title": "Practical Considerations",
           "printed_page_start": 420,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.11",
           "title": "Multi-Robot SLAM",
           "printed_page_start": 424,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.11.1",
           "title": "Integrating Maps",
           "printed_page_start": 424,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.11.2",
           "title": "Mathematical Derivation of Map Integration",
           "printed_page_start": 427,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.11.3",
           "title": "Establishing Correspondence",
           "printed_page_start": 429,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.11.4",
           "title": "Example",
           "printed_page_start": 429,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "13.1",
           "title": "The Basic Algorithm",
           "printed_page_start": 439,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.2",
           "title": "Factoring the SLAM Posterior",
           "printed_page_start": 439,
           "chapter": "13",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "13.2.1",
           "title": "Mathematical Derivation of the Factored SLAM Posterior",
           "printed_page_start": 442,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.3",
           "title": "FastSLAM with Known Data Association",
           "printed_page_start": 444,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.4",
           "title": "Improving the Proposal Distribution",
           "printed_page_start": 451,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.4.1",
           "title": "Extending the Path Posterior by Sampling a New Pose",
           "printed_page_start": 451,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.4.2",
           "title": "Updating the Observed Feature Estimate",
           "printed_page_start": 454,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.4.3",
           "title": "Calculating Importance Factors",
           "printed_page_start": 455,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.5",
           "title": "Unknown Data Association",
           "printed_page_start": 457,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.6",
           "title": "Map Management",
           "printed_page_start": 459,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.7",
           "title": "The FastSLAM Algorithms",
           "printed_page_start": 460,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.8",
           "title": "Efficient Implementation",
           "printed_page_start": 460,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.9",
           "title": "FastSLAM for Feature-Based Maps",
           "printed_page_start": 468,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.9.1",
           "title": "Empirical Insights",
           "printed_page_start": 468,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.9.2",
           "title": "Loop Closure",
           "printed_page_start": 471,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.10",
           "title": "Grid-based FastSLAM",
           "printed_page_start": 474,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.10.1",
           "title": "The Algorithm",
           "printed_page_start": 474,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.10.2",
           "title": "Empirical Insights",
           "printed_page_start": 475,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "14.1",
           "title": "Motivation",
           "printed_page_start": 487,
-          "chapter": "14",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "14"
         },
         {
           "ref": "14.2",
           "title": "Uncertainty in Action Selection",
           "printed_page_start": 490,
-          "chapter": "14",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "14"
         },
         {
           "ref": "14.3",
           "title": "Value Iteration",
           "printed_page_start": 495,
-          "chapter": "14",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "14"
         },
         {
           "ref": "14.3.1",
           "title": "Goals and Payoff",
           "printed_page_start": 495,
-          "chapter": "14",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "14"
         },
         {
           "ref": "14.3.2",
           "title": "Finding Optimal Control Policies for the Fully Observable Case",
           "printed_page_start": 499,
-          "chapter": "14",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "14"
         },
         {
           "ref": "14.3.3",
           "title": "Computing the Value Function",
           "printed_page_start": 501,
-          "chapter": "14",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "14"
         },
         {
           "ref": "14.4",
           "title": "Application to Robot Control",
           "printed_page_start": 503,
-          "chapter": "14",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "14"
         },
         {
           "ref": "15.1",
           "title": "Motivation",
           "printed_page_start": 513,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.2",
           "title": "An Illustrative Example",
           "printed_page_start": 515,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.2.1",
           "title": "Setup",
           "printed_page_start": 515,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.2.2",
           "title": "Control Choice",
           "printed_page_start": 516,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.2.3",
           "title": "Sensing",
           "printed_page_start": 519,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.2.4",
           "title": "Prediction",
           "printed_page_start": 523,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.2.5",
           "title": "Deep Horizons and Pruning",
           "printed_page_start": 526,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.3",
           "title": "The Finite World POMDP Algorithm",
           "printed_page_start": 527,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.4",
           "title": "Mathematical Derivation of POMDPs",
           "printed_page_start": 531,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.4.1",
           "title": "Value Iteration in Belief Space",
           "printed_page_start": 531,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.4.2",
           "title": "Value Function Representation",
           "printed_page_start": 532,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.4.3",
           "title": "Calculating the Value Function",
           "printed_page_start": 533,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "15.5",
           "title": "Practical Considerations",
           "printed_page_start": 536,
-          "chapter": "15",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "15"
         },
         {
           "ref": "16.1",
           "title": "Motivation",
           "printed_page_start": 547,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.2",
           "title": "QMDPs",
           "printed_page_start": 549,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.3",
           "title": "Augmented Markov Decision Processes",
           "printed_page_start": 550,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.3.1",
           "title": "The Augmented State Space",
           "printed_page_start": 550,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.3.2",
           "title": "The AMDP Algorithm",
           "printed_page_start": 551,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.3.3",
           "title": "Mathematical Derivation of AMDPs",
           "printed_page_start": 553,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.3.4",
           "title": "Application to Mobile Robot Navigation",
           "printed_page_start": 556,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.4",
           "title": "Monte Carlo POMDPs",
           "printed_page_start": 559,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.4.1",
           "title": "Using Particle Sets",
           "printed_page_start": 559,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.4.2",
           "title": "The MC-POMDP Algorithm",
           "printed_page_start": 559,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.4.3",
           "title": "Mathematical Derivation of MC-POMDPs",
           "printed_page_start": 562,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "16.4.4",
           "title": "Practical Considerations",
           "printed_page_start": 563,
-          "chapter": "16",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "16"
         },
         {
           "ref": "17.1",
           "title": "Introduction",
           "printed_page_start": 569,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.2",
           "title": "Basic Exploration Algorithms",
           "printed_page_start": 571,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.2.1",
           "title": "Information Gain",
           "printed_page_start": 571,
           "chapter": "17",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "17.2.2",
           "title": "Greedy Techniques",
           "printed_page_start": 572,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.2.3",
           "title": "Monte Carlo Exploration",
           "printed_page_start": 573,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.2.4",
           "title": "Multi-Step Techniques",
           "printed_page_start": 575,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.3",
           "title": "Active Localization",
           "printed_page_start": 575,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.4",
           "title": "Exploration for Learning Occupancy Grid Maps",
           "printed_page_start": 580,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.4.1",
           "title": "Computing Information Gain",
           "printed_page_start": 580,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.4.2",
           "title": "Propagating Gain",
           "printed_page_start": 585,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.4.3",
           "title": "Extension to Multi-Robot Systems",
           "printed_page_start": 587,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.5",
           "title": "Exploration for SLAM",
           "printed_page_start": 593,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.5.1",
           "title": "Entropy Decomposition in SLAM",
           "printed_page_start": 593,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.5.2",
           "title": "Exploration in FastSLAM",
           "printed_page_start": 594,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         },
         {
           "ref": "17.5.3",
           "title": "Empirical Characterization",
           "printed_page_start": 598,
-          "chapter": "17",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "17"
         }
       ],
-      "limitations": "Algorithms and examples reflect publication period; model assumptions, real-time compute and sensor limitations must be checked for a target system.\n\n17 numbered chapters and 243 numbered subsection starts indexed; selected actual passage evidence is indicated independently.\n\n17 numbered chapters and 243 numbered subsection starts from printed TOC; selected sections 2.4.1, 4.3, 6.4, 11.2, 13.2 and 17.2.1 examined in source text. Other chapter/section locations generally retrieval leads."
+      "limitations": "Algorithms and examples reflect publication period; model assumptions, real-time compute and sensor limitations must be checked for a target system.\n\n17 numbered chapters and 243 numbered subsection starts indexed; selected actual passage evidence is indicated independently.\n\n17 numbered chapters and 243 numbered subsection starts from printed TOC; selected sections 2.4.1, 4.3, 6.4, 11.2, 13.2 and 17.2.1 examined in source text. Other chapter/section locations generally retrieval leads.",
+      "locator_status": "table_of_contents_inspected"
     },
     {
       "id": "MR-2017",
@@ -1861,254 +1602,218 @@
           "ref": "1",
           "title": "Preview",
           "printed_page_start": 1,
-          "use_when": "Whole-robot architecture and motion vocabulary",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Whole-robot architecture and motion vocabulary"
         },
         {
           "ref": "2",
           "title": "Configuration Space",
           "printed_page_start": 11,
-          "use_when": "Configuration manifolds and constraints",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Configuration manifolds and constraints"
         },
         {
           "ref": "3",
           "title": "Rigid-Body Motions",
           "printed_page_start": 59,
-          "use_when": "SE(3), rigid transforms, twists and wrenches",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "SE(3), rigid transforms, twists and wrenches"
         },
         {
           "ref": "4",
           "title": "Forward Kinematics",
           "printed_page_start": 137,
-          "use_when": "Forward kinematics and product of exponentials",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Forward kinematics and product of exponentials"
         },
         {
           "ref": "5",
           "title": "Velocity Kinematics and Statics",
           "printed_page_start": 171,
-          "use_when": "Velocity Jacobians, singularities and manipulability",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Velocity Jacobians, singularities and manipulability"
         },
         {
           "ref": "6",
           "title": "Inverse Kinematics",
           "printed_page_start": 219,
-          "use_when": "Analytic/numerical inverse kinematics",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Analytic/numerical inverse kinematics"
         },
         {
           "ref": "7",
           "title": "Kinematics of Closed Chains",
           "printed_page_start": 245,
-          "use_when": "Closed-chain and parallel mechanisms",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Closed-chain and parallel mechanisms"
         },
         {
           "ref": "8",
           "title": "Dynamics of Open Chains",
           "printed_page_start": 271,
-          "use_when": "Actuator/link dynamics, inverse and forward dynamics",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Actuator/link dynamics, inverse and forward dynamics"
         },
         {
           "ref": "9",
           "title": "Trajectory Generation",
           "printed_page_start": 325,
-          "use_when": "Trajectory timing and dynamic feasibility",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Trajectory timing and dynamic feasibility"
         },
         {
           "ref": "10",
           "title": "Motion Planning",
           "printed_page_start": 353,
-          "use_when": "Geometric collision-free planning, grids and sampling",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Geometric collision-free planning, grids and sampling"
         },
         {
           "ref": "11",
           "title": "Robot Control",
           "printed_page_start": 403,
-          "use_when": "Feedback, force, hybrid and impedance control",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Feedback, force, hybrid and impedance control"
         },
         {
           "ref": "12",
           "title": "Grasping and Manipulation",
           "printed_page_start": 461,
-          "use_when": "Contact, friction, form/force closure and manipulation",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Contact, friction, form/force closure and manipulation"
         },
         {
           "ref": "13",
           "title": "Wheeled Mobile Robots",
           "printed_page_start": 513,
-          "use_when": "Wheeled mobile models, rolling constraints and odometry",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Wheeled mobile models, rolling constraints and odometry"
         },
         {
           "ref": "2.1",
           "title": "Degrees of Freedom of a Rigid Body",
           "printed_page_start": 12,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.2",
           "title": "Degrees of Freedom of a Robot",
           "printed_page_start": 15,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.2.1",
           "title": "Robot Joints",
           "printed_page_start": 16,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.2.2",
           "title": "Gr¨ubler’s Formula",
           "printed_page_start": 17,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.3",
           "title": "Configuration Space: Topology and Representation",
           "printed_page_start": 23,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.3.1",
           "title": "Configuration Space Topology",
           "printed_page_start": 23,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.3.2",
           "title": "Configuration Space Representation",
           "printed_page_start": 25,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.4",
           "title": "Configuration and Velocity Constraints",
           "printed_page_start": 29,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.5",
           "title": "Task Space and Workspace",
           "printed_page_start": 32,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "3.1",
           "title": "Rigid-Body Motions in the Plane",
           "printed_page_start": 62,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.2",
           "title": "Rotations and Angular Velocities",
           "printed_page_start": 68,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.2.1",
           "title": "Rotation Matrices",
           "printed_page_start": 68,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.2.2",
           "title": "Angular Velocities",
           "printed_page_start": 76,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.2.3",
           "title": "Exponential Coordinate Representation of Rotation",
           "printed_page_start": 79,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3",
           "title": "Rigid-Body Motions and Twists",
           "printed_page_start": 89,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3.1",
           "title": "Homogeneous Transformation Matrices",
           "printed_page_start": 89,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3.2",
           "title": "Twists",
           "printed_page_start": 97,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3.3",
           "title": "Exponential Coordinate Representation of Rigid-Body Mo\u0002tions",
           "printed_page_start": 104,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.4",
           "title": "Wrenches",
           "printed_page_start": 108,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.6",
           "title": "Software",
           "printed_page_start": 113,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "4.1",
           "title": "Product of Exponentials Formula",
           "printed_page_start": 140,
           "chapter": "4",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "4.1.1",
           "title": "First Formulation: Screw Axes in the Base Frame",
           "printed_page_start": 141,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.1.2",
           "title": "Examples",
           "printed_page_start": 143,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.1.3",
@@ -2121,993 +1826,853 @@
           "ref": "4.2",
           "title": "The Universal Robot Description Format",
           "printed_page_start": 152,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.4",
           "title": "Software",
           "printed_page_start": 159,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "5.1",
           "title": "Manipulator Jacobian",
           "printed_page_start": 178,
           "chapter": "5",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "5.1.1",
           "title": "Space Jacobian",
           "printed_page_start": 178,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.1.2",
           "title": "Body Jacobian",
           "printed_page_start": 183,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.1.3",
           "title": "Visualizing the Space and Body Jacobian",
           "printed_page_start": 185,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.1.4",
           "title": "Relationship between the Space and Body Jacobian",
           "printed_page_start": 187,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.1.5",
           "title": "Alternative Notions of the Jacobian",
           "printed_page_start": 187,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.1.6",
           "title": "Looking Ahead to Inverse Velocity Kinematics",
           "printed_page_start": 189,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.2",
           "title": "Statics of Open Chains",
           "printed_page_start": 190,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.3",
           "title": "Singularity Analysis",
           "printed_page_start": 191,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.4",
           "title": "Manipulability",
           "printed_page_start": 196,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.6",
           "title": "Software",
           "printed_page_start": 201,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "6.1",
           "title": "Analytic Inverse Kinematics",
           "printed_page_start": 221,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.1.1",
           "title": "6R PUMA-Type Arm",
           "printed_page_start": 221,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.1.2",
           "title": "Stanford-Type Arms",
           "printed_page_start": 225,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.2",
           "title": "Numerical Inverse Kinematics",
           "printed_page_start": 226,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.2.1",
           "title": "Newton–Raphson Method",
           "printed_page_start": 227,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.2.2",
           "title": "Numerical Inverse Kinematics Algorithm",
           "printed_page_start": 227,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.3",
           "title": "Inverse Velocity Kinematics",
           "printed_page_start": 232,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.4",
           "title": "A Note on Closed Loops",
           "printed_page_start": 234,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.6",
           "title": "Software",
           "printed_page_start": 235,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "7.1",
           "title": "Inverse and Forward Kinematics",
           "printed_page_start": 247,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.1.1",
           "title": "3⇥RPR Planar Parallel Mechanism",
           "printed_page_start": 247,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.1.2",
           "title": "Stewart–Gough Platform",
           "printed_page_start": 249,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.1.3",
           "title": "General Parallel Mechanisms",
           "printed_page_start": 251,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.2",
           "title": "Di↵erential Kinematics",
           "printed_page_start": 252,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.2.1",
           "title": "Stewart–Gough Platform",
           "printed_page_start": 252,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.2.2",
           "title": "General Parallel Mechanisms",
           "printed_page_start": 254,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.3",
           "title": "Singularities",
           "printed_page_start": 256,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "8.1",
           "title": "Lagrangian Formulation",
           "printed_page_start": 272,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.1.1",
           "title": "Basic Concepts and Motivating Examples",
           "printed_page_start": 272,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.1.2",
           "title": "General Formulation",
           "printed_page_start": 277,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.1.3",
           "title": "Understanding the Mass Matrix",
           "printed_page_start": 279,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.1.4",
           "title": "Lagrangian Dynamics vs. Newton–Euler Dynamics",
           "printed_page_start": 281,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.2",
           "title": "Dynamics of a Single Rigid Body",
           "printed_page_start": 283,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.2.1",
           "title": "Classical Formulation",
           "printed_page_start": 283,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.2.2",
           "title": "Twist–Wrench Formulation",
           "printed_page_start": 288,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.2.3",
           "title": "Dynamics in Other Frames",
           "printed_page_start": 290,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3",
           "title": "Newton–Euler Inverse Dynamics",
           "printed_page_start": 291,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3.1",
           "title": "Derivation",
           "printed_page_start": 291,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3.2",
           "title": "Newton-Euler Inverse Dynamics Algorithm",
           "printed_page_start": 294,
           "chapter": "8",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "8.4",
           "title": "Dynamic Equations in Closed Form",
           "printed_page_start": 294,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.5",
           "title": "Forward Dynamics of Open Chains",
           "printed_page_start": 298,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.6",
           "title": "Dynamics in the Task Space",
           "printed_page_start": 300,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.7",
           "title": "Constrained Dynamics",
           "printed_page_start": 301,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.8",
           "title": "Robot Dynamics in the URDF",
           "printed_page_start": 303,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.9",
           "title": "Actuation, Gearing, and Friction",
           "printed_page_start": 303,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.9.1",
           "title": "DC Motors and Gearing",
           "printed_page_start": 305,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.9.2",
           "title": "Apparent Inertia",
           "printed_page_start": 310,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.9.3",
           "title": "Newton–Euler Inverse Dynamics Algorithm Accounting for Motor Inertias and Gearing",
           "printed_page_start": 312,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.9.4",
           "title": "Friction",
           "printed_page_start": 314,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.9.5",
           "title": "Joint and Link Flexibility",
           "printed_page_start": 314,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.11",
           "title": "Software",
           "printed_page_start": 319,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "9.1",
           "title": "Definitions",
           "printed_page_start": 325,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.2",
           "title": "Point-to-Point Trajectories",
           "printed_page_start": 326,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.2.1",
           "title": "Straight-Line Paths",
           "printed_page_start": 326,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.2.2",
           "title": "Time Scaling a Straight-Line Path",
           "printed_page_start": 328,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.3",
           "title": "Polynomial Via Point Trajectories",
           "printed_page_start": 334,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.4",
           "title": "Time-Optimal Time Scaling",
           "printed_page_start": 336,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.4.1",
           "title": "The (s, s˙) Phase Plane",
           "printed_page_start": 339,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.4.2",
           "title": "The Time-Scaling Algorithm",
           "printed_page_start": 341,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.4.3",
           "title": "A Variation on the Time-Scaling Algorithm",
           "printed_page_start": 342,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.4.4",
           "title": "Assumptions and Caveats",
           "printed_page_start": 344,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.6",
           "title": "Software",
           "printed_page_start": 346,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "10.1",
           "title": "Overview of Motion Planning",
           "printed_page_start": 353,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.1.1",
           "title": "Types of Motion Planning Problems",
           "printed_page_start": 354,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.1.2",
           "title": "Properties of Motion Planners",
           "printed_page_start": 355,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.1.3",
           "title": "Motion Planning Methods",
           "printed_page_start": 356,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.2",
           "title": "Foundations",
           "printed_page_start": 358,
           "chapter": "10",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "10.2.1",
           "title": "Configuration Space Obstacles",
           "printed_page_start": 358,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.2.2",
           "title": "Distance to Obstacles and Collision Detection",
           "printed_page_start": 362,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.2.3",
           "title": "Graphs and Trees",
           "printed_page_start": 364,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.2.4",
           "title": "Graph Search",
           "printed_page_start": 365,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.3",
           "title": "Complete Path Planners",
           "printed_page_start": 368,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.4",
           "title": "Grid Methods",
           "printed_page_start": 369,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.4.1",
           "title": "Multi-Resolution Grid Representation",
           "printed_page_start": 372,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.4.2",
           "title": "Grid Methods with Motion Constraints",
           "printed_page_start": 373,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.5",
           "title": "Sampling Methods",
           "printed_page_start": 378,
           "chapter": "10",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "10.5.1",
           "title": "The RRT Algorithm",
           "printed_page_start": 379,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.5.2",
           "title": "The PRM Algorithm",
           "printed_page_start": 384,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.6",
           "title": "Virtual Potential Fields",
           "printed_page_start": 386,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.6.1",
           "title": "A Point in C-space",
           "printed_page_start": 386,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.6.2",
           "title": "Navigation Functions",
           "printed_page_start": 389,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.6.3",
           "title": "Workspace Potential",
           "printed_page_start": 390,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.6.4",
           "title": "Wheeled Mobile Robots",
           "printed_page_start": 391,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.6.5",
           "title": "Use of Potential Fields in Planners",
           "printed_page_start": 392,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.7",
           "title": "Nonlinear Optimization",
           "printed_page_start": 392,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.8",
           "title": "Smoothing",
           "printed_page_start": 394,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "11.1",
           "title": "Control System Overview",
           "printed_page_start": 404,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.2",
           "title": "Error Dynamics",
           "printed_page_start": 405,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.2.1",
           "title": "Error Response",
           "printed_page_start": 406,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.2.2",
           "title": "Linear Error Dynamics",
           "printed_page_start": 406,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.3",
           "title": "Motion Control with Velocity Inputs",
           "printed_page_start": 413,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.3.1",
           "title": "Motion Control of a Single Joint",
           "printed_page_start": 414,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.3.2",
           "title": "Motion Control of a Multi-joint Robot",
           "printed_page_start": 418,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.3.3",
           "title": "Task-Space Motion Control",
           "printed_page_start": 419,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4",
           "title": "Motion Control with Torque or Force Inputs",
           "printed_page_start": 420,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4.1",
           "title": "Motion Control of a Single Joint",
           "printed_page_start": 421,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4.2",
           "title": "Motion Control of a Multi-joint Robot",
           "printed_page_start": 429,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.4.3",
           "title": "Task-Space Motion Control",
           "printed_page_start": 433,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.5",
           "title": "Force Control",
           "printed_page_start": 434,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.6",
           "title": "Hybrid Motion–Force Control",
           "printed_page_start": 437,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.6.1",
           "title": "Natural and Artificial Constraints",
           "printed_page_start": 437,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.6.2",
           "title": "A Hybrid Motion–Force Controller",
           "printed_page_start": 439,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.7",
           "title": "Impedance Control",
           "printed_page_start": 441,
           "chapter": "11",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "11.7.1",
           "title": "Impedance-Control Algorithm",
           "printed_page_start": 443,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.7.2",
           "title": "Admittance-Control Algorithm",
           "printed_page_start": 444,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.8",
           "title": "Low-Level Joint Force/Torque Control",
           "printed_page_start": 445,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.9",
           "title": "Other Topics",
           "printed_page_start": 448,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.11",
           "title": "Software",
           "printed_page_start": 451,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "12.1",
           "title": "Contact Kinematics",
           "printed_page_start": 463,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.1.1",
           "title": "First-Order Analysis of a Single Contact",
           "printed_page_start": 463,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.1.2",
           "title": "Contact Types: Rolling, Sliding, and Breaking Free",
           "printed_page_start": 465,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.1.3",
           "title": "Multiple Contacts",
           "printed_page_start": 468,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.1.4",
           "title": "Collections of Bodies",
           "printed_page_start": 472,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.1.5",
           "title": "Other Types of Contacts",
           "printed_page_start": 472,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.1.6",
           "title": "Planar Graphical Methods",
           "printed_page_start": 473,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.1.7",
           "title": "Form Closure",
           "printed_page_start": 478,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.2",
           "title": "Contact Forces and Friction",
           "printed_page_start": 484,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.2.1",
           "title": "Friction",
           "printed_page_start": 484,
           "chapter": "12",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "12.2.2",
           "title": "Planar Graphical Methods",
           "printed_page_start": 487,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.2.3",
           "title": "Force Closure",
           "printed_page_start": 489,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.2.4",
           "title": "Duality of Force and Motion Freedoms",
           "printed_page_start": 494,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.3",
           "title": "Manipulation",
           "printed_page_start": 494,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "13.1",
           "title": "Types of Wheeled Mobile Robots",
           "printed_page_start": 514,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.2",
           "title": "Omnidirectional Wheeled Mobile Robots",
           "printed_page_start": 515,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.2.1",
           "title": "Modeling",
           "printed_page_start": 515,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.2.2",
           "title": "Motion Planning",
           "printed_page_start": 520,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.2.3",
           "title": "Feedback Control",
           "printed_page_start": 520,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.3",
           "title": "Nonholonomic Wheeled Mobile Robots",
           "printed_page_start": 520,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.3.1",
           "title": "Modeling",
           "printed_page_start": 521,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.3.2",
           "title": "Controllability",
           "printed_page_start": 528,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.3.3",
           "title": "Motion Planning",
           "printed_page_start": 537,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.3.4",
           "title": "Feedback Control",
           "printed_page_start": 542,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.4",
           "title": "Odometry",
           "printed_page_start": 546,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.5",
           "title": "Mobile Manipulation",
           "printed_page_start": 548,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "A",
           "title": "Summary of Useful Formulas",
-          "printed_page_start": 565,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 565
         },
         {
           "ref": "B",
           "title": "Other Representations of Rotations",
-          "printed_page_start": 575,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 575
         },
         {
           "ref": "C",
           "title": "Denavit–Hartenberg Parameters",
-          "printed_page_start": 585,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 585
         },
         {
           "ref": "D",
           "title": "Optimization and Lagrange Multipliers",
-          "printed_page_start": 597,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 597
         }
       ],
-      "limitations": "Preprint pagination used; it is not necessarily identical to printed editions. Mechanical feasibility, calibration and model validity are task-dependent.\n\n13 numbered chapters and 161 numbered subsection starts indexed; selected actual passage evidence is indicated independently.\n\n13 numbered chapters and 161 numbered subsection starts plus four appendices; selected sections 4.1, 5.1, 8.3.2, 10.2, 10.5, 11.7 and 12.2.1 examined. This is a preprint, with its own printed pagination."
+      "limitations": "Preprint pagination used; it is not necessarily identical to printed editions. Mechanical feasibility, calibration and model validity are task-dependent.\n\n13 numbered chapters and 161 numbered subsection starts indexed; selected actual passage evidence is indicated independently.\n\n13 numbered chapters and 161 numbered subsection starts plus four appendices; selected sections 4.1, 5.1, 8.3.2, 10.2, 10.5, 11.7 and 12.2.1 examined. This is a preprint, with its own printed pagination.",
+      "locator_status": "table_of_contents_inspected"
     },
     {
       "id": "UAV-2012",
@@ -3125,106 +2690,91 @@
           "ref": "1",
           "title": "Introduction",
           "printed_page_start": 1,
-          "use_when": "Aircraft system architecture and end-to-end simulator",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Aircraft system architecture and end-to-end simulator"
         },
         {
           "ref": "2",
           "title": "Coordinate Frames",
           "printed_page_start": 8,
-          "use_when": "Frames, rotations and air/ground/wind velocities",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Frames, rotations and air/ground/wind velocities"
         },
         {
           "ref": "3",
           "title": "Kinematics and Dynamics",
           "printed_page_start": 28,
-          "use_when": "Six-DOF kinematics and aircraft rigid-body dynamics",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Six-DOF kinematics and aircraft rigid-body dynamics"
         },
         {
           "ref": "4",
           "title": "Forces and Moments",
           "printed_page_start": 39,
-          "use_when": "Aerodynamic, propulsion and disturbance forces/moments",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Aerodynamic, propulsion and disturbance forces/moments"
         },
         {
           "ref": "5",
           "title": "Linear Design Models",
           "printed_page_start": 60,
-          "use_when": "Trim, linearization, mode structure and design models",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Trim, linearization, mode structure and design models"
         },
         {
           "ref": "6",
           "title": "Autopilot Design Using Successive Loop Closure",
           "printed_page_start": 95,
-          "use_when": "Cascaded autopilot loops, saturation and PID",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Cascaded autopilot loops, saturation and PID"
         },
         {
           "ref": "7",
           "title": "Sensors for MAVs",
           "printed_page_start": 120,
-          "use_when": "IMU, pressure, compass and GPS sensor models",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "IMU, pressure, compass and GPS sensor models"
         },
         {
           "ref": "8",
           "title": "State Estimation",
           "printed_page_start": 143,
-          "use_when": "Continuous-discrete observers, attitude and GPS estimation",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Continuous-discrete observers, attitude and GPS estimation"
         },
         {
           "ref": "9",
           "title": "Design Models for Guidance",
           "printed_page_start": 164,
-          "use_when": "Closed-loop guidance models",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Closed-loop guidance models"
         },
         {
           "ref": "10",
           "title": "Straight-line and Orbit Following",
           "printed_page_start": 174,
-          "use_when": "Straight-line and orbit path following",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Straight-line and orbit path following"
         },
         {
           "ref": "11",
           "title": "Path Manager",
           "printed_page_start": 187,
-          "use_when": "Waypoint transitions and fixed-radius Dubins paths",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Waypoint transitions and fixed-radius Dubins paths"
         },
         {
           "ref": "12",
           "title": "Path Planning",
           "printed_page_start": 206,
-          "use_when": "Point-to-point and coverage planning",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Point-to-point and coverage planning"
         },
         {
           "ref": "13",
           "title": "Vision-guided Navigation",
           "printed_page_start": 226,
-          "use_when": "Camera/gimbal projection, geolocation and precision landing",
-          "locator_status": "table_of_contents_inspected"
+          "use_when": "Camera/gimbal projection, geolocation and precision landing"
         },
         {
           "ref": "1.1",
           "title": "System Architecture",
           "printed_page_start": 1,
-          "chapter": "1",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "1"
         },
         {
           "ref": "1.2",
           "title": "Design Models",
           "printed_page_start": 4,
-          "chapter": "1",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "1"
         },
         {
           "ref": "1.3",
@@ -3237,415 +2787,357 @@
           "ref": "2.1",
           "title": "Rotation Matrices",
           "printed_page_start": 9,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.2",
           "title": "MAV Coordinate Frames",
           "printed_page_start": 12,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.3",
           "title": "Airspeed, Wind Speed, and Ground Speed",
           "printed_page_start": 18,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.4",
           "title": "The Wind Triangle",
           "printed_page_start": 20,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "2.5",
           "title": "Differentiation of a Vector",
           "printed_page_start": 24,
-          "chapter": "2",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "2"
         },
         {
           "ref": "3.1",
           "title": "State Variables",
           "printed_page_start": 28,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.2",
           "title": "Kinematics",
           "printed_page_start": 30,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "3.3",
           "title": "Rigid-body Dynamics",
           "printed_page_start": 31,
-          "chapter": "3",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "3"
         },
         {
           "ref": "4.1",
           "title": "Gravitational Forces",
           "printed_page_start": 39,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.2",
           "title": "Aerodynamic Forces and Moments",
           "printed_page_start": 40,
           "chapter": "4",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "4.3",
           "title": "Propulsion Forces and Moments",
           "printed_page_start": 52,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "4.4",
           "title": "Atmospheric Disturbances",
           "printed_page_start": 54,
-          "chapter": "4",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "4"
         },
         {
           "ref": "5.1",
           "title": "Summary of Nonlinear Equations of Motion",
           "printed_page_start": 60,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.2",
           "title": "Coordinated Turn",
           "printed_page_start": 64,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.3",
           "title": "Trim Conditions",
           "printed_page_start": 65,
           "chapter": "5",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "5.4",
           "title": "Transfer Function Models",
           "printed_page_start": 68,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.5",
           "title": "Linear State-space Models",
           "printed_page_start": 77,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "5.6",
           "title": "Reduced-order Modes",
           "printed_page_start": 87,
-          "chapter": "5",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "5"
         },
         {
           "ref": "6.1",
           "title": "Successive Loop Closure",
           "printed_page_start": 95,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.2",
           "title": "Saturation Constraints and Performance",
           "printed_page_start": 97,
           "chapter": "6",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "6.3",
           "title": "Lateral-directional Autopilot",
           "printed_page_start": 99,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.4",
           "title": "Longitudinal Autopilot",
           "printed_page_start": 105,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "6.5",
           "title": "Digital Implementation of PID Loops",
           "printed_page_start": 114,
-          "chapter": "6",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "6"
         },
         {
           "ref": "7.1",
           "title": "Accelerometers",
           "printed_page_start": 120,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.2",
           "title": "Rate Gyros",
           "printed_page_start": 124,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.3",
           "title": "Pressure Sensors",
           "printed_page_start": 126,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.4",
           "title": "Digital Compasses",
           "printed_page_start": 131,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "7.5",
           "title": "Global Positioning System",
           "printed_page_start": 134,
-          "chapter": "7",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "7"
         },
         {
           "ref": "8.1",
           "title": "Benchmark Maneuver",
           "printed_page_start": 143,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.2",
           "title": "Low-pass Filters",
           "printed_page_start": 144,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.3",
           "title": "State Estimation by Inverting the Sensor Model",
           "printed_page_start": 145,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.4",
           "title": "Dynamic-observer Theory",
           "printed_page_start": 149,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.5",
           "title": "Derivation of the Continuous-discrete Kalman Filter",
           "printed_page_start": 151,
           "chapter": "8",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "8.6",
           "title": "Attitude Estimation",
           "printed_page_start": 156,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "8.7",
           "title": "GPS Smoothing",
           "printed_page_start": 158,
-          "chapter": "8",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "8"
         },
         {
           "ref": "9.1",
           "title": "Autopilot Model",
           "printed_page_start": 164,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.2",
           "title": "Kinematic Model of Controlled Flight",
           "printed_page_start": 165,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.3",
           "title": "Kinematic Guidance Models",
           "printed_page_start": 168,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "9.4",
           "title": "Dynamic Guidance Model",
           "printed_page_start": 170,
-          "chapter": "9",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "9"
         },
         {
           "ref": "10.1",
           "title": "Straight-line Path Following",
           "printed_page_start": 175,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "10.2",
           "title": "Orbit Following",
           "printed_page_start": 181,
-          "chapter": "10",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "10"
         },
         {
           "ref": "11.1",
           "title": "Transitions Between Waypoints",
           "printed_page_start": 187,
-          "chapter": "11",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "11"
         },
         {
           "ref": "11.2",
           "title": "Dubins Paths",
           "printed_page_start": 194,
           "chapter": "11",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "12.1",
           "title": "Point-to-Point Algorithms",
           "printed_page_start": 207,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "12.2",
           "title": "Coverage Algorithms",
           "printed_page_start": 220,
-          "chapter": "12",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "12"
         },
         {
           "ref": "13.1",
           "title": "Gimbal and Camera Frames and Projective Geometry",
           "printed_page_start": 226,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.2",
           "title": "Gimbal Pointing",
           "printed_page_start": 229,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.3",
           "title": "Geolocation",
           "printed_page_start": 231,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.4",
           "title": "Estimating Target Motion in the Image Plane",
           "printed_page_start": 234,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "13.5",
           "title": "Time to Collision",
           "printed_page_start": 238,
           "chapter": "13",
-          "passage_inspection": "selected_source_passage_examined",
-          "locator_status": "table_of_contents_inspected"
+          "passage_inspection": "selected_source_passage_examined"
         },
         {
           "ref": "13.6",
           "title": "Precision Landing",
           "printed_page_start": 240,
-          "chapter": "13",
-          "locator_status": "table_of_contents_inspected"
+          "chapter": "13"
         },
         {
           "ref": "A",
           "title": "Nomenclature and Notation",
-          "printed_page_start": 247,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 247
         },
         {
           "ref": "B",
           "title": "Quaternions",
-          "printed_page_start": 254,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 254
         },
         {
           "ref": "C",
           "title": "Animations in Simulink",
-          "printed_page_start": 260,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 260
         },
         {
           "ref": "D",
           "title": "Modeling in Simulink Using S-Functions",
-          "printed_page_start": 270,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 270
         },
         {
           "ref": "E",
           "title": "Airframe Parameters",
-          "printed_page_start": 275,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 275
         },
         {
           "ref": "F",
           "title": "Trim and Linearization in Simulink",
-          "printed_page_start": 277,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 277
         },
         {
           "ref": "G",
           "title": "Essentials from Probability Theory",
-          "printed_page_start": 286,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 286
         },
         {
           "ref": "H",
           "title": "Sensor Parameters",
-          "printed_page_start": 288,
-          "locator_status": "table_of_contents_inspected"
+          "printed_page_start": 288
         }
       ],
-      "limitations": "Specifically fixed-wing small/miniature aircraft, not a generic multicopter controller; design examples do not certify real-aircraft safety.\n\n13 numbered chapters and 54 numbered subsection starts indexed; selected actual passage evidence is indicated independently.\n\n13 numbered chapters and 54 numbered section starts plus eight appendices; selected sections 4.2, 5.3, 6.2, 8.5, 11.2 and 13.5 examined; the model and practice focus are fixed-wing only."
+      "limitations": "Specifically fixed-wing small/miniature aircraft, not a generic multicopter controller; design examples do not certify real-aircraft safety.\n\n13 numbered chapters and 54 numbered subsection starts indexed; selected actual passage evidence is indicated independently.\n\n13 numbered chapters and 54 numbered section starts plus eight appendices; selected sections 4.2, 5.3, 6.2, 8.5, 11.2 and 13.5 examined; the model and practice focus are fixed-wing only.",
+      "locator_status": "table_of_contents_inspected"
     }
   ],
   "nodes": [

@@ -17,147 +17,130 @@
           "title": "Gate-level combinational circuit",
           "printed_page_start": null,
           "part": "I",
-          "use_when": "Verilog structure, primitive gates and testbench; mapping a Boolean function to explicit logic",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Verilog structure, primitive gates and testbench; mapping a Boolean function to explicit logic"
         },
         {
           "ref": "2",
           "title": "Overview of FPGA and EDA software",
           "printed_page_start": null,
           "part": "I",
-          "use_when": "FPGA configuration and tool flow; synthesize, place, constrain and load the circuit",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "FPGA configuration and tool flow; synthesize, place, constrain and load the circuit"
         },
         {
           "ref": "3",
           "title": "RT-level combinational circuit",
           "printed_page_start": null,
           "part": "I",
-          "use_when": "Operators, mux/priority structure, incomplete assignment and unintended latches",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Operators, mux/priority structure, incomplete assignment and unintended latches"
         },
         {
           "ref": "4",
           "title": "Regular Sequential Circuit",
           "printed_page_start": null,
           "part": "I",
-          "use_when": "Flip-flop, register, counter, FIFO and clock timing; clock-to-Q, setup and hold",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Flip-flop, register, counter, FIFO and clock timing; clock-to-Q, setup and hold"
         },
         {
           "ref": "5",
           "title": "FSM",
           "printed_page_start": null,
           "part": "I",
-          "use_when": "Control state and transitions; switch debounce and edge detection",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Control state and transitions; switch debounce and edge detection"
         },
         {
           "ref": "6",
           "title": "FSMD",
           "printed_page_start": null,
           "part": "I",
-          "use_when": "FSM plus datapath and register-transfer operations; divider and BCD conversion",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "FSM plus datapath and register-transfer operations; divider and BCD conversion"
         },
         {
           "ref": "7",
           "title": "Selected Topics of Verilog",
           "printed_page_start": null,
           "part": "I",
-          "use_when": "Blocking versus nonblocking, signed arithmetic, functions and richer testbenches",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Blocking versus nonblocking, signed arithmetic, functions and richer testbenches"
         },
         {
           "ref": "8",
           "title": "UART",
           "printed_page_start": null,
           "part": "II",
-          "use_when": "Receiver oversampling, baud-enable tick generation, framing and serial verification",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Receiver oversampling, baud-enable tick generation, framing and serial verification"
         },
         {
           "ref": "9",
           "title": "PS2 Keyboard",
           "printed_page_start": null,
           "part": "II",
-          "use_when": "Scan-code receiving, sampling/decoding and protocol boundary",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Scan-code receiving, sampling/decoding and protocol boundary"
         },
         {
           "ref": "10",
           "title": "PS2 Mouse",
           "printed_page_start": null,
           "part": "II",
-          "use_when": "Bidirectional PS/2 host control, mouse events and initialization",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Bidirectional PS/2 host control, mouse events and initialization"
         },
         {
           "ref": "11",
           "title": "External SRAM",
           "printed_page_start": null,
           "part": "II",
-          "use_when": "Memory-controller timing, safe versus aggressive access and verification",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Memory-controller timing, safe versus aggressive access and verification"
         },
         {
           "ref": "12",
           "title": "Xilinx Spartan-3 Specific Memory",
           "printed_page_start": null,
           "part": "II",
-          "use_when": "FPGA memory primitives, inference and board-dependent resources",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "FPGA memory primitives, inference and board-dependent resources"
         },
         {
           "ref": "13",
           "title": "VGA controller I: graphic",
           "printed_page_start": null,
           "part": "II",
-          "use_when": "Synchronization timing and bit-/object-mapped graphics controllers",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Synchronization timing and bit-/object-mapped graphics controllers"
         },
         {
           "ref": "14",
           "title": "VGA controller II: text",
           "printed_page_start": null,
           "part": "II",
-          "use_when": "Character tiles, fonts and display memory addressing",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Character tiles, fonts and display memory addressing"
         },
         {
           "ref": "15",
           "title": "PicoBlaze Overview",
           "printed_page_start": null,
           "part": "III",
-          "use_when": "Microcontroller datapath/ISA hosted inside FPGA programmable resources",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Microcontroller datapath/ISA hosted inside FPGA programmable resources"
         },
         {
           "ref": "16",
           "title": "PicoBlaze Assembly Code Development",
           "printed_page_start": null,
           "part": "III",
-          "use_when": "Assembly behavior and firmware development for a soft-core processor",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Assembly behavior and firmware development for a soft-core processor"
         },
         {
           "ref": "17",
           "title": "PicoBlaze I/O Interface",
           "printed_page_start": null,
           "part": "III",
-          "use_when": "Custom soft-core ports and hardware/firmware interfaces",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Custom soft-core ports and hardware/firmware interfaces"
         },
         {
           "ref": "18",
           "title": "PicoBlaze Interrupt Interface",
           "printed_page_start": null,
           "part": "III",
-          "use_when": "Soft-core interrupt handling and its custom external logic",
-          "locator_status": "chapter_title_verified_printed_start_unverified"
+          "use_when": "Soft-core interrupt handling and its custom external logic"
         }
       ],
-      "limitations": "Xilinx Spartan-3, ISE and some board-specific examples are historical; RTL principles must be rechecked for modern FPGA synthesis, resource mapping, constraints and I/O\n\nPreface and 18 chapter roles inspected; targeted sections inspected selectively, not full textbook\n\n18 chapter names/purposes inspected from the book preface and table of contents; selected passages on inferred latches, flip-flop timing, UART oversampling/clock-enable ticks and FPGA tool flow inspected; board-level implementations not independently executed."
+      "limitations": "Xilinx Spartan-3, ISE and some board-specific examples are historical; RTL principles must be rechecked for modern FPGA synthesis, resource mapping, constraints and I/O\n\nPreface and 18 chapter roles inspected; targeted sections inspected selectively, not full textbook\n\n18 chapter names/purposes inspected from the book preface and table of contents; selected passages on inferred latches, flip-flop timing, UART oversampling/clock-enable ticks and FPGA tool flow inspected; board-level implementations not independently executed.",
+      "locator_status": "chapter_title_verified_printed_start_unverified"
     },
     {
       "id": "MEAD-CONWAY",
@@ -172,67 +155,59 @@
           "ref": "1",
           "title": "MOS Devices and Circuits",
           "printed_page_start": 1,
-          "use_when": "Transistor gating, pullups, capacitance, switching delay and logic fan-out",
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          "use_when": "Transistor gating, pullups, capacitance, switching delay and logic fan-out"
         },
         {
           "ref": "2",
           "title": "Integrated System Fabrication",
           "printed_page_start": 38,
-          "use_when": "Photolithographic patterning, nMOS process, design rules, yield and scaling",
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          "use_when": "Photolithographic patterning, nMOS process, design rules, yield and scaling"
         },
         {
           "ref": "3",
           "title": "Data and Control Flow in Systematic Structures",
           "printed_page_start": 60,
-          "use_when": "Two-phase clocking, registers, register transfer, logic arrays and FSMs",
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          "use_when": "Two-phase clocking, registers, register transfer, logic arrays and FSMs"
         },
         {
           "ref": "4",
           "title": "Implementing Integrated System Designs: From Circuit Topology to Patterning Geometry to Wafer Fabrication",
           "printed_page_start": 91,
-          "use_when": "Symbolic layout, design-rule adaptation, chip production and multiproject chips",
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          "use_when": "Symbolic layout, design-rule adaptation, chip production and multiproject chips"
         },
         {
           "ref": "5",
           "title": "Overview of an LSI Computer System and the Design of the OM2 Datapath Chip",
           "printed_page_start": 145,
-          "use_when": "Functional partitioning into ALU, registers, buses, barrel shifter and register array",
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          "use_when": "Functional partitioning into ALU, registers, buses, barrel shifter and register array"
         },
         {
           "ref": "6",
           "title": "Architecture and Design of System Controllers, and the Design of the OM2 Controller Chip",
           "printed_page_start": 189,
-          "use_when": "Stored-program control, microprogramming and integrated controller architecture",
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          "use_when": "Stored-program control, microprogramming and integrated controller architecture"
         },
         {
           "ref": "7",
           "title": "System Timing",
           "printed_page_start": 218,
-          "use_when": "Synchronous clocks, distribution and skew, synchronization failure and self-timed systems",
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          "use_when": "Synchronous clocks, distribution and skew, synchronization failure and self-timed systems"
         },
         {
           "ref": "8",
           "title": "Highly Concurrent Systems",
           "printed_page_start": 263,
-          "use_when": "Global communication, hierarchically structured concurrent computation and processor arrays",
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          "use_when": "Global communication, hierarchically structured concurrent computation and processor arrays"
         },
         {
           "ref": "9",
           "title": "Physics of Computational Systems",
           "printed_page_start": 333,
-          "use_when": "Voltage, charge discreteness, thermodynamic/quantum/physical limits and computational complexity",
-          "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
+          "use_when": "Voltage, charge discreteness, thermodynamic/quantum/physical limits and computational complexity"
         }
       ],
-      "limitations": "Historical nMOS processes, two-phase clocking and era-specific design rules are not contemporary process design kits or signoff guidance\n\nNine chapters inspected in noisy PDF contents, selected passages inspected, physical process is historical\n\n9 chapters from OCR table of contents; inspected selected passages on MOS/inverter switching, yield and timing/synchronization; older nMOS implementation is a historical design and reasoning resource, not modern foundry guidance."
+      "limitations": "Historical nMOS processes, two-phase clocking and era-specific design rules are not contemporary process design kits or signoff guidance\n\nNine chapters inspected in noisy PDF contents, selected passages inspected, physical process is historical\n\n9 chapters from OCR table of contents; inspected selected passages on MOS/inverter switching, yield and timing/synchronization; older nMOS implementation is a historical design and reasoning resource, not modern foundry guidance.",
+      "locator_status": "printed_start_from_partially_legible_ocr_toc_needs_visual_confirmation"
     }
   ],
   "nodes": [
