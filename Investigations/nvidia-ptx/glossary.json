@@ -14,7 +14,7 @@
       "aliases": [],
       "category": "How thousands of threads become one computation",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0002",
@@ -24,7 +24,7 @@
       ],
       "category": "How thousands of threads become one computation",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0003",
@@ -61,7 +61,7 @@
       "related_ids": [
         "ptx-t-0008"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0007",
@@ -89,7 +89,7 @@
       "related_ids": [
         "ptx-t-0010"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0010",
@@ -125,7 +125,7 @@
       "aliases": [],
       "category": "How thousands of threads become one computation",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0014",
@@ -167,7 +167,7 @@
       "aliases": [],
       "category": "How thousands of threads become one computation",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0019",
@@ -215,7 +215,7 @@
       "aliases": [],
       "category": "Where the data lives and how it moves",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0025",
@@ -223,7 +223,7 @@
       "aliases": [],
       "category": "Where the data lives and how it moves",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0026",
@@ -259,7 +259,7 @@
       "aliases": [],
       "category": "Where the data lives and how it moves",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0030",
@@ -335,7 +335,7 @@
       "aliases": [],
       "category": "Where the data lives and how it moves",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0039",
@@ -343,7 +343,7 @@
       "aliases": [],
       "category": "Where the data lives and how it moves",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0040",
@@ -353,7 +353,7 @@
       "related_ids": [
         "ptx-t-0015"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0041",
@@ -361,7 +361,7 @@
       "aliases": [],
       "category": "How cooperating threads agree on a result",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0042",
@@ -369,7 +369,7 @@
       "aliases": [],
       "category": "How cooperating threads agree on a result",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0043",
@@ -377,7 +377,7 @@
       "aliases": [],
       "category": "How cooperating threads agree on a result",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0044",
@@ -393,7 +393,7 @@
       "aliases": [],
       "category": "How cooperating threads agree on a result",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0046",
@@ -401,7 +401,7 @@
       "aliases": [],
       "category": "How cooperating threads agree on a result",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0047",
@@ -505,7 +505,7 @@
       ],
       "category": "How a GPU represents and computes numbers",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0059",
@@ -513,7 +513,7 @@
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0060",
@@ -569,7 +569,7 @@
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0066",
@@ -577,7 +577,7 @@
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0067",
@@ -585,7 +585,7 @@
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0068",
@@ -601,7 +601,7 @@
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0070",
@@ -609,7 +609,7 @@
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0071",
@@ -617,7 +617,7 @@
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0072",
@@ -625,7 +625,7 @@
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0073",
@@ -657,7 +657,7 @@
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0077",
@@ -695,7 +695,7 @@
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0081",
@@ -713,7 +713,7 @@
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0083",
@@ -721,7 +721,7 @@
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0084",
@@ -729,7 +729,7 @@
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0085",
@@ -775,7 +775,7 @@
       "related_ids": [
         "ptx-t-0081"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "ptx-t-0090",
