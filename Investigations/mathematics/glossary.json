@@ -113,7 +113,7 @@
       "related_ids": [
         "math-t-0753"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0011",
@@ -175,7 +175,7 @@
       "related_ids": [
         "math-t-0035"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0035",
@@ -208,7 +208,7 @@
       "related_ids": [
         "math-t-0275"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0055",
@@ -219,7 +219,7 @@
       "related_ids": [
         "math-t-0064"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0064",
@@ -234,7 +234,7 @@
         "math-t-0072",
         "math-t-0075"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0066",
@@ -243,7 +243,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0072",
@@ -274,7 +274,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0088",
@@ -292,7 +292,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0097",
@@ -301,7 +301,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0100",
@@ -343,7 +343,7 @@
       "related_ids": [
         "math-t-0120"
       ],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0122",
@@ -354,7 +354,7 @@
       "related_ids": [
         "math-t-0120"
       ],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0127",
@@ -363,7 +363,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0129",
@@ -372,7 +372,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0150",
@@ -406,7 +406,7 @@
         "math-t-0159",
         "math-t-0167"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0167",
@@ -490,7 +490,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0211",
@@ -501,7 +501,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0223",
@@ -510,7 +510,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0224",
@@ -568,7 +568,7 @@
       "related_ids": [
         "math-t-0245"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0265",
@@ -622,7 +622,7 @@
       "related_ids": [
         "math-t-0287"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0287",
@@ -697,7 +697,7 @@
       "related_ids": [
         "math-t-0325"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0328",
@@ -708,7 +708,7 @@
       "related_ids": [
         "math-t-0296"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0329",
@@ -719,7 +719,7 @@
       "related_ids": [
         "math-t-0330"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0330",
@@ -730,7 +730,7 @@
       "related_ids": [
         "math-t-0329"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0345",
@@ -773,7 +773,7 @@
       "related_ids": [
         "math-t-0365"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0365",
@@ -785,7 +785,7 @@
         "math-t-0355",
         "math-t-0366"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0366",
@@ -796,7 +796,7 @@
       "related_ids": [
         "math-t-0365"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0370",
@@ -805,7 +805,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0375",
@@ -816,7 +816,7 @@
       "related_ids": [
         "math-t-0376"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0376",
@@ -914,7 +914,7 @@
       "related_ids": [
         "math-t-0466"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0442",
@@ -1108,7 +1108,7 @@
       "related_ids": [
         "math-t-0556"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0547",
@@ -1117,7 +1117,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0556",
@@ -1129,7 +1129,7 @@
         "math-t-0545",
         "math-t-0567"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0563",
@@ -1138,7 +1138,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0565",
@@ -1147,7 +1147,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0567",
@@ -1200,7 +1200,7 @@
       "related_ids": [
         "math-t-0620"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0625",
@@ -1249,7 +1249,7 @@
       "related_ids": [
         "math-t-0643"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0643",
@@ -1280,7 +1280,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0676",
@@ -1340,7 +1340,7 @@
       "related_ids": [
         "math-t-0696"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0696",
@@ -1353,7 +1353,7 @@
       "related_ids": [
         "math-t-0695"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0698",
@@ -1453,7 +1453,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0749",
@@ -1462,7 +1462,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0752",
@@ -1500,7 +1500,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0782",
@@ -1527,7 +1527,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0002",
@@ -1560,7 +1560,7 @@
       "related_ids": [
         "math-t-0001"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0005",
@@ -1578,7 +1578,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0009",
@@ -1587,7 +1587,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0010",
@@ -1596,7 +1596,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0012",
@@ -1643,7 +1643,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0017",
@@ -1654,7 +1654,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0018",
@@ -1665,7 +1665,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0019",
@@ -1676,7 +1676,7 @@
       "related_ids": [
         "math-t-0011"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0020",
@@ -1694,7 +1694,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0023",
@@ -1703,7 +1703,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0024",
@@ -1712,7 +1712,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0025",
@@ -1721,7 +1721,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0027",
@@ -1730,7 +1730,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0028",
@@ -1739,7 +1739,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0029",
@@ -1750,7 +1750,7 @@
       "related_ids": [
         "math-t-0784"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0030",
@@ -1759,7 +1759,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0031",
@@ -1768,7 +1768,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0036",
@@ -1806,7 +1806,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0041",
@@ -1815,7 +1815,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0042",
@@ -1860,7 +1860,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0047",
@@ -1878,7 +1878,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0050",
@@ -1887,7 +1887,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0051",
@@ -1896,7 +1896,7 @@
       "category": "Logic, proof and set foundations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0052",
@@ -1936,7 +1936,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0057",
@@ -1945,7 +1945,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0058",
@@ -1954,7 +1954,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0059",
@@ -1986,7 +1986,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0062",
@@ -1995,7 +1995,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0063",
@@ -2016,7 +2016,7 @@
         "math-t-0064",
         "math-t-0819"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0067",
@@ -2038,7 +2038,7 @@
       "related_ids": [
         "math-t-0064"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0069",
@@ -2067,7 +2067,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0073",
@@ -2076,7 +2076,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0074",
@@ -2085,7 +2085,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0077",
@@ -2170,7 +2170,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0086",
@@ -2188,7 +2188,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0089",
@@ -2217,7 +2217,7 @@
       "related_ids": [
         "math-t-0092"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0092",
@@ -2228,7 +2228,7 @@
       "related_ids": [
         "math-t-0091"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0093",
@@ -2248,7 +2248,7 @@
       "related_ids": [
         "math-t-0100"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0095",
@@ -2266,7 +2266,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0099",
@@ -2275,7 +2275,7 @@
       "category": "Linear spaces and transformations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0101",
@@ -2351,7 +2351,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0109",
@@ -2360,7 +2360,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0111",
@@ -2369,7 +2369,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0112",
@@ -2378,7 +2378,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0113",
@@ -2416,7 +2416,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0117",
@@ -2425,7 +2425,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0118",
@@ -2434,7 +2434,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0119",
@@ -2443,7 +2443,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0123",
@@ -2452,7 +2452,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0124",
@@ -2461,7 +2461,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0125",
@@ -2491,7 +2491,7 @@
         "math-t-0110",
         "math-t-0127"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0130",
@@ -2500,7 +2500,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0131",
@@ -2518,7 +2518,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0133",
@@ -2599,7 +2599,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0142",
@@ -2608,7 +2608,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0143",
@@ -2617,7 +2617,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0144",
@@ -2628,7 +2628,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0145",
@@ -2671,7 +2671,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0149",
@@ -2680,7 +2680,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0151",
@@ -2745,7 +2745,7 @@
       "category": "Groups, symmetries and representations",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0158",
@@ -2763,7 +2763,7 @@
       "category": "Rings, fields and algebraic number systems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0161",
@@ -2772,7 +2772,7 @@
       "category": "Rings, fields and algebraic number systems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0162",
@@ -2790,7 +2790,7 @@
       "category": "Rings, fields and algebraic number systems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0165",
@@ -2799,7 +2799,7 @@
       "category": "Rings, fields and algebraic number systems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0166",
@@ -2810,7 +2810,7 @@
       "related_ids": [
         "math-t-0164"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0168",
@@ -2830,7 +2830,7 @@
       "category": "Rings, fields and algebraic number systems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0170",
@@ -2850,7 +2850,7 @@
       "category": "Rings, fields and algebraic number systems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0172",
@@ -2859,7 +2859,7 @@
       "category": "Rings, fields and algebraic number systems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0174",
@@ -2899,7 +2899,7 @@
       "category": "Rings, fields and algebraic number systems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0178",
@@ -2917,7 +2917,7 @@
       "category": "Rings, fields and algebraic number systems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0180",
@@ -3063,7 +3063,7 @@
       "category": "Rings, fields and algebraic number systems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0199",
@@ -3107,7 +3107,7 @@
       "related_ids": [
         "math-t-0200"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0203",
@@ -3116,7 +3116,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0205",
@@ -3134,7 +3134,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0208",
@@ -3145,7 +3145,7 @@
       "related_ids": [
         "math-t-0211"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0210",
@@ -3154,7 +3154,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0212",
@@ -3163,7 +3163,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0213",
@@ -3172,7 +3172,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0214",
@@ -3181,7 +3181,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0215",
@@ -3190,7 +3190,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0216",
@@ -3201,7 +3201,7 @@
       "related_ids": [
         "math-t-0219"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0217",
@@ -3248,7 +3248,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0222",
@@ -3275,7 +3275,7 @@
       "category": "Arithmetic and number theory",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0228",
@@ -3315,7 +3315,7 @@
       "related_ids": [
         "math-t-0230"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0232",
@@ -3474,7 +3474,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0251",
@@ -3494,7 +3494,7 @@
       "related_ids": [
         "math-t-0247"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0254",
@@ -3503,7 +3503,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0255",
@@ -3521,7 +3521,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0257",
@@ -3530,7 +3530,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0258",
@@ -3548,7 +3548,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0261",
@@ -3557,7 +3557,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0262",
@@ -3638,7 +3638,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0272",
@@ -3656,7 +3656,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0277",
@@ -3674,7 +3674,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0279",
@@ -3683,7 +3683,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0280",
@@ -3692,7 +3692,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0281",
@@ -3750,7 +3750,7 @@
       "category": "Enumeration, posets and generating functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0289",
@@ -3761,7 +3761,7 @@
       "related_ids": [
         "math-t-0282"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0291",
@@ -3871,7 +3871,7 @@
       "related_ids": [
         "math-t-0296"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0304",
@@ -3880,7 +3880,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0305",
@@ -3954,7 +3954,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0314",
@@ -3965,7 +3965,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0315",
@@ -3976,7 +3976,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0316",
@@ -3985,7 +3985,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0317",
@@ -3994,7 +3994,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0318",
@@ -4003,7 +4003,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0320",
@@ -4012,7 +4012,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0321",
@@ -4030,7 +4030,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0323",
@@ -4039,7 +4039,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0324",
@@ -4057,7 +4057,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0331",
@@ -4066,7 +4066,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0332",
@@ -4077,7 +4077,7 @@
       "related_ids": [
         "math-t-0296"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0333",
@@ -4104,7 +4104,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0336",
@@ -4113,7 +4113,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0337",
@@ -4131,7 +4131,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0339",
@@ -4140,7 +4140,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0340",
@@ -4178,7 +4178,7 @@
       "related_ids": [
         "math-t-0296"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0344",
@@ -4196,7 +4196,7 @@
       "category": "Graph structures, connectivity and optimization",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0349",
@@ -4326,7 +4326,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0364",
@@ -4335,7 +4335,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0367",
@@ -4353,7 +4353,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0369",
@@ -4362,7 +4362,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0371",
@@ -4373,7 +4373,7 @@
       "related_ids": [
         "math-t-0376"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0372",
@@ -4391,7 +4391,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0374",
@@ -4400,7 +4400,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0377",
@@ -4409,7 +4409,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0378",
@@ -4438,7 +4438,7 @@
       "related_ids": [
         "math-t-0383"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0383",
@@ -4449,7 +4449,7 @@
       "related_ids": [
         "math-t-0382"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0384",
@@ -4458,7 +4458,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0385",
@@ -4467,7 +4467,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0386",
@@ -4634,7 +4634,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0407",
@@ -4643,7 +4643,7 @@
       "category": "Topology and qualitative invariants",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0408",
@@ -4688,7 +4688,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0413",
@@ -4733,7 +4733,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0418",
@@ -4742,7 +4742,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0419",
@@ -4760,7 +4760,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0421",
@@ -4769,7 +4769,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0422",
@@ -4778,7 +4778,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0425",
@@ -4796,7 +4796,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0427",
@@ -4814,7 +4814,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0429",
@@ -4823,7 +4823,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0431",
@@ -4832,7 +4832,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0432",
@@ -4859,7 +4859,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0435",
@@ -4868,7 +4868,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0436",
@@ -4924,7 +4924,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0443",
@@ -4960,7 +4960,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0447",
@@ -4969,7 +4969,7 @@
       "category": "Real analysis, convergence and calculus",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0448",
@@ -5026,7 +5026,7 @@
         "math-t-0453",
         "math-t-0459"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0456",
@@ -5035,7 +5035,7 @@
       "category": "Measure, integration and spaces of functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0457",
@@ -5062,7 +5062,7 @@
       "category": "Measure, integration and spaces of functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 4
+      "grade": 3
     },
     {
       "id": "math-t-0461",
@@ -5071,7 +5071,7 @@
       "category": "Measure, integration and spaces of functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0462",
@@ -5082,7 +5082,7 @@
       "category": "Measure, integration and spaces of functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0464",
@@ -5100,7 +5100,7 @@
       "category": "Measure, integration and spaces of functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0467",
@@ -5109,7 +5109,7 @@
       "category": "Measure, integration and spaces of functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0469",
@@ -5149,7 +5149,7 @@
       "related_ids": [
         "math-t-0472"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0474",
@@ -5216,7 +5216,7 @@
       "category": "Measure, integration and spaces of functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0481",
@@ -5225,7 +5225,7 @@
       "category": "Measure, integration and spaces of functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0483",
@@ -5333,7 +5333,7 @@
       "category": "Measure, integration and spaces of functions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0495",
@@ -5344,7 +5344,7 @@
       "related_ids": [
         "math-t-0453"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0496",
@@ -5362,7 +5362,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0501",
@@ -5371,7 +5371,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0502",
@@ -5380,7 +5380,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0503",
@@ -5389,7 +5389,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0504",
@@ -5418,7 +5418,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0507",
@@ -5427,7 +5427,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0508",
@@ -5436,7 +5436,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0510",
@@ -5456,7 +5456,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0512",
@@ -5465,7 +5465,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0514",
@@ -5474,7 +5474,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0515",
@@ -5494,7 +5494,7 @@
       "related_ids": [
         "math-t-0498"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0517",
@@ -5503,7 +5503,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0519",
@@ -5514,7 +5514,7 @@
       "related_ids": [
         "math-t-0521"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0520",
@@ -5523,7 +5523,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0522",
@@ -5552,7 +5552,7 @@
       "related_ids": [
         "math-t-0100"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0525",
@@ -5561,7 +5561,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0526",
@@ -5570,7 +5570,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0527",
@@ -5579,7 +5579,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0528",
@@ -5660,7 +5660,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0538",
@@ -5696,7 +5696,7 @@
       "category": "Functional analysis and operators",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0542",
@@ -5732,7 +5732,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0548",
@@ -5741,7 +5741,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0549",
@@ -5750,7 +5750,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0550",
@@ -5759,7 +5759,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0551",
@@ -5768,7 +5768,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0552",
@@ -5777,7 +5777,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0553",
@@ -5799,7 +5799,7 @@
       "related_ids": [
         "math-t-0567"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0555",
@@ -5880,7 +5880,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0568",
@@ -5927,7 +5927,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0573",
@@ -5949,7 +5949,7 @@
       "related_ids": [
         "math-t-0577"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0575",
@@ -5958,7 +5958,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0576",
@@ -5967,7 +5967,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0577",
@@ -5989,7 +5989,7 @@
       "related_ids": [
         "math-t-0580"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0579",
@@ -5998,7 +5998,7 @@
       "category": "Complex analysis and analytic continuation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0580",
@@ -6099,7 +6099,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0591",
@@ -6108,7 +6108,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0592",
@@ -6144,7 +6144,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0596",
@@ -6153,7 +6153,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0597",
@@ -6171,7 +6171,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0599",
@@ -6180,7 +6180,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0600",
@@ -6192,7 +6192,7 @@
         "math-t-0606",
         "math-t-0610"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0601",
@@ -6201,7 +6201,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0602",
@@ -6219,7 +6219,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0604",
@@ -6237,7 +6237,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0607",
@@ -6264,7 +6264,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0610",
@@ -6294,7 +6294,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0614",
@@ -6303,7 +6303,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0615",
@@ -6312,7 +6312,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0616",
@@ -6321,7 +6321,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0617",
@@ -6330,7 +6330,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0618",
@@ -6339,7 +6339,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0619",
@@ -6348,7 +6348,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0621",
@@ -6366,7 +6366,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0624",
@@ -6411,7 +6411,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0631",
@@ -6420,7 +6420,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0632",
@@ -6429,7 +6429,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0633",
@@ -6438,7 +6438,7 @@
       "category": "Differential geometry and curved spaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0634",
@@ -6465,7 +6465,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0639",
@@ -6476,7 +6476,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0640",
@@ -6487,7 +6487,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0641",
@@ -6498,7 +6498,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0644",
@@ -6507,7 +6507,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0645",
@@ -6528,7 +6528,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0647",
@@ -6586,7 +6586,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0653",
@@ -6622,7 +6622,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0658",
@@ -6631,7 +6631,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0659",
@@ -6640,7 +6640,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0660",
@@ -6649,7 +6649,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0661",
@@ -6662,7 +6662,7 @@
       "related_ids": [
         "math-t-0662"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0662",
@@ -6697,7 +6697,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0665",
@@ -6706,7 +6706,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0666",
@@ -6744,7 +6744,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0671",
@@ -6764,7 +6764,7 @@
       "related_ids": [
         "math-t-0669"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0673",
@@ -6773,7 +6773,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0674",
@@ -6782,7 +6782,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0675",
@@ -6811,7 +6811,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0682",
@@ -6820,7 +6820,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0683",
@@ -6829,7 +6829,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0684",
@@ -6838,7 +6838,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0685",
@@ -6856,7 +6856,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0687",
@@ -6874,7 +6874,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0689",
@@ -6883,7 +6883,7 @@
       "category": "Probability distributions and processes",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0691",
@@ -6910,7 +6910,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0694",
@@ -6928,7 +6928,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0699",
@@ -6966,7 +6966,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0704",
@@ -6997,7 +6997,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0709",
@@ -7015,7 +7015,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0711",
@@ -7024,7 +7024,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0712",
@@ -7035,7 +7035,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0713",
@@ -7044,7 +7044,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0714",
@@ -7053,7 +7053,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0715",
@@ -7062,7 +7062,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0716",
@@ -7080,7 +7080,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0719",
@@ -7089,7 +7089,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0720",
@@ -7163,7 +7163,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0731",
@@ -7221,7 +7221,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0737",
@@ -7230,7 +7230,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0738",
@@ -7250,7 +7250,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0740",
@@ -7261,7 +7261,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0741",
@@ -7281,7 +7281,7 @@
       "category": "Statistical inference and experimental reasoning",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0743",
@@ -7317,7 +7317,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0750",
@@ -7344,7 +7344,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0755",
@@ -7362,7 +7362,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0757",
@@ -7371,7 +7371,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0758",
@@ -7380,7 +7380,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0759",
@@ -7389,7 +7389,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0760",
@@ -7398,7 +7398,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0761",
@@ -7407,7 +7407,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0763",
@@ -7425,7 +7425,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0766",
@@ -7434,7 +7434,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0767",
@@ -7452,7 +7452,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0769",
@@ -7470,7 +7470,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0771",
@@ -7488,7 +7488,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0773",
@@ -7578,7 +7578,7 @@
       "category": "Cross-domain operators and distinctions",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0784",
@@ -7589,7 +7589,7 @@
       "related_ids": [
         "math-t-0029"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0785",
@@ -7667,7 +7667,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0794",
@@ -7676,7 +7676,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0795",
@@ -7759,7 +7759,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0804",
@@ -7777,7 +7777,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0806",
@@ -7786,7 +7786,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0807",
@@ -7815,7 +7815,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0810",
@@ -7824,7 +7824,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0811",
@@ -7833,7 +7833,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0812",
@@ -7842,7 +7842,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0813",
@@ -7851,7 +7851,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "math-t-0814",
@@ -7860,7 +7860,7 @@
       "category": "Adjacent possibilities, implementations and formal methods",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "math-t-0815",
