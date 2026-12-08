@@ -16,70 +16,80 @@
         "LLM"
       ],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0003",
       "label": "transformer",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0004",
       "label": "token",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0005",
       "label": "tokenization",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0006",
       "label": "context window",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0007",
       "label": "embedding",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0008",
       "label": "inference",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0009",
       "label": "prompt",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0010",
       "label": "prompt engineering",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0011",
       "label": "prompt expansion",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0012",
@@ -88,49 +98,56 @@
         "RAG"
       ],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0014",
       "label": "knowledge grounding",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0015",
       "label": "hallucination",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0016",
       "label": "fabricated citation",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0017",
       "label": "confidence calibration",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0018",
       "label": "model uncertainty",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0019",
       "label": "generative model",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0020",
@@ -140,7 +157,8 @@
       "related_ids": [
         "hai-t-0021",
         "hai-t-0022"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "hai-t-0021",
@@ -150,7 +168,8 @@
       "related_ids": [
         "hai-t-0022",
         "hai-t-0020"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "hai-t-0022",
@@ -160,7 +179,8 @@
       "related_ids": [
         "hai-t-0021",
         "hai-t-0020"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "hai-t-0023",
@@ -170,84 +190,96 @@
       "related_ids": [
         "hai-t-0163",
         "hai-t-0164"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "hai-t-0024",
       "label": "reasoning trace",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0025",
       "label": "context compression",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0026",
       "label": "context retrieval",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0027",
       "label": "model evaluation",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0028",
       "label": "benchmark",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0029",
       "label": "contamination",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0030",
       "label": "reward hacking",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0031",
       "label": "test-time compute",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0032",
       "label": "model capability",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0033",
       "label": "tool calling",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0034",
       "label": "computer use",
       "aliases": [],
       "category": "Models and reasoning",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0035",
@@ -257,7 +289,8 @@
         "human AI"
       ],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0036",
@@ -266,35 +299,40 @@
         "HITL"
       ],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0037",
       "label": "human oversight",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0038",
       "label": "problem framing",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0039",
       "label": "task specification",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0040",
       "label": "functional intent",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0041",
@@ -303,14 +341,16 @@
       "category": "Human contribution",
       "related_ids": [
         "hai-t-0043"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "hai-t-0042",
       "label": "escalation policy",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0043",
@@ -319,98 +359,112 @@
       "category": "Human contribution",
       "related_ids": [
         "hai-t-0041"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0044",
       "label": "reversibility",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0045",
       "label": "expert judgment",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0046",
       "label": "domain expertise",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0047",
       "label": "research question",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0048",
       "label": "hypothesis",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0049",
       "label": "causal inference",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0050",
       "label": "analogy",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0051",
       "label": "counterexample",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0052",
       "label": "verification",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0053",
       "label": "validation",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0054",
       "label": "independent replication",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0055",
       "label": "scientific discovery",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0056",
       "label": "formal proof",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0057",
@@ -419,56 +473,64 @@
         "formal proof checker"
       ],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0058",
       "label": "Lean",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0059",
       "label": "theorem specification",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0060",
       "label": "specification mismatch",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0061",
       "label": "formal verification",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0062",
       "label": "autonomy",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0063",
       "label": "agentic workflow",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0064",
       "label": "agent",
       "aliases": [],
       "category": "Human contribution",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0065",
@@ -477,21 +539,24 @@
       "category": "Workflow engineering",
       "related_ids": [
         "hai-t-0069"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0066",
       "label": "agent orchestration",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0067",
       "label": "multi-agent system",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0068",
@@ -503,7 +568,8 @@
       "category": "Workflow engineering",
       "related_ids": [
         "hai-t-0071"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0069",
@@ -512,14 +578,16 @@
       "category": "Workflow engineering",
       "related_ids": [
         "hai-t-0065"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0070",
       "label": "contract",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0071",
@@ -528,91 +596,104 @@
       "category": "Workflow engineering",
       "related_ids": [
         "hai-t-0068"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0072",
       "label": "merge conflict",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0073",
       "label": "shared state",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0074",
       "label": "version control",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0075",
       "label": "repository",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0076",
       "label": "GitHub",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0077",
       "label": "compiler",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0078",
       "label": "compiler test harness",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0079",
       "label": "integration test",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0080",
       "label": "end-to-end test",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0081",
       "label": "representative user flow",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0082",
       "label": "fuzz testing",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0083",
       "label": "unit test",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0084",
@@ -621,14 +702,16 @@
         "oracle"
       ],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0085",
       "label": "evaluator",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0086",
@@ -637,56 +720,64 @@
       "category": "Workflow engineering",
       "related_ids": [
         "hai-t-0138"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0087",
       "label": "objective evaluation",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0088",
       "label": "feedback loop",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0089",
       "label": "iterative search",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0090",
       "label": "search space",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0091",
       "label": "checkpoint",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0092",
       "label": "rollback",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0093",
       "label": "diff",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0094",
@@ -695,21 +786,24 @@
         "root cause analysis"
       ],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0095",
       "label": "observability",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0096",
       "label": "telemetry",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0097",
@@ -718,21 +812,24 @@
       "category": "Workflow engineering",
       "related_ids": [
         "hai-t-0146"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0098",
       "label": "reproducible experiment",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0099",
       "label": "human intervention",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0100",
@@ -741,7 +838,8 @@
       "category": "Workflow engineering",
       "related_ids": [
         "hai-t-0101"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "hai-t-0101",
@@ -750,35 +848,40 @@
       "category": "Workflow engineering",
       "related_ids": [
         "hai-t-0100"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0102",
       "label": "persistent state",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0103",
       "label": "artifact",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0104",
       "label": "maintainability",
       "aliases": [],
       "category": "Workflow engineering",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0105",
       "label": "assisted performance",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0106",
@@ -789,14 +892,16 @@
       "category": "Learning and measurement",
       "related_ids": [
         "hai-t-0108"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0107",
       "label": "transfer learning",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0108",
@@ -805,84 +910,96 @@
       "category": "Learning and measurement",
       "related_ids": [
         "hai-t-0106"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0109",
       "label": "deliberate practice",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0110",
       "label": "learning curve",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0111",
       "label": "cognitive offloading",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0112",
       "label": "scaffolding",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0113",
       "label": "tacit knowledge",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0114",
       "label": "competence probe",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0115",
       "label": "operational confidence",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0116",
       "label": "user study",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0117",
       "label": "randomized controlled trial",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0118",
       "label": "sample selection",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0119",
       "label": "sampling bias",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0120",
@@ -891,35 +1008,40 @@
       "category": "Learning and measurement",
       "related_ids": [
         "hai-t-0133"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0121",
       "label": "confounding",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0122",
       "label": "control group",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0123",
       "label": "baseline",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0124",
       "label": "counterfactual",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0125",
@@ -928,14 +1050,16 @@
       "category": "Learning and measurement",
       "related_ids": [
         "hai-t-0127"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "hai-t-0126",
       "label": "developer productivity",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0127",
@@ -944,14 +1068,16 @@
       "category": "Learning and measurement",
       "related_ids": [
         "hai-t-0125"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0128",
       "label": "time-to-completion",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0129",
@@ -960,28 +1086,32 @@
         "accepted result"
       ],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0130",
       "label": "compute budget",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0131",
       "label": "inference cost",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0132",
       "label": "human attention cost",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0133",
@@ -990,35 +1120,40 @@
       "category": "Learning and measurement",
       "related_ids": [
         "hai-t-0120"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0134",
       "label": "population percentile",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0135",
       "label": "expertise",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0136",
       "label": "longitudinal usefulness",
       "aliases": [],
       "category": "Learning and measurement",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0137",
       "label": "AlphaEvolve",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "hai-t-0138",
@@ -1027,56 +1162,64 @@
       "category": "Frontier mechanisms",
       "related_ids": [
         "hai-t-0086"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0139",
       "label": "program synthesis",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0140",
       "label": "algorithm discovery",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0141",
       "label": "AI theorem proving",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0142",
       "label": "AI-assisted mathematical research",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0143",
       "label": "scientific computing",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0144",
       "label": "parallel compiler construction",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0145",
       "label": "open-source software",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0146",
@@ -1085,119 +1228,136 @@
       "category": "Frontier mechanisms",
       "related_ids": [
         "hai-t-0097"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0147",
       "label": "working implementation",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0148",
       "label": "agent benchmark",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0149",
       "label": "software maintenance",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0150",
       "label": "alignment",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0151",
       "label": "scalable oversight",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "hai-t-0152",
       "label": "agent reliability",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0153",
       "label": "tool-use reliability",
       "aliases": [],
       "category": "Frontier mechanisms",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0154",
       "label": "attention",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0155",
       "label": "self-attention",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0156",
       "label": "hidden state",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0157",
       "label": "logits",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0158",
       "label": "softmax",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0159",
       "label": "sampling",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0160",
       "label": "temperature",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0161",
       "label": "top-k",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0162",
       "label": "top-p",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0163",
@@ -1207,7 +1367,8 @@
       "related_ids": [
         "hai-t-0023",
         "hai-t-0164"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "hai-t-0164",
@@ -1217,63 +1378,72 @@
       "related_ids": [
         "hai-t-0023",
         "hai-t-0163"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "hai-t-0165",
       "label": "knowledge distillation",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0166",
       "label": "mixture of experts",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0167",
       "label": "sparse activation",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0168",
       "label": "mechanistic interpretability",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "hai-t-0169",
       "label": "superposition",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "hai-t-0170",
       "label": "polysemanticity",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "hai-t-0171",
       "label": "feature visualization",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "hai-t-0172",
       "label": "activation steering",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "hai-t-0173",
@@ -1282,7 +1452,8 @@
       "category": "FKEN vocabulary",
       "related_ids": [
         "hai-t-0174"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0174",
@@ -1291,42 +1462,48 @@
       "category": "FKEN vocabulary",
       "related_ids": [
         "hai-t-0173"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0175",
       "label": "reward model",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0176",
       "label": "policy",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0177",
       "label": "value function",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "hai-t-0178",
       "label": "chain of thought",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "hai-t-0179",
       "label": "monitorability",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "hai-t-0180",
@@ -1336,7 +1513,8 @@
       "related_ids": [
         "hai-t-0181",
         "hai-t-0182"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "hai-t-0181",
@@ -1346,7 +1524,8 @@
       "related_ids": [
         "hai-t-0180",
         "hai-t-0182"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "hai-t-0182",
@@ -1356,28 +1535,32 @@
       "related_ids": [
         "hai-t-0180",
         "hai-t-0181"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "hai-t-0183",
       "label": "tool use",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "hai-t-0184",
       "label": "multimodal",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "hai-t-0185",
       "label": "vision-language model",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     }
   ],
   "redirects": {
