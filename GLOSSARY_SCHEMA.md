@@ -55,3 +55,7 @@ A Vocabulary mode permits discovery of terms without already knowing which ordin
 An everyday question can now be recovered by searching **metastability** even though that word need never appear in the entry question. The detailed physical explanation, clock-domain conditions, and book passages stay in the technical node instead of being copied into every entry.
 
 **Evidence boundary:** A vocabulary link is a candidate *retrieval connection*, not a demonstration that the concept explains the user's specific failure. As with the existing investigation corpus, source-inspected sections and chapter-only leads remain different evidentiary statuses.
+
+## Optional difficulty grade
+
+A term may carry an integer `grade` from 0 to 5, using the shared [FKEN domain glossary grading convention](https://github.com/JadanPoll/FKEN.Ecosystem/tree/main/Domains). The grade is metadata and must not affect the permanent term ID, label, aliases, redirects or linked investigations. Missing grades remain unclassified. Grade 0 denotes recognition-only vocabulary in Neural Coactivation, not removal from the canonical Atlas or previously saved personal notes. Grades 2–4 are preferred for everyday intellectual activation; grade 5 is specialized. Grade existing concepts incrementally, and align with a graded FKEN seed only when the concept and sense agree. Encyclopedia-derived recognition words belong primarily in the lightweight domain glossary rather than creating redundant permanent Atlas concepts.
