@@ -59,7 +59,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0002"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0004",
@@ -78,7 +79,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0006",
@@ -86,7 +88,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0007",
@@ -94,7 +97,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0008",
@@ -105,7 +109,8 @@
       "related_ids": [
         "robot-t-0074",
         "robot-t-0317"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0009",
@@ -115,7 +120,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0040"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0010",
@@ -123,7 +129,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0011",
@@ -144,7 +151,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0013"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "robot-t-0013",
@@ -156,7 +164,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0012"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "robot-t-0014",
@@ -164,7 +173,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0015",
@@ -172,7 +182,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0016",
@@ -180,7 +191,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0017",
@@ -188,7 +200,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0018",
@@ -199,7 +212,8 @@
       "related_ids": [
         "robot-t-0019",
         "robot-t-0060"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0019",
@@ -209,7 +223,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0018"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0020",
@@ -217,7 +232,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0021",
@@ -225,7 +241,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0022",
@@ -233,7 +250,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0023",
@@ -252,7 +270,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0025",
@@ -260,7 +279,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0026",
@@ -268,7 +288,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0027",
@@ -276,7 +297,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0028",
@@ -284,7 +306,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0029",
@@ -292,7 +315,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0030",
@@ -300,7 +324,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0031",
@@ -308,7 +333,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0032",
@@ -316,7 +342,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0033",
@@ -324,7 +351,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0034",
@@ -332,7 +360,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0035",
@@ -344,7 +373,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0036"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "robot-t-0036",
@@ -376,7 +406,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0039",
@@ -384,7 +415,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0040",
@@ -405,7 +437,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0042",
@@ -413,7 +446,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0043",
@@ -421,7 +455,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0044",
@@ -429,7 +464,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0045",
@@ -437,7 +473,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0046",
@@ -445,7 +482,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0047",
@@ -453,7 +491,8 @@
       "aliases": [],
       "category": "Geometry, frames and rigid motion",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0048",
@@ -461,7 +500,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0049",
@@ -469,7 +509,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0050",
@@ -477,7 +518,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0051",
@@ -485,7 +527,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0052",
@@ -493,7 +536,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0053",
@@ -501,7 +545,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0054",
@@ -509,7 +554,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0055",
@@ -517,7 +563,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0056",
@@ -525,7 +572,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0057",
@@ -533,7 +581,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0058",
@@ -541,7 +590,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0059",
@@ -549,7 +599,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0060",
@@ -561,7 +612,8 @@
         "robot-t-0018",
         "robot-t-0037",
         "robot-t-0064"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0061",
@@ -569,7 +621,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0062",
@@ -577,7 +630,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0063",
@@ -585,7 +639,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0064",
@@ -595,7 +650,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0060"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0065",
@@ -603,7 +659,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0066",
@@ -611,7 +668,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0067",
@@ -619,7 +677,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0068",
@@ -627,7 +686,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0069",
@@ -635,7 +695,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0070",
@@ -643,7 +704,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0071",
@@ -651,7 +713,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0072",
@@ -659,7 +722,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0073",
@@ -667,7 +731,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0074",
@@ -687,7 +752,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0076",
@@ -695,7 +761,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0077",
@@ -703,7 +770,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0078",
@@ -711,7 +779,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0079",
@@ -719,7 +788,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0080",
@@ -727,7 +797,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0081",
@@ -735,7 +806,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0082",
@@ -743,7 +815,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0083",
@@ -760,7 +833,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0085",
@@ -768,7 +842,8 @@
       "aliases": [],
       "category": "Mechanisms, kinematics and reachability",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0086",
@@ -776,7 +851,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0087",
@@ -784,7 +860,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0088",
@@ -792,7 +869,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0089",
@@ -800,7 +878,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0090",
@@ -810,7 +889,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0097"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0091",
@@ -818,7 +898,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0092",
@@ -826,7 +907,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0093",
@@ -834,7 +916,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0094",
@@ -844,7 +927,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0096"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "robot-t-0095",
@@ -852,7 +936,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0096",
@@ -873,7 +958,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0090"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0098",
@@ -883,7 +969,8 @@
       ],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0099",
@@ -891,7 +978,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0100",
@@ -899,7 +987,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0101",
@@ -916,7 +1005,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0103",
@@ -926,7 +1016,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0104"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0104",
@@ -945,7 +1036,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0106",
@@ -953,7 +1045,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0107",
@@ -961,7 +1054,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0108",
@@ -969,7 +1063,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0109",
@@ -979,7 +1074,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0133"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0110",
@@ -987,7 +1083,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0111",
@@ -995,7 +1092,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0112",
@@ -1012,7 +1110,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0114",
@@ -1020,7 +1119,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0115",
@@ -1028,7 +1128,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0116",
@@ -1036,7 +1137,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0117",
@@ -1044,7 +1146,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0118",
@@ -1052,7 +1155,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0119",
@@ -1060,7 +1164,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0120",
@@ -1068,7 +1173,8 @@
       "aliases": [],
       "category": "Dynamics, forces and actuation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0121",
@@ -1087,7 +1193,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0123",
@@ -1095,7 +1202,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0124",
@@ -1105,7 +1213,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0121"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "robot-t-0125",
@@ -1115,7 +1224,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0127"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0126",
@@ -1123,7 +1233,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0127",
@@ -1134,7 +1245,8 @@
       "related_ids": [
         "robot-t-0125",
         "robot-t-0381"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "robot-t-0128",
@@ -1151,7 +1263,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0130",
@@ -1159,7 +1272,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0131",
@@ -1167,7 +1281,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0132",
@@ -1186,7 +1301,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0109"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0134",
@@ -1194,7 +1310,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0135",
@@ -1202,7 +1319,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0136",
@@ -1210,7 +1328,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0137",
@@ -1218,7 +1337,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0138",
@@ -1226,7 +1346,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0139",
@@ -1234,7 +1355,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0140",
@@ -1242,7 +1364,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0141",
@@ -1279,7 +1402,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0145",
@@ -1302,7 +1426,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0145"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0147",
@@ -1313,7 +1438,8 @@
       "related_ids": [
         "robot-t-0148",
         "robot-t-0409"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0148",
@@ -1323,7 +1449,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0147"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0149",
@@ -1331,7 +1458,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0150",
@@ -1339,7 +1467,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0151",
@@ -1347,7 +1476,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0152",
@@ -1355,7 +1485,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0153",
@@ -1365,7 +1496,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0409"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0154",
@@ -1375,7 +1507,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0409"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0155",
@@ -1383,7 +1516,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0156",
@@ -1391,7 +1525,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0157",
@@ -1399,7 +1534,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0158",
@@ -1418,7 +1554,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0160",
@@ -1426,7 +1563,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0161",
@@ -1434,7 +1572,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0162",
@@ -1442,7 +1581,8 @@
       "aliases": [],
       "category": "Feedback, regulation and guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0163",
@@ -1450,7 +1590,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0164",
@@ -1467,7 +1608,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0166",
@@ -1475,7 +1617,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0167",
@@ -1483,7 +1626,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0168",
@@ -1491,7 +1635,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0169",
@@ -1508,7 +1653,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0171",
@@ -1516,7 +1662,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0172",
@@ -1526,7 +1673,8 @@
       ],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0173",
@@ -1534,7 +1682,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0174",
@@ -1542,7 +1691,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0175",
@@ -1550,7 +1700,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0176",
@@ -1558,7 +1709,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0177",
@@ -1566,7 +1718,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0178",
@@ -1576,7 +1729,8 @@
       ],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0179",
@@ -1584,7 +1738,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0180",
@@ -1601,7 +1756,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0182",
@@ -1609,7 +1765,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0183",
@@ -1617,7 +1774,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0184",
@@ -1625,7 +1783,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0185",
@@ -1636,7 +1795,8 @@
       "related_ids": [
         "robot-t-0243",
         "robot-t-0271"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0186",
@@ -1644,7 +1804,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0187",
@@ -1652,7 +1813,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0188",
@@ -1660,7 +1822,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0189",
@@ -1668,7 +1831,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0190",
@@ -1676,7 +1840,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0191",
@@ -1684,7 +1849,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0192",
@@ -1692,7 +1858,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0193",
@@ -1700,7 +1867,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0194",
@@ -1708,7 +1876,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0195",
@@ -1716,7 +1885,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0196",
@@ -1724,7 +1894,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0197",
@@ -1732,7 +1903,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0198",
@@ -1740,7 +1912,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0199",
@@ -1748,7 +1921,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0200",
@@ -1756,7 +1930,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0201",
@@ -1766,7 +1941,8 @@
       ],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0202",
@@ -1774,7 +1950,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0203",
@@ -1782,7 +1959,8 @@
       "aliases": [],
       "category": "Sensors, perception and measurement",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0204",
@@ -1801,7 +1979,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0206",
@@ -1809,7 +1988,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0207",
@@ -1817,7 +1997,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0208",
@@ -1825,7 +2006,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0209",
@@ -1835,7 +2017,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0330"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0210",
@@ -1843,7 +2026,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0211",
@@ -1851,7 +2035,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0212",
@@ -1859,7 +2044,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0213",
@@ -1867,7 +2053,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0214",
@@ -1879,7 +2066,8 @@
         "robot-t-0215",
         "robot-t-0216",
         "robot-t-0217"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0215",
@@ -1889,7 +2077,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0214"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0216",
@@ -1899,7 +2088,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0214"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0217",
@@ -1909,7 +2099,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0214"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0218",
@@ -1917,7 +2108,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0219",
@@ -1925,7 +2117,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0220",
@@ -1933,7 +2126,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0221",
@@ -1943,7 +2137,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0249"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0222",
@@ -1951,7 +2146,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0223",
@@ -1959,7 +2155,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0224",
@@ -1967,7 +2164,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0225",
@@ -1977,7 +2175,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0228"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0226",
@@ -1985,7 +2184,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0227",
@@ -1993,7 +2193,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0228",
@@ -2033,7 +2234,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0228"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "robot-t-0231",
@@ -2041,7 +2243,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0232",
@@ -2049,7 +2252,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0233",
@@ -2057,7 +2261,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0234",
@@ -2065,7 +2270,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0235",
@@ -2091,7 +2297,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0235"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0237",
@@ -2101,7 +2308,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0235"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0238",
@@ -2111,7 +2319,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0235"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0239",
@@ -2121,7 +2330,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0235"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0240",
@@ -2131,7 +2341,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0241"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0241",
@@ -2143,7 +2354,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0240"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0242",
@@ -2151,7 +2363,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0243",
@@ -2161,7 +2374,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0185"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0244",
@@ -2171,7 +2385,8 @@
       ],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0245",
@@ -2181,7 +2396,8 @@
       ],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0246",
@@ -2189,7 +2405,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0247",
@@ -2197,7 +2414,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0248",
@@ -2226,7 +2444,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0251",
@@ -2234,7 +2453,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0252",
@@ -2242,7 +2462,8 @@
       "aliases": [],
       "category": "Probabilistic inference and estimation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0253",
@@ -2265,7 +2486,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0253"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0255",
@@ -2273,7 +2495,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0256",
@@ -2283,7 +2506,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0253"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0257",
@@ -2291,7 +2515,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0258",
@@ -2299,7 +2524,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0259",
@@ -2307,7 +2533,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0260",
@@ -2315,7 +2542,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0261",
@@ -2334,7 +2562,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0263",
@@ -2344,7 +2573,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0261"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0264",
@@ -2352,7 +2582,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0265",
@@ -2360,7 +2591,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0266",
@@ -2374,7 +2606,8 @@
         "robot-t-0268",
         "robot-t-0278",
         "robot-t-0271"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0267",
@@ -2382,7 +2615,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0268",
@@ -2393,7 +2627,8 @@
       "related_ids": [
         "robot-t-0269",
         "robot-t-0266"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "robot-t-0269",
@@ -2403,7 +2638,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0268"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0270",
@@ -2413,7 +2649,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0271"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0271",
@@ -2426,7 +2663,8 @@
         "robot-t-0284",
         "robot-t-0185",
         "robot-t-0266"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0272",
@@ -2434,7 +2672,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0273",
@@ -2442,7 +2681,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0274",
@@ -2450,7 +2690,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0275",
@@ -2458,7 +2699,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0276",
@@ -2466,7 +2708,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0277",
@@ -2476,7 +2719,8 @@
       ],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 5
     },
     {
       "id": "robot-t-0278",
@@ -2487,7 +2731,8 @@
       "related_ids": [
         "robot-t-0279",
         "robot-t-0266"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "robot-t-0279",
@@ -2497,7 +2742,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0278"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "robot-t-0280",
@@ -2505,7 +2751,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0281",
@@ -2513,7 +2760,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0282",
@@ -2521,7 +2769,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0283",
@@ -2529,7 +2778,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0284",
@@ -2539,7 +2789,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0271"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0285",
@@ -2547,7 +2798,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0286",
@@ -2564,7 +2816,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0288",
@@ -2574,7 +2827,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0289"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0289",
@@ -2584,7 +2838,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0288"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0290",
@@ -2592,7 +2847,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0291",
@@ -2600,7 +2856,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0292",
@@ -2608,7 +2865,8 @@
       "aliases": [],
       "category": "Localization, mapping and SLAM",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0293",
@@ -2640,7 +2898,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0297"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0296",
@@ -2648,7 +2907,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0297",
@@ -2658,7 +2918,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0295"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0298",
@@ -2666,7 +2927,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0299",
@@ -2674,7 +2936,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0300",
@@ -2684,7 +2947,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0293"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0301",
@@ -2696,7 +2960,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0001"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0302",
@@ -2706,7 +2971,8 @@
       ],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0303",
@@ -2714,7 +2980,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0304",
@@ -2722,7 +2989,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0305",
@@ -2732,7 +3000,8 @@
       ],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0306",
@@ -2740,7 +3009,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0307",
@@ -2748,7 +3018,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0308",
@@ -2760,7 +3031,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0309"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0309",
@@ -2773,7 +3045,8 @@
       "related_ids": [
         "robot-t-0293",
         "robot-t-0308"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0310",
@@ -2781,7 +3054,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0311",
@@ -2789,7 +3063,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0312",
@@ -2806,7 +3081,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0314",
@@ -2814,7 +3090,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0315",
@@ -2822,7 +3099,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0316",
@@ -2830,7 +3108,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0317",
@@ -2842,7 +3121,8 @@
         "robot-t-0008",
         "robot-t-0318",
         "robot-t-0320"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0318",
@@ -2852,7 +3132,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0317"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "robot-t-0319",
@@ -2860,7 +3141,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0320",
@@ -2870,7 +3152,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0317"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "robot-t-0321",
@@ -2878,7 +3161,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0322",
@@ -2886,7 +3170,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0323",
@@ -2894,7 +3179,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0324",
@@ -2904,7 +3190,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0326"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "robot-t-0325",
@@ -2912,7 +3199,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0326",
@@ -2923,7 +3211,8 @@
       "related_ids": [
         "robot-t-0324",
         "robot-t-0328"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0327",
@@ -2931,7 +3220,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0328",
@@ -2942,7 +3232,8 @@
       "related_ids": [
         "robot-t-0326",
         "robot-t-0534"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0329",
@@ -2954,7 +3245,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0331"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0330",
@@ -2966,7 +3258,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0209"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "robot-t-0331",
@@ -2976,7 +3269,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0329"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0332",
@@ -2984,7 +3278,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0333",
@@ -2992,7 +3287,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0334",
@@ -3000,7 +3296,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0335",
@@ -3008,7 +3305,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0336",
@@ -3016,7 +3314,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0337",
@@ -3024,7 +3323,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0338",
@@ -3032,7 +3332,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0339",
@@ -3040,7 +3341,8 @@
       "aliases": [],
       "category": "Planning, decisions and exploration",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0340",
@@ -3068,7 +3370,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0354"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0343",
@@ -3076,7 +3379,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0344",
@@ -3084,7 +3388,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0345",
@@ -3094,7 +3399,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0355"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0346",
@@ -3102,7 +3408,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0347",
@@ -3110,7 +3417,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0348",
@@ -3118,7 +3426,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0349",
@@ -3126,7 +3435,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0350",
@@ -3134,7 +3444,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0351",
@@ -3142,7 +3453,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0352",
@@ -3150,7 +3462,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0353",
@@ -3160,7 +3473,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0354"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0354",
@@ -3171,7 +3485,8 @@
       "related_ids": [
         "robot-t-0342",
         "robot-t-0353"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0355",
@@ -3181,7 +3496,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0345"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0356",
@@ -3189,7 +3505,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0357",
@@ -3197,7 +3514,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0358",
@@ -3205,7 +3523,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0359",
@@ -3213,7 +3532,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0360",
@@ -3221,7 +3541,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0361",
@@ -3229,7 +3550,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0362",
@@ -3237,7 +3559,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0363",
@@ -3245,7 +3568,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0364",
@@ -3255,7 +3579,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0368"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0365",
@@ -3263,7 +3588,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0366",
@@ -3271,7 +3597,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0367",
@@ -3279,7 +3606,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0368",
@@ -3290,7 +3618,8 @@
       "related_ids": [
         "robot-t-0145",
         "robot-t-0364"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0369",
@@ -3298,7 +3627,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0370",
@@ -3308,7 +3638,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0074"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0371",
@@ -3316,7 +3647,8 @@
       "aliases": [],
       "category": "Manipulation, contact and interaction",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0372",
@@ -3324,7 +3656,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0373",
@@ -3334,7 +3667,8 @@
       ],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0374",
@@ -3344,7 +3678,8 @@
       ],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0375",
@@ -3352,7 +3687,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0376",
@@ -3360,7 +3696,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0377",
@@ -3368,7 +3705,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0378",
@@ -3378,7 +3716,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0384"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "robot-t-0379",
@@ -3386,7 +3725,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0380",
@@ -3394,7 +3734,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0381",
@@ -3404,7 +3745,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0127"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0382",
@@ -3414,7 +3756,8 @@
       ],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0383",
@@ -3422,7 +3765,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0384",
@@ -3432,7 +3776,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0378"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0385",
@@ -3440,7 +3785,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0386",
@@ -3448,7 +3794,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0387",
@@ -3456,7 +3803,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0388",
@@ -3464,7 +3812,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0389",
@@ -3472,7 +3821,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0390",
@@ -3480,7 +3830,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0391",
@@ -3488,7 +3839,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0392",
@@ -3496,7 +3848,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0393",
@@ -3504,7 +3857,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0394",
@@ -3515,7 +3869,8 @@
       "related_ids": [
         "robot-t-0397",
         "robot-t-0396"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0395",
@@ -3525,7 +3880,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0397"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0396",
@@ -3535,7 +3891,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0394"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "robot-t-0397",
@@ -3546,7 +3903,8 @@
       "related_ids": [
         "robot-t-0395",
         "robot-t-0394"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0398",
@@ -3554,7 +3912,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0399",
@@ -3562,7 +3921,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0400",
@@ -3570,7 +3930,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0401",
@@ -3578,7 +3939,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0402",
@@ -3586,7 +3948,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0403",
@@ -3594,7 +3957,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0404",
@@ -3602,7 +3966,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0405",
@@ -3610,7 +3975,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0406",
@@ -3618,7 +3984,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0407",
@@ -3626,7 +3993,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0408",
@@ -3634,7 +4002,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0409",
@@ -3646,7 +4015,8 @@
         "robot-t-0147",
         "robot-t-0153",
         "robot-t-0154"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0410",
@@ -3656,7 +4026,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0501"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0411",
@@ -3664,7 +4035,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0412",
@@ -3672,7 +4044,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0413",
@@ -3680,7 +4053,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0414",
@@ -3690,7 +4064,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0437"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0415",
@@ -3698,7 +4073,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0416",
@@ -3706,7 +4082,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0417",
@@ -3714,7 +4091,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0418",
@@ -3722,7 +4100,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0419",
@@ -3730,7 +4109,8 @@
       "aliases": [],
       "category": "Fixed-wing flight and aerospace guidance",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0420",
@@ -3740,7 +4120,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0495"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0421",
@@ -3750,7 +4131,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0533"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0422",
@@ -3758,7 +4140,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0423",
@@ -3768,7 +4151,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0438"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0424",
@@ -3776,7 +4160,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0425",
@@ -3784,7 +4169,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0426",
@@ -3792,7 +4178,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0427",
@@ -3800,7 +4187,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0428",
@@ -3808,7 +4196,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0429",
@@ -3816,7 +4205,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0430",
@@ -3824,7 +4214,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0431",
@@ -3832,7 +4223,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0432",
@@ -3840,7 +4232,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0433",
@@ -3848,7 +4241,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0434",
@@ -3856,7 +4250,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0435",
@@ -3864,7 +4259,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0436",
@@ -3872,7 +4268,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0437",
@@ -3884,7 +4281,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0414"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0438",
@@ -3896,7 +4294,8 @@
       "origin": "book_coverage_vocabulary",
       "related_ids": [
         "robot-t-0423"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0439",
@@ -3904,7 +4303,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0440",
@@ -3912,7 +4312,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0441",
@@ -3920,7 +4321,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0442",
@@ -3928,7 +4330,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0443",
@@ -3936,7 +4339,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0444",
@@ -3944,7 +4348,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0445",
@@ -3952,7 +4357,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0446",
@@ -3960,7 +4366,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0447",
@@ -3968,7 +4375,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0448",
@@ -3976,7 +4384,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0449",
@@ -3984,7 +4393,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0450",
@@ -3992,7 +4402,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0451",
@@ -4009,7 +4420,8 @@
       "aliases": [],
       "category": "Software, models and evaluation",
       "origin": "book_coverage_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "robot-t-0453",
@@ -4019,7 +4431,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0454"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0454",
@@ -4029,7 +4442,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0453"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0455",
@@ -4037,7 +4451,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0456",
@@ -4045,7 +4460,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0457",
@@ -4055,7 +4471,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0461"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0458",
@@ -4063,7 +4480,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0459",
@@ -4080,7 +4498,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0461",
@@ -4110,7 +4529,8 @@
       ],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0464",
@@ -4118,7 +4538,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0465",
@@ -4126,7 +4547,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0466",
@@ -4136,7 +4558,8 @@
       ],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0467",
@@ -4146,7 +4569,8 @@
       ],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0468",
@@ -4154,7 +4578,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0469",
@@ -4162,7 +4587,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0470",
@@ -4170,7 +4596,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0471",
@@ -4178,7 +4605,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0472",
@@ -4186,7 +4614,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0473",
@@ -4194,7 +4623,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0474",
@@ -4202,7 +4632,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0475",
@@ -4212,7 +4643,8 @@
       ],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0476",
@@ -4220,7 +4652,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0477",
@@ -4239,7 +4672,8 @@
       ],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0479",
@@ -4247,7 +4681,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0480",
@@ -4255,7 +4690,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0481",
@@ -4263,7 +4699,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0482",
@@ -4271,7 +4708,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0483",
@@ -4288,7 +4726,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0485",
@@ -4307,7 +4746,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0487",
@@ -4315,7 +4755,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0488",
@@ -4345,7 +4786,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0491"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0491",
@@ -4364,7 +4806,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0493",
@@ -4385,7 +4828,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0493"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0495",
@@ -4404,7 +4848,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0497",
@@ -4412,7 +4857,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0498",
@@ -4420,7 +4866,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0499",
@@ -4428,7 +4875,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0500",
@@ -4436,7 +4884,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0501",
@@ -4446,7 +4895,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0410"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "robot-t-0502",
@@ -4454,7 +4904,8 @@
       "aliases": [],
       "category": "Embodiments and adjacent robotics landscape",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0503",
@@ -4464,7 +4915,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0518"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0504",
@@ -4472,7 +4924,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0505",
@@ -4480,7 +4933,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0506",
@@ -4488,7 +4942,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0507",
@@ -4496,7 +4951,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0508",
@@ -4506,7 +4962,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0523"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0509",
@@ -4514,7 +4971,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0510",
@@ -4522,7 +4980,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0511",
@@ -4530,7 +4989,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0512",
@@ -4538,7 +4998,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0513",
@@ -4546,7 +5007,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0514",
@@ -4554,7 +5016,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0515",
@@ -4562,7 +5025,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0516",
@@ -4570,7 +5034,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "robot-t-0517",
@@ -4578,7 +5043,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0518",
@@ -4588,7 +5054,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0503"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0519",
@@ -4596,7 +5063,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0520",
@@ -4604,7 +5072,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "robot-t-0521",
@@ -4612,7 +5081,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0522",
@@ -4620,7 +5090,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0523",
@@ -4632,7 +5103,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0508"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0524",
@@ -4640,7 +5112,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "robot-t-0525",
@@ -4648,7 +5121,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0526",
@@ -4665,7 +5139,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0528",
@@ -4673,7 +5148,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0529",
@@ -4690,7 +5166,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0531",
@@ -4698,7 +5175,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0532",
@@ -4706,7 +5184,8 @@
       "aliases": [],
       "category": "Safety, integration and ambitious systems",
       "origin": "adjacent_landscape",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "robot-t-0533",
@@ -4716,7 +5195,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0421"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "robot-t-0534",
@@ -4726,7 +5206,8 @@
       "origin": "adjacent_landscape",
       "related_ids": [
         "robot-t-0328"
-      ]
+      ],
+      "grade": 3
     }
   ]
 }
