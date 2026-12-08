@@ -42,7 +42,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0002",
@@ -50,7 +51,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0003",
@@ -58,7 +60,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0004",
@@ -66,7 +69,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0005",
@@ -74,7 +78,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0006",
@@ -82,7 +87,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0007",
@@ -90,7 +96,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0008",
@@ -100,7 +107,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0023"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0009",
@@ -108,7 +116,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0010",
@@ -116,7 +125,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0011",
@@ -124,7 +134,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0012",
@@ -132,7 +143,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0013",
@@ -140,7 +152,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0014",
@@ -148,7 +161,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0015",
@@ -156,7 +170,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0016",
@@ -164,7 +179,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0017",
@@ -172,7 +188,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0018",
@@ -180,7 +197,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0019",
@@ -188,7 +206,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0020",
@@ -196,7 +215,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0021",
@@ -204,7 +224,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0022",
@@ -215,7 +236,8 @@
       ],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0023",
@@ -228,7 +250,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0008"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0024",
@@ -238,7 +261,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0025"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0025",
@@ -248,7 +272,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0024"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0026",
@@ -256,7 +281,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0027",
@@ -264,7 +290,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0028",
@@ -272,7 +299,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0029",
@@ -280,7 +308,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0030",
@@ -288,7 +317,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0031",
@@ -296,7 +326,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0032",
@@ -304,7 +335,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0033",
@@ -312,7 +344,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0034",
@@ -320,7 +353,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0035",
@@ -328,7 +362,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0036",
@@ -336,7 +371,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0037",
@@ -344,7 +380,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0038",
@@ -352,7 +389,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0039",
@@ -360,7 +398,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0040",
@@ -368,7 +407,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0041",
@@ -376,7 +416,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0042",
@@ -384,7 +425,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0043",
@@ -392,7 +434,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0044",
@@ -400,7 +443,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0045",
@@ -408,7 +452,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0046",
@@ -416,7 +461,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0047",
@@ -424,7 +470,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0048",
@@ -436,7 +483,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0290"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0049",
@@ -444,7 +492,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0050",
@@ -452,7 +501,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0051",
@@ -460,7 +510,8 @@
       "aliases": [],
       "category": "Neural substrate and biology",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0052",
@@ -470,7 +521,8 @@
       ],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0054",
@@ -478,7 +530,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0055",
@@ -486,7 +539,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0056",
@@ -494,7 +548,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0057",
@@ -507,7 +562,8 @@
       "related_ids": [
         "nmr-t-0061",
         "nmr-t-0063"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0059",
@@ -515,7 +571,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0060",
@@ -523,7 +580,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0061",
@@ -533,7 +591,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0057"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0062",
@@ -541,7 +600,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0063",
@@ -551,7 +611,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0057"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0064",
@@ -559,7 +620,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0065",
@@ -567,7 +629,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0066",
@@ -575,7 +638,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0067",
@@ -588,7 +652,8 @@
       "related_ids": [
         "nmr-t-0084",
         "nmr-t-0068"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0068",
@@ -598,7 +663,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0067"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0069",
@@ -606,7 +672,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0070",
@@ -616,7 +683,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0071"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0071",
@@ -626,7 +694,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0070"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0072",
@@ -636,7 +705,8 @@
       ],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0073",
@@ -644,7 +714,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0074",
@@ -652,7 +723,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0075",
@@ -660,7 +732,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0076",
@@ -668,7 +741,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0077",
@@ -676,7 +750,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0078",
@@ -684,7 +759,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0079",
@@ -692,7 +768,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0080",
@@ -700,7 +777,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0081",
@@ -708,7 +786,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0082",
@@ -716,7 +795,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0083",
@@ -724,7 +804,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0084",
@@ -734,7 +815,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0067"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "nmr-t-0085",
@@ -742,7 +824,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0086",
@@ -750,7 +833,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0087",
@@ -758,7 +842,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0088",
@@ -766,7 +851,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0089",
@@ -774,7 +860,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0090",
@@ -782,7 +869,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0091",
@@ -790,7 +878,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0092",
@@ -798,7 +887,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0093",
@@ -806,7 +896,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0094",
@@ -814,7 +905,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0095",
@@ -822,7 +914,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0096",
@@ -830,7 +923,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0097",
@@ -840,7 +934,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0101"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0098",
@@ -848,7 +943,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0099",
@@ -856,7 +952,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0100",
@@ -864,7 +961,8 @@
       "aliases": [],
       "category": "Transistor physics and analog foundations",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0101",
@@ -874,7 +972,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0097"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0102",
@@ -882,7 +981,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0103",
@@ -892,7 +992,8 @@
       ],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0104",
@@ -900,7 +1001,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0105",
@@ -908,7 +1010,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0106",
@@ -916,7 +1019,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0107",
@@ -926,7 +1030,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0108"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "nmr-t-0108",
@@ -936,7 +1041,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0107"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0109",
@@ -944,7 +1050,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0110",
@@ -952,7 +1059,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0111",
@@ -960,7 +1068,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0112",
@@ -968,7 +1077,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0113",
@@ -976,7 +1086,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0114",
@@ -987,7 +1098,8 @@
       "related_ids": [
         "nmr-t-0119",
         "nmr-t-0116"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0115",
@@ -995,7 +1107,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0116",
@@ -1008,7 +1121,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0114"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0118",
@@ -1016,7 +1130,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0119",
@@ -1026,7 +1141,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0114"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0120",
@@ -1034,7 +1150,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0121",
@@ -1042,7 +1159,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0122",
@@ -1050,7 +1168,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0123",
@@ -1058,7 +1177,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0124",
@@ -1066,7 +1186,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0125",
@@ -1076,7 +1197,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0131"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0126",
@@ -1084,7 +1206,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0127",
@@ -1092,7 +1215,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0128",
@@ -1100,7 +1224,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0129",
@@ -1110,7 +1235,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0132"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0130",
@@ -1118,7 +1244,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0131",
@@ -1128,7 +1255,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0125"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0132",
@@ -1138,7 +1266,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0129"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0133",
@@ -1146,7 +1275,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0134",
@@ -1154,7 +1284,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0135",
@@ -1162,7 +1293,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0136",
@@ -1170,7 +1302,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0137",
@@ -1178,7 +1311,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0138",
@@ -1186,7 +1320,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0139",
@@ -1194,7 +1329,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0140",
@@ -1202,7 +1338,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0141",
@@ -1210,7 +1347,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0142",
@@ -1218,7 +1356,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0143",
@@ -1226,7 +1365,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0144",
@@ -1234,7 +1374,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0145",
@@ -1242,7 +1383,8 @@
       "aliases": [],
       "category": "Physical arithmetic and continuous computation",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0146",
@@ -1250,7 +1392,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0147",
@@ -1260,7 +1403,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0158"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0148",
@@ -1270,7 +1414,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0149"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0149",
@@ -1280,7 +1425,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0148"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0150",
@@ -1288,7 +1434,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0151",
@@ -1296,7 +1443,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0152",
@@ -1304,7 +1452,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0153",
@@ -1312,7 +1461,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0154",
@@ -1320,7 +1470,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0155",
@@ -1328,7 +1479,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0156",
@@ -1336,7 +1488,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0157",
@@ -1344,7 +1497,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0158",
@@ -1354,7 +1508,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0147"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0159",
@@ -1364,7 +1519,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0162"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0160",
@@ -1372,7 +1528,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0161",
@@ -1380,7 +1537,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0162",
@@ -1392,7 +1550,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0159"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0164",
@@ -1400,7 +1559,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0165",
@@ -1408,7 +1568,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0166",
@@ -1418,7 +1579,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0167"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0167",
@@ -1428,7 +1590,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0166"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0168",
@@ -1436,7 +1599,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0169",
@@ -1444,7 +1608,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0170",
@@ -1452,7 +1617,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0171",
@@ -1460,7 +1626,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0172",
@@ -1468,7 +1635,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0173",
@@ -1476,7 +1644,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0174",
@@ -1484,7 +1653,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0175",
@@ -1492,7 +1662,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0176",
@@ -1500,7 +1671,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0177",
@@ -1508,7 +1680,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0178",
@@ -1516,7 +1689,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0179",
@@ -1524,7 +1698,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0180",
@@ -1532,7 +1707,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0181",
@@ -1540,7 +1716,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0182",
@@ -1550,7 +1727,8 @@
       ],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0184",
@@ -1558,7 +1736,8 @@
       "aliases": [],
       "category": "Silicon neurons and synapses",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0185",
@@ -1570,7 +1749,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0187"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0186",
@@ -1578,7 +1758,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0187",
@@ -1591,7 +1772,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0185"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0189",
@@ -1599,7 +1781,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0190",
@@ -1607,7 +1790,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0191",
@@ -1615,7 +1799,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0192",
@@ -1625,7 +1810,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0328"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0193",
@@ -1633,7 +1819,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0194",
@@ -1641,7 +1828,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0195",
@@ -1651,7 +1839,8 @@
       ],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0196",
@@ -1659,7 +1848,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0197",
@@ -1669,7 +1859,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0206"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0198",
@@ -1677,7 +1868,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0199",
@@ -1687,7 +1879,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0201"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0200",
@@ -1695,7 +1888,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0201",
@@ -1705,7 +1899,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0199"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0202",
@@ -1715,7 +1910,8 @@
       ],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0203",
@@ -1723,7 +1919,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0204",
@@ -1731,7 +1928,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0205",
@@ -1739,7 +1937,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0206",
@@ -1750,7 +1949,8 @@
       "related_ids": [
         "nmr-t-0197",
         "nmr-t-0207"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0207",
@@ -1760,7 +1960,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0206"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0208",
@@ -1768,7 +1969,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0209",
@@ -1776,7 +1978,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0210",
@@ -1784,7 +1987,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0211",
@@ -1792,7 +1996,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0212",
@@ -1800,7 +2005,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0213",
@@ -1808,7 +2014,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0214",
@@ -1816,7 +2023,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0215",
@@ -1824,7 +2032,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0216",
@@ -1832,7 +2041,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0217",
@@ -1840,7 +2050,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0218",
@@ -1848,7 +2059,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0219",
@@ -1856,7 +2068,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0220",
@@ -1864,7 +2077,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0221",
@@ -1872,7 +2086,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0222",
@@ -1880,7 +2095,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0223",
@@ -1888,7 +2104,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0224",
@@ -1896,7 +2113,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0225",
@@ -1904,7 +2122,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0226",
@@ -1912,7 +2131,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0227",
@@ -1920,7 +2140,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0228",
@@ -1928,7 +2149,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0229",
@@ -1936,7 +2158,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0230",
@@ -1944,7 +2167,8 @@
       "aliases": [],
       "category": "Event-based communication and protocols",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0231",
@@ -1954,7 +2178,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0232"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0232",
@@ -1969,7 +2194,8 @@
         "nmr-t-0231",
         "nmr-t-0243",
         "nmr-t-0256"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0234",
@@ -1979,7 +2205,8 @@
       ],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0236",
@@ -1987,7 +2214,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0237",
@@ -1999,7 +2227,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0246"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0238",
@@ -2007,7 +2236,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0239",
@@ -2015,7 +2245,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0240",
@@ -2023,7 +2254,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0241",
@@ -2031,7 +2263,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0242",
@@ -2039,7 +2272,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0243",
@@ -2049,7 +2283,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0232"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0244",
@@ -2057,7 +2292,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0245",
@@ -2065,7 +2301,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0246",
@@ -2075,7 +2312,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0237"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0247",
@@ -2083,7 +2321,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0248",
@@ -2091,7 +2330,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0249",
@@ -2099,7 +2339,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0250",
@@ -2107,7 +2348,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0251",
@@ -2115,7 +2357,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0252",
@@ -2123,7 +2366,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0253",
@@ -2131,7 +2375,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0254",
@@ -2139,7 +2384,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0255",
@@ -2147,7 +2393,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0256",
@@ -2157,7 +2404,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0232"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0257",
@@ -2165,7 +2413,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0258",
@@ -2173,7 +2422,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0259",
@@ -2181,7 +2431,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0260",
@@ -2189,7 +2440,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0261",
@@ -2197,7 +2449,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0262",
@@ -2205,7 +2458,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0263",
@@ -2215,7 +2469,8 @@
       ],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0265",
@@ -2223,7 +2478,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0266",
@@ -2231,7 +2487,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0267",
@@ -2239,7 +2496,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0268",
@@ -2247,7 +2505,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0269",
@@ -2255,7 +2514,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0270",
@@ -2263,7 +2523,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0271",
@@ -2271,7 +2532,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0272",
@@ -2279,7 +2541,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0273",
@@ -2287,7 +2550,8 @@
       "aliases": [],
       "category": "Vision and silicon retina",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0274",
@@ -2299,7 +2563,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0276"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0276",
@@ -2309,7 +2574,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0274"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0277",
@@ -2317,7 +2583,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0278",
@@ -2325,7 +2592,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0279",
@@ -2333,7 +2601,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0280",
@@ -2341,7 +2610,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0281",
@@ -2349,7 +2619,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0282",
@@ -2357,7 +2628,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0283",
@@ -2365,7 +2637,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0284",
@@ -2373,7 +2646,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0285",
@@ -2381,7 +2655,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0286",
@@ -2389,7 +2664,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0287",
@@ -2397,7 +2673,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0288",
@@ -2405,7 +2682,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0290",
@@ -2415,7 +2693,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0048"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0291",
@@ -2423,7 +2702,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0292",
@@ -2431,7 +2711,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0293",
@@ -2439,7 +2720,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0294",
@@ -2447,7 +2729,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0295",
@@ -2455,7 +2738,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0296",
@@ -2463,7 +2747,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0297",
@@ -2471,7 +2756,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0298",
@@ -2479,7 +2765,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0299",
@@ -2487,7 +2774,8 @@
       "aliases": [],
       "category": "Auditory, movement and embodied systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0300",
@@ -2495,7 +2783,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0301",
@@ -2503,7 +2792,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0302",
@@ -2511,7 +2801,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0303",
@@ -2519,7 +2810,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0304",
@@ -2527,7 +2819,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0305",
@@ -2535,7 +2828,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0306",
@@ -2545,7 +2839,8 @@
       ],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0308",
@@ -2555,7 +2850,8 @@
       ],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0309",
@@ -2563,7 +2859,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0310",
@@ -2571,7 +2868,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0311",
@@ -2579,7 +2877,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0312",
@@ -2587,7 +2886,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0313",
@@ -2595,7 +2895,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0314",
@@ -2603,7 +2904,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0315",
@@ -2611,7 +2913,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0316",
@@ -2619,7 +2922,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0317",
@@ -2627,7 +2931,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0318",
@@ -2635,7 +2940,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0319",
@@ -2643,7 +2949,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0320",
@@ -2651,7 +2958,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0321",
@@ -2659,7 +2967,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0322",
@@ -2667,7 +2976,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0323",
@@ -2675,7 +2985,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0324",
@@ -2683,7 +2994,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0325",
@@ -2691,7 +3003,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0326",
@@ -2699,7 +3012,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0327",
@@ -2707,7 +3021,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0328",
@@ -2717,7 +3032,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0192"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0329",
@@ -2725,7 +3041,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0330",
@@ -2735,7 +3052,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0355"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0331",
@@ -2743,7 +3061,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0332",
@@ -2751,7 +3070,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0333",
@@ -2759,7 +3079,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0334",
@@ -2767,7 +3088,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0335",
@@ -2775,7 +3097,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0336",
@@ -2783,7 +3106,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0337",
@@ -2791,7 +3115,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0338",
@@ -2799,7 +3124,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0339",
@@ -2807,7 +3133,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0340",
@@ -2817,7 +3144,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0345"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0341",
@@ -2825,7 +3153,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0342",
@@ -2833,7 +3162,8 @@
       "aliases": [],
       "category": "Physical implementation and tools",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0343",
@@ -2841,7 +3171,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0344",
@@ -2849,7 +3180,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0345",
@@ -2860,7 +3192,8 @@
       "related_ids": [
         "nmr-t-0340",
         "nmr-t-0346"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0346",
@@ -2870,7 +3203,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0345"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0347",
@@ -2878,7 +3212,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0348",
@@ -2886,7 +3221,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0349",
@@ -2894,7 +3230,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0350",
@@ -2902,7 +3239,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0351",
@@ -2910,7 +3248,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0352",
@@ -2918,7 +3257,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0353",
@@ -2926,7 +3266,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0354",
@@ -2934,7 +3275,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0355",
@@ -2944,7 +3286,8 @@
       "origin": "source_topic_vocabulary",
       "related_ids": [
         "nmr-t-0330"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0356",
@@ -2952,7 +3295,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0357",
@@ -2960,7 +3304,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0358",
@@ -2968,7 +3313,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0359",
@@ -2976,7 +3322,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0360",
@@ -2984,7 +3331,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0361",
@@ -2992,7 +3340,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0362",
@@ -3000,7 +3349,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0363",
@@ -3008,7 +3358,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0364",
@@ -3016,7 +3367,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0365",
@@ -3024,7 +3376,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0366",
@@ -3032,7 +3385,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0367",
@@ -3040,7 +3394,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0368",
@@ -3048,7 +3403,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0369",
@@ -3056,7 +3412,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0370",
@@ -3064,7 +3421,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0371",
@@ -3072,7 +3430,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0372",
@@ -3080,7 +3439,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0373",
@@ -3088,7 +3448,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0374",
@@ -3096,7 +3457,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0375",
@@ -3104,7 +3466,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0376",
@@ -3112,7 +3475,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0377",
@@ -3120,7 +3484,8 @@
       "aliases": [],
       "category": "Learning, inference and systems",
       "origin": "source_topic_vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0378",
@@ -3130,7 +3495,8 @@
       "origin": "adjacent_candidate",
       "related_ids": [
         "nmr-t-0379"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0379",
@@ -3142,7 +3508,8 @@
       "origin": "adjacent_candidate",
       "related_ids": [
         "nmr-t-0378"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0381",
@@ -3152,7 +3519,8 @@
       ],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0383",
@@ -3160,7 +3528,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0384",
@@ -3168,7 +3537,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0385",
@@ -3176,7 +3546,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0386",
@@ -3184,7 +3555,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0387",
@@ -3192,7 +3564,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0388",
@@ -3200,7 +3573,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0389",
@@ -3208,7 +3582,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0390",
@@ -3218,7 +3593,8 @@
       "origin": "adjacent_candidate",
       "related_ids": [
         "nmr-t-0400"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0391",
@@ -3226,7 +3602,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0392",
@@ -3234,7 +3611,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0393",
@@ -3242,7 +3620,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0394",
@@ -3250,7 +3629,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0395",
@@ -3258,7 +3638,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0396",
@@ -3266,7 +3647,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0397",
@@ -3274,7 +3656,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "nmr-t-0398",
@@ -3282,7 +3665,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0399",
@@ -3290,7 +3674,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0400",
@@ -3300,7 +3685,8 @@
       "origin": "adjacent_candidate",
       "related_ids": [
         "nmr-t-0390"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0401",
@@ -3308,7 +3694,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0402",
@@ -3316,7 +3703,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "nmr-t-0403",
@@ -3328,7 +3716,8 @@
       "origin": "adjacent_candidate",
       "related_ids": [
         "nmr-t-0407"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0405",
@@ -3336,7 +3725,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0406",
@@ -3344,7 +3734,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0407",
@@ -3354,7 +3745,8 @@
       "origin": "adjacent_candidate",
       "related_ids": [
         "nmr-t-0403"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "nmr-t-0408",
@@ -3362,7 +3754,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0410",
@@ -3372,7 +3765,8 @@
       ],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0411",
@@ -3382,7 +3776,8 @@
       "origin": "adjacent_candidate",
       "related_ids": [
         "nmr-t-0413"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "nmr-t-0412",
@@ -3390,7 +3785,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0413",
@@ -3400,7 +3796,8 @@
       "origin": "adjacent_candidate",
       "related_ids": [
         "nmr-t-0411"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "nmr-t-0414",
@@ -3408,7 +3805,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "nmr-t-0415",
@@ -3416,7 +3814,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "nmr-t-0416",
@@ -3424,7 +3823,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "nmr-t-0417",
@@ -3432,7 +3832,8 @@
       "aliases": [],
       "category": "Adjacent neuromorphic landscape",
       "origin": "adjacent_candidate",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     }
   ]
 }
