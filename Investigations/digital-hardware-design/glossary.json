@@ -14,35 +14,40 @@
       "label": "digital logic",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0002",
       "label": "RTL",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0003",
       "label": "Verilog",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0004",
       "label": "SystemVerilog",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0005",
       "label": "HDL",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0006",
@@ -52,7 +57,8 @@
       "related_ids": [
         "dhw-t-0007",
         "dhw-t-0025"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0007",
@@ -61,7 +67,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0006"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0008",
@@ -71,7 +78,8 @@
       "related_ids": [
         "dhw-t-0009",
         "dhw-t-0010"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0009",
@@ -81,7 +89,8 @@
       "related_ids": [
         "dhw-t-0008",
         "dhw-t-0010"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0010",
@@ -91,14 +100,16 @@
       "related_ids": [
         "dhw-t-0008",
         "dhw-t-0009"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0011",
       "label": "bit vector",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0012",
@@ -107,7 +118,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0013"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0013",
@@ -116,7 +128,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0012"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0014",
@@ -125,7 +138,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0015"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0015",
@@ -134,21 +148,24 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0014"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0016",
       "label": "width truncation",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0017",
       "label": "sign extension",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0018",
@@ -157,7 +174,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0019"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0019",
@@ -166,7 +184,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0018"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0020",
@@ -175,7 +194,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0021"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0021",
@@ -184,7 +204,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0020"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0022",
@@ -194,7 +215,8 @@
       "related_ids": [
         "dhw-t-0023",
         "dhw-t-0024"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0023",
@@ -204,7 +226,8 @@
       "related_ids": [
         "dhw-t-0022",
         "dhw-t-0024"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0024",
@@ -214,7 +237,8 @@
       "related_ids": [
         "dhw-t-0022",
         "dhw-t-0023"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0025",
@@ -223,21 +247,24 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0006"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0026",
       "label": "multiplexer",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0027",
       "label": "priority encoder",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0028",
@@ -247,7 +274,8 @@
       "related_ids": [
         "dhw-t-0029",
         "dhw-t-0030"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0029",
@@ -257,7 +285,8 @@
       "related_ids": [
         "dhw-t-0028",
         "dhw-t-0030"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0030",
@@ -267,7 +296,8 @@
       "related_ids": [
         "dhw-t-0028",
         "dhw-t-0029"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0031",
@@ -277,35 +307,40 @@
         "DFF"
       ],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0032",
       "label": "register",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0033",
       "label": "register file",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0034",
       "label": "counter",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0035",
       "label": "shift register",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0036",
@@ -314,7 +349,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0037"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0037",
@@ -323,7 +359,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0036"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0038",
@@ -332,14 +369,16 @@
         "FSM"
       ],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0040",
       "label": "FSMD",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0041",
@@ -349,7 +388,8 @@
       "related_ids": [
         "dhw-t-0042",
         "dhw-t-0038"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0042",
@@ -358,28 +398,32 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0041"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0043",
       "label": "state encoding",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0044",
       "label": "state transition",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0045",
       "label": "reset",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0046",
@@ -388,7 +432,8 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0047"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0047",
@@ -397,14 +442,16 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0046"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0048",
       "label": "enable",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0049",
@@ -413,63 +460,72 @@
       "category": "RTL and state",
       "related_ids": [
         "dhw-t-0079"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "dhw-t-0050",
       "label": "register transfer",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0051",
       "label": "control state",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0052",
       "label": "pipeline",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0053",
       "label": "pipelining",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0054",
       "label": "pipeline latency",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0055",
       "label": "valid bit",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0056",
       "label": "memory controller",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0057",
       "label": "FIFO",
       "aliases": [],
       "category": "RTL and state",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0058",
@@ -478,21 +534,24 @@
       "category": "FPGA and engineering flow",
       "related_ids": [
         "dhw-t-0146"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "dhw-t-0059",
       "label": "Spartan-3",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0060",
       "label": "programmable logic",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0061",
@@ -501,14 +560,16 @@
         "LUT"
       ],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0063",
       "label": "flip-flop resource",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0064",
@@ -517,49 +578,56 @@
         "BRAM"
       ],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0066",
       "label": "distributed RAM",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0067",
       "label": "DSP slice",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0068",
       "label": "carry chain",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0069",
       "label": "pin constraint",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0070",
       "label": "FPGA constraints",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0071",
       "label": "clock constraint",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0072",
@@ -570,7 +638,8 @@
         "dhw-t-0073",
         "dhw-t-0074",
         "dhw-t-0077"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "dhw-t-0073",
@@ -580,7 +649,8 @@
       "related_ids": [
         "dhw-t-0074",
         "dhw-t-0072"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0074",
@@ -590,21 +660,24 @@
       "related_ids": [
         "dhw-t-0073",
         "dhw-t-0072"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0075",
       "label": "clock-to-Q",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0076",
       "label": "propagation delay",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0077",
@@ -613,14 +686,16 @@
       "category": "FPGA and engineering flow",
       "related_ids": [
         "dhw-t-0072"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0078",
       "label": "clock edge",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0079",
@@ -629,7 +704,8 @@
       "category": "FPGA and engineering flow",
       "related_ids": [
         "dhw-t-0049"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0080",
@@ -641,7 +717,8 @@
       "category": "FPGA and engineering flow",
       "related_ids": [
         "dhw-t-0082"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "dhw-t-0082",
@@ -650,42 +727,48 @@
       "category": "FPGA and engineering flow",
       "related_ids": [
         "dhw-t-0080"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "dhw-t-0083",
       "label": "synchronizer",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0084",
       "label": "clock skew",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0085",
       "label": "clock tree",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0086",
       "label": "PLL",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0087",
       "label": "timing analysis",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0088",
@@ -694,42 +777,48 @@
         "STA"
       ],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0090",
       "label": "place and route",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0091",
       "label": "synthesis",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0092",
       "label": "technology mapping",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0093",
       "label": "bitstream",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0094",
       "label": "programming",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0095",
@@ -738,91 +827,104 @@
       "category": "FPGA and engineering flow",
       "related_ids": [
         "dhw-t-0218"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0096",
       "label": "testbench",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0097",
       "label": "waveform",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0098",
       "label": "assertion",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0099",
       "label": "RTL simulation",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0100",
       "label": "simulation",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0101",
       "label": "formal verification",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0102",
       "label": "hardware-in-the-loop",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0103",
       "label": "resource utilization",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0104",
       "label": "Yosys",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0105",
       "label": "Vivado",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0106",
       "label": "Xilinx ISE",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0107",
       "label": "nextpnr",
       "aliases": [],
       "category": "FPGA and engineering flow",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0108",
@@ -834,21 +936,24 @@
         "dhw-t-0135",
         "dhw-t-0216",
         "dhw-t-0111"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0109",
       "label": "serial framing",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0110",
       "label": "baud rate",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0111",
@@ -857,35 +962,40 @@
       "category": "Physical interfaces",
       "related_ids": [
         "dhw-t-0108"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0112",
       "label": "start bit",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0113",
       "label": "stop bit",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0114",
       "label": "parity bit",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0115",
       "label": "sampling tick",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0116",
@@ -895,7 +1005,8 @@
       "related_ids": [
         "dhw-t-0117",
         "dhw-t-0118"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0117",
@@ -905,7 +1016,8 @@
       "related_ids": [
         "dhw-t-0116",
         "dhw-t-0118"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0118",
@@ -915,14 +1027,16 @@
       "related_ids": [
         "dhw-t-0116",
         "dhw-t-0117"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0119",
       "label": "external SRAM",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0120",
@@ -932,98 +1046,112 @@
       "related_ids": [
         "dhw-t-0253",
         "dhw-t-0254"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "dhw-t-0121",
       "label": "PS/2",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0122",
       "label": "scan code",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0123",
       "label": "keyboard interface",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0124",
       "label": "mouse interface",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0125",
       "label": "VGA",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0126",
       "label": "horizontal sync",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0127",
       "label": "vertical sync",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0128",
       "label": "pixel clock",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0129",
       "label": "framebuffer",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0130",
       "label": "tile map",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0131",
       "label": "pixel pipeline",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0132",
       "label": "GPIO",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0133",
       "label": "debouncing",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0134",
@@ -1034,7 +1162,8 @@
         "dhw-t-0108",
         "dhw-t-0135",
         "dhw-t-0216"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0135",
@@ -1045,7 +1174,8 @@
         "dhw-t-0108",
         "dhw-t-0134",
         "dhw-t-0216"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0136",
@@ -1055,28 +1185,32 @@
       "related_ids": [
         "dhw-t-0207",
         "dhw-t-0208"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0137",
       "label": "interrupt",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0138",
       "label": "interrupt controller",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0139",
       "label": "PicoBlaze",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0140",
@@ -1085,28 +1219,32 @@
         "softcore CPU"
       ],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0141",
       "label": "soft processor",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0142",
       "label": "instruction set",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0143",
       "label": "assembly language",
       "aliases": [],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0144",
@@ -1115,14 +1253,16 @@
         "MMIO"
       ],
       "category": "Physical interfaces",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0145",
       "label": "VLSI",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0146",
@@ -1131,14 +1271,16 @@
       "category": "VLSI and fabrication",
       "related_ids": [
         "dhw-t-0058"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "dhw-t-0147",
       "label": "MOS transistor",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0148",
@@ -1147,70 +1289,80 @@
       "category": "VLSI and fabrication",
       "related_ids": [
         "dhw-t-0158"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "dhw-t-0149",
       "label": "NMOS",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0150",
       "label": "PMOS",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0151",
       "label": "CMOS",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0152",
       "label": "inverter",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0153",
       "label": "NAND",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0154",
       "label": "NOR",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0155",
       "label": "gate delay",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0156",
       "label": "fan-out",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0157",
       "label": "drive strength",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0158",
@@ -1219,70 +1371,80 @@
       "category": "VLSI and fabrication",
       "related_ids": [
         "dhw-t-0148"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0159",
       "label": "parasitic capacitance",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0160",
       "label": "interconnect resistance",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0161",
       "label": "RC delay",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0162",
       "label": "setup margin",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0163",
       "label": "noise margin",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0164",
       "label": "transistor sizing",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0165",
       "label": "power dissipation",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0166",
       "label": "voltage scaling",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0167",
       "label": "device scaling",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0168",
@@ -1291,21 +1453,24 @@
       "category": "VLSI and fabrication",
       "related_ids": [
         "dhw-t-0179"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0169",
       "label": "masks",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0170",
       "label": "photolithography",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0171",
@@ -1314,14 +1479,16 @@
       "category": "VLSI and fabrication",
       "related_ids": [
         "dhw-t-0173"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0172",
       "label": "layout",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0173",
@@ -1330,21 +1497,24 @@
       "category": "VLSI and fabrication",
       "related_ids": [
         "dhw-t-0171"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0174",
       "label": "DRC",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0175",
       "label": "LVS",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0176",
@@ -1353,14 +1523,16 @@
         "PDK"
       ],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0178",
       "label": "silicon wafer",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0179",
@@ -1369,21 +1541,24 @@
       "category": "VLSI and fabrication",
       "related_ids": [
         "dhw-t-0168"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0180",
       "label": "defect density",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0181",
       "label": "multichip module",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0182",
@@ -1392,91 +1567,104 @@
         "MPW"
       ],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0184",
       "label": "standard cell",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0185",
       "label": "clock distribution",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0186",
       "label": "self-timed system",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "dhw-t-0187",
       "label": "asynchronous logic",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0188",
       "label": "handshake",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0189",
       "label": "two-phase clock",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0190",
       "label": "metastable state",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "dhw-t-0191",
       "label": "physical verification",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0192",
       "label": "power distribution",
       "aliases": [],
       "category": "VLSI and fabrication",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0193",
       "label": "module",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0194",
       "label": "port binding",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0195",
       "label": "embedded system",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0196",
@@ -1486,7 +1674,8 @@
       "related_ids": [
         "dhw-t-0197",
         "dhw-t-0198"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "dhw-t-0197",
@@ -1496,7 +1685,8 @@
       "related_ids": [
         "dhw-t-0196",
         "dhw-t-0198"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "dhw-t-0198",
@@ -1506,63 +1696,72 @@
       "related_ids": [
         "dhw-t-0196",
         "dhw-t-0197"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "dhw-t-0199",
       "label": "firmware",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0200",
       "label": "bare metal",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0201",
       "label": "bootloader",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0202",
       "label": "startup code",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0203",
       "label": "vector table",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0204",
       "label": "interrupt handler",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0205",
       "label": "ISR",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0206",
       "label": "exception",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0207",
@@ -1572,7 +1771,8 @@
       "related_ids": [
         "dhw-t-0208",
         "dhw-t-0136"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0208",
@@ -1582,56 +1782,64 @@
       "related_ids": [
         "dhw-t-0207",
         "dhw-t-0136"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0209",
       "label": "peripheral",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0210",
       "label": "timer",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0211",
       "label": "watchdog",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0212",
       "label": "RTC",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0213",
       "label": "ADC",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0214",
       "label": "DAC",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0215",
       "label": "PWM",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0216",
@@ -1642,14 +1850,16 @@
         "dhw-t-0108",
         "dhw-t-0134",
         "dhw-t-0135"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0217",
       "label": "USB",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0218",
@@ -1658,105 +1868,120 @@
       "category": "FKEN vocabulary",
       "related_ids": [
         "dhw-t-0095"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0219",
       "label": "clock",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0220",
       "label": "brownout",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0221",
       "label": "pull-up",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0222",
       "label": "pull-down",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0223",
       "label": "open-drain",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0224",
       "label": "tri-state",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0225",
       "label": "endianness",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0226",
       "label": "alignment",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0227",
       "label": "volatile",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0228",
       "label": "atomic operation",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0229",
       "label": "critical section",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0230",
       "label": "race condition",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0231",
       "label": "priority inversion",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "dhw-t-0232",
       "label": "real-time",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0233",
@@ -1765,7 +1990,8 @@
       "category": "FKEN vocabulary",
       "related_ids": [
         "dhw-t-0234"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0234",
@@ -1774,77 +2000,88 @@
       "category": "FKEN vocabulary",
       "related_ids": [
         "dhw-t-0233"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "dhw-t-0235",
       "label": "deadline",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0236",
       "label": "latency",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0237",
       "label": "jitter",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0238",
       "label": "worst-case execution time",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "dhw-t-0239",
       "label": "RTOS",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0240",
       "label": "task",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0241",
       "label": "thread",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0242",
       "label": "scheduler",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0243",
       "label": "preemption",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0244",
       "label": "context switch",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0245",
@@ -1854,7 +2091,8 @@
       "related_ids": [
         "dhw-t-0246",
         "dhw-t-0247"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0246",
@@ -1864,7 +2102,8 @@
       "related_ids": [
         "dhw-t-0245",
         "dhw-t-0247"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0247",
@@ -1874,42 +2113,48 @@
       "related_ids": [
         "dhw-t-0245",
         "dhw-t-0246"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0248",
       "label": "event flag",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0249",
       "label": "stack",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0250",
       "label": "heap",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "dhw-t-0251",
       "label": "static allocation",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0252",
       "label": "dynamic allocation",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0253",
@@ -1919,7 +2164,8 @@
       "related_ids": [
         "dhw-t-0120",
         "dhw-t-0254"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "dhw-t-0254",
@@ -1929,63 +2175,72 @@
       "related_ids": [
         "dhw-t-0253",
         "dhw-t-0120"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "dhw-t-0255",
       "label": "memory protection unit",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0256",
       "label": "cache",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0257",
       "label": "TCM",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "dhw-t-0258",
       "label": "linker script",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0259",
       "label": "cross compiler",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0260",
       "label": "toolchain",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0261",
       "label": "ABI",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0262",
       "label": "device tree",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0263",
@@ -1995,7 +2250,8 @@
       "related_ids": [
         "dhw-t-0264",
         "dhw-t-0265"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0264",
@@ -2005,7 +2261,8 @@
       "related_ids": [
         "dhw-t-0263",
         "dhw-t-0265"
-      ]
+      ],
+      "grade": 2
     },
     {
       "id": "dhw-t-0265",
@@ -2015,147 +2272,168 @@
       "related_ids": [
         "dhw-t-0263",
         "dhw-t-0264"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "dhw-t-0266",
       "label": "power budget",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0267",
       "label": "sleep mode",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0268",
       "label": "deep sleep",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0269",
       "label": "wake source",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0270",
       "label": "low-power mode",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0271",
       "label": "current draw",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0272",
       "label": "power domain",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0273",
       "label": "logic analyzer",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0274",
       "label": "oscilloscope",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0275",
       "label": "serial console",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0276",
       "label": "in-circuit debugging",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0277",
       "label": "in-circuit programming",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 2
     },
     {
       "id": "dhw-t-0278",
       "label": "boot time",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0279",
       "label": "fault handler",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0280",
       "label": "brownout reset",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0281",
       "label": "field programmable gate array",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0282",
       "label": "design rule check",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0283",
       "label": "layout versus schematic",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "dhw-t-0284",
       "label": "application-specific integrated circuit",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "dhw-t-0285",
       "label": "register-transfer level",
       "aliases": [],
       "category": "FKEN vocabulary",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     }
   ],
   "redirects": {
