@@ -13,7 +13,8 @@
       "label": "virtual ISA",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0002",
@@ -22,28 +23,32 @@
         "native GPU machine instructions"
       ],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0003",
       "label": "PTX version",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0004",
       "label": "target architecture",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0005",
       "label": "kernel entry",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0006",
@@ -55,14 +60,16 @@
       "category": "How thousands of threads become one computation",
       "related_ids": [
         "ptx-t-0008"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "ptx-t-0007",
       "label": "grid",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "ptx-t-0008",
@@ -71,7 +78,8 @@
       "category": "How thousands of threads become one computation",
       "related_ids": [
         "ptx-t-0006"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "ptx-t-0009",
@@ -80,7 +88,8 @@
       "category": "How thousands of threads become one computation",
       "related_ids": [
         "ptx-t-0010"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "ptx-t-0010",
@@ -91,35 +100,40 @@
       "category": "How thousands of threads become one computation",
       "related_ids": [
         "ptx-t-0009"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "ptx-t-0011",
       "label": "independent thread scheduling",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0012",
       "label": "predication",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0013",
       "label": "active mask",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0014",
       "label": "thread index",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0015",
@@ -128,77 +142,88 @@
       "category": "How thousands of threads become one computation",
       "related_ids": [
         "ptx-t-0040"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "ptx-t-0016",
       "label": "register allocation",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0017",
       "label": "occupancy",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0018",
       "label": "ABI",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0019",
       "label": "function call",
       "aliases": [],
       "category": "How thousands of threads become one computation",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "ptx-t-0020",
       "label": "global memory",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0021",
       "label": "shared memory",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0022",
       "label": "local memory",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0023",
       "label": "constant memory",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0024",
       "label": "parameter space",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0025",
       "label": "register state space",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0026",
@@ -207,7 +232,8 @@
       "category": "Where the data lives and how it moves",
       "related_ids": [
         "ptx-t-0027"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "ptx-t-0027",
@@ -216,28 +242,32 @@
       "category": "Where the data lives and how it moves",
       "related_ids": [
         "ptx-t-0026"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "ptx-t-0028",
       "label": "alignment",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 0
     },
     {
       "id": "ptx-t-0029",
       "label": "vector load",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0030",
       "label": "coalescing",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0031",
@@ -246,14 +276,16 @@
         "bank conflicts"
       ],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0032",
       "label": "cache operator",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0033",
@@ -262,49 +294,56 @@
       "category": "Where the data lives and how it moves",
       "related_ids": [
         "ptx-t-0077"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "ptx-t-0034",
       "label": "swizzle",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0035",
       "label": "im2col",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0036",
       "label": "tiled mode",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0037",
       "label": "out-of-bounds access",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0038",
       "label": "texture memory",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0039",
       "label": "surface memory",
       "aliases": [],
       "category": "Where the data lives and how it moves",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0040",
@@ -313,56 +352,64 @@
       "category": "How cooperating threads agree on a result",
       "related_ids": [
         "ptx-t-0015"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "ptx-t-0041",
       "label": "vote.sync",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0042",
       "label": "match.sync",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0043",
       "label": "redux.sync",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0044",
       "label": "barrier",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0045",
       "label": "bar.warp.sync",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0046",
       "label": "atomic operation",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0047",
       "label": "memory scope",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0048",
@@ -371,7 +418,8 @@
       "category": "How cooperating threads agree on a result",
       "related_ids": [
         "ptx-t-0049"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "ptx-t-0049",
@@ -380,21 +428,24 @@
       "category": "How cooperating threads agree on a result",
       "related_ids": [
         "ptx-t-0048"
-      ]
+      ],
+      "grade": 0
     },
     {
       "id": "ptx-t-0050",
       "label": "fence",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0051",
       "label": "proxy",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0052",
@@ -403,42 +454,48 @@
       "category": "How cooperating threads agree on a result",
       "related_ids": [
         "ptx-t-0079"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "ptx-t-0053",
       "label": "data race",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0054",
       "label": "coherence",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0055",
       "label": "causality",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0056",
       "label": "cluster barrier",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0057",
       "label": "multimem",
       "aliases": [],
       "category": "How cooperating threads agree on a result",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0058",
@@ -447,14 +504,16 @@
         "fused multiply add"
       ],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0059",
       "label": "rounding mode",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0060",
@@ -465,7 +524,8 @@
       "category": "How a GPU represents and computes numbers",
       "related_ids": [
         "ptx-t-0061"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "ptx-t-0061",
@@ -476,112 +536,128 @@
       "category": "How a GPU represents and computes numbers",
       "related_ids": [
         "ptx-t-0060"
-      ]
+      ],
+      "grade": 1
     },
     {
       "id": "ptx-t-0062",
       "label": "TF32",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0063",
       "label": "FP8",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0064",
       "label": "FP4",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0065",
       "label": "packed arithmetic",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0066",
       "label": "saturation",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0067",
       "label": "flush to zero",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0068",
       "label": "NaN",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 1
     },
     {
       "id": "ptx-t-0069",
       "label": "integer carry",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0070",
       "label": "dp4a",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0071",
       "label": "cvt",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0072",
       "label": "mixed precision",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0073",
       "label": "block scaling",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0074",
       "label": "approximate reciprocal",
       "aliases": [],
       "category": "How a GPU represents and computes numbers",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0075",
       "label": "cp.async",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0076",
       "label": "async group",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0077",
@@ -590,7 +666,8 @@
       "category": "How data movement and matrix engines overlap",
       "related_ids": [
         "ptx-t-0033"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "ptx-t-0078",
@@ -599,7 +676,8 @@
         "TMA"
       ],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0079",
@@ -608,14 +686,16 @@
       "category": "How data movement and matrix engines overlap",
       "related_ids": [
         "ptx-t-0052"
-      ]
+      ],
+      "grade": 4
     },
     {
       "id": "ptx-t-0080",
       "label": "double buffering",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0081",
@@ -624,42 +704,48 @@
       "category": "How data movement and matrix engines overlap",
       "related_ids": [
         "ptx-t-0089"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "ptx-t-0082",
       "label": "wmma",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0083",
       "label": "ldmatrix",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0084",
       "label": "stmatrix",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 3
     },
     {
       "id": "ptx-t-0085",
       "label": "sparse MMA",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0086",
       "label": "wgmma",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0087",
@@ -668,7 +754,8 @@
       "category": "How data movement and matrix engines overlap",
       "related_ids": [
         "ptx-t-0088"
-      ]
+      ],
+      "grade": 5
     },
     {
       "id": "ptx-t-0088",
@@ -677,7 +764,8 @@
       "category": "How data movement and matrix engines overlap",
       "related_ids": [
         "ptx-t-0087"
-      ]
+      ],
+      "grade": 5
     },
     {
       "id": "ptx-t-0089",
@@ -686,28 +774,32 @@
       "category": "How data movement and matrix engines overlap",
       "related_ids": [
         "ptx-t-0081"
-      ]
+      ],
+      "grade": 3
     },
     {
       "id": "ptx-t-0090",
       "label": "warpgroup",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0091",
       "label": "async proxy",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 4
     },
     {
       "id": "ptx-t-0092",
       "label": "tensor memory allocation",
       "aliases": [],
       "category": "How data movement and matrix engines overlap",
-      "related_ids": []
+      "related_ids": [],
+      "grade": 5
     }
   ],
   "redirects": {}
