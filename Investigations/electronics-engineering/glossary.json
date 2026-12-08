@@ -173,7 +173,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0014",
@@ -182,7 +182,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0015",
@@ -222,7 +222,7 @@
       "related_ids": [
         "elec-t-0195"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0019",
@@ -231,7 +231,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0020",
@@ -240,7 +240,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0021",
@@ -249,7 +249,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0022",
@@ -258,7 +258,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0023",
@@ -285,7 +285,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0026",
@@ -294,7 +294,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0027",
@@ -303,7 +303,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0028",
@@ -312,7 +312,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0029",
@@ -323,7 +323,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0031",
@@ -334,7 +334,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0033",
@@ -372,7 +372,7 @@
       "related_ids": [
         "elec-t-0492"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0037",
@@ -383,7 +383,7 @@
       "related_ids": [
         "elec-t-0492"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0038",
@@ -455,7 +455,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0046",
@@ -466,7 +466,7 @@
       "related_ids": [
         "elec-t-0049"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0047",
@@ -475,7 +475,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0048",
@@ -484,7 +484,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0049",
@@ -513,7 +513,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0052",
@@ -522,7 +522,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0053",
@@ -578,7 +578,7 @@
       "related_ids": [
         "elec-t-0395"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0059",
@@ -587,7 +587,7 @@
       "category": "Circuit primitives and physics",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0060",
@@ -596,7 +596,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0061",
@@ -668,7 +668,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0070",
@@ -771,7 +771,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 1
+      "grade": 2
     },
     {
       "id": "elec-t-0081",
@@ -789,7 +789,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0083",
@@ -798,7 +798,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0084",
@@ -807,7 +807,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0085",
@@ -816,7 +816,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0086",
@@ -825,7 +825,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0087",
@@ -834,7 +834,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0088",
@@ -843,7 +843,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0089",
@@ -852,7 +852,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0090",
@@ -861,7 +861,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0091",
@@ -870,7 +870,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0092",
@@ -897,7 +897,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0095",
@@ -917,7 +917,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0097",
@@ -926,7 +926,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0098",
@@ -944,7 +944,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 1
+      "grade": 2
     },
     {
       "id": "elec-t-0100",
@@ -953,7 +953,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0101",
@@ -962,7 +962,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0102",
@@ -1020,7 +1020,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0110",
@@ -1029,7 +1029,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0111",
@@ -1038,7 +1038,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0112",
@@ -1065,7 +1065,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0115",
@@ -1074,7 +1074,7 @@
       "category": "Semiconductors and discrete devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0116",
@@ -1122,7 +1122,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0122",
@@ -1131,7 +1131,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0123",
@@ -1169,7 +1169,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0127",
@@ -1189,7 +1189,7 @@
       "related_ids": [
         "elec-t-0123"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0129",
@@ -1198,7 +1198,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0130",
@@ -1207,7 +1207,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0131",
@@ -1216,7 +1216,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0132",
@@ -1225,7 +1225,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0133",
@@ -1234,7 +1234,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0134",
@@ -1245,7 +1245,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0136",
@@ -1256,7 +1256,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0138",
@@ -1265,7 +1265,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0139",
@@ -1274,7 +1274,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0140",
@@ -1292,7 +1292,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0142",
@@ -1301,7 +1301,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0143",
@@ -1319,7 +1319,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0145",
@@ -1328,7 +1328,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 1
+      "grade": 2
     },
     {
       "id": "elec-t-0146",
@@ -1355,7 +1355,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0149",
@@ -1382,7 +1382,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0152",
@@ -1427,7 +1427,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0157",
@@ -1436,7 +1436,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0158",
@@ -1445,7 +1445,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0159",
@@ -1454,7 +1454,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0160",
@@ -1481,7 +1481,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0163",
@@ -1508,7 +1508,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0166",
@@ -1517,7 +1517,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0167",
@@ -1526,7 +1526,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0168",
@@ -1573,7 +1573,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0173",
@@ -1582,7 +1582,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0174",
@@ -1609,7 +1609,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0177",
@@ -1618,7 +1618,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0178",
@@ -1672,7 +1672,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0184",
@@ -1681,7 +1681,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0185",
@@ -1690,7 +1690,7 @@
       "category": "Analog circuits and signal processing",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0186",
@@ -1728,7 +1728,7 @@
       "related_ids": [
         "elec-t-0201"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0190",
@@ -1737,7 +1737,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0191",
@@ -1746,7 +1746,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0192",
@@ -1755,7 +1755,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0193",
@@ -1764,7 +1764,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0194",
@@ -1793,7 +1793,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0197",
@@ -1802,7 +1802,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 1
+      "grade": 2
     },
     {
       "id": "elec-t-0198",
@@ -1820,7 +1820,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0200",
@@ -1829,7 +1829,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0201",
@@ -1840,7 +1840,7 @@
       "related_ids": [
         "elec-t-0189"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0202",
@@ -1851,7 +1851,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0204",
@@ -1869,7 +1869,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0206",
@@ -1878,7 +1878,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0207",
@@ -1889,7 +1889,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0209",
@@ -1900,7 +1900,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0211",
@@ -1911,7 +1911,7 @@
       "related_ids": [
         "elec-t-0352"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0212",
@@ -1920,7 +1920,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0213",
@@ -1938,7 +1938,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0215",
@@ -1947,7 +1947,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0216",
@@ -1956,7 +1956,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0217",
@@ -1965,7 +1965,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0218",
@@ -1974,7 +1974,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0219",
@@ -1983,7 +1983,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0220",
@@ -1992,7 +1992,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0221",
@@ -2010,7 +2010,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0223",
@@ -2019,7 +2019,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0224",
@@ -2037,7 +2037,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0226",
@@ -2046,7 +2046,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0227",
@@ -2055,7 +2055,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0228",
@@ -2113,7 +2113,7 @@
       "related_ids": [
         "elec-t-0232"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0234",
@@ -2124,7 +2124,7 @@
       "related_ids": [
         "elec-t-0395"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0235",
@@ -2133,7 +2133,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0236",
@@ -2142,7 +2142,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0237",
@@ -2214,7 +2214,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0245",
@@ -2268,7 +2268,7 @@
       "category": "Noise, precision and instrumentation",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0251",
@@ -2304,7 +2304,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0255",
@@ -2313,7 +2313,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0256",
@@ -2343,7 +2343,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0259",
@@ -2352,7 +2352,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0260",
@@ -2361,7 +2361,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0261",
@@ -2390,7 +2390,7 @@
       "related_ids": [
         "elec-t-0265"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0264",
@@ -2399,7 +2399,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0265",
@@ -2410,7 +2410,7 @@
       "related_ids": [
         "elec-t-0263"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0266",
@@ -2428,7 +2428,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0268",
@@ -2439,7 +2439,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0270",
@@ -2448,7 +2448,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0271",
@@ -2457,7 +2457,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0272",
@@ -2466,7 +2466,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0273",
@@ -2475,7 +2475,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0274",
@@ -2502,7 +2502,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0277",
@@ -2511,7 +2511,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0278",
@@ -2520,7 +2520,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0279",
@@ -2529,7 +2529,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0280",
@@ -2538,7 +2538,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0281",
@@ -2547,7 +2547,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0282",
@@ -2556,7 +2556,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0283",
@@ -2565,7 +2565,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0284",
@@ -2574,7 +2574,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0285",
@@ -2668,7 +2668,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0297",
@@ -2677,7 +2677,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0298",
@@ -2686,7 +2686,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0299",
@@ -2722,7 +2722,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0303",
@@ -2733,7 +2733,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0305",
@@ -2742,7 +2742,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0306",
@@ -2751,7 +2751,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0307",
@@ -2778,7 +2778,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0310",
@@ -2796,7 +2796,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0312",
@@ -2922,7 +2922,7 @@
       "category": "Digital circuits and interfaces",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0326",
@@ -2980,7 +2980,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 1
+      "grade": 2
     },
     {
       "id": "elec-t-0332",
@@ -2989,7 +2989,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0333",
@@ -2998,7 +2998,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0334",
@@ -3007,7 +3007,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0335",
@@ -3040,7 +3040,7 @@
       "related_ids": [
         "elec-t-0335"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0338",
@@ -3051,7 +3051,7 @@
       "related_ids": [
         "elec-t-0335"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0339",
@@ -3060,7 +3060,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0340",
@@ -3069,7 +3069,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0341",
@@ -3078,7 +3078,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0342",
@@ -3087,7 +3087,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0343",
@@ -3116,7 +3116,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0347",
@@ -3127,7 +3127,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0349",
@@ -3136,7 +3136,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0350",
@@ -3145,7 +3145,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0351",
@@ -3154,7 +3154,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0352",
@@ -3165,7 +3165,7 @@
       "related_ids": [
         "elec-t-0211"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0353",
@@ -3176,7 +3176,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0354",
@@ -3185,7 +3185,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0355",
@@ -3212,7 +3212,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0358",
@@ -3221,7 +3221,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0359",
@@ -3232,7 +3232,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0361",
@@ -3243,7 +3243,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0363",
@@ -3252,7 +3252,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0364",
@@ -3261,7 +3261,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0365",
@@ -3270,7 +3270,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0366",
@@ -3279,7 +3279,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0367",
@@ -3288,7 +3288,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0368",
@@ -3306,7 +3306,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0370",
@@ -3315,7 +3315,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0371",
@@ -3324,7 +3324,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0372",
@@ -3342,7 +3342,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0374",
@@ -3351,7 +3351,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0375",
@@ -3360,7 +3360,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0376",
@@ -3423,7 +3423,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0383",
@@ -3432,7 +3432,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0384",
@@ -3441,7 +3441,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0385",
@@ -3450,7 +3450,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0386",
@@ -3461,7 +3461,7 @@
       "related_ids": [
         "elec-t-0388"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0387",
@@ -3470,7 +3470,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0388",
@@ -3483,7 +3483,7 @@
       "related_ids": [
         "elec-t-0386"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0390",
@@ -3503,7 +3503,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0392",
@@ -3514,7 +3514,7 @@
       "related_ids": [
         "elec-t-0390"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0393",
@@ -3532,7 +3532,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0395",
@@ -3544,7 +3544,7 @@
         "elec-t-0058",
         "elec-t-0234"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0396",
@@ -3555,7 +3555,7 @@
       "related_ids": [
         "elec-t-0256"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0397",
@@ -3564,7 +3564,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0398",
@@ -3573,7 +3573,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0399",
@@ -3582,7 +3582,7 @@
       "category": "Signal integrity and physical interconnect",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0400",
@@ -3638,7 +3638,7 @@
       "related_ids": [
         "elec-t-0429"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0406",
@@ -3649,7 +3649,7 @@
       "related_ids": [
         "elec-t-0170"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0407",
@@ -3658,7 +3658,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0408",
@@ -3685,7 +3685,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0411",
@@ -3694,7 +3694,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0412",
@@ -3703,7 +3703,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0413",
@@ -3712,7 +3712,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0414",
@@ -3721,7 +3721,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0415",
@@ -3730,7 +3730,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0416",
@@ -3812,7 +3812,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0427",
@@ -3821,7 +3821,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0428",
@@ -3852,7 +3852,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0431",
@@ -3861,7 +3861,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0432",
@@ -3870,7 +3870,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0433",
@@ -3881,7 +3881,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0435",
@@ -3892,7 +3892,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0437",
@@ -3901,7 +3901,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0438",
@@ -3910,7 +3910,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 1
+      "grade": 2
     },
     {
       "id": "elec-t-0439",
@@ -3921,7 +3921,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 1
+      "grade": 2
     },
     {
       "id": "elec-t-0440",
@@ -3930,7 +3930,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0441",
@@ -3942,7 +3942,7 @@
         "elec-t-0428",
         "elec-t-0095"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0442",
@@ -3951,7 +3951,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0443",
@@ -3960,7 +3960,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0444",
@@ -3996,7 +3996,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0448",
@@ -4005,7 +4005,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0449",
@@ -4014,7 +4014,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0450",
@@ -4025,7 +4025,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0452",
@@ -4036,7 +4036,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0454",
@@ -4045,7 +4045,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0455",
@@ -4083,7 +4083,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0459",
@@ -4092,7 +4092,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0460",
@@ -4103,7 +4103,7 @@
       "related_ids": [
         "elec-t-0462"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0461",
@@ -4143,7 +4143,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0465",
@@ -4152,7 +4152,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0466",
@@ -4161,7 +4161,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0467",
@@ -4197,7 +4197,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0471",
@@ -4206,7 +4206,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0472",
@@ -4215,7 +4215,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0473",
@@ -4224,7 +4224,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0474",
@@ -4233,7 +4233,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0475",
@@ -4251,7 +4251,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0477",
@@ -4260,7 +4260,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0478",
@@ -4269,7 +4269,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0479",
@@ -4278,7 +4278,7 @@
       "category": "Power conversion and devices",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0480",
@@ -4305,7 +4305,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0483",
@@ -4316,7 +4316,7 @@
       "related_ids": [
         "elec-t-0510"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0484",
@@ -4325,7 +4325,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0485",
@@ -4361,7 +4361,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0489",
@@ -4370,7 +4370,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0490",
@@ -4379,7 +4379,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0491",
@@ -4388,7 +4388,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0492",
@@ -4400,7 +4400,7 @@
         "elec-t-0036",
         "elec-t-0037"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0493",
@@ -4409,7 +4409,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0494",
@@ -4418,7 +4418,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0495",
@@ -4427,7 +4427,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0496",
@@ -4436,7 +4436,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0497",
@@ -4445,7 +4445,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0498",
@@ -4454,7 +4454,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0499",
@@ -4472,7 +4472,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0501",
@@ -4481,7 +4481,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0502",
@@ -4508,7 +4508,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0505",
@@ -4517,7 +4517,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0506",
@@ -4526,7 +4526,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0507",
@@ -4535,7 +4535,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0508",
@@ -4544,7 +4544,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0509",
@@ -4553,7 +4553,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0510",
@@ -4564,7 +4564,7 @@
       "related_ids": [
         "elec-t-0483"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0511",
@@ -4582,7 +4582,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0513",
@@ -4681,7 +4681,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0524",
@@ -4690,7 +4690,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0525",
@@ -4699,7 +4699,7 @@
       "category": "Magnetics and energy storage",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0526",
@@ -4708,7 +4708,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0527",
@@ -4717,7 +4717,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0528",
@@ -4726,7 +4726,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0529",
@@ -4737,7 +4737,7 @@
       "related_ids": [
         "elec-t-0530"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0530",
@@ -4748,7 +4748,7 @@
       "related_ids": [
         "elec-t-0529"
       ],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0531",
@@ -4757,7 +4757,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0532",
@@ -4784,7 +4784,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0535",
@@ -4793,7 +4793,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0536",
@@ -4802,7 +4802,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0537",
@@ -4813,7 +4813,7 @@
       "related_ids": [
         "elec-t-0463"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0538",
@@ -4822,7 +4822,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0539",
@@ -4858,7 +4858,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0543",
@@ -4867,7 +4867,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0544",
@@ -4876,7 +4876,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0545",
@@ -4885,7 +4885,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0546",
@@ -4894,7 +4894,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0547",
@@ -4930,7 +4930,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0551",
@@ -4957,7 +4957,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0554",
@@ -4968,7 +4968,7 @@
       "related_ids": [
         "elec-t-0556"
       ],
-      "grade": 1
+      "grade": 2
     },
     {
       "id": "elec-t-0555",
@@ -4977,7 +4977,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0556",
@@ -4988,7 +4988,7 @@
       "related_ids": [
         "elec-t-0554"
       ],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0557",
@@ -4997,7 +4997,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0558",
@@ -5006,7 +5006,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0559",
@@ -5015,7 +5015,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0560",
@@ -5026,7 +5026,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0562",
@@ -5035,7 +5035,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0563",
@@ -5044,7 +5044,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0564",
@@ -5053,7 +5053,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0565",
@@ -5062,7 +5062,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0566",
@@ -5071,7 +5071,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0567",
@@ -5091,7 +5091,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0569",
@@ -5100,7 +5100,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0570",
@@ -5109,7 +5109,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0571",
@@ -5118,7 +5118,7 @@
       "category": "Converter control and models",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0572",
@@ -5219,7 +5219,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0584",
@@ -5228,7 +5228,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0585",
@@ -5354,7 +5354,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0599",
@@ -5363,7 +5363,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0600",
@@ -5372,7 +5372,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0601",
@@ -5390,7 +5390,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0603",
@@ -5408,7 +5408,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0605",
@@ -5417,7 +5417,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0606",
@@ -5426,7 +5426,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0607",
@@ -5435,7 +5435,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 1
+      "grade": 2
     },
     {
       "id": "elec-t-0608",
@@ -5444,7 +5444,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0609",
@@ -5453,7 +5453,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0610",
@@ -5462,7 +5462,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0611",
@@ -5480,7 +5480,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0613",
@@ -5489,7 +5489,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0614",
@@ -5498,7 +5498,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0615",
@@ -5507,7 +5507,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0616",
@@ -5570,7 +5570,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0623",
@@ -5597,7 +5597,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0626",
@@ -5615,7 +5615,7 @@
       "category": "PCB realization, safety and ecosystems",
       "origin": "book_coverage_vocabulary",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0628",
@@ -5642,7 +5642,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0631",
@@ -5660,7 +5660,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0633",
@@ -5707,7 +5707,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0639",
@@ -5716,7 +5716,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0641",
@@ -5754,7 +5754,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0645",
@@ -5763,7 +5763,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0646",
@@ -5774,7 +5774,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0647",
@@ -5792,7 +5792,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0649",
@@ -5810,7 +5810,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0651",
@@ -5819,7 +5819,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0652",
@@ -5828,7 +5828,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0653",
@@ -5837,7 +5837,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0654",
@@ -5846,7 +5846,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0655",
@@ -5855,7 +5855,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0656",
@@ -5864,7 +5864,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0657",
@@ -5873,7 +5873,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0658",
@@ -5884,7 +5884,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0660",
@@ -5895,7 +5895,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0662",
@@ -5904,7 +5904,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0663",
@@ -5922,7 +5922,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0665",
@@ -5940,7 +5940,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0667",
@@ -5949,7 +5949,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0668",
@@ -5958,7 +5958,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0669",
@@ -5969,7 +5969,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0670",
@@ -5978,7 +5978,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 2
     },
     {
       "id": "elec-t-0671",
@@ -5987,7 +5987,7 @@
       "category": "Adjacent landscapes",
       "origin": "adjacent_candidate",
       "related_ids": [],
-      "grade": 3
+      "grade": 4
     },
     {
       "id": "elec-t-0672",
